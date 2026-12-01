@@ -605,6 +605,126 @@
         outline-offset: 2px;
     }
 
+    /* Little Lạc Cultural Mascot Spotlight (/books/ & /fr/books/) */
+    .vw-mascot-spotlight {
+        margin: 1.1rem 0 1.25rem;
+        padding: 1.1rem 1.25rem;
+        border-radius: 14px;
+        border: 1.5px solid rgba(13, 148, 136, 0.34);
+        border-left: 4px solid #c6972c;
+        background: linear-gradient(135deg, #fffdf7 0%, #f0fdfa 58%, #fffbeb 100%);
+        display: grid;
+        grid-template-columns: 112px minmax(0, 1fr);
+        gap: 1.1rem;
+        align-items: center;
+        box-shadow: 0 8px 22px rgba(13, 148, 136, 0.07);
+    }
+
+    :root[data-theme="dark"] .vw-mascot-spotlight,
+    .dark .vw-mascot-spotlight {
+        background: linear-gradient(135deg, #0f1c2e 0%, #112a30 100%);
+        border-color: rgba(217, 176, 91, 0.42);
+    }
+
+    .vw-mascot-stage {
+        width: 112px;
+        height: 112px;
+        border-radius: 16px;
+        background: #faf8f4;
+        border: 2px solid rgba(217, 176, 91, 0.6);
+        display: grid;
+        place-items: center;
+        padding: 6px;
+        overflow: hidden;
+        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    .post-content .vw-mascot-hero,
+    .vw-mascot-hero {
+        width: 96px !important;
+        height: 96px !important;
+        max-width: 96px !important;
+        max-height: 96px !important;
+        object-fit: contain;
+        display: block;
+        margin: 0 !important;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+        .vw-mascot-hero:hover {
+            animation: vaLacBookFloat 4s ease-in-out infinite;
+        }
+        @keyframes vaLacBookFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-3px); }
+        }
+    }
+
+    .vw-mascot-kicker {
+        margin: 0 0 0.2rem;
+        font-family: var(--font-mono);
+        font-size: 0.74rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #b45309;
+    }
+
+    :root[data-theme="dark"] .vw-mascot-kicker,
+    .dark .vw-mascot-kicker {
+        color: #ead196;
+    }
+
+    .vw-mascot-title {
+        margin: 0 0 0.35rem !important;
+        font-size: 1.08rem !important;
+        color: var(--primary);
+    }
+
+    .vw-mascot-desc {
+        margin: 0 0 0.6rem;
+        font-size: 0.88rem;
+        line-height: 1.5;
+        color: var(--secondary);
+    }
+
+    .vw-mascot-strip {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+        align-items: center;
+    }
+
+    .vw-mascot-pose-btn {
+        appearance: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.28rem;
+        padding: 0.24rem 0.62rem;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: var(--theme);
+        color: var(--primary);
+        font-size: 0.76rem;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .vw-mascot-pose-btn.is-active {
+        background: #0d9488;
+        color: #ffffff;
+        border-color: #0d9488;
+    }
+
+    @media (max-width: 680px) {
+        .vw-mascot-spotlight {
+            grid-template-columns: 1fr;
+        }
+        .vw-mascot-stage {
+            margin: 0 auto;
+        }
+    }
+
     .books-section[hidden] {
         display: none !important;
     }
@@ -2431,110 +2551,10 @@
         flex-shrink: 0;
     }
 
-    .vw-mascot-spotlight {
-        margin: 1.1rem 0 1.25rem;
-        padding: 1.15rem 1.3rem;
-        border-radius: 14px;
-        border: 1.5px solid rgba(13, 148, 136, 0.34);
-        border-left: 4px solid #c6972c;
-        background: linear-gradient(135deg, #fffdf7 0%, #f0fdfa 58%, #fffbeb 100%);
-        display: grid;
-        grid-template-columns: 120px minmax(0, 1fr);
-        gap: 1.15rem;
-        align-items: center;
-        box-shadow: 0 8px 22px rgba(13, 148, 136, 0.07);
-    }
-
-    :root[data-theme="dark"] .vw-mascot-spotlight,
-    .dark .vw-mascot-spotlight,
     :root[data-theme="dark"] .va-hub-lac-banner,
     .dark .va-hub-lac-banner {
         background: linear-gradient(135deg, #0f1c2e 0%, #112a30 100%);
         border-color: rgba(217, 176, 91, 0.42);
-    }
-
-    .vw-mascot-stage {
-        width: 120px;
-        height: 120px;
-        border-radius: 16px;
-        background: #faf8f4;
-        border: 2px solid rgba(217, 176, 91, 0.6);
-        display: grid;
-        place-items: center;
-        padding: 6px;
-        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
-    }
-
-    .vw-mascot-hero {
-        width: 100%;
-        height: 100%;
-        object-fit: contain;
-        margin: 0 !important;
-    }
-
-    .vw-mascot-kicker {
-        margin: 0 0 0.2rem;
-        font-family: var(--font-mono);
-        font-size: 0.74rem;
-        font-weight: 700;
-        letter-spacing: 0.06em;
-        text-transform: uppercase;
-        color: #b45309;
-    }
-
-    :root[data-theme="dark"] .vw-mascot-kicker,
-    .dark .vw-mascot-kicker {
-        color: #ead196;
-    }
-
-    .vw-mascot-title {
-        margin: 0 0 0.35rem !important;
-        font-size: 1.12rem !important;
-        color: var(--primary);
-    }
-
-    .vw-mascot-desc {
-        margin: 0 0 0.6rem;
-        font-size: 0.89rem;
-        line-height: 1.52;
-        color: var(--secondary);
-    }
-
-    .vw-mascot-strip {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.42rem;
-        align-items: center;
-    }
-
-    .vw-mascot-pose-btn {
-        appearance: none;
-        display: inline-flex;
-        align-items: center;
-        gap: 0.3rem;
-        padding: 0.24rem 0.62rem;
-        border-radius: 999px;
-        border: 1px solid var(--border);
-        background: var(--theme);
-        color: var(--primary);
-        font-size: 0.76rem;
-        font-weight: 600;
-        cursor: pointer;
-    }
-
-    .vw-mascot-pose-btn.is-active {
-        background: #0d9488;
-        color: #ffffff;
-        border-color: #0d9488;
-    }
-
-    @media (max-width: 680px) {
-        .vw-mascot-spotlight {
-            grid-template-columns: 1fr;
-        }
-        .vw-mascot-stage {
-            margin: 0 auto;
-        }
     }
 </style>
 <script>
