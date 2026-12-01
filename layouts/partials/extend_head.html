@@ -2157,7 +2157,10 @@
     /* Active Recall text masking & Loop Drill affordances */
     .va-shell.va-hide-en .va-en,
     .va-shell.va-hide-en .va-vocab-en,
-    .va-shell.va-hide-en [data-va-track="en"]:not(.is-revealed) {
+    .va-shell.va-hide-en [data-va-track="en"]:not(.is-revealed),
+    .va-shell.va-hide-fr .va-en,
+    .va-shell.va-hide-fr .va-vocab-en,
+    .va-shell.va-hide-fr [data-va-track="fr"]:not(.is-revealed) {
         filter: blur(5.5px);
         user-select: none;
         transition: filter 0.16s ease;
@@ -2173,6 +2176,8 @@
 
     .va-shell.va-hide-en .va-row.is-revealed .va-en,
     .va-shell.va-hide-en .va-vocab-card.is-revealed .va-vocab-en,
+    .va-shell.va-hide-fr .va-row.is-revealed .va-en,
+    .va-shell.va-hide-fr .va-vocab-card.is-revealed .va-vocab-en,
     .va-shell.va-hide-vi .va-row.is-revealed .va-vi,
     .va-shell.va-hide-vi .va-vocab-card.is-revealed .va-vocab-vi {
         filter: none;
@@ -2180,6 +2185,7 @@
     }
 
     .va-shell.va-hide-en .va-sent[data-va-track="en"]:not(.is-revealed):hover,
+    .va-shell.va-hide-fr .va-sent[data-va-track="fr"]:not(.is-revealed):hover,
     .va-shell.va-hide-vi .va-sent[data-va-track="vi"]:not(.is-revealed):hover {
         background: var(--code-bg);
     }
@@ -2301,6 +2307,235 @@
             padding: 0.95rem;
         }
     }
+
+    /* Little Lạc Level-4 Interactive Companion & Bookshelf Spotlight */
+    .va-lac-companion {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        align-items: center;
+        padding: 0.55rem 0.8rem;
+        margin-bottom: 0.75rem;
+        border-radius: 11px;
+        border: 1.5px solid rgba(13, 148, 136, 0.35);
+        background: linear-gradient(135deg, #fffdf7 0%, #f0fdfa 100%);
+        box-shadow: 0 4px 14px rgba(13, 148, 136, 0.07);
+    }
+
+    body.va-bedtime .va-lac-companion {
+        background: linear-gradient(135deg, #111929 0%, #0f2036 100%);
+        border-color: rgba(217, 176, 91, 0.4);
+    }
+
+    .va-lac-stage {
+        flex-shrink: 0;
+        width: 72px;
+        height: 72px;
+        border-radius: 12px;
+        background: #faf8f4;
+        border: 1.5px solid rgba(217, 176, 91, 0.55);
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        padding: 3px;
+    }
+
+    body.va-bedtime .va-lac-stage {
+        background: #0a0f1a;
+        border-color: rgba(94, 234, 212, 0.38);
+    }
+
+    .va-lac-img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        display: block;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+        .va-lac-companion.is-playing .va-lac-stage,
+        .vw-mascot-hero:hover {
+            animation: vaLacFloat 4s ease-in-out infinite;
+        }
+        @keyframes vaLacFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-3px); }
+        }
+    }
+
+    .va-lac-body {
+        flex: 1;
+        min-width: 220px;
+    }
+
+    .va-lac-kicker {
+        font-family: var(--font-mono);
+        font-size: 0.7rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #0f766e;
+        margin: 0 0 0.16rem;
+    }
+
+    body.va-bedtime .va-lac-kicker {
+        color: #ead196;
+    }
+
+    .va-lac-caption {
+        margin: 0 0 0.38rem;
+        font-size: 0.84rem;
+        line-height: 1.38;
+        color: var(--primary);
+    }
+
+    .va-lac-moods {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.3rem;
+    }
+
+    .va-lac-chip {
+        appearance: none;
+        border: 1px solid var(--border);
+        background: var(--theme);
+        color: var(--primary);
+        border-radius: 999px;
+        padding: 0.15rem 0.52rem;
+        font-size: 0.72rem;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .va-lac-chip.is-active {
+        background: #0d9488;
+        color: #ffffff;
+        border-color: #0d9488;
+    }
+
+    .va-hub-lac-banner {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        align-items: center;
+        padding: 1rem 1.2rem;
+        margin-bottom: 1.25rem;
+        border-radius: 14px;
+        border: 1.5px solid rgba(180, 83, 9, 0.38);
+        background: linear-gradient(135deg, #fffbeb 0%, #f0fdfa 100%);
+    }
+
+    .va-hub-lac-banner img {
+        width: 92px;
+        height: 92px;
+        flex-shrink: 0;
+    }
+
+    .vw-mascot-spotlight {
+        margin: 1.1rem 0 1.25rem;
+        padding: 1.15rem 1.3rem;
+        border-radius: 14px;
+        border: 1.5px solid rgba(13, 148, 136, 0.34);
+        border-left: 4px solid #c6972c;
+        background: linear-gradient(135deg, #fffdf7 0%, #f0fdfa 58%, #fffbeb 100%);
+        display: grid;
+        grid-template-columns: 120px minmax(0, 1fr);
+        gap: 1.15rem;
+        align-items: center;
+        box-shadow: 0 8px 22px rgba(13, 148, 136, 0.07);
+    }
+
+    :root[data-theme="dark"] .vw-mascot-spotlight,
+    .dark .vw-mascot-spotlight,
+    :root[data-theme="dark"] .va-hub-lac-banner,
+    .dark .va-hub-lac-banner {
+        background: linear-gradient(135deg, #0f1c2e 0%, #112a30 100%);
+        border-color: rgba(217, 176, 91, 0.42);
+    }
+
+    .vw-mascot-stage {
+        width: 120px;
+        height: 120px;
+        border-radius: 16px;
+        background: #faf8f4;
+        border: 2px solid rgba(217, 176, 91, 0.6);
+        display: grid;
+        place-items: center;
+        padding: 6px;
+        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    .vw-mascot-hero {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        margin: 0 !important;
+    }
+
+    .vw-mascot-kicker {
+        margin: 0 0 0.2rem;
+        font-family: var(--font-mono);
+        font-size: 0.74rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #b45309;
+    }
+
+    :root[data-theme="dark"] .vw-mascot-kicker,
+    .dark .vw-mascot-kicker {
+        color: #ead196;
+    }
+
+    .vw-mascot-title {
+        margin: 0 0 0.35rem !important;
+        font-size: 1.12rem !important;
+        color: var(--primary);
+    }
+
+    .vw-mascot-desc {
+        margin: 0 0 0.6rem;
+        font-size: 0.89rem;
+        line-height: 1.52;
+        color: var(--secondary);
+    }
+
+    .vw-mascot-strip {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.42rem;
+        align-items: center;
+    }
+
+    .vw-mascot-pose-btn {
+        appearance: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.3rem;
+        padding: 0.24rem 0.62rem;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: var(--theme);
+        color: var(--primary);
+        font-size: 0.76rem;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    .vw-mascot-pose-btn.is-active {
+        background: #0d9488;
+        color: #ffffff;
+        border-color: #0d9488;
+    }
+
+    @media (max-width: 680px) {
+        .vw-mascot-spotlight {
+            grid-template-columns: 1fr;
+        }
+        .vw-mascot-stage {
+            margin: 0 auto;
+        }
+    }
 </style>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
@@ -2323,16 +2558,27 @@ document.addEventListener("DOMContentLoaded", function () {
     const cueNodes = Array.from(shell.querySelectorAll("[data-va-cue]"));
     const toolbar = shell.querySelector(".va-toolbar");
 
+    const isFr = Boolean(
+        /^\/(demo\/contes|demo\/mythes|demo\/apprendre|demo\/heros|fr)\b/i.test(window.location.pathname) ||
+        shell.querySelector('[data-va-voice="fr"], [data-va-track="fr"]')
+    );
+
     if (toolbar && cueNodes.length && !toolbar.querySelector("[data-va-loop]")) {
         const drillGroup = document.createElement("div");
         drillGroup.className = "va-group va-drill-group";
         drillGroup.setAttribute("role", "group");
-        drillGroup.setAttribute("aria-label", "Study loop and active recall drills");
-        drillGroup.innerHTML =
+        drillGroup.setAttribute("aria-label", isFr ? "Boucle d'étude et rappel actif" : "Study loop and active recall drills");
+        drillGroup.innerHTML = isFr ? (
+            '<button type="button" class="va-btn" data-va-loop aria-pressed="false" title="Répéter la phrase active en boucle">🔁 Boucle</button>' +
+            '<button type="button" class="va-btn" data-va-hide="fr" aria-pressed="false" title="Flouter le texte français pour tester votre mémoire">👁️ Masquer FR</button>' +
+            '<button type="button" class="va-btn" data-va-hide="vi" aria-pressed="false" title="Flouter le texte vietnamien pour tester votre mémoire">👁️ Masquer VI</button>' +
+            '<button type="button" class="va-btn" data-va-bedtime aria-pressed="false" title="Mode lecture nocturne ambré + minuterie douce 15 min">🌙 Nuit 15m</button>'
+        ) : (
             '<button type="button" class="va-btn" data-va-loop aria-pressed="false" title="Repeat the active sentence continuously">🔁 Loop Line</button>' +
             '<button type="button" class="va-btn" data-va-hide="en" aria-pressed="false" title="Blur English text to test recall (tap blurred line to reveal)">👁️ Hide EN</button>' +
             '<button type="button" class="va-btn" data-va-hide="vi" aria-pressed="false" title="Blur Vietnamese text to test recall (tap blurred line to reveal)">👁️ Hide VI</button>' +
-            '<button type="button" class="va-btn" data-va-bedtime aria-pressed="false" title="Warm amber night reading mode + 15-minute gentle sleep timer">🌙 Bedtime 15m</button>';
+            '<button type="button" class="va-btn" data-va-bedtime aria-pressed="false" title="Warm amber night reading mode + 15-minute gentle sleep timer">🌙 Bedtime 15m</button>'
+        );
         toolbar.appendChild(drillGroup);
     }
 
@@ -2341,6 +2587,88 @@ document.addEventListener("DOMContentLoaded", function () {
     const bedtimeBtn = shell.querySelector("[data-va-bedtime]");
     let bedtimeTimerId = null;
     let bedtimeRemaining = 0;
+
+    // Level-4 Little Lạc Audio-Sync Companion (4s Cinemagraph + Reactive Emotions)
+    const LAC_POSES = isFr ? {
+        trong_dong: { src: "/images/mascot/01_emblem_trong_dong.svg", label: "🏮 Emblème Đông Sơn", note: "Touchez Lecture ou n'importe quelle phrase pour lire avec Little Lạc !" },
+        halong: { src: "/images/mascot/02_emblem_halong_lotus.svg", label: "🏔️ Baie d'Hạ Long", note: "Baie d'Hạ Long, lotus rose & vagues océanes." },
+        non_la: { src: "/images/mascot/14_culture_non_la.svg", label: "👒 Nón Lá", note: "Little Lạc coiffé du chapeau conique traditionnel Nón Lá." },
+        pho: { src: "/images/mascot/15_culture_pho_bowl.svg", label: "🍜 Phở Fumant", note: "Bol de Phở traditionnel & baguettes en bois." },
+        welcome: { src: "/images/mascot/05_plain_welcome.svg", label: "👋 Bienvenue", note: "Touchez Lecture ou une phrase ci-dessous pour lire avec Little Lạc !" },
+        singing: { src: "/images/mascot/07_plain_singing.svg", label: "🎶 Synchronisation", note: "Lecture synchronisée — suivez la phrase lumineuse et les 6 tons !" },
+        curious: { src: "/images/mascot/08_plain_curious_point.svg", label: "🔎 Répétition Lente", note: "Mode lent 0,75× ou Boucle actif — écoutez chaque intonation !" },
+        thinking: { src: "/images/mascot/09_plain_thinking_quiz.svg", label: "🧠 Rappel Actif", note: "Testez votre mémoire avant de toucher la ligne floutée !" },
+        bedtime: { src: "/images/mascot/13_plain_bedtime_sleep.svg", label: "🌙 Mode Nuit 15m", note: "Lecture nocturne apaisante — le volume baissera doucement." },
+        proud: { src: "/images/mascot/11_plain_proud_celebrate.svg", label: "🏆 Bravo !", note: "Superbe écoute ! Créez votre certificat famille sur /demo/." }
+    } : {
+        trong_dong: { src: "/images/mascot/01_emblem_trong_dong.svg", label: "🏮 Đông Sơn Emblem", note: "Ngoc Lu Bronze Drum & 3-wave Chim Lạc heritage seal." },
+        halong: { src: "/images/mascot/02_emblem_halong_lotus.svg", label: "🏔️ Ha Long Lotus", note: "Ha Long limestone bays, pink lotus & ocean waves." },
+        non_la: { src: "/images/mascot/14_culture_non_la.svg", label: "👒 Nón Lá", note: "Little Lạc wearing traditional Vietnamese Nón Lá." },
+        pho: { src: "/images/mascot/15_culture_pho_bowl.svg", label: "🍜 Phở Warmth", note: "Steaming Vietnamese Phở & wooden chopsticks." },
+        welcome: { src: "/images/mascot/05_plain_welcome.svg", label: "👋 Welcome", note: "Tap Play or any sentence below to read along with Little Lạc!" },
+        singing: { src: "/images/mascot/07_plain_singing.svg", label: "🎶 Audio-Sync", note: "Reading aloud — follow the glowing line & 6 Vietnamese tones!" },
+        curious: { src: "/images/mascot/08_plain_curious_point.svg", label: "🔎 0.75× Slow Drill", note: "Slow / Loop drill active — listen closely to tone contours!" },
+        thinking: { src: "/images/mascot/09_plain_thinking_quiz.svg", label: "🧠 Active Recall", note: "Test your memory before tapping the blurred line to reveal!" },
+        bedtime: { src: "/images/mascot/13_plain_bedtime_sleep.svg", label: "🌙 Bedtime 15m", note: "Warm midnight reading mode — audio will gently fade to sleep." },
+        proud: { src: "/images/mascot/11_plain_proud_celebrate.svg", label: "🏆 Completed!", note: "Wonderful listening! Visit /demo/ below to save your family Certificate." }
+    };
+    const dockEl = shell.querySelector(".va-dock");
+    let lacCompanion = null;
+    let lacImg = null;
+    let lacKicker = null;
+    let lacCaption = null;
+    let lacPinnedBackdrop = "";
+
+    if (dockEl && !shell.querySelector(".va-lac-companion")) {
+        lacCompanion = document.createElement("div");
+        lacCompanion.className = "va-lac-companion";
+        lacCompanion.innerHTML =
+            '<div class="va-lac-stage"><img class="va-lac-img" id="va-lac-img" src="' + LAC_POSES.trong_dong.src + '" alt="Little Lạc Vietnamese Waves Mascot"></div>' +
+            '<div class="va-lac-body">' +
+            '<p class="va-lac-kicker" id="va-lac-kicker">' + (isFr ? "LITTLE LẠC · COMPAGNON ĐÔNG SƠN" : "LITTLE LẠC · DONG SON COMPANION") + '</p>' +
+            '<p class="va-lac-caption" id="va-lac-caption">' + LAC_POSES.welcome.note + '</p>' +
+            '<div class="va-lac-moods" role="group" aria-label="' + (isFr ? "Contexte culturel de Little Lạc" : "Little Lạc Cultural Context") + '">' +
+            '<button type="button" class="va-lac-chip is-active" data-va-lac-ctx="auto">' + (isFr ? "✨ Auto-Réact" : "✨ Auto-React") + '</button>' +
+            '<button type="button" class="va-lac-chip" data-va-lac-ctx="trong_dong">🏮 Trống Đồng</button>' +
+            '<button type="button" class="va-lac-chip" data-va-lac-ctx="halong">🏔️ Hạ Long</button>' +
+            '<button type="button" class="va-lac-chip" data-va-lac-ctx="non_la">👒 Nón Lá</button>' +
+            '<button type="button" class="va-lac-chip" data-va-lac-ctx="pho">🍜 Phở</button>' +
+            '</div></div>';
+        dockEl.insertBefore(lacCompanion, dockEl.firstChild);
+        lacImg = document.getElementById("va-lac-img");
+        lacKicker = document.getElementById("va-lac-kicker");
+        lacCaption = document.getElementById("va-lac-caption");
+        lacCompanion.querySelectorAll("[data-va-lac-ctx]").forEach(function (btn) {
+            btn.addEventListener("click", function () {
+                const chosen = btn.getAttribute("data-va-lac-ctx");
+                lacPinnedBackdrop = chosen === "auto" ? "" : chosen;
+                lacCompanion.querySelectorAll("[data-va-lac-ctx]").forEach(function (b) {
+                    b.classList.toggle("is-active", b === btn);
+                });
+                updateLittleLacState(audio.ended ? "proud" : "");
+            });
+        });
+    }
+
+    function updateLittleLacState(forceKey) {
+        if (!lacImg) return;
+        let key = forceKey || lacPinnedBackdrop;
+        if (!key) {
+            if (document.body.classList.contains("va-bedtime")) key = "bedtime";
+            else if (shell.classList.contains("va-hide-en") || shell.classList.contains("va-hide-fr") || shell.classList.contains("va-hide-vi")) key = "thinking";
+            else if (!audio.paused && !audio.ended) {
+                key = (activeRate < 0.9 || loopLine) ? "curious" : "singing";
+            } else {
+                key = "trong_dong";
+            }
+        }
+        const spec = LAC_POSES[key] || LAC_POSES.trong_dong;
+        if (!lacImg.src.endsWith(spec.src)) lacImg.src = spec.src;
+        const langTag = activeVoice === "vi" ? " · 🇻🇳 Tiếng Việt" : (activeVoice === "fr" ? " · 🇫🇷 Français" : (activeVoice === "en" ? " · 🇺🇸 English" : ""));
+        if (lacKicker) lacKicker.textContent = "LITTLE LẠC · " + spec.label + (!audio.paused && !audio.ended ? langTag : "");
+        if (lacCaption) lacCaption.textContent = spec.note;
+        if (lacCompanion) lacCompanion.classList.toggle("is-playing", !audio.paused && !audio.ended);
+    }
 
     function stopBedtime() {
         if (bedtimeTimerId) {
@@ -2353,8 +2681,9 @@ document.addEventListener("DOMContentLoaded", function () {
         if (bedtimeBtn) {
             bedtimeBtn.classList.remove("is-active");
             bedtimeBtn.setAttribute("aria-pressed", "false");
-            bedtimeBtn.textContent = "🌙 Bedtime 15m";
+            bedtimeBtn.textContent = isFr ? "🌙 Nuit 15m" : "🌙 Bedtime 15m";
         }
+        updateLittleLacState();
     }
 
     if (bedtimeBtn) {
@@ -2367,6 +2696,7 @@ document.addEventListener("DOMContentLoaded", function () {
             document.body.classList.add("va-bedtime");
             bedtimeBtn.classList.add("is-active");
             bedtimeBtn.setAttribute("aria-pressed", "true");
+            updateLittleLacState("bedtime");
             audio.volume = 1.0;
             if (audio.paused) {
                 const p = audio.play();
@@ -2408,22 +2738,40 @@ document.addEventListener("DOMContentLoaded", function () {
         return timings[voiceKey || activeVoice] || {};
     }
 
+    function scrollCueSafely(el) {
+        if (!el) return;
+        const rect = el.getBoundingClientRect();
+        const dockRect = dockEl ? dockEl.getBoundingClientRect() : null;
+        const topSafe = (dockRect && getComputedStyle(dockEl).position === "sticky") ? (dockRect.bottom + 20) : 24;
+        const bottomSafe = window.innerHeight - 28;
+        if (rect.top < topSafe || rect.bottom > bottomSafe) {
+            const targetY = Math.max(0, window.scrollY + rect.top - topSafe - 16);
+            window.scrollTo({
+                top: targetY,
+                behavior: prefersReduced ? "auto" : "smooth"
+            });
+        }
+    }
+
     function setActiveCue(cueId) {
         if (currentCue === cueId) return;
         currentCue = cueId;
+        let scrollCandidate = null;
         cueNodes.forEach(function (el) {
             const match = cueId !== null && el.getAttribute("data-va-cue") === cueId;
             el.classList.toggle("is-active", match);
             if (el.hasAttribute("aria-pressed")) {
                 el.setAttribute("aria-pressed", match ? "true" : "false");
             }
-            if (match && autoFollow) {
-                el.scrollIntoView({
-                    block: "nearest",
-                    behavior: prefersReduced ? "auto" : "smooth"
-                });
+            if (match) {
+                if (!scrollCandidate || el.closest(".va-story-pane, .va-list, .va-vocab")) {
+                    scrollCandidate = el;
+                }
             }
         });
+        if (scrollCandidate && autoFollow) {
+            scrollCueSafely(scrollCandidate);
+        }
     }
 
     function findCueAtTime(t) {
@@ -2483,8 +2831,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
         audio.src = nextSrc;
         audio.load();
+        updateLittleLacState();
         audio.addEventListener("loadedmetadata", function () {
             seekToTime(targetTime, autoPlay);
+            updateLittleLacState();
         }, { once: true });
         return true;
     }
@@ -2557,6 +2907,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     }
                 }
             }
+            updateLittleLacState();
         });
     }
 
@@ -2572,6 +2923,7 @@ document.addEventListener("DOMContentLoaded", function () {
             shell.querySelectorAll(".is-revealed[data-va-track=\"" + langKey + "\"], .va-row.is-revealed, .va-vocab-card.is-revealed").forEach(function (node) {
                 node.classList.remove("is-revealed");
             });
+            updateLittleLacState();
         });
     });
 
@@ -2580,7 +2932,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const track = el.getAttribute("data-va-track");
         if (track && shell.classList.contains("va-hide-" + track)) {
             el.classList.add("is-revealed");
-        } else if ((el.classList.contains("va-row") || el.classList.contains("va-vocab-card")) && (shell.classList.contains("va-hide-en") || shell.classList.contains("va-hide-vi"))) {
+        } else if ((el.classList.contains("va-row") || el.classList.contains("va-vocab-card")) && (shell.classList.contains("va-hide-en") || shell.classList.contains("va-hide-fr") || shell.classList.contains("va-hide-vi"))) {
             el.classList.add("is-revealed");
         }
     }
@@ -2634,7 +2986,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
     audio.addEventListener("ratechange", function () {
         activeRate = audio.playbackRate;
+        updateLittleLacState();
     });
+
+    audio.addEventListener("play", function () { updateLittleLacState(); });
+    audio.addEventListener("pause", function () { updateLittleLacState(); });
 
     audio.addEventListener("ended", function () {
         if (loopLine && loopCueId && loopVoice === activeVoice) {
@@ -2644,7 +3000,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 return;
             }
         }
-        if (autoChain && activeVoice === "en") {
+        if (autoChain && (activeVoice === "en" || activeVoice === "fr")) {
             const hasVi = voiceBtns.some(function (b) {
                 return b.getAttribute("data-va-voice") === "vi";
             });
@@ -2655,6 +3011,7 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         }
         setActiveCue(null);
+        updateLittleLacState("proud");
     });
 });
 </script>
@@ -2664,6 +3021,21 @@ document.addEventListener("DOMContentLoaded", function () {
     const isDemoHub = hubShell && !document.getElementById("va-audio") && /^\/demo\/?$/i.test(window.location.pathname);
     const anchorTarget = hubShell ? hubShell.querySelector(".va-newsletter") : null;
     if (!isDemoHub || !anchorTarget || document.getElementById("va-cert-widget")) return;
+
+    const heroEl = hubShell.querySelector(".va-hero");
+    if (heroEl && !document.getElementById("va-demo-lac-banner")) {
+        const banner = document.createElement("div");
+        banner.id = "va-demo-lac-banner";
+        banner.className = "va-hub-lac-banner";
+        banner.innerHTML =
+            '<img src="/images/mascot/01_emblem_trong_dong.svg" alt="Little Lạc Vietnamese Waves Mascot">' +
+            '<div style="flex:1;min-width:220px;">' +
+            '<p style="margin:0 0 0.22rem;font-family:var(--font-mono);font-size:0.74rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#b45309;">🪷 Meet Little Lạc — Chim Lạc Cánh Sóng Nước</p>' +
+            '<h3 style="margin:0 0 0.3rem;font-size:1.06rem;color:var(--primary);">Your Dong Son Bronze Drum &amp; Audio-Sync Companion</h3>' +
+            '<p style="margin:0;font-size:0.87rem;line-height:1.5;color:var(--secondary);">Open any chapter below and watch Little Lạc sing, slow down for 0.75× tone drills, wear a Nón Lá, celebrate Phở &amp; Hạ Long Bay, or drift into Bedtime 15m mode — then save your family Certificate below.</p>' +
+            '</div>';
+        heroEl.parentNode.insertBefore(banner, heroEl.nextSibling);
+    }
 
     const curDate = new Date().toLocaleDateString("en-US", { month: "long", year: "numeric" });
     const certSec = document.createElement("section");
@@ -2701,6 +3073,11 @@ document.addEventListener("DOMContentLoaded", function () {
     const nameInput = document.getElementById("va-cert-name");
     const bookSelect = document.getElementById("va-cert-book");
     const dateInput = document.getElementById("va-cert-date");
+
+    const lacSealImg = new Image();
+    lacSealImg.crossOrigin = "anonymous";
+    lacSealImg.onload = function () { drawCertificate(); };
+    lacSealImg.src = "/images/mascot/01_emblem_trong_dong.svg";
 
     function drawCertificate() {
         if (!canvas || !canvas.getContext) return;
@@ -2793,6 +3170,20 @@ document.addEventListener("DOMContentLoaded", function () {
         ctx.fillStyle = "#94a3b8";
         ctx.font = "20px -apple-system, BlinkMacSystemFont, sans-serif";
         ctx.fillText("tuanhiep.github.io/books/", W / 2, 1048);
+
+        if (lacSealImg && lacSealImg.complete && lacSealImg.naturalWidth > 0) {
+            ctx.save();
+            ctx.beginPath();
+            ctx.arc(W / 2, 895, 74, 0, Math.PI * 2);
+            ctx.fillStyle = "#faf8f4";
+            ctx.fill();
+            ctx.lineWidth = 3;
+            ctx.strokeStyle = "#d9b05b";
+            ctx.stroke();
+            ctx.clip();
+            ctx.drawImage(lacSealImg, W / 2 - 72, 895 - 72, 144, 144);
+            ctx.restore();
+        }
     }
 
     drawCertificate();
@@ -2960,6 +3351,27 @@ document.addEventListener("DOMContentLoaded", function () {
         tabs.forEach(function (tab) {
             tab.addEventListener("click", function () {
                 applyShelf(tab.getAttribute("data-shelf-filter") || "all");
+            });
+        });
+    });
+
+    // 4. Little Lạc Mascot Interactive Pose Switcher on /books/
+    document.querySelectorAll(".vw-mascot-spotlight").forEach(function (box) {
+        const heroImg = box.querySelector(".vw-mascot-hero");
+        const descEl = box.querySelector(".vw-mascot-desc");
+        const poseBtns = Array.from(box.querySelectorAll(".vw-mascot-pose-btn[data-pose-src]"));
+        if (!heroImg || !poseBtns.length) return;
+        poseBtns.forEach(function (btn) {
+            btn.addEventListener("click", function () {
+                const nextSrc = btn.getAttribute("data-pose-src");
+                const nextNote = btn.getAttribute("data-pose-note");
+                if (nextSrc) heroImg.src = nextSrc;
+                if (nextNote && descEl) descEl.innerHTML = nextNote;
+                poseBtns.forEach(function (b) {
+                    const active = b === btn;
+                    b.classList.toggle("is-active", active);
+                    b.setAttribute("aria-pressed", active ? "true" : "false");
+                });
             });
         });
     });

@@ -75,6 +75,25 @@ Retrouvez nos éditions bilingues illustrées <strong>Français &amp; Vietnamien
 </div>
 </div>
 
+<section class="vw-mascot-spotlight" aria-label="Découvrez Little Lạc — Mascotte Vietnamese Waves">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/01_emblem_trong_dong.svg" alt="Little Lạc — Chim Lạc Cánh Sóng Nước sur tambour de bronze Đông Sơn" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Mascotte Culturelle · Chim Lạc Cánh Sóng Nước</p>
+<h3 class="vw-mascot-title">Découvrez Little Lạc — Du Tambour de Bronze Đông Sơn à l'Audio Interactif</h3>
+<p class="vw-mascot-desc">Né de l'oiseau sacré <strong>Chim Lạc</strong> gravé il y a 2 500 ans sur le tambour de bronze de Ngọc Lũ, Little Lạc déploie ses trois plumes de vagues océanes à travers nos livres illustrés et notre lecteur bilingue synchronisé.</p>
+<div class="vw-mascot-strip" role="group" aria-label="Aperçu des expressions de Little Lạc">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/01_emblem_trong_dong.svg" data-pose-note="Né de l'oiseau sacré <strong>Chim Lạc</strong> gravé sur le tambour de bronze de Ngọc Lũ, Little Lạc relie l'héritage millénaire du Vietnam aux lecteurs francophones.">🏮 Sceau Đông Sơn</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/02_emblem_halong_lotus.svg" data-pose-note="Planant au-dessus de la <strong>baie d'Hạ Long</strong> et du lotus rose — une fenêtre vivante sur la géographie et la poésie vietnamiennes.">🏔️ Baie d'Hạ Long</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/14_culture_non_la.svg" data-pose-note="Coiffé du chapeau conique <strong>Nón Lá</strong> — complice malicieux des contes villageois, proverbes et traditions familiales.">👒 Nón Lá</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/15_culture_pho_bowl.svg" data-pose-note="Devant un bol fumant de <strong>Phở</strong> et ses baguettes en bois — pour savourer la culture culinaire du Vietnam en famille.">🍜 Phở Traditionnel</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/07_plain_singing.svg" data-pose-note="Dans le lecteur synchronisé, Little Lạc chante chaque phrase, ralentit à 0,75× pour les 6 tons et accompagne le mode Nuit 15 min.">🎶 Audio Synchronisé</button>
+<a href="/demo/contes-vietnamiens/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Essayer avec Little Lạc →</a>
+</div>
+</div>
+</section>
+
 <div class="vw-shelf-tabs" role="group" aria-label="Filtrer les collections">
 <button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Toute la Collection (11)</button>
 <button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Éditions Françaises FR+VI (4)</button>

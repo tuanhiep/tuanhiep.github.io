@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210" role="img" aria-label="Little Lac — Proud Victory Celebration"><title>Little Lac — Proud Victory Celebration</title><defs>
+    <linearGradient id="waBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="52%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="waTailMid" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="orangeCrest" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="bronzeBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="skyHaLong" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <clipPath id="clipEmblem"><circle cx="140" cy="124" r="102"/></clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .lac-wing { transform-origin: 96px 118px; animation: lacWing 4s ease-in-out infinite; }
+      .lac-tail { transform-origin: 68px 128px; animation: lacTail 4s ease-in-out infinite; }
+      .lac-lantern { transform-origin: 212px 28px; animation: lacSwing 4s ease-in-out infinite; }
+      .lac-steam { animation: lacFloat 4s ease-in-out infinite; }
+    }
+    @keyframes lacWing { 0%,100%{ transform: rotate(0deg); } 50%{ transform: rotate(-6deg); } }
+    @keyframes lacTail { 0%,100%{ transform: rotate(0deg); } 50%{ transform: rotate(3.5deg); } }
+    @keyframes lacSwing { 0%,100%{ transform: rotate(-2deg); } 50%{ transform: rotate(2deg); } }
+    @keyframes lacFloat { 0%,100%{ transform: translateY(0px); opacity:.85; } 50%{ transform: translateY(-4px); opacity:.4; } }
+  </style><path d="M 30 180 C 70 168, 108 188, 150 176 C 174 170, 190 178, 200 174" fill="none" stroke="#BAE6FD" stroke-width="3.2" stroke-linecap="round"/><g class="lac-rig"><g class="lac-tail" transform="rotate(8 68 128)"><path d="M 68 122 C 36 120, 18 100, 12 78 C 28 89, 46 92, 65 96 Z" fill="url(#waBody)"/><path d="M 68 134 C 34 140, 13 125, 8 106 C 28 117, 46 116, 68 114 Z" fill="url(#waTailMid)"/><path d="M 74 144 C 44 157, 24 149, 16 133 C 34 140, 52 138, 74 132 Z" fill="#1E3A8A" opacity="0.92"/></g><g class="lac-crest"><path d="M 114 44 C 94 14, 54 14, 32 28 C 60 30, 82 40, 98 58 Z" fill="url(#orangeCrest)"/></g><g class="lac-torso"><ellipse cx="116" cy="112" rx="48" ry="52" fill="url(#waBody)"/><ellipse cx="126" cy="122" rx="32" ry="36" fill="#FFFBEB"/><circle cx="128" cy="130" r="12" fill="none" stroke="#D97706" stroke-width="1.4" stroke-dasharray="3 2.5" opacity="0.72"/><circle cx="128" cy="130" r="4.8" fill="#F59E0B" opacity="0.82"/><path d="M 106 163 L 104 172 M 130 163 L 130 172" stroke="#D97706" stroke-width="2.6" stroke-linecap="round"/></g><g class="lac-face"><circle cx="121" cy="84" r="9.6" fill="#0F172A"/><path d="M 123 76 L 125 81 L 130 82 L 125 84 L 123 89 L 121 84 L 116 82 L 121 81 Z" fill="#FFFFFF"/><circle cx="149" cy="84" r="8.4" fill="#0F172A"/><path d="M 150 78 L 151.5 81.5 L 155 82.5 L 151.5 84 L 150 87 L 148.5 84 L 145 82.5 L 148.5 81.5 Z" fill="#FFFFFF"/><ellipse cx="109" cy="96" rx="6" ry="3.6" fill="#FCA5A5" opacity="0.65"/><path d="M 135 85 L 176 79 L 142 96 Z" fill="url(#orangeCrest)" stroke="#C2410C" stroke-width="1"/><path d="M 138 94 L 166 101 L 136 100 Z" fill="#EA580C"/></g><g class="lac-wing" transform="rotate(-20 96 118)"><path d="M 86 104 C 66 94, 52 108, 56 128 C 60 144, 82 146, 102 134 C 94 128, 92 118, 96 110 C 102 106, 98 118, 110 118 C 118 118, 116 104, 102 98 Z" fill="#38BDF8" stroke="#0284C7" stroke-width="1.4"/><path d="M 64 122 C 74 114, 84 116, 92 124" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></g></g><circle cx="48" cy="40" r="3.5" fill="#F59E0B"/><polygon points="184,32 190,42 178,42" fill="#E11D48"/><circle cx="198" cy="64" r="3.5" fill="#0D9488"/><circle cx="32" cy="76" r="3" fill="#38BDF8"/></svg>

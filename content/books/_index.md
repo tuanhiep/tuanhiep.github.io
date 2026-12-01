@@ -69,6 +69,25 @@ Collector-grade illustrated bilingual editions (<strong>English &amp; Vietnamese
 </div>
 </div>
 
+<section class="vw-mascot-spotlight" aria-label="Meet Little Lạc — Vietnamese Waves Mascot">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/01_emblem_trong_dong.svg" alt="Little Lạc — Chim Lạc Cánh Sóng Nước on Dong Son Bronze Drum" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Cultural Mascot · Chim Lạc Cánh Sóng Nước</p>
+<h3 class="vw-mascot-title">Meet Little Lạc — From 2,500-Year-Old Đông Sơn Bronze Drums to Living Audio</h3>
+<p class="vw-mascot-desc">Born from the flying <strong>Chim Lạc</strong> etched on the Ngoc Lu bronze drum, Little Lạc glides on three teal-gold ocean-wave plumes across every print page and synced audio player — singing aloud, slowing down for 0.75× tone drills, quizzing active recall, and softly drifting asleep in Bedtime mode.</p>
+<div class="vw-mascot-strip" role="group" aria-label="Preview Little Lạc poses">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/01_emblem_trong_dong.svg" data-pose-note="Born from the flying <strong>Chim Lạc</strong> etched on the Ngoc Lu bronze drum, Little Lạc glides on three teal-gold ocean-wave plumes across every print page and synced audio player.">🏮 Đông Sơn Seal</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/02_emblem_halong_lotus.svg" data-pose-note="Gliding above <strong>Hạ Long Bay</strong> limestone karsts and blooming pink lotus petals — connecting young readers to Vietnam's geography and soul.">🏔️ Hạ Long Lotus</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/14_culture_non_la.svg" data-pose-note="Wearing the iconic conical palm-leaf <strong>Nón Lá</strong> — greeting readers across folktales, seasonal rituals, and village humor.">👒 Nón Lá</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/15_culture_pho_bowl.svg" data-pose-note="Sharing a steaming bowl of northern <strong>Phở</strong> and wooden chopsticks — bringing Vietnam's culinary heritage right to the family table.">🍜 Phở Warmth</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/07_plain_singing.svg" data-pose-note="Inside the interactive player, Little Lạc sings along sentence by sentence, cues 0.75× slow drills, and guides Bedtime 15m fade-outs.">🎶 Audio-Sync</button>
+<a href="/demo/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Meet Little Lạc Live →</a>
+</div>
+</div>
+</section>
+
 <div class="vw-shelf-tabs" role="group" aria-label="Filter books by imprint and language">
 <button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 All Books (11)</button>
 <button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 Vietnamese Waves™ EN+VI (4)</button>
@@ -375,6 +394,25 @@ for enterprise architecture advisory, GEM DBA collaboration, or media/review inq
 </div>
 </div>
 
+<section class="vw-mascot-spotlight" aria-label="Découvrez Little Lạc — Mascotte Vietnamese Waves">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/01_emblem_trong_dong.svg" alt="Little Lạc — Chim Lạc Cánh Sóng Nước sur tambour de bronze Đông Sơn" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Mascotte Culturelle · Chim Lạc Cánh Sóng Nước</p>
+<h3 class="vw-mascot-title">Découvrez Little Lạc — Du Tambour de Bronze Đông Sơn à l'Audio Interactif</h3>
+<p class="vw-mascot-desc">Né de l'oiseau sacré <strong>Chim Lạc</strong> gravé il y a 2 500 ans sur le tambour de bronze de Ngọc Lũ, Little Lạc déploie ses trois plumes de vagues océanes à travers nos livres illustrés et notre lecteur bilingue synchronisé.</p>
+<div class="vw-mascot-strip" role="group" aria-label="Aperçu des expressions de Little Lạc">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/01_emblem_trong_dong.svg" data-pose-note="Né de l'oiseau sacré <strong>Chim Lạc</strong> gravé sur le tambour de bronze de Ngọc Lũ, Little Lạc relie l'héritage millénaire du Vietnam aux lecteurs francophones.">🏮 Sceau Đông Sơn</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/02_emblem_halong_lotus.svg" data-pose-note="Planant au-dessus de la <strong>baie d'Hạ Long</strong> et du lotus rose — une fenêtre vivante sur la géographie et la poésie vietnamiennes.">🏔️ Baie d'Hạ Long</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/14_culture_non_la.svg" data-pose-note="Coiffé du chapeau conique <strong>Nón Lá</strong> — complice malicieux des contes villageois, proverbes et traditions familiales.">👒 Nón Lá</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/15_culture_pho_bowl.svg" data-pose-note="Devant un bol fumant de <strong>Phở</strong> et ses baguettes en bois — pour savourer la culture culinaire du Vietnam en famille.">🍜 Phở Traditionnel</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/07_plain_singing.svg" data-pose-note="Dans le lecteur synchronisé, Little Lạc chante chaque phrase, ralentit à 0,75× pour les 6 tons et accompagne le mode Nuit 15 min.">🎶 Audio Synchronisé</button>
+<a href="/demo/contes-vietnamiens/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Essayer avec Little Lạc →</a>
+</div>
+</div>
+</section>
+
 <div class="vw-shelf-tabs" role="group" aria-label="Filtrer par collection">
 <button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Toute la Collection (11)</button>
 <button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Éditions Françaises FR+VI (4)</button>
@@ -667,6 +705,25 @@ Bộ ấn phẩm di sản văn hóa Việt song ngữ minh họa màu (<strong>A
 </a>
 </div>
 </div>
+
+<section class="vw-mascot-spotlight" aria-label="Giới thiệu Linh vật Little Lạc">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/01_emblem_trong_dong.svg" alt="Little Lạc — Chim Lạc Cánh Sóng Nước trên trống đồng Đông Sơn" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Linh Vật Văn Hóa · Chim Lạc Cánh Sóng Nước</p>
+<h3 class="vw-mascot-title">Gặp gỡ Little Lạc — Từ Mặt Trống Đồng Đông Sơn Bước Vào Kỷ Nguyên Audio 4 Cấp Độ</h3>
+<p class="vw-mascot-desc">Lấy cảm hứng từ cánh <strong>Chim Lạc</strong> khắc trên trống đồng Ngọc Lũ 2.500 năm tuổi kết hợp ba đợt sóng đại dương (<em>Vietnamese Waves™</em>), Little Lạc đồng hành cùng trẻ em và kiều bào qua từng trang sách in màu lẫn trình phát audio song ngữ: ca hát theo từng câu, gợi ý luyện chậm 0.75× sáu thanh điệu, đố vui Active Recall và ru ngủ Bedtime 15m.</p>
+<div class="vw-mascot-strip" role="group" aria-label="Xem các biểu cảm Little Lạc">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/01_emblem_trong_dong.svg" data-pose-note="Khởi nguồn từ cánh <strong>Chim Lạc</strong> trống đồng Ngọc Lũ với mào lửa Đông Sơn và ba ngọn sóng đại dương — biểu tượng xuyên suốt toàn bộ tủ sách Vietnamese Waves™.">🏮 Ấn Trống Đồng</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/02_emblem_halong_lotus.svg" data-pose-note="Chao liệng giữa non nước <strong>Vịnh Hạ Long</strong> và hoa sen hồng nở rộ — gợi nhắc cội nguồn đất Việt qua từng huyền sử dựng nước.">🏔️ Hạ Long &amp; Sen</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/14_culture_non_la.svg" data-pose-note="Đội chiếc <strong>Nón Lá</strong> mộc mạc — nét duyên dân gian dẫn dắt bạn nhỏ bước vào thế giới ngụ ngôn, ca dao và cổ tích làng quê.">👒 Đội Nón Lá</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/15_culture_pho_bowl.svg" data-pose-note="Bên tô <strong>Phở</strong> nghi ngút khói và đôi đũa gỗ — gắn kết hồn ẩm thực Việt với những mẩu chuyện kể ấm áp bên bàn ăn gia đình.">🍜 Hương Vị Phở</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/07_plain_singing.svg" data-pose-note="Trong trình nghe Audio-Sync, Little Lạc hát theo từng câu chữ, nhấn nhịp luyện chậm 0.75× và chuyển sắc ngủ yên khi bật Bedtime 15m.">🎶 Hát Đồng Bộ</button>
+<a href="/demo/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Nghe Thử Cùng Little Lạc →</a>
+</div>
+</div>
+</section>
 
 <div class="vw-shelf-tabs" role="group" aria-label="Lọc theo dòng sách">
 <button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Toàn Bộ Tủ Sách (11)</button>
