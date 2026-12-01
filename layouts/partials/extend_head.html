@@ -648,6 +648,7 @@
         object-fit: contain;
         display: block;
         margin: 0 !important;
+        transition: opacity 0.16s ease, transform 0.16s ease;
     }
 
     @media (prefers-reduced-motion: no-preference) {
@@ -685,6 +686,7 @@
         margin: 0 0 0.6rem;
         font-size: 0.88rem;
         line-height: 1.5;
+        min-height: 4.5em;
         color: var(--secondary);
     }
 
@@ -722,6 +724,9 @@
         }
         .vw-mascot-stage {
             margin: 0 auto;
+        }
+        .vw-mascot-desc {
+            min-height: 0;
         }
     }
 
@@ -2506,6 +2511,7 @@
         margin: 0 0 0.38rem;
         font-size: 0.84rem;
         line-height: 1.38;
+        min-height: 2.76em;
         color: var(--primary);
     }
 
