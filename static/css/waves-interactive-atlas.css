@@ -1,19 +1,19 @@
-/* Interactive Historical Battle Atlas & Strategy Simulator
- * Collector Midnight Indigo & Antique Gold Aesthetic (EN / FR / VI)
+/* Vietnamese Waves™ — Unified Interactive Atlas, Physics & Cultural Studio
+ * Reusable Zero-CLS Engine for Vol. I, Vol. II & Vol. III (EN / FR / Vault)
  */
 
-.hba-card,
-.hba-card * {
+.wia-card,
+.wia-card * {
     box-sizing: border-box;
 }
 
-.hba-card {
+.wia-card {
     container-type: inline-size;
-    container-name: battle-atlas;
+    container-name: waves-atlas;
     margin: 0 0 1.85rem;
     border-radius: 16px;
-    border: 1.5px solid rgba(217, 176, 91, 0.55);
-    background: linear-gradient(155deg, #071427 0%, #0d2240 58%, #0a1930 100%);
+    border: 1.5px solid var(--wia-border, rgba(217, 176, 91, 0.55));
+    background: var(--wia-bg, linear-gradient(155deg, #071427 0%, #0d2240 58%, #0a1930 100%));
     color: #f3ead3;
     box-shadow: 0 14px 36px rgba(5, 14, 29, 0.24);
     overflow: hidden;
@@ -21,32 +21,54 @@
     max-width: 100%;
 }
 
-.hba-head {
+/* Subtle Volume Accent Themes (all collector-grade, high contrast) */
+.wia-card[data-wia-vol="vol1"] {
+    --wia-border: rgba(245, 158, 11, 0.55);
+    --wia-bg: linear-gradient(155deg, #1b1209 0%, #2a1d0f 55%, #191108 100%);
+    --wia-accent: #f6c453;
+    --wia-accent-strong: #f59e0b;
+}
+
+.wia-card[data-wia-vol="vol2"] {
+    --wia-border: rgba(52, 211, 153, 0.52);
+    --wia-bg: linear-gradient(155deg, #071b1c 0%, #0d2e2f 58%, #071819 100%);
+    --wia-accent: #6ee7b7;
+    --wia-accent-strong: #10b981;
+}
+
+.wia-card[data-wia-vol="vol3"] {
+    --wia-border: rgba(217, 176, 91, 0.55);
+    --wia-bg: linear-gradient(155deg, #071427 0%, #0d2240 58%, #0a1930 100%);
+    --wia-accent: #f0c96d;
+    --wia-accent-strong: #d9b05b;
+}
+
+.wia-head {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem 1rem;
     align-items: center;
     justify-content: space-between;
     padding: 0.95rem 1.2rem;
-    border-bottom: 1px solid rgba(217, 176, 91, 0.28);
-    background: rgba(5, 13, 27, 0.45);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(5, 13, 27, 0.42);
 }
 
-.hba-head-copy {
+.wia-head-copy {
     min-width: 0;
     flex: 1 1 260px;
 }
 
-.hba-kicker {
+.wia-kicker {
     margin: 0 0 0.2rem;
     font-size: 0.72rem;
     font-weight: 700;
     letter-spacing: 0.1em;
     text-transform: uppercase;
-    color: #f0c96d;
+    color: var(--wia-accent, #f0c96d);
 }
 
-.hba-title {
+.wia-title {
     margin: 0 !important;
     padding: 0 !important;
     font-size: clamp(1.02rem, 0.92rem + 0.45vw, 1.26rem);
@@ -55,16 +77,16 @@
     color: #fff8e6;
 }
 
-.hba-tabs {
+.wia-tabs {
     display: inline-flex;
     flex-wrap: wrap;
     gap: 0.4rem;
 }
 
-.hba-tab {
+.wia-tab {
     appearance: none;
-    border: 1px solid rgba(217, 176, 91, 0.42);
-    background: rgba(15, 36, 66, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background: rgba(15, 36, 66, 0.58);
     color: #e7dcc0;
     border-radius: 999px;
     padding: 0.42rem 0.85rem;
@@ -75,110 +97,111 @@
     transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
 }
 
-.hba-tab:hover {
-    border-color: #f4d27d;
+.wia-tab:hover {
+    border-color: var(--wia-accent, #f4d27d);
     color: #ffffff;
 }
 
-.hba-tab.is-active {
-    background: linear-gradient(135deg, #d9b05b 0%, #c19236 100%);
+.wia-tab.is-active {
+    background: var(--wia-accent, #d9b05b);
     color: #071427;
-    border-color: #f6dfa2;
+    border-color: #fff3cf;
     font-weight: 700;
 }
 
-.hba-tab:focus-visible,
-.hba-btn:focus-visible,
-.hba-quiz-opt:focus-visible {
+.wia-tab:focus-visible,
+.wia-btn:focus-visible,
+.wia-quiz-opt:focus-visible {
     outline: 2px solid #f7d982;
     outline-offset: 2px;
 }
 
-.hba-body {
+/* Zero-CLS Same-Cell Grid Stack */
+.wia-body {
     padding: 1.1rem 1.2rem 1.2rem;
     display: grid;
 }
 
-.hba-panel {
+.wia-panel {
     grid-area: 1 / 1;
     min-width: 0;
     transition: opacity 0.16s ease;
 }
 
-.hba-panel.is-hidden {
+.wia-panel.is-hidden {
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
 }
 
-.hba-sim-grid {
+.wia-sim-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     gap: 1.05rem;
     align-items: start;
 }
 
-@container battle-atlas (min-width: 680px) {
-    .hba-sim-grid {
+@container waves-atlas (min-width: 680px) {
+    .wia-sim-grid {
         grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr);
     }
 }
 
-.hba-stage {
+.wia-stage {
     position: relative;
     display: flex;
     flex-direction: column;
     min-width: 0;
     inline-size: 100%;
     border-radius: 12px;
-    border: 1px solid rgba(217, 176, 91, 0.34);
+    border: 1px solid rgba(255, 255, 255, 0.2);
     background: #061224;
     overflow: hidden;
 }
 
-.hba-svg-host {
+.wia-stage-badge {
+    display: block;
+    padding: 0.44rem 0.78rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    background: rgba(6, 18, 36, 0.94);
+    color: var(--wia-accent, #f7de9b);
+}
+
+.wia-svg-host {
     inline-size: 100%;
     aspect-ratio: 640 / 390;
     line-height: 0;
 }
 
-.hba-svg {
+.wia-svg {
     display: block;
     inline-size: 100%;
     block-size: auto;
 }
 
-.hba-stage-badge {
-    display: block;
-    padding: 0.44rem 0.78rem;
-    border-bottom: 1px solid rgba(217, 176, 91, 0.24);
-    font-size: 0.74rem;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    background: rgba(6, 18, 36, 0.94);
-    color: #f7de9b;
-}
-
-.hba-hud {
+.wia-hud {
     min-width: 0;
     inline-size: 100%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    gap: 0.8rem;
-    background: rgba(8, 22, 43, 0.72);
-    border: 1px solid rgba(217, 176, 91, 0.25);
+    gap: 0.78rem;
+    background: rgba(8, 22, 43, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.16);
     border-radius: 12px;
     padding: 0.9rem 1rem;
 }
 
-.hba-control-group {
+.wia-control-group {
     display: flex;
     flex-direction: column;
-    gap: 0.38rem;
+    gap: 0.36rem;
 }
 
-.hba-label-row {
+.wia-label-row {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -189,13 +212,13 @@
     color: #efe3c4;
 }
 
-.hba-val-pill {
+.wia-val-pill {
     font-variant-numeric: tabular-nums;
     padding: 0.14rem 0.5rem;
     border-radius: 6px;
     background: rgba(217, 176, 91, 0.18);
-    border: 1px solid rgba(217, 176, 91, 0.45);
-    color: #f8de96;
+    border: 1px solid var(--wia-border, rgba(217, 176, 91, 0.45));
+    color: var(--wia-accent, #f8de96);
     font-size: 0.78rem;
     font-weight: 700;
     white-space: nowrap;
@@ -203,13 +226,13 @@
 }
 
 /* Native Accessible Range Slider */
-.hba-range {
+.wia-range {
     --slider-track-size: 0.52rem;
     --slider-thumb-size: 1.25rem;
     --slider-track-radius: 999px;
     --slider-thumb-radius: 50%;
     --slider-track-color: rgba(148, 163, 184, 0.34);
-    --slider-fill-color: #e2b95c;
+    --slider-fill-color: var(--wia-accent, #e2b95c);
     --slider-thumb-color: #fff3cf;
     --slider-direction: to right;
     --attr-min: 0;
@@ -228,12 +251,12 @@
 }
 
 @supports not (opacity: progress(1, 0, 100)) {
-    .hba-range {
+    .wia-range {
         --slider-progress: calc((var(--control-value) - var(--attr-min)) / (var(--attr-max) - var(--attr-min)) * 100%);
     }
 }
 
-.hba-range::-webkit-slider-runnable-track {
+.wia-range::-webkit-slider-runnable-track {
     block-size: var(--slider-track-size);
     border: 0;
     border-radius: var(--slider-track-radius);
@@ -244,7 +267,7 @@
     );
 }
 
-.hba-range::-webkit-slider-thumb {
+.wia-range::-webkit-slider-thumb {
     -webkit-appearance: none;
     appearance: none;
     inline-size: var(--slider-thumb-size);
@@ -256,20 +279,20 @@
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
 }
 
-.hba-range::-moz-range-track {
+.wia-range::-moz-range-track {
     block-size: var(--slider-track-size);
     border: 0;
     border-radius: var(--slider-track-radius);
     background: var(--slider-track-color);
 }
 
-.hba-range::-moz-range-progress {
+.wia-range::-moz-range-progress {
     block-size: var(--slider-track-size);
     border-radius: var(--slider-track-radius);
     background: var(--slider-fill-color);
 }
 
-.hba-range::-moz-range-thumb {
+.wia-range::-moz-range-thumb {
     inline-size: var(--slider-thumb-size);
     block-size: var(--slider-thumb-size);
     border: 2px solid #9e7521;
@@ -277,76 +300,64 @@
     background: var(--slider-thumb-color);
 }
 
-.hba-range:focus-visible {
+.wia-range:focus-visible {
     outline: 2px solid #f7d982;
     outline-offset: 4px;
     border-radius: 6px;
 }
 
-.hba-btn-row {
+.wia-btn-row {
     display: flex;
     flex-wrap: wrap;
     align-content: flex-start;
     gap: 0.42rem;
 }
 
-@container battle-atlas (min-width: 680px) {
-    .hba-btn-row {
-        min-height: 5.25rem;
-    }
-    .hba-metric {
-        min-height: 6rem;
-    }
-    .hba-brief {
-        min-height: 7.9em;
-    }
-}
-
-.hba-btn {
+.wia-btn {
     appearance: none;
-    border: 1px solid rgba(217, 176, 91, 0.42);
-    background: rgba(17, 41, 74, 0.82);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background: rgba(17, 41, 74, 0.72);
     color: #eadfc2;
     border-radius: 8px;
-    padding: 0.42rem 0.72rem;
-    font-size: 0.78rem;
+    padding: 0.4rem 0.68rem;
+    font-size: 0.77rem;
     font-weight: 600;
     cursor: pointer;
     min-height: 36px;
     transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
 }
 
-.hba-btn:hover {
-    border-color: #f4d27d;
+.wia-btn:hover {
+    border-color: var(--wia-accent, #f4d27d);
     color: #ffffff;
 }
 
-.hba-btn.is-active {
+.wia-btn.is-active {
     background: rgba(217, 176, 91, 0.22);
-    border-color: #f2cb72;
-    color: #fff2c6;
+    border-color: var(--wia-accent, #f2cb72);
+    color: #fff6db;
 }
 
-.hba-btn.is-action {
+.wia-btn.is-action {
     background: linear-gradient(135deg, #c7362b 0%, #9f241c 100%);
     border-color: #f38f86;
     color: #ffffff;
 }
 
-.hba-metrics {
+.wia-metrics {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.5rem;
 }
 
-.hba-metric {
+.wia-metric {
     padding: 0.52rem 0.65rem;
     border-radius: 8px;
-    background: rgba(5, 13, 27, 0.6);
+    background: rgba(5, 13, 27, 0.62);
     border: 1px solid rgba(148, 163, 184, 0.22);
 }
 
-.hba-metric-label {
+.wia-metric-label {
     display: block;
     font-size: 0.69rem;
     text-transform: uppercase;
@@ -355,45 +366,57 @@
     margin-bottom: 0.15rem;
 }
 
-.hba-metric-val {
+.wia-metric-val {
     display: block;
-    font-size: 0.96rem;
+    font-size: 0.94rem;
     font-weight: 700;
     font-variant-numeric: tabular-nums;
     color: #fff7e0;
 }
 
-.hba-metric-val.is-good {
+.wia-metric-val.is-good {
     color: #7ee787;
 }
 
-.hba-metric-val.is-warn {
+.wia-metric-val.is-warn {
     color: #f8ca68;
 }
 
-.hba-metric-val.is-danger {
+.wia-metric-val.is-danger {
     color: #ff8b80;
 }
 
-.hba-brief {
+.wia-brief {
     margin: 0;
     padding: 0.65rem 0.78rem;
     border-radius: 8px;
-    border-left: 3px solid #d9b05b;
-    background: rgba(217, 176, 91, 0.1);
-    font-size: 0.83rem;
-    line-height: 1.5;
+    border-left: 3px solid var(--wia-accent, #d9b05b);
+    background: rgba(255, 255, 255, 0.06);
+    font-size: 0.82rem;
+    line-height: 1.48;
     color: #f2e8cd;
 }
 
-/* Commander's Decision Dilemma Panel */
-.hba-quiz-box {
+@container waves-atlas (min-width: 680px) {
+    .wia-btn-row {
+        min-height: 5.25rem;
+    }
+    .wia-metric {
+        min-height: 6.9rem;
+    }
+    .wia-brief {
+        min-height: 9.6em;
+    }
+}
+
+/* Dilemma / Reflection Panel */
+.wia-quiz-box {
     display: flex;
     flex-direction: column;
     gap: 0.85rem;
 }
 
-.hba-quiz-prompt {
+.wia-quiz-prompt {
     margin: 0;
     font-size: 0.96rem;
     line-height: 1.52;
@@ -401,23 +424,23 @@
     color: #fff6dc;
 }
 
-.hba-quiz-opts {
+.wia-quiz-opts {
     display: grid;
     grid-template-columns: 1fr;
     gap: 0.55rem;
 }
 
-@container battle-atlas (min-width: 680px) {
-    .hba-quiz-opts {
+@container waves-atlas (min-width: 680px) {
+    .wia-quiz-opts {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
 
-.hba-quiz-opt {
+.wia-quiz-opt {
     appearance: none;
     text-align: left;
-    border: 1px solid rgba(217, 176, 91, 0.36);
-    background: rgba(11, 29, 55, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    background: rgba(11, 29, 55, 0.76);
     color: #efe4c7;
     border-radius: 10px;
     padding: 0.78rem 0.88rem;
@@ -427,57 +450,57 @@
     transition: border-color 0.16s ease, background-color 0.16s ease, transform 0.12s ease;
 }
 
-.hba-quiz-opt:hover {
-    border-color: #f4d27d;
+.wia-quiz-opt:hover {
+    border-color: var(--wia-accent, #f4d27d);
     transform: translateY(-1px);
 }
 
-.hba-quiz-opt strong {
+.wia-quiz-opt strong {
     display: block;
     margin-bottom: 0.28rem;
-    color: #f6d57f;
+    color: var(--wia-accent, #f6d57f);
     font-size: 0.82rem;
 }
 
-.hba-quiz-opt.is-right {
+.wia-quiz-opt.is-right {
     border-color: #4ade80;
     background: rgba(20, 83, 45, 0.45);
 }
 
-.hba-quiz-opt.is-wrong {
+.wia-quiz-opt.is-wrong {
     border-color: #f87171;
     background: rgba(127, 29, 29, 0.42);
 }
 
-.hba-quiz-feedback {
+.wia-quiz-feedback {
     margin: 0;
     padding: 0.78rem 0.92rem;
     border-radius: 10px;
     background: rgba(6, 17, 34, 0.78);
-    border: 1px solid rgba(217, 176, 91, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.24);
     font-size: 0.85rem;
     line-height: 1.54;
     color: #f3e9cf;
 }
 
-.hba-foot {
+.wia-foot {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: 0.5rem 1rem;
     padding: 0.65rem 1.2rem;
-    border-top: 1px solid rgba(217, 176, 91, 0.22);
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
     background: rgba(4, 11, 22, 0.5);
     font-size: 0.76rem;
     color: #b7c4d6;
 }
 
-.hba-foot strong {
-    color: #f2cc74;
+.wia-foot strong {
+    color: var(--wia-accent, #f2cc74);
 }
 
-@keyframes hbaPulseArrow {
+@keyframes wiaPulseArrow {
     0% {
         stroke-dashoffset: 36;
         opacity: 0.2;
@@ -491,18 +514,19 @@
     }
 }
 
-.hba-animated-dash {
+.wia-animated-dash {
     stroke-dasharray: 7 5;
-    animation: hbaPulseArrow 1.6s linear infinite;
+    animation: wiaPulseArrow 1.6s linear infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .hba-animated-dash {
+    .wia-animated-dash {
         animation: none;
     }
-    .hba-tab,
-    .hba-btn,
-    .hba-quiz-opt {
+    .wia-tab,
+    .wia-btn,
+    .wia-quiz-opt,
+    .wia-panel {
         transition: none;
     }
 }
