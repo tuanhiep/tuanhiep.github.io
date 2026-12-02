@@ -762,7 +762,7 @@
             '<div class="hba-body">' +
             '<div class="hba-panel" data-hba-panel="sim">' +
             '<div class="hba-sim-grid">' +
-            '<div class="hba-stage"><span class="hba-stage-badge"></span><div class="hba-svg-host" style="inline-size:100%;block-size:100%;"></div></div>' +
+            '<div class="hba-stage"><span class="hba-stage-badge"></span><div class="hba-svg-host"></div></div>' +
             '<div class="hba-hud"></div>' +
             '</div>' +
             '</div>' +
@@ -776,10 +776,10 @@
             '</div>' +
             '<div class="hba-foot"><span><strong>' + labels.footPrefix + '</strong></span><span>' + labels.footNote + '</span></div>';
 
-        // Mount cleanly right above the first story pane
-        var storyPane = ctx.shell.querySelector(".va-story-pane");
-        if (storyPane && storyPane.parentNode) {
-            storyPane.parentNode.insertBefore(card, storyPane);
+        // Mount cleanly ABOVE sticky Little Lạc + Audio dock (.va-dock) so scrolling never covers the Battle Atlas
+        var mountAnchor = ctx.shell.querySelector(".va-dock") || ctx.shell.querySelector(".va-story-pane");
+        if (mountAnchor && mountAnchor.parentNode) {
+            mountAnchor.parentNode.insertBefore(card, mountAnchor);
         } else {
             ctx.shell.appendChild(card);
         }
