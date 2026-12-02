@@ -44,6 +44,9 @@
     @keyframes lacCrest { 0%,100%{ transform: rotate(-2deg) scaleY(1); } 35%{ transform: rotate(-11deg) scaleY(1.06); } 70%{ transform: rotate(8deg) scaleY(0.96); } }
     @keyframes lacCrestDance { 0%,100%{ transform: rotate(0deg) scale(1); } 25%{ transform: rotate(-14deg) scale(1.08, 0.94); } 55%{ transform: rotate(10deg) scale(0.95, 1.09); } 80%{ transform: rotate(-8deg) scale(1.04, 0.98); } }
     @keyframes lacCrestCalm { 0%,100%{ transform: rotate(0deg); } 50%{ transform: rotate(-3.5deg); } }
+    @keyframes lacBeakTopOpen { 0%,100%{ transform: rotate(0deg); } 28%{ transform: rotate(-6.5deg) translateY(-0.5px); } 54%{ transform: rotate(-1.5deg); } 78%{ transform: rotate(-5.5deg); } }
+    @keyframes lacBeakBotOpen { 0%,100%{ transform: rotate(0deg); } 28%{ transform: rotate(8deg) translateY(0.6px); } 54%{ transform: rotate(2deg); } 78%{ transform: rotate(7deg); } }
+    @keyframes lacBeakChirp { 0%,100%{ transform: rotate(0deg); } 40%{ transform: rotate(-3deg); } 72%{ transform: rotate(1.8deg); } }
     @keyframes lacWing { 0%,100%{ transform: rotate(2deg); } 50%{ transform: rotate(-15deg); } }
     @keyframes lacWingFast { 0%,100%{ transform: rotate(6deg); } 50%{ transform: rotate(-22deg); } }
     @keyframes lacWingRightFast { 0%,100%{ transform: rotate(-6deg); } 50%{ transform: rotate(22deg); } }
