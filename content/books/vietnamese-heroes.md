@@ -112,12 +112,16 @@ faqItems:
 <img src="/images/books/previews/vol3-heroes-07.jpg" alt="Illustration of Ngô Quyền and iron-tipped stakes at Bạch Đằng Estuary" loading="lazy" />
 <figcaption><strong>Chronicle 07 · Ngô Quyền (938 CE)</strong>Iron Stakes Beneath the Bạch Đằng Tide</figcaption>
 </figure>
+<figure class="book-gallery-card">
+<img src="/images/books/previews/vol3-heroes-14.jpg" alt="Illustration of Supreme Commander Trần Hưng Đạo consulting river maps at Vạn Kiếp with generals and elders" loading="lazy" />
+<figcaption><strong>Chronicle 14 · Trần Hưng Đạo</strong>Bình Than War Council &amp; Unity</figcaption>
+</figure>
 </div>
 </section>
 
 <section class="about-section">
-<h2><span aria-hidden="true">🎧</span> Experience 4 Historical Chronicles Free Live</h2>
-<p class="books-intro">Step directly into our interactive sentence-synced EN + VI audio player with speed controls (0.75×–1.15×), line looping, and active-recall hide toggles.</p>
+<h2><span aria-hidden="true">🧭</span> Experience 4 Historical Chronicles + Interactive Battle Atlas Free Live</h2>
+<p class="books-intro">Test each showcase chapter inside our <strong>Interactive Historical Battle Atlas &amp; Strategy Simulator</strong> (Cổ Loa Spiral Citadel, Ngô Quyền's 938 Lunar Tide Trap, Trần Hưng Đạo's Asymmetric Defense, Quang Trung's 5-Column Blitz) alongside sentence-synced EN + VI audio (0.75×–1.15×).</p>
 <div class="book-demo-grid">
 <a class="book-demo-card" href="/demo/heroes/">
 <span class="book-demo-tag">▶ FREE INTERACTIVE SAMPLE · EPIC 01</span>

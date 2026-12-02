@@ -108,12 +108,16 @@ faqItems:
 <img src="/images/books/previews/vol3-heroes-07.jpg" alt="Minh họa Ngô Quyền và trận thủy chiến Bạch Đằng năm 938" loading="lazy" />
 <figcaption><strong>Chương 07 · Ngô Quyền (938)</strong>Cọc Sắt Dậy Sóng Bạch Đằng Giang</figcaption>
 </figure>
+<figure class="book-gallery-card">
+<img src="/images/books/previews/vol3-heroes-14.jpg" alt="Minh họa Hưng Đạo Vương Trần Quốc Tuấn họp bàn chiến lược trên sông Vạn Kiếp" loading="lazy" />
+<figcaption><strong>Chương 14 · Trần Hưng Đạo</strong>Bến Bình Than &amp; Hào Khí Đông A</figcaption>
+</figure>
 </div>
 </section>
 
 <section class="about-section">
-<h2><span aria-hidden="true">🎧</span> Nghe Thử 4 Chương Sử Song Ngữ Miễn Phí</h2>
-<p class="books-intro">Trải nghiệm trực tiếp trình phát audio đối chiếu câu Anh–Việt (0.75×–1.15×), lặp câu và ẩn chữ tự ôn.</p>
+<h2><span aria-hidden="true">🧭</span> Trải Nghiệm 4 Chương Audio Song Ngữ + Bản Đồ Chiến Thuật Tương Tác</h2>
+<p class="books-intro">Tương tác trực tiếp trên <strong>Bản Đồ Tác Chiến &amp; Mô Phỏng Chiến Lược</strong> (Thành xoắn Cổ Loa, Thủy triều Bạch Đằng 938, Chiến tranh phi đối xứng Trần Hưng Đạo, 5 cánh quân thần tốc Quang Trung) cùng âm thanh đối chiếu câu Anh–Việt (0.75×–1.15×):</p>
 <div class="book-demo-grid">
 <a class="book-demo-card" href="/demo/heroes/">
 <span class="book-demo-tag">▶ NGHE THỬ MIỄN PHÍ · CHƯƠNG 01</span>

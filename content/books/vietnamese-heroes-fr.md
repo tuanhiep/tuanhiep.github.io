@@ -117,12 +117,16 @@ faqItems:
 <img src="/images/books/previews/vol3-heroes-07.jpg" alt="Ngô Quyền et les pieux ferrés de Bạch Đằng en 938" loading="lazy" />
 <figcaption><strong>Chronique 07 · Ngô Quyền (938)</strong>Les Pieux Ferrés sur le Bạch Đằng</figcaption>
 </figure>
+<figure class="book-gallery-card">
+<img src="/images/books/previews/vol3-heroes-14.jpg" alt="Trần Hưng Đạo devant la carte fluviale à Vạn Kiếp avec généraux et anciens" loading="lazy" />
+<figcaption><strong>Chronique 14 · Trần Hưng Đạo</strong>Conseil Naval de Bình Than</figcaption>
+</figure>
 </div>
 </section>
 
 <section class="about-section">
-<h2><span aria-hidden="true">🎧</span> Écoutez 4 Chroniques Gratuites en Français &amp; Vietnamien</h2>
-<p class="books-intro">Testez dès maintenant quatre chapitres complets du lecteur audio bilingue officiel (voix française + vietnamien du Nord, vitesse 0,75× / 1,0× / 1,15×) :</p>
+<h2><span aria-hidden="true">🧭</span> Testez 4 Chroniques Audio + Atlas Tactiques Interactifs</h2>
+<p class="books-intro">Manipulez notre <strong>Simulateur Tactique &amp; Atlas Historique</strong> (Citadelle de Cổ Loa, Marée lunaire de Bạch Đằng 938, Asymétrie de Trần Hưng Đạo, Marche éclair de Quang Trung) avec lecteur audio bilingue FR + VI synchronisé :</p>
 <div class="book-demo-grid">
 <a class="book-demo-card" href="/demo/heros-vietnamiens/">
 <span class="book-demo-tag">▶ EXTRAIT GRATUIT · RÉCIT 01</span>
