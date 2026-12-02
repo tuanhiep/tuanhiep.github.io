@@ -480,19 +480,19 @@
     }
 
     .vw-visual-shelf {
-        margin: 1.1rem 0 1.35rem;
+        margin: 0.95rem 0 1.25rem;
         display: flex;
         flex-direction: column;
-        gap: 1.25rem;
+        gap: 0.95rem;
     }
 
     .vw-shelf-tier {
-        padding: 1.25rem 1.35rem 1.05rem;
+        padding: 0.95rem 1.15rem 0.82rem;
         border: 1px solid rgba(198, 151, 44, 0.28);
         border-top: 3px solid #c6972c;
-        border-radius: 16px;
+        border-radius: 14px;
         background: linear-gradient(180deg, #fffdf9 0%, #f8fbfa 100%);
-        box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
+        box-shadow: 0 8px 22px rgba(15, 23, 42, 0.05);
     }
 
     .vw-shelf-tier-fr {
@@ -525,9 +525,9 @@
         flex-wrap: wrap;
         align-items: baseline;
         justify-content: space-between;
-        gap: 0.45rem 1rem;
-        margin-bottom: 1.05rem;
-        padding-bottom: 0.65rem;
+        gap: 0.4rem 1rem;
+        margin-bottom: 0.78rem;
+        padding-bottom: 0.48rem;
         border-bottom: 1px dashed rgba(148, 163, 184, 0.35);
     }
 
@@ -588,14 +588,14 @@
 
     .vw-cover-ribbon {
         display: grid;
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-        gap: 1.15rem;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 0.92rem;
         align-items: start;
     }
 
     .vw-shelf-ledge {
-        height: 8px;
-        margin: 0.72rem 0 0.1rem;
+        height: 7px;
+        margin: 0.56rem 0 0.05rem;
         border-radius: 999px;
         border-top: 2px solid rgba(198, 151, 44, 0.45);
         background: linear-gradient(180deg, rgba(198, 151, 44, 0.16) 0%, rgba(198, 151, 44, 0.01) 100%);
@@ -610,7 +610,7 @@
     .vw-cover-tile {
         display: flex;
         flex-direction: column;
-        gap: 0.55rem;
+        gap: 0.42rem;
         text-decoration: none;
         color: var(--primary);
         min-width: 0;
@@ -651,10 +651,10 @@
         display: flex;
         flex-direction: column;
         align-items: flex-start;
-        gap: 0.28rem;
-        padding-top: 0.18rem;
-        font-size: 0.82rem;
-        line-height: 1.3;
+        gap: 0.22rem;
+        padding-top: 0.12rem;
+        font-size: 0.76rem;
+        line-height: 1.28;
     }
 
     .vw-cover-cap b {
@@ -669,10 +669,10 @@
     .vw-cover-cap em {
         display: inline-flex;
         align-items: center;
-        padding: 0.14rem 0.52rem;
+        padding: 0.12rem 0.46rem;
         border-radius: 999px;
         font-style: normal;
-        font-size: 0.71rem;
+        font-size: 0.67rem;
         font-weight: 700;
         color: var(--secondary);
         background: var(--theme);
@@ -1662,12 +1662,19 @@
 
         .vw-cover-ribbon {
             display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 1rem 0.85rem;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.85rem;
         }
 
         .vw-shelf-tier {
-            padding: 1rem 1rem 0.95rem;
+            padding: 0.9rem 0.95rem 0.8rem;
+        }
+    }
+
+    @media (max-width: 640px) {
+        .vw-cover-ribbon {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.9rem 0.78rem;
         }
     }
 
