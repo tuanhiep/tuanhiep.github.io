@@ -58,6 +58,24 @@ faqItems:
 </div>
 </section>
 
+<section class="vw-mascot-spotlight" aria-label="Little Lạc Dẫn Chuyện — Tập 1 Truyện Dân Gian">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/14_culture_non_la.svg" alt="Little Lạc đội Nón Lá giới thiệu Tập 1 Kho Tàng Truyện Dân Gian" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Người Dẫn Chuyện · Little Lạc Đội Nón Lá</p>
+<h3 class="vw-mascot-title">“Mời cả nhà ngồi dưới lũy tre làng — nghe tớ kể 60 tích cười thâm thúy!”</h3>
+<p class="vw-mascot-desc">Xin chào bạn đọc! Đội chiếc <strong>Nón Lá</strong> mộc mạc, tớ sẽ dẫn dắt bạn và con trẻ qua 60 truyện ngụ ngôn – trào lộng sắc sảo nhất châu thổ Việt Nam, minh họa 64 tranh màu cùng 120 track audio song ngữ Anh–Việt.</p>
+<div class="vw-mascot-strip" role="group" aria-label="Giới thiệu sách cùng Little Lạc">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/14_culture_non_la.svg" data-pose-note="Xin chào bạn đọc! Đội chiếc <strong>Nón Lá</strong> mộc mạc, tớ sẽ dẫn dắt bạn và con trẻ qua 60 truyện ngụ ngôn – trào lộng sắc sảo nhất châu thổ Việt Nam, minh họa 64 tranh màu cùng 120 track audio song ngữ Anh–Việt.">👒 Chào Đón</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/22_plain_laughing_bright.svg" data-pose-note="<strong>Tích tớ cười nghiêng ngả nhất:</strong> Anh chàng khoe áo mới quên mất câu hỏi lợn cưới, hay <em>Thằng Bờm</em> nhất mực chê trâu bò vàng bạc chỉ đổi lấy nắm xôi!">😄 Trào Lộng Dân Gian</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Nhấn nghe trực tiếp 4 truyện mẫu miễn phí để trải nghiệm giọng Anh chuẩn văn học &amp; giọng Bắc Hà Nội (0.75×–1.15×).">🎉 120 Track Audio</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/16_culture_lotus_reading.svg" data-pose-note="Mỗi trang đều trình bày văn xuôi tiếng Anh truyền cảm, hộp rút ra Bài Học Đạo Lý và nguyên tác tiếng Việt chuẩn mực ngay bên dưới.">📖 Đọc Song Ngữ</button>
+<a href="/demo/folk-tales/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Nghe Thử Cùng Tớ →</a>
+</div>
+</div>
+</section>
+
 <section class="about-section">
 <h2><span aria-hidden="true">🌍</span> Một Cuốn Sách — Ba Giá Trị Thiết Thực</h2>
 <div class="about-grid">

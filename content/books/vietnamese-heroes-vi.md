@@ -53,6 +53,24 @@ faqItems:
 </div>
 </section>
 
+<section class="vw-mascot-spotlight" aria-label="Little Lạc Dẫn Chuyện — Tập 3 Anh Hùng Dân Tộc">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/23_plain_pointing_go.svg" alt="Little Lạc chỉ cánh khí thế giới thiệu Tập 3 Anh Hùng và Vĩ Nhân Lịch Sử" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Người Dẫn Sử · Little Lạc Khí Thế Bạch Đằng</p>
+<h3 class="vw-mascot-title">“Cùng tớ tiến bước qua hơn hai nghìn năm hào khí Bạch Đằng – Lam Sơn!”</h3>
+<p class="vw-mascot-desc">Bạn sẵn sàng sống lại từng trang vàng chưa? Tớ giới thiệu 30 thiên sử thi hào hùng — từ voi chiến <strong>Hai Bà Trưng</strong>, cọc ngầm <strong>Ngô Quyền (938)</strong> đến vó ngựa <strong>Quang Trung</strong> — kèm 60 track audio Anh–Việt.</p>
+<div class="vw-mascot-strip" role="group" aria-label="Giới thiệu Tập 3 cùng Little Lạc">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/23_plain_pointing_go.svg" data-pose-note="Bạn sẵn sàng sống lại từng trang vàng chưa? Tớ giới thiệu 30 thiên sử thi hào hùng — từ voi chiến <strong>Hai Bà Trưng</strong>, cọc ngầm <strong>Ngô Quyền (938)</strong> đến vó ngựa <strong>Quang Trung</strong> — kèm 60 track audio Anh–Việt.">👉 Tiến Bước!</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/04_emblem_temple_lantern.svg" data-pose-note="<strong>Dưới ánh đèn Khuê Văn Các:</strong> mỗi chương có khung Bình Giải Chiến Lược giải mã nghệ thuật thủy chiến, hội nghị <em>Diên Hồng</em> và <em>Bình Ngô Đại Cáo</em>.">🏮 Bình Giải Sử</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Vỗ tay tri ân tiền nhân:</strong> trình bày song ngữ Anh–Việt trang trọng cùng Niên Biểu Triều Đại mạch lạc giúp thế hệ trẻ dễ nhớ, tự hào cội nguồn.">👏 Niên Biểu Rõ Nét</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Bốn thiên anh hùng ca tiêu biểu đã mở sẵn bản audio đồng bộ miễn phí cho bạn nghe thử trước Tết Đinh Mùi 2027.">🎉 Nghe 4 Chương Sử</button>
+<a href="/demo/heroes/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Nghe Thử Sử Thi →</a>
+</div>
+</div>
+</section>
+
 <section class="about-section">
 <h2><span aria-hidden="true">⛩️</span> Ba Quyển Sử Thi Qua Hơn Hai Nghìn Năm</h2>
 <div class="about-grid">

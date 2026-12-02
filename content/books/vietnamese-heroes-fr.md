@@ -62,6 +62,24 @@ faqItems:
 </div>
 </section>
 
+<section class="vw-mascot-spotlight" aria-label="Little Lạc Présentateur — Volume 3 Héros et Épopées">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/23_plain_pointing_go.svg" alt="Little Lạc montrant la voie pour présenter Héros et Épopées Historiques du Vietnam" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Votre Hôte Historique · Little Lạc Capitaine de l'Épopée</p>
+<h3 class="vw-mascot-title">« En avant sur deux millénaires de reines guerrières et d'amiraux stratèges ! »</h3>
+<p class="vw-mascot-desc">Prêts pour le grand frisson ? Je vous présente 30 fresques véritables — des éléphants des <strong>Sœurs Trưng</strong> aux pieux du fleuve <strong>Bạch Đằng (938)</strong> jusqu'à la marche éclair de <strong>Quang Trung</strong> — avec 60 pistes audio FR+VI.</p>
+<div class="vw-mascot-strip" role="group" aria-label="Visite guidée du Volume 3">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/23_plain_pointing_go.svg" data-pose-note="Prêts pour le grand frisson ? Je vous présente 30 fresques véritables — des éléphants des <strong>Sœurs Trưng</strong> aux pieux du fleuve <strong>Bạch Đằng (938)</strong> jusqu'à la marche éclair de <strong>Quang Trung</strong> — avec 60 pistes audio FR+VI.">👉 En Avant !</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/04_emblem_temple_lantern.svg" data-pose-note="<strong>Sous la lanterne du Temple de la Littérature :</strong> nos encadrés stratégiques décodent le génie asymétrique de <em>Trần Hưng Đạo</em> et la plume de <em>Nguyễn Trãi</em>.">🏮 Génie Stratégique</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Salut aux bâtisseurs :</strong> une frise chronologique claire des dynasties relie chaque figure historique pour une lecture limpide en famille.">👏 Frise Historique</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô !</strong> Quatre chapitres épiques complets sont déjà ouverts à l'écoute gratuite en français et en vietnamien avant le Têt 2027.">🎉 4 Épopées Live</button>
+<a href="/demo/heros-vietnamiens/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Écouter 4 Épopées →</a>
+</div>
+</div>
+</section>
+
 <section class="about-section">
 <h2><span aria-hidden="true">⛩️</span> Trois Actes Monumentaux Sur Deux Millénaires</h2>
 <div class="about-grid">

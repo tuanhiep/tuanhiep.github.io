@@ -60,6 +60,24 @@ faqItems:
 </div>
 </section>
 
+<section class="vw-mascot-spotlight" aria-label="Little Lạc Book Host — Volume 1 Folk Tales">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/14_culture_non_la.svg" alt="Little Lạc wearing Nón Lá hosting Vietnamese Folk Tales Volume 1" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Your Book Host · Little Lạc in Nón Lá</p>
+<h3 class="vw-mascot-title">“Pull Up a Bamboo Stool — Let Me Walk You Into 60 Witty Village Tales!”</h3>
+<p class="vw-mascot-desc">Welcome aboard Volume 1! Under my palm-leaf <strong>Nón Lá</strong>, I'll guide your family past rice paddies where clever peasants outsmart pompous magistrates with a single proverb — complete with 64 color illustrations and 120 live EN+VI audio tracks.</p>
+<div class="vw-mascot-strip" role="group" aria-label="Little Lạc host highlights for Volume 1">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/14_culture_non_la.svg" data-pose-note="Welcome aboard Volume 1! Under my palm-leaf <strong>Nón Lá</strong>, I'll guide your family past rice paddies where clever peasants outsmart pompous magistrates with a single proverb — complete with 64 color illustrations and 120 live EN+VI audio tracks.">👒 Host Welcome</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/22_plain_laughing_bright.svg" data-pose-note="<strong>My favorite laugh:</strong> Wait until you hear Story 30 (<em>The Brand-New Shirt &amp; The Lost Pig</em>) and humble <em>Bờm</em> trading a hand-fan for warm sticky rice instead of ox or gold!">😄 Village Humor</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Tap any story in the interactive player to switch smoothly between literary English and Northern Vietnamese at 0.75×, 1.0×, or 1.15× speed.">🎉 120 Audio Tracks</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/16_culture_lotus_reading.svg" data-pose-note="Read smoothly side-by-side at bedtime: vivid English prose first, a crisp Moral takeaway box, and the faithful Vietnamese original beneath.">📖 Dual-Text Layout</button>
+<a href="/demo/folk-tales/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Tour 4 Stories With Me →</a>
+</div>
+</div>
+</section>
+
 <section class="about-section">
 <h2><span aria-hidden="true">🌍</span> Crafted for Curious Readers Everywhere</h2>
 <div class="about-grid">

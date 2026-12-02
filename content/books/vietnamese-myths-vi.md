@@ -58,6 +58,24 @@ faqItems:
 </div>
 </section>
 
+<section class="vw-mascot-spotlight" aria-label="Little Lạc Dẫn Chuyện — Tập 2 Thần Thoại và Truyền Thuyết">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/19_plain_radiant_halo.svg" alt="Little Lạc tỏa hào quang Đông Sơn giới thiệu Tập 2 Thần Thoại và Truyền Thuyết" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Sứ Giả Thần Thoại · Little Lạc Trống Đồng</p>
+<h3 class="vw-mascot-title">“Cùng tớ bay về thuở Hồng Bàng — đánh thức 36 truyền thuyết rạng ngời!”</h3>
+<p class="vw-mascot-desc">Từ vòng hào quang <strong>Trống Đồng Đông Sơn</strong>, tớ mời bạn bước qua ba quyển sử thi huyền diệu: từ <em>Lạc Long Quân &amp; Âu Cơ</em>, <em>Thánh Gióng</em> đến <em>Tấm Cám</em> và hồ Gươm, kèm 41 tranh màu &amp; 72 track audio Anh–Việt.</p>
+<div class="vw-mascot-strip" role="group" aria-label="Giới thiệu Tập 2 cùng Little Lạc">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/19_plain_radiant_halo.svg" data-pose-note="Từ vòng hào quang <strong>Trống Đồng Đông Sơn</strong>, tớ mời bạn bước qua ba quyển sử thi huyền diệu: từ <em>Lạc Long Quân &amp; Âu Cơ</em>, <em>Thánh Gióng</em> đến <em>Tấm Cám</em> và hồ Gươm, kèm 41 tranh màu &amp; 72 track audio Anh–Việt.">☀️ Hào Quang Sử</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/02_emblem_halong_lotus.svg" data-pose-note="<strong>Non nước nhiệm màu:</strong> giải mã nguồn gốc chiếc <em>Bánh Chưng</em> vuông vức, sự tích Dưa Hấu Đỏ của Mai An Tiêm và cây Nêu ngày Tết.">🏔️ Đất Việt Thiêng</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Vỗ tay tán thưởng Quyển III:</strong> gặp lại tiếng đàn thần của <em>Thạch Sanh</em>, Chim Phượng Hoàng Cây Khế Vàng và lòng từ bi <em>Quan Âm Thị Kính</em>.">👏 Tích Cổ Nhân Ái</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Bạn có thể mở nghe thử miễn phí ngay 4 truyền thuyết trọn vẹn cả tiếng Anh lẫn tiếng Việt bên dưới!">🎉 Nghe Thử Ngay</button>
+<a href="/demo/myths/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Mở 4 Truyền Thuyết →</a>
+</div>
+</div>
+</section>
+
 <section class="about-section">
 <h2><span aria-hidden="true">⛩️</span> Ba Quyển Huyền Tích Trong Một Hợp Tuyển Sưu Tầm</h2>
 <div class="about-grid">

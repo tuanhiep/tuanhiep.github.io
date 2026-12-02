@@ -57,6 +57,24 @@ faqItems:
 </div>
 </section>
 
+<section class="vw-mascot-spotlight" aria-label="Little Lạc Book Host — Learn Vietnamese Through Timeless Stories">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/07_plain_singing.svg" alt="Little Lạc singing Vietnamese tones hosting Learn Vietnamese Through Timeless Stories" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Your Tone Coach · Little Lạc Singing Along</p>
+<h3 class="vw-mascot-title">“Ditch Boring Flashcards — Sing &amp; Absorb Vietnamese Through 30 Real Stories!”</h3>
+<p class="vw-mascot-desc">Hey language explorer! I'll sing alongside you from Lesson 1 (A1) to Lesson 30 (B1+) — unlocking 300 high-frequency words, living grammar lenses, and <strong>60 dual-voice studio tracks</strong> with 0.75× slow tone drills!</p>
+<div class="vw-mascot-strip" role="group" aria-label="Little Lạc host highlights for Learn Vietnamese">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/07_plain_singing.svg" data-pose-note="Hey language explorer! I'll sing alongside you from Lesson 1 (A1) to Lesson 30 (B1+) — unlocking 300 high-frequency words, living grammar lenses, and <strong>60 dual-voice studio tracks</strong> with 0.75× slow tone drills!">🎶 6-Tone Singing</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/15_culture_pho_bowl.svg" data-pose-note="<strong>Real life, zero robot phrasing:</strong> master natural kinship pronouns (<em>anh, chị, em, bác</em>) and kitchen idioms you actually hear over a warm bowl of Phở.">🍜 Living Idioms</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>I cheer your every breakthrough!</strong> Inside the audio vault, toggle <em>Hide VI / Hide EN</em> for instant active recall and loop tough sentences until fluent.">👏 Active Recall</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Four full graded lessons (including female &amp; male Northern voices) are open free to test right now ahead of Christmas 2026!">🎉 4 Lessons Free</button>
+<a href="/demo/learn-vietnamese/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Try Lesson 14 Now →</a>
+</div>
+</div>
+</section>
+
 <section class="about-section">
 <h2><span aria-hidden="true">🎓</span> Structured for Real Progress Across Three Stages</h2>
 <div class="about-grid">

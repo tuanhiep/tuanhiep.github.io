@@ -66,6 +66,24 @@ faqItems:
 </div>
 </section>
 
+<section class="vw-mascot-spotlight" aria-label="Little Lạc Présentateur — Volume 1 Contes Populaires">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/14_culture_non_la.svg" alt="Little Lạc coiffé d'un Nón Lá présentant les Contes Populaires du Vietnam" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Votre Hôte · Little Lạc au Nón Lá</p>
+<h3 class="vw-mascot-title">« Asseyez-vous à l'ombre du bambou : je vous ouvre nos 60 contes malicieux ! »</h3>
+<p class="vw-mascot-desc">Bonjour les curieux ! Sous mon chapeau conique <strong>Nón Lá</strong>, je vous emmène au cœur des villages du delta où l'esprit vif du peuple bat les notables vaniteux — avec 64 planches couleur et 120 pistes audio FR+VI synchronisées.</p>
+<div class="vw-mascot-strip" role="group" aria-label="Présentation animée par Little Lạc">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/14_culture_non_la.svg" data-pose-note="Bonjour les curieux ! Sous mon chapeau conique <strong>Nón Lá</strong>, je vous emmène au cœur des villages du delta où l'esprit vif du peuple bat les notables vaniteux — avec 64 planches couleur et 120 pistes audio FR+VI synchronisées.">👒 Bienvenue</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/22_plain_laughing_bright.svg" data-pose-note="<strong>Mon éclat de rire favori :</strong> ne manquez surtout pas l'homme si fier de sa tunique neuve qu'il en oublie le cochon perdu du voisin, ni le petit <em>Bờm</em> et son bol de riz gluant !">😄 Humour Rural</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô !</strong> Dans notre lecteur audio interactif, je chante et j'enchaîne chaque phrase en français littéraire et en vietnamien du Nord (vitesse 0,75× à 1,15×).">🎉 120 Pistes Audio</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/16_culture_lotus_reading.svg" data-pose-note="Chaque fable réunit français élégant, encadré <em>Morale du récit</em>, texte vietnamien authentique et glossaire culturel pour toute la famille.">📖 Double Lecture</button>
+<a href="/demo/contes-vietnamiens/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Découvrir 4 Contes →</a>
+</div>
+</div>
+</section>
+
 <section class="about-section">
 <h2><span aria-hidden="true">🌍</span> Pensé Pour Tous Les Lecteurs Francophones Curieux</h2>
 <div class="about-grid">

@@ -60,6 +60,24 @@ faqItems:
 </div>
 </section>
 
+<section class="vw-mascot-spotlight" aria-label="Little Lạc Book Host — Volume 2 Myths and Sacred Legends">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/19_plain_radiant_halo.svg" alt="Little Lạc glowing inside Dong Son Halo introducing Vietnamese Myths Volume 2" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Your Mythic Host · Little Lạc on the Bronze Drum</p>
+<h3 class="vw-mascot-title">“Step Into Three Thousand Years of Dragons, Mountain Gods &amp; Starlight!”</h3>
+<p class="vw-mascot-desc">I'm perched right on the glowing <strong>Đông Sơn bronze drum</strong>! Let me introduce 36 epic creation myths and sacred legends — from <em>Lạc Long Quân &amp; Âu Cơ</em> to the golden tortoise of Hoàn Kiếm Lake — paired with 41 color plates and 72 audio tracks.</p>
+<div class="vw-mascot-strip" role="group" aria-label="Little Lạc host highlights for Volume 2">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/19_plain_radiant_halo.svg" data-pose-note="I'm perched right on the glowing <strong>Đông Sơn bronze drum</strong>! Let me introduce 36 epic creation myths and sacred legends — from <em>Lạc Long Quân &amp; Âu Cơ</em> to the golden tortoise of Hoàn Kiếm Lake — paired with 41 color plates and 72 audio tracks.">☀️ Mythic Halo</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/02_emblem_halong_lotus.svg" data-pose-note="<strong>Look across Hạ Long Bay:</strong> Every tide, limestone peak, and red watermelon in Book I &amp; II hides an unforgettable origin story still told during <em>Tết</em> today.">🏔️ Sacred Landscape</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Standing Ovation for Book III!</strong> Hear <em>Tấm Cám</em>, the magical lute of <em>Thạch Sanh</em>, the Golden Starfruit Tree, and <em>Quan Âm Thị Kính</em> come vividly alive.">👏 Epics &amp; Karma</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Unlock 4 complete illustrated myths with dual EN+VI studio audio right now — zero signup required.">🎉 Try 4 Myths Free</button>
+<a href="/demo/myths/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Enter Myth Vault →</a>
+</div>
+</div>
+</section>
+
 <section class="about-section">
 <h2><span aria-hidden="true">⛩️</span> Three Books Inside One Collector Volume</h2>
 <div class="about-grid">

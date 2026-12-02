@@ -63,6 +63,24 @@ faqItems:
 </div>
 </section>
 
+<section class="vw-mascot-spotlight" aria-label="Little Lạc Présentateur — Apprendre le Vietnamien par les Contes">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/07_plain_singing.svg" alt="Little Lạc chantant les 6 tons présentant Apprendre le Vietnamien par les Contes" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Votre Coach des 6 Tons · Little Lạc en Chanson</p>
+<h3 class="vw-mascot-title">« Adieu listes arides — apprivoisez les 6 tons en chantant nos 30 contes ! »</h3>
+<p class="vw-mascot-desc">Salut l'explorateur ! Je vous accompagne pas à pas du niveau <strong>A1 au B1+</strong> avec une phonétique pensée pour les francophones, 300 mots essentiels et <strong>60 pistes studio double voix</strong> (0,75× à 1,15×)!</p>
+<div class="vw-mascot-strip" role="group" aria-label="Visite guidée Apprendre le Vietnamien">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/07_plain_singing.svg" data-pose-note="Salut l'explorateur ! Je vous accompagne pas à pas du niveau <strong>A1 au B1+</strong> avec une phonétique pensée pour les francophones, 300 mots essentiels et <strong>60 pistes studio double voix</strong> (0,75× à 1,15×)!">🎶 Chant des 6 Tons</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/15_culture_pho_bowl.svg" data-pose-note="<strong>Parler vrai dès le premier jour :</strong> apprivoisez enfin les pronoms familiaux (<em>anh, chị, em</em>) et expressions du quotidien autour d'un bon Phở fumant.">🍜 Vie Quotidienne</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Je vous applaudis à chaque progrès !</strong> Floutez le français ou le vietnamien en un clic pour tester votre mémoire et boucler les passages difficiles.">👏 Rappel Actif</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô !</strong> Quatre leçons complètes avec les voix studio Hoài My &amp; Nam Minh sont déjà gratuites avant Noël 2026.">🎉 4 Leçons Gratuites</button>
+<a href="/demo/apprendre-le-vietnamien/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Tester la Leçon 14 →</a>
+</div>
+</div>
+</section>
+
 <section class="about-section">
 <h2><span aria-hidden="true">🎓</span> Une Progression Maîtrisée en Trois Niveaux</h2>
 <div class="about-grid">

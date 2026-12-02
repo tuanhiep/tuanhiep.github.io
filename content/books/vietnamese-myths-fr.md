@@ -63,6 +63,24 @@ faqItems:
 </div>
 </section>
 
+<section class="vw-mascot-spotlight" aria-label="Little Lạc Présentateur — Volume 2 Mythes et Légendes">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/19_plain_radiant_halo.svg" alt="Little Lạc auréolé de lumière Đông Sơn présentant Mythes et Légendes Sacrées" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Votre Guide Mythique · Little Lạc du Tambour Đông Sơn</p>
+<h3 class="vw-mascot-title">« Réveillez le Dragon, la Fée et trois mille ans d'épopées sacrées ! »</h3>
+<p class="vw-mascot-desc">Sur mon halo doré <strong>Đông Sơn</strong>, je vous ouvre les trois cycles du Volume 2 : 36 récits fondateurs de <em>Lạc Long Quân &amp; Âu Cơ</em> au lac de l'Épée Restituée, illustrés de 41 planches couleur et 72 pistes audio FR+VI.</p>
+<div class="vw-mascot-strip" role="group" aria-label="Visite guidée du Volume 2">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/19_plain_radiant_halo.svg" data-pose-note="Sur mon halo doré <strong>Đông Sơn</strong>, je vous ouvre les trois cycles du Volume 2 : 36 récits fondateurs de <em>Lạc Long Quân &amp; Âu Cơ</em> au lac de l'Épée Restituée, illustrés de 41 planches couleur et 72 pistes audio FR+VI.">☀️ Aura Đông Sơn</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/02_emblem_halong_lotus.svg" data-pose-note="<strong>Des montagnes à la mer :</strong> découvrez l'origine du gâteau carré <em>Bánh Chưng</em>, de la pastèque rouge sur l'île déserte et du bambou sacré du Têt.">🏔️ Paysages Sacrés</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Bravo pour ces grands classiques :</strong> frissonnez devant <em>Tấm Cám</em>, la cithare magique de <em>Thạch Sanh</em> et le Phénix du Carambolier d'Or !">👏 Grands Mythes</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô !</strong> Écoutez gratuitement 4 grands mythes complets en français littéraire et vietnamien du Nord avant la sortie Noël 2026.">🎉 4 Mythes Gratuits</button>
+<a href="/demo/mythes-vietnamiens/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Écouter Avec Moi →</a>
+</div>
+</div>
+</section>
+
 <section class="about-section">
 <h2><span aria-hidden="true">⛩️</span> Trois Cycles Légendaires en Un Recueil Collector</h2>
 <div class="about-grid">

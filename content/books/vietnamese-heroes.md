@@ -57,6 +57,24 @@ faqItems:
 </div>
 </section>
 
+<section class="vw-mascot-spotlight" aria-label="Little Lạc Book Host — Volume 3 Historical Epics">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/23_plain_pointing_go.svg" alt="Little Lạc pointing forward hosting Vietnamese Heroes and Historical Epics Volume 3" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Your Chronicle Host · Little Lạc Leading the Charge</p>
+<h3 class="vw-mascot-title">“Forward Into 2,000 Years of Tide-Reading Admirals &amp; Warrior Queens!”</h3>
+<p class="vw-mascot-desc">Ready for goosebumps? I'm pointing straight to 30 true human chronicles — from the <strong>Trưng Sisters'</strong> war elephants and <strong>Ngô Quyền's</strong> Bạch Đằng iron stakes (938) to <strong>Quang Trung's</strong> lightning Tet march — with 60 synced audio tracks.</p>
+<div class="vw-mascot-strip" role="group" aria-label="Little Lạc host highlights for Volume 3">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/23_plain_pointing_go.svg" data-pose-note="Ready for goosebumps? I'm pointing straight to 30 true human chronicles — from the <strong>Trưng Sisters'</strong> war elephants and <strong>Ngô Quyền's</strong> Bạch Đằng iron stakes (938) to <strong>Quang Trung's</strong> lightning Tet march — with 60 synced audio tracks.">👉 Let's March!</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/04_emblem_temple_lantern.svg" data-pose-note="<strong>Beneath the Khuê Văn Các lantern:</strong> explore strategic genius boxes explaining asymmetric river defense, <em>Diên Hồng</em> consensus, and <em>Bình Ngô Đại Cáo</em>.">🏮 Strategy &amp; Scholars</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Salute the timeless legends:</strong> clean dual-language EN+VI prose plus a complete Dynasty Timeline connecting every era without losing track.">👏 Dynasty Timeline</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Test 4 complete historical chronicles live in audio right now ahead of the Tết 2027 print launch!">🎉 4 Epics Live</button>
+<a href="/demo/heroes/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Hear 4 Epics Now →</a>
+</div>
+</div>
+</section>
+
 <section class="about-section">
 <h2><span aria-hidden="true">⛩️</span> Three Monumental Acts Across Two Millennia</h2>
 <div class="about-grid">

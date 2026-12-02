@@ -56,6 +56,24 @@ faqItems:
 </div>
 </section>
 
+<section class="vw-mascot-spotlight" aria-label="Little Lạc Dẫn Chuyện — Học Tiếng Việt Qua Truyện Cổ">
+<div class="vw-mascot-stage">
+<img class="vw-mascot-hero" src="/images/mascot/07_plain_singing.svg" alt="Little Lạc hát thanh điệu giới thiệu sách Học Tiếng Việt Qua Truyện Cổ" loading="lazy" />
+</div>
+<div>
+<p class="vw-mascot-kicker">🪷 Bạn Đồng Hành Thanh Điệu · Little Lạc Ca Hát</p>
+<h3 class="vw-mascot-title">“Quên thẻ từ khô khan đi — thấm 6 thanh điệu tự nhiên qua 30 câu chuyện hay!”</h3>
+<p class="vw-mascot-desc">Chào bạn thân mến! Tớ sẽ cất tiếng hát cùng bạn qua <strong>30 bài học phân tầng A1–B1+</strong>, nạp nhẹ 300 từ vựng cốt lõi, bảng ngữ pháp trực quan và <strong>60 track audio nam–nữ</strong> có tốc độ chậm 0.75×!</p>
+<div class="vw-mascot-strip" role="group" aria-label="Giới thiệu giáo trình cùng Little Lạc">
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/07_plain_singing.svg" data-pose-note="Chào bạn thân mến! Tớ sẽ cất tiếng hát cùng bạn qua <strong>30 bài học phân tầng A1–B1+</strong>, nạp nhẹ 300 từ vựng cốt lõi, bảng ngữ pháp trực quan và <strong>60 track audio nam–nữ</strong> có tốc độ chậm 0.75×!">🎶 Luyện 6 Thanh Điệu</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/15_culture_pho_bowl.svg" data-pose-note="<strong>Tiếng Việt đời thực ấm áp:</strong> làm chủ cách xưng hô gia đình (<em>anh, chị, em, bác</em>) và thành ngữ dân gian tự nhiên như bên mâm Phở sáng.">🍜 Giao Tiếp Tự Nhiên</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Vỗ tay cổ vũ từng bài:</strong> bật chế độ che chữ <em>Active Recall</em> và lặp từng câu ngay trong trình phát để bật phản xạ nghe nói nhanh gấp đôi.">👏 Phản Xạ Ghi Nhớ</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Đã mở miễn phí trọn vẹn 4 bài học song ngữ Anh–Việt kèm đáp án và audio giọng Bắc để bạn học thử ngay hôm nay.">🎉 Học Thử 4 Bài</button>
+<a href="/demo/learn-vietnamese/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Học Bài 14 Ngay →</a>
+</div>
+</div>
+</section>
+
 <section class="about-section">
 <h2><span aria-hidden="true">🎓</span> Lộ Trình 3 Cấp Độ Từ Cơ Bản Đến Đọc Hiểu Văn Hóa</h2>
 <div class="about-grid">
