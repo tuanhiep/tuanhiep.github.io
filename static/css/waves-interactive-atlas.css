@@ -22,58 +22,58 @@
     max-width: 100%;
 }
 
-/* Vol. I: Bright, Joyful Sunlit Saffron & Warm Ivory */
-.wia-card[data-wia-vol="vol1"] {
-    --wia-border: rgba(217, 119, 6, 0.42);
-    --wia-bg: linear-gradient(155deg, #fffcf2 0%, #fef3d6 60%, #fde9bd 100%);
-    --wia-text: #2c1d0f;
-    --wia-muted: #6c5136;
-    --wia-accent: #c25e00;
-    --wia-accent-contrast: #ffffff;
-    --wia-head-bg: rgba(251, 191, 36, 0.16);
-    --wia-line: rgba(180, 83, 9, 0.18);
-    --wia-stage-bg: #fff8e7;
-    --wia-hud-bg: rgba(255, 255, 255, 0.88);
-    --wia-tile-bg: #fff9ec;
-    --wia-btn-bg: #ffffff;
-    --wia-btn-text: #45270b;
-    --wia-btn-active-bg: rgba(245, 158, 11, 0.2);
-    --wia-btn-active-text: #7c2d12;
-    --wia-brief-bg: rgba(254, 240, 199, 0.85);
-    --wia-slider-track: rgba(180, 83, 9, 0.22);
-    --wia-slider-thumb: #fffdf7;
-    --wia-good: #15803d;
-    --wia-warn: #b45309;
-    --wia-danger: #b91c1c;
-    --wia-foot-bg: rgba(245, 158, 11, 0.12);
-    --wia-shadow: 0 12px 30px rgba(180, 83, 9, 0.11);
-}
-
-/* Vol. II: Luminous Morning Jade & Golden Dawn */
+/* Vol. I & Vol. II: Matched directly to Little Lạc Companion (.va-lac-companion Ivory -> Jade Mint) */
+.wia-card[data-wia-vol="vol1"],
 .wia-card[data-wia-vol="vol2"] {
-    --wia-border: rgba(5, 150, 105, 0.38);
-    --wia-bg: linear-gradient(155deg, #f3fcf8 0%, #e0f7ee 58%, #ccf2e4 100%);
-    --wia-text: #0d2d27;
-    --wia-muted: #356058;
-    --wia-accent: #047857;
+    --wia-border: rgba(13, 148, 136, 0.35);
+    --wia-bg: linear-gradient(135deg, #fffdf7 0%, #f0fdfa 100%);
+    --wia-text: #132a27;
+    --wia-muted: #4b6863;
+    --wia-accent: #0f766e;
     --wia-accent-contrast: #ffffff;
-    --wia-head-bg: rgba(16, 185, 129, 0.1);
-    --wia-line: rgba(5, 150, 105, 0.18);
-    --wia-stage-bg: #eefcf6;
-    --wia-hud-bg: rgba(255, 255, 255, 0.9);
-    --wia-tile-bg: #f0fdf8;
+    --wia-head-bg: rgba(13, 148, 136, 0.06);
+    --wia-line: rgba(13, 148, 136, 0.18);
+    --wia-stage-bg: #ffffff;
+    --wia-hud-bg: rgba(255, 255, 255, 0.92);
+    --wia-tile-bg: #f4fbfa;
     --wia-btn-bg: #ffffff;
-    --wia-btn-text: #0c352d;
-    --wia-btn-active-bg: rgba(16, 185, 129, 0.16);
-    --wia-btn-active-text: #064e3b;
-    --wia-brief-bg: rgba(209, 250, 229, 0.72);
-    --wia-slider-track: rgba(5, 150, 105, 0.22);
+    --wia-btn-text: #134e4a;
+    --wia-btn-active-bg: #0d9488;
+    --wia-btn-active-text: #ffffff;
+    --wia-brief-bg: #f0fdfa;
+    --wia-slider-track: rgba(13, 148, 136, 0.22);
     --wia-slider-thumb: #ffffff;
-    --wia-good: #047857;
+    --wia-good: #0f766e;
     --wia-warn: #b45309;
     --wia-danger: #be123c;
-    --wia-foot-bg: rgba(16, 185, 129, 0.1);
-    --wia-shadow: 0 12px 30px rgba(6, 95, 70, 0.1);
+    --wia-foot-bg: rgba(13, 148, 136, 0.05);
+    --wia-shadow: 0 8px 24px rgba(13, 148, 136, 0.08);
+}
+
+body.va-bedtime .wia-card[data-wia-vol="vol1"],
+body.va-bedtime .wia-card[data-wia-vol="vol2"] {
+    --wia-border: rgba(217, 176, 91, 0.4);
+    --wia-bg: linear-gradient(135deg, #111929 0%, #0f2036 100%);
+    --wia-text: #f3ead3;
+    --wia-muted: #94a3b8;
+    --wia-accent: #ead196;
+    --wia-accent-contrast: #071427;
+    --wia-head-bg: rgba(5, 13, 27, 0.45);
+    --wia-line: rgba(255, 255, 255, 0.14);
+    --wia-stage-bg: #0a1426;
+    --wia-hud-bg: rgba(15, 31, 56, 0.85);
+    --wia-tile-bg: rgba(10, 20, 38, 0.72);
+    --wia-btn-bg: rgba(17, 41, 74, 0.76);
+    --wia-btn-text: #eadfc2;
+    --wia-btn-active-bg: #0d9488;
+    --wia-btn-active-text: #ffffff;
+    --wia-brief-bg: rgba(255, 255, 255, 0.06);
+    --wia-slider-track: rgba(148, 163, 184, 0.34);
+    --wia-slider-thumb: #fff3cf;
+    --wia-good: #5eead4;
+    --wia-warn: #fbbf24;
+    --wia-danger: #fca5a5;
+    --wia-foot-bg: rgba(5, 13, 27, 0.45);
 }
 
 /* Vol. III: Historical Epics War-Room (Midnight Indigo & Antique Gold) */
@@ -266,7 +266,7 @@
     font-variant-numeric: tabular-nums;
     padding: 0.14rem 0.52rem;
     border-radius: 6px;
-    background: var(--wia-btn-active-bg);
+    background: var(--wia-tile-bg);
     border: 1px solid var(--wia-border);
     color: var(--wia-accent);
     font-size: 0.78rem;
