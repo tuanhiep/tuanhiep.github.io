@@ -478,7 +478,7 @@
                     svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Trần Hưng Đạo Red River strategic campaign atlas"><rect width="640" height="390" fill="#071529"/>' +
                         '<path d="M 60 64 Q 170 112 224 148 T 365 215 T 540 288" fill="none" stroke="#1e7599" stroke-width="18" stroke-linecap="round"/><path d="M 355 95 Q 425 145 480 218 L 542 288" fill="none" stroke="#1b6787" stroke-width="12" stroke-linecap="round"/>' +
                         '<circle cx="224" cy="148" r="14" fill="' + (s === 1 ? "#f59e0b" : "#1e3a5f") + '" stroke="#f6d57f" stroke-width="2.5"/><text x="224" y="126" text-anchor="middle" fill="#fff5d6" font-size="11.5" font-weight="700">Thăng Long (Diên Hồng)</text>' +
-                        '<circle cx="355" cy="95" r="11" fill="' + (s >= 1 ? "#d9b05b" : "#1e3a5f") + '" stroke="#f6d57f" stroke-width="2"/><text x="355" y="75" text-anchor="middle" fill="#f2d68a" font-size="11" font-weight="600">Vạn Kiếp / Bình Than</text>' +
+                        '<circle cx="355" cy="95" r="11" fill="' + (s >= 1 ? "#d9b05b" : "#1e3a5f") + '" stroke="#f6d57f" stroke-width="2"/><text x="355" y="75" text-anchor="middle" fill="#f2d68a" font-size="11" font-weight="600">Vạn Kiếp · Bình Than</text>' +
                         '<circle cx="310" cy="202" r="10" fill="' + (s === 2 ? "#22c55e" : "#1e3a5f") + '" stroke="#86efac" stroke-width="2"/><text x="225" y="232" text-anchor="middle" fill="#bbf7d0" font-size="11" font-weight="600">Hàm Tử · Chương Dương</text>' +
                         '<circle cx="536" cy="286" r="15" fill="' + (s === 3 ? "#ef4444" : "#1e3a5f") + '" stroke="#fca5a5" stroke-width="2.5"/><text x="510" y="324" text-anchor="middle" fill="#fecaca" font-size="11.5" font-weight="700">Bạch Đằng (1288 Trap)</text>' +
                         (asym
@@ -600,16 +600,15 @@
                         ? (fr ? "<strong>Espace libéré :</strong> Ciel et Terre étant séparés par la colonne, le géant brise le pilier ; ses éclats deviennent hauts plateaux, rochers karstiques et fleuves chantants." : "<strong>Room to Breathe:</strong> With the dome anchored high, shattering the stone pillar scatters boulders into hills, karst islands, and fertile river valleys.")
                         : (fr ? "<strong>Monde étouffé :</strong> Le ciel bas presse sur la boue froide sans lumière ni vent. Poussez le curseur ou lancez l'élévation pour ouvrir l'horizon." : "<strong>Smothered Void:</strong> Low gray mist crushes the dark clay below. Raise the pillar to separate heaven and earth."),
                     svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Thần Trụ Trời lifting the sky pillar simulator">' +
-                        '<rect width="640" height="390" fill="#071b1c"/>' +
-                        '<circle cx="495" cy="' + (skyY + 38) + '" r="34" fill="#fde68a" opacity="' + sunOp + '"/>' +
-                        '<path d="M 0 ' + skyY + ' Q 320 ' + (skyY - 26) + ' 640 ' + skyY + ' L 640 0 L 0 0 Z" fill="#1e3a4c" opacity="0.92"/>' +
-                        '<line x1="0" y1="' + skyY + '" x2="640" y2="' + skyY + '" stroke="#6ee7b7" stroke-width="2.5"/>' +
-                        // Stone pillar connecting earth groundY=322 to skyY
-                        '<rect x="292" y="' + skyY + '" width="56" height="' + (322 - skyY) + '" fill="#6b5b47" stroke="#d9b05b" stroke-width="2"/>' +
-                        // Ground & emerging peaks when p >= 60
-                        '<path d="M 0 322 Q 95 ' + (322 - p * 0.6) + ' 175 322 T 465 ' + (322 - p * 0.52) + ' T 640 322 L 640 390 L 0 390 Z" fill="#134e4a" stroke="#34d399" stroke-width="2"/>' +
-                        '<text x="320" y="' + Math.max(28, skyY - 12) + '" text-anchor="middle" fill="#a7f3d0" font-size="11.5" font-weight="700">' + (fr ? "Voûte Céleste" : "Sky Canopy") + "</text>" +
-                        '<text x="320" y="362" text-anchor="middle" fill="#fde68a" font-size="11.5" font-weight="700">' + (carved ? (fr ? "Montagnes, Rivières & Îles de l'Éclat" : "Mountains, Valleys & River Deltas") : (fr ? "Terre d'Argile Primordiale" : "Primordial Clay Earth")) + "</text></svg>"
+                        '<defs><linearGradient id="wiaDawnSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="' + (carved ? "#fef9c3" : "#cbd5e1") + '"/><stop offset="100%" stop-color="' + (carved ? "#d1fae5" : "#94a3b8") + '"/></linearGradient></defs>' +
+                        '<rect width="640" height="390" fill="url(#wiaDawnSky)"/>' +
+                        '<circle cx="495" cy="' + (skyY + 38) + '" r="34" fill="#f59e0b" opacity="' + sunOp + '"/>' +
+                        '<path d="M 0 ' + skyY + ' Q 320 ' + (skyY - 26) + ' 640 ' + skyY + ' L 640 0 L 0 0 Z" fill="#0f766e" opacity="0.88"/>' +
+                        '<line x1="0" y1="' + skyY + '" x2="640" y2="' + skyY + '" stroke="#10b981" stroke-width="2.5"/>' +
+                        '<rect x="292" y="' + skyY + '" width="56" height="' + (322 - skyY) + '" fill="#a16207" stroke="#fde68a" stroke-width="2"/>' +
+                        '<path d="M 0 322 Q 95 ' + (322 - p * 0.6) + ' 175 322 T 465 ' + (322 - p * 0.52) + ' T 640 322 L 640 390 L 0 390 Z" fill="#15803d" stroke="#047857" stroke-width="2"/>' +
+                        '<text x="320" y="' + Math.max(28, skyY - 12) + '" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700">' + (fr ? "Voûte Céleste" : "Sky Canopy") + "</text>" +
+                        '<text x="320" y="362" text-anchor="middle" fill="#fef9c3" font-size="11.5" font-weight="700">' + (carved ? (fr ? "Montagnes, Rivières & Îles de l'Éclat" : "Mountains, Valleys & River Deltas") : (fr ? "Terre d'Argile Primordiale" : "Primordial Clay Earth")) + "</text></svg>"
                 };
             },
             buttons: function (st, lang) {
@@ -660,30 +659,31 @@
             compute: function (st, lang) {
                 var fr = lang === "fr", bal = st.balanced, s = st.stage;
                 var highlands = bal ? 50 : 90, sea = bal ? 50 : 10;
-                var labels = fr ? ["1 · Les Cent Œufs", "2 · Le Partage 50 / 50", "3 · Serment Đồng Bào"] : ["1 · Hundred Eggs Hatch", "2 · 50 / 50 Realm Balance", "3 · Đồng Bào Mutual Pact"];
+                var labels = fr ? ["1 · Les Cent Œufs", "2 · Le Partage 50 & 50", "3 · Serment Đồng Bào"] : ["1 · Hundred Eggs Hatch", "2 · Balanced 50 & 50", "3 · Đồng Bào Mutual Pact"];
                 return {
                     badge: bal ? (fr ? "🐉 50 Monts + 50 Mers : Équilibre Souverain" : "🐉 50 Highlands + 50 Seas: Full Reach") : (fr ? "⚠ Déséquilibre : Un flanc reste exposé" : "⚠ Imbalance: Exposed Maritime Flank"),
                     stageLabel: fr ? "Étape du Mythe (" + s + "/3)" : "Origin Stage (" + s + "/3)",
                     stagePill: labels[s - 1],
                     toggles: [
-                        { id: "balanced", label: fr ? "⚖ 50 Monts / 50 Mers" : "⚖ 50 Highlands / 50 Seas", cls: bal ? "is-active" : "" },
+                        { id: "balanced", label: fr ? "⚖ 50 Monts & 50 Mers" : "⚖ 50 Highlands & 50 Seas", cls: bal ? "is-active" : "" },
                         { id: "clump", label: fr ? "⚠ Forcer à l'Intérieur (90/10)" : "⚠ Force All Inland (90/10)", cls: !bal ? "is-action" : "" }
                     ],
-                    m1: { label: fr ? "Montagnes ↔ Mers" : "Highland / Coastal Split", value: highlands + " / " + sea, tone: bal ? "is-good" : "is-warn" },
+                    m1: { label: fr ? "Montagnes ↔ Mers" : "Highlands & Seas Split", value: highlands + " · " + sea, tone: bal ? "is-good" : "is-warn" },
                     m2: { label: fr ? "Résilience Đồng Bào" : "Realm Coverage", value: bal ? "100%" : (fr ? "54% (Déséquilibré)" : "54% (Lopsided)"), tone: bal ? "is-good" : "is-danger" },
                     brief: bal
                         ? (fr ? "<strong>Complémentarité :</strong> Âu Cơ guide les 50 fils des hautes terres (Phong Châu) tandis que Lạc Long Quân veille sur les 50 enfants des mers — unidos dès qu'une crise surgit." : "<strong>Balanced Ecosystem:</strong> Âu Cơ leads 50 sons & daughters through misty Phong Châu highlands while Lạc Long Quân anchors 50 along coasts and estuaries—bound by Đồng Bào aid.")
                         : (fr ? "<strong>Angle mort écologique :</strong> Réunir 90% des tribus en un seul milieu prive le pays des fleuves, pêches et cols stratégiques." : "<strong>Lopsided Concentration:</strong> Crowding 90% into one biome leaves maritime trade routes and coastal mouths undefended."),
-                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Lạc Long Quân and Âu Cơ 50 Highlands 50 Seas alliance atlas"><rect width="640" height="390" fill="#071b1c"/>' +
-                        '<path d="M 0 185 L 125 88 L 220 155 L 305 110 L 360 225 L 0 225 Z" fill="#14532d" opacity="0.88"/>' +
-                        '<path d="M 320 225 Q 480 205 640 225 L 640 390 L 0 390 L 0 225 Z" fill="#0e5b73" opacity="0.85"/>' +
-                        '<circle cx="170" cy="145" r="' + (bal ? 26 : 38) + '" fill="#10b981" opacity="0.28" stroke="#6ee7b7" stroke-width="2.5"/><circle cx="475" cy="285" r="' + (bal ? 26 : 14) + '" fill="#38bdf8" opacity="0.28" stroke="#7dd3fc" stroke-width="2.5"/>' +
-                        '<path d="M 190 160 Q 320 195 455 272" stroke="#fde68a" stroke-width="' + (s >= 3 && bal ? 4 : 2) + '" fill="none" class="wia-animated-dash"/>' +
-                        '<text x="170" y="149" text-anchor="middle" fill="#ecfdf5" font-size="13" font-weight="800">⛰️ ' + highlands + (fr ? " Monts" : " Peaks") + "</text>" +
-                        '<text x="170" y="196" text-anchor="middle" fill="#a7f3d0" font-size="11">Âu Cơ · Phong Châu</text>' +
-                        '<text x="475" y="289" text-anchor="middle" fill="#e0f2fe" font-size="13" font-weight="800">🌊 ' + sea + (fr ? " Mers" : " Seas") + "</text>" +
-                        '<text x="475" y="334" text-anchor="middle" fill="#bae6fd" font-size="11">Lạc Long Quân · Biển Đông</text>' +
-                        '<text x="320" y="54" text-anchor="middle" fill="#fde68a" font-size="12.5" font-weight="700">' + (s >= 3 ? (fr ? "Đồng Bào : Un Seul Sang, Deux Royaumes" : "Đồng Bào Pact: Mutual Aid Across Peaks & Waves") : (fr ? "Les Cent Œufs Sacrés · Bọc Trăm Trứng" : "Sacred Hundred Eggs")) + "</text></svg>"
+                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Lạc Long Quân and Âu Cơ 50 Highlands 50 Seas alliance atlas"><rect width="640" height="390" fill="#ecfdf5"/>' +
+                        '<circle cx="540" cy="64" r="32" fill="#fde68a" stroke="#f59e0b" stroke-width="2"/>' +
+                        '<path d="M 0 185 L 125 88 L 220 155 L 305 110 L 360 225 L 0 225 Z" fill="#15803d" opacity="0.9"/>' +
+                        '<path d="M 320 225 Q 480 205 640 225 L 640 390 L 0 390 L 0 225 Z" fill="#0284c7" opacity="0.88"/>' +
+                        '<circle cx="170" cy="145" r="' + (bal ? 26 : 38) + '" fill="#a7f3d0" opacity="0.4" stroke="#ffffff" stroke-width="2.5"/><circle cx="475" cy="285" r="' + (bal ? 26 : 14) + '" fill="#bae6fd" opacity="0.4" stroke="#ffffff" stroke-width="2.5"/>' +
+                        '<path d="M 190 160 Q 320 195 455 272" stroke="#fde047" stroke-width="' + (s >= 3 && bal ? 4 : 2) + '" fill="none" class="wia-animated-dash"/>' +
+                        '<text x="170" y="149" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">⛰️ ' + highlands + (fr ? " Monts" : " Peaks") + "</text>" +
+                        '<text x="170" y="196" text-anchor="middle" fill="#ecfdf5" font-size="11" font-weight="700">Âu Cơ · Phong Châu</text>' +
+                        '<text x="475" y="289" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">🌊 ' + sea + (fr ? " Mers" : " Seas") + "</text>" +
+                        '<text x="475" y="334" text-anchor="middle" fill="#e0f2fe" font-size="11" font-weight="700">Lạc Long Quân · Biển Đông</text>' +
+                        '<text x="275" y="54" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="800">' + (s >= 3 ? (fr ? "Đồng Bào : Un Seul Sang, Deux Royaumes" : "Đồng Bào Pact: Mutual Aid Across Peaks & Waves") : (fr ? "Les Cent Œufs Sacrés · Bọc Trăm Trứng" : "Sacred Hundred Eggs")) + "</text></svg>"
                 };
             },
             onToggle: function (id, st) { st.balanced = id === "balanced"; }
@@ -730,16 +730,16 @@
                     brief: duo
                         ? (fr ? "<strong>Sagesse du Têt :</strong> <em>Bánh Chưng</em> carré (Terre riche, feuille verte de dong, riz, haricot, porc) et <em>Bánh Dầy</em> blanc rond (Ciel pur) unissent ciel, terre et paysans." : "<strong>Sacred Geometry:</strong> Square emerald <em>Bánh Chưng</em> (Earth wrapped in dong leaves, sticky rice, mung bean & pork) paired with round white <em>Bánh Dầy</em> (Heaven) crowns Lang Liêu.")
                         : (fr ? "<strong>Illusion de richesse :</strong> Perles et gibiers lointains impressionnent les yeux mais oublient le bol de riz qui fait vivre tout le royaume." : "<strong>Status Illusion:</strong> Sea delicacies dazzle banquet tables yet sever kingship from the humble rice paddies sustaining every village."),
-                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Bánh Chưng Earth Square and Bánh Dầy Heaven Circle sacred geometry diagram"><rect width="640" height="390" fill="#071b1c"/>' +
+                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Bánh Chưng Earth Square and Bánh Dầy Heaven Circle sacred geometry diagram"><rect width="640" height="390" fill="#eefcf6"/>' +
                         (duo
-                            ? '<g><rect x="86" y="94" width="176" height="176" rx="14" fill="#166534" stroke="#6ee7b7" stroke-width="3"/><line x1="86" y1="182" x2="262" y2="182" stroke="#fde68a" stroke-width="2.5" stroke-dasharray="6 4"/><line x1="174" y1="94" x2="174" y2="270" stroke="#fde68a" stroke-width="2.5" stroke-dasharray="6 4"/>' +
+                            ? '<g><rect x="86" y="94" width="176" height="176" rx="14" fill="#15803d" stroke="#065f46" stroke-width="3"/><line x1="86" y1="182" x2="262" y2="182" stroke="#fde047" stroke-width="2.5" stroke-dasharray="6 4"/><line x1="174" y1="94" x2="174" y2="270" stroke="#fde047" stroke-width="2.5" stroke-dasharray="6 4"/>' +
                               (st.detailMode ? '<rect x="114" y="122" width="120" height="120" rx="8" fill="#fef3c7"/><rect x="136" y="144" width="76" height="76" rx="5" fill="#facc15"/><rect x="154" y="162" width="40" height="40" rx="4" fill="#b45309"/>' : "") +
-                              '<text x="174" y="302" text-anchor="middle" fill="#a7f3d0" font-size="13" font-weight="800">⬛ Bánh Chưng (' + (fr ? "Terre Carrée" : "Square Earth") + ')</text>' +
-                              '<text x="174" y="320" text-anchor="middle" fill="#d1fae5" font-size="10.5">' + (st.detailMode ? (fr ? "Lá Dong → Nếp → Đỗ Xanh → Thịt" : "Dong Leaf → Rice → Bean → Pork") : (fr ? "Émeraude des champs & moissons" : "Emerald Fields & Harvest Bounty")) + '</text>' +
-                              '<circle cx="466" cy="182" r="88" fill="#fffbeb" stroke="#fde68a" stroke-width="4"/><circle cx="466" cy="182" r="72" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5" opacity="0.65"/>' +
-                              '<text x="466" y="302" text-anchor="middle" fill="#fde68a" font-size="13" font-weight="800">⚪ Bánh Dầy (' + (fr ? "Ciel Rond" : "Round Heaven") + ')</text>' +
-                              '<text x="466" y="320" text-anchor="middle" fill="#fef3c7" font-size="10.5">' + (fr ? "Voûte céleste pure · Harmonie" : "Pure Vault of Sky · Harmony") + "</text></g>"
-                            : '<g><circle cx="215" cy="180" r="78" fill="#451a03" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="6 4"/><circle cx="425" cy="180" r="78" fill="#451a03" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="6 4"/><text x="215" y="185" text-anchor="middle" fill="#fcd34d" font-size="14" font-weight="700">💎 ' + (fr ? "Perles Rares" : "Rare Gems") + '</text><text x="425" y="185" text-anchor="middle" fill="#fcd34d" font-size="14" font-weight="700">🦌 ' + (fr ? "Mets Lointains" : "Exotic Meats") + '</text><text x="320" y="306" text-anchor="middle" fill="#fca5a5" font-size="12.5" font-weight="700">' + (fr ? "Impressionne les yeux, mais détaché du peuple" : "Impressive Wealth — Disconnected From Daily Rice") + "</text></g>") +
+                              '<text x="174" y="302" text-anchor="middle" fill="#065f46" font-size="13" font-weight="800">⬛ Bánh Chưng (' + (fr ? "Terre Carrée" : "Square Earth") + ')</text>' +
+                              '<text x="174" y="320" text-anchor="middle" fill="#047857" font-size="10.5" font-weight="600">' + (st.detailMode ? (fr ? "Lá Dong → Nếp → Đỗ Xanh → Thịt" : "Dong Leaf → Rice → Bean → Pork") : (fr ? "Émeraude des champs & moissons" : "Emerald Fields & Harvest Bounty")) + '</text>' +
+                              '<circle cx="466" cy="182" r="88" fill="#ffffff" stroke="#d97706" stroke-width="3.5"/><circle cx="466" cy="182" r="72" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>' +
+                              '<text x="466" y="302" text-anchor="middle" fill="#92400e" font-size="13" font-weight="800">⚪ Bánh Dầy (' + (fr ? "Ciel Rond" : "Round Heaven") + ')</text>' +
+                              '<text x="466" y="320" text-anchor="middle" fill="#b45309" font-size="10.5" font-weight="600">' + (fr ? "Voûte céleste pure · Harmonie" : "Pure Vault of Sky · Harmony") + "</text></g>"
+                            : '<g><circle cx="215" cy="180" r="78" fill="#fef3c7" stroke="#d97706" stroke-width="2.5" stroke-dasharray="6 4"/><circle cx="425" cy="180" r="78" fill="#fef3c7" stroke="#d97706" stroke-width="2.5" stroke-dasharray="6 4"/><text x="215" y="185" text-anchor="middle" fill="#92400e" font-size="14" font-weight="700">💎 ' + (fr ? "Perles Rares" : "Rare Gems") + '</text><text x="425" y="185" text-anchor="middle" fill="#92400e" font-size="14" font-weight="700">🦌 ' + (fr ? "Mets Lointains" : "Exotic Meats") + '</text><text x="320" y="306" text-anchor="middle" fill="#b91c1c" font-size="12.5" font-weight="700">' + (fr ? "Impressionne les yeux, mais détaché du peuple" : "Impressive Wealth — Disconnected From Daily Rice") + "</text></g>") +
                         "</svg>"
                 };
             }
@@ -788,13 +788,13 @@
                     brief: hon
                         ? (fr ? "<strong>Résilience vivante :</strong> Chaque geste de soin sincère envers le petit poisson et les arbres de la cour survit aux coups du sort." : "<strong>Resilience Through Care:</strong> Quiet kindness—sharing rice with the small pond goby, weaving cleanly, preparing fragrant betel leaves—carries truth across every trial.")
                         : (fr ? "<strong>Vol de panier :</strong> Les trophées pris à autrui s'effondrent au premier test véritable du soulier d'or." : "<strong>Stolen Credit Collapses:</strong> Tricking someone out of a fish basket brings temporary boasting that fails the moment genuine fit is tested."),
-                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Tấm Cám constellation of resilience and golden slipper"><rect width="640" height="390" fill="#071b1c"/>' +
-                        '<polyline points="' + pts + '" fill="none" stroke="' + (hon ? "#6ee7b7" : "#f87171") + '" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"' + (hon ? ' class="wia-animated-dash"' : "") + "/>" +
+                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Tấm Cám constellation of resilience and golden slipper"><rect width="640" height="390" fill="#eefcf6"/>' +
+                        '<polyline points="' + pts + '" fill="none" stroke="' + (hon ? "#059669" : "#dc2626") + '" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"' + (hon ? ' class="wia-animated-dash"' : "") + "/>" +
                         nodes.map(function (n, idx) {
                             var on = idx + 1 <= s;
-                            return '<circle cx="' + n.x + '" cy="' + n.y + '" r="' + (on ? 12 : 8) + '" fill="' + (on ? (hon ? "#10b981" : "#7f1d1d") : "#133536") + '" stroke="' + (on ? "#fde68a" : "#4b6b6c") + '" stroke-width="2.5"/><text x="' + n.x + '" y="' + (n.y - 20) + '" text-anchor="middle" fill="' + (on ? "#ecfdf5" : "#6b8a8b") + '" font-size="11.5" font-weight="700">' + n.l + "</text>";
+                            return '<circle cx="' + n.x + '" cy="' + n.y + '" r="' + (on ? 12 : 8) + '" fill="' + (on ? (hon ? "#10b981" : "#dc2626") : "#d1fae5") + '" stroke="' + (on ? "#d97706" : "#6ee7b7") + '" stroke-width="2.5"/><text x="' + n.x + '" y="' + (n.y - 20) + '" text-anchor="middle" fill="' + (on ? "#064e3b" : "#6b7280") + '" font-size="11.5" font-weight="700">' + n.l + "</text>";
                         }).join("") +
-                        '<text x="320" y="346" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="700">' + (hon ? (fr ? "La bonté authentique demeure à travers chaque épreuve" : "True Character Endures Across Every Transformation") : (fr ? "L'envie ne tient pas face à la vérité" : "Envy & Borrowed Merit Cannot Pass the Final Test")) + "</text></svg>"
+                        '<text x="320" y="346" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="800">' + (hon ? (fr ? "La bonté authentique demeure à travers chaque épreuve" : "True Character Endures Across Every Transformation") : (fr ? "L'envie ne tient pas face à la vérité" : "Envy & Borrowed Merit Cannot Pass the Final Test")) + "</text></svg>"
                 };
             },
             onToggle: function (id, st) { st.honest = id === "honest"; }
@@ -809,17 +809,17 @@
                     kicker: fr ? "🧥 Atelier Satire 01 · Lợn Cưới Áo Mới" : "🧥 Folk Wit Lab 01 · The Prized Pig & Show-Off Shirt",
                     title: fr ? "Surenchère de Vanité : quand deux vantards se répondent" : "Vanity Amplifier: When Two Boasters Collide at the Village Gate",
                     quiz: fr ? {
-                        prompt: "Pourquoi la réplique des deux voisins (« Depuis que j'ai mis mon habit neuf… » / « Mon cochon de noce ! ») déclenche-t-elle un tel rire ?",
+                        prompt: "Pourquoi les répliques croisées des deux voisins (« Depuis que j'ai mis mon habit neuf… » et « Avez-vous vu mon cochon de noce ? ») déclenchent-elles un tel rire ?",
                         options: [
                             { tag: "Option A · Hors-sujet révélateur", text: "Chacun ajoute dans sa phrase un détail superflu uniquement pour étaler sa propre richesse.", ok: true, feedback: "Génie comique du conte : l'orgueil déguise la vantardise en renseignement ordinaire, mais trahit l'obsession de chacun." },
                             { tag: "Option B · Mauvaise mémoire", text: "Ils avaient réellement oublié l'heure du déjeuner.", ok: false, feedback: "L'heure servait de prétexte ; le vrai but était d'exhiber le vêtement et l'animal coûteux !" },
                             { tag: "Option C · Politesse de cour", text: "C'était la salutation officielle du village.", ok: false, feedback: "La satire vise justement l'excès ridicule des vaniteux de village." }
                         ]
                     } : {
-                        prompt: "Why does the exchange ('Since I put on this BRAND-NEW shirt…' / 'Seen my WEDDING pig?') spark instant laughter across generations?",
+                        prompt: "Why does the neighbors' exchange (“Since putting on this BRAND-NEW shirt…” and “Seen my WEDDING pig?”) spark instant laughter across generations?",
                         options: [
-                            { tag: "Option A · Unnecessary Brag Tag", text: "Both neighbors cram irrelevant luxury details into a simple yes/no question just to advertise status.", ok: true, feedback: "Classic Vietnamese satire: when ego drives speech, ordinary small talk exposes absurd self-obsession." },
-                            { tag: "Option B · Strict Timekeeping", text: "Villagers needed the exact sun position before noon.", ok: false, feedback: "Timing was purely an excuse to shout 'BRAND-NEW SHIRT' to anyone walking by!" },
+                            { tag: "Option A · Unnecessary Brag Tag", text: "Both neighbors cram irrelevant luxury details into a simple roadside chat just to advertise status.", ok: true, feedback: "Classic Vietnamese satire: when ego drives speech, ordinary small talk exposes absurd self-obsession." },
+                            { tag: "Option B · Strict Timekeeping", text: "Villagers needed the exact sun position before noon.", ok: false, feedback: "Timing was purely an excuse to shout “BRAND-NEW SHIRT” to anyone walking by!" },
                             { tag: "Option C · Polite Greeting", text: "Customs required naming farm livestock during roadside chats.", ok: false, feedback: "Both details were deadpan comic vanity tags mocking flashy bragging." }
                         ]
                     }
@@ -834,14 +834,14 @@
                     m1: { label: fr ? "Mots Superflus" : "Needless Brag Tags", value: high ? (fr ? "2 (Chemise + Cochon)" : "2 (Coat + Wedding Pig)") : "0 (Direct)", tone: high ? "is-warn" : "is-good" },
                     m2: { label: fr ? "Rire du Village" : "Village Chuckles", value: high ? "100% 😂" : "10%", tone: high ? "is-good" : "is-warn" },
                     brief: high
-                        ? (fr ? "<strong>Effet miroir :</strong> « Depuis ce matin que j'ai mis mon habit neuf… » croise « Avez-vous vu mon cochon de noce passer ? » — plus on force l'éloge, plus la vanité saute aux yeux." : "<strong>Satire Mirror:</strong> One man poses by his gate all day dying to mention his brand-new shirt; a passing neighbor yells about his 'wedding pig'—two egos shouting past each other.")
-                        : (fr ? "<strong>Sobriété :</strong> « Avez-vous vu un cochon ? — Non, désolé ! » Aucun détail sur l'habit, aucune fanfaronnade : la vie passe paisiblement." : "<strong>Plain Speech:</strong> 'Seen a lost pig?' 'No, sorry!' Direct, modest, and free of awkward status flexing."),
-                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Show-Off Shirt and Prized Pig satire meter"><rect width="640" height="390" fill="#1b1209"/>' +
-                        '<rect x="74" y="95" width="210" height="145" rx="14" fill="#2e1e10" stroke="#f59e0b" stroke-width="2.5"/><text x="179" y="136" text-anchor="middle" fill="#fde68a" font-size="13" font-weight="800">' + (fr ? "🙋 L'Homme à la Porte" : "🙋 Man by the Gate") + '</text><text x="179" y="172" text-anchor="middle" fill="#fff7ed" font-size="11.5">' + (high ? (fr ? "« Depuis mon HABIT NEUF… »" : "\"Since putting on my NEW SHIRT…\"") : (fr ? "« Je vous écoute, voisin. »" : "\"How can I help, neighbor?\"")) + "</text>" +
-                        '<rect x="356" y="95" width="210" height="145" rx="14" fill="#2e1e10" stroke="#f59e0b" stroke-width="2.5"/><text x="461" y="136" text-anchor="middle" fill="#fde68a" font-size="13" font-weight="800">' + (fr ? "🏃 Voisin Pressé" : "🏃 Rushing Neighbor") + '</text><text x="461" y="172" text-anchor="middle" fill="#fff7ed" font-size="11.5">' + (high ? (fr ? "« Mon COCHON DE NOCE ! »" : "\"Seen my WEDDING PIG?!\"") : (fr ? "« Avez-vous vu mon cochon ? »" : "\"Seen a stray pig pass by?\"")) + "</text>" +
-                        '<line x1="284" y1="168" x2="356" y2="168" stroke="' + (high ? "#facc15" : "#78716c") + '" stroke-width="4" class="' + (high ? "wia-animated-dash" : "") + '"/>' +
-                        '<rect x="110" y="285" width="420" height="22" rx="11" fill="#292524" stroke="#78716c" stroke-width="1.5"/><rect x="112" y="287" width="' + Math.max(12, Math.round(416 * (v / 100))) + '" height="18" rx="9" fill="' + (high ? "#f59e0b" : "#10b981") + '"/>' +
-                        '<text x="320" y="338" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="700">' + (high ? (fr ? "Pression de Vanité : " : "Ego Signal Level: ") + v + "% — 😂" : (fr ? "Sobriété Naturelle : " : "Grounded Humility: ") + v + "%") + "</text></svg>"
+                        ? (fr ? "<strong>Effet miroir :</strong> « Depuis ce matin que j'ai mis mon habit neuf… » croise « Avez-vous vu mon cochon de noce passer ? » — plus on force l'éloge, plus la vanité saute aux yeux." : "<strong>Satire Mirror:</strong> One man poses by his gate all day dying to mention his brand-new shirt; a passing neighbor yells about his “wedding pig”—two egos shouting past each other.")
+                        : (fr ? "<strong>Sobriété :</strong> « Avez-vous vu un cochon ? — Non, désolé ! » Aucun détail sur l'habit, aucune fanfaronnade : la vie passe paisiblement." : "<strong>Plain Speech:</strong> “Seen a lost pig?” “No, sorry!” Direct, modest, and free of awkward status flexing."),
+                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Show-Off Shirt and Prized Pig satire meter"><rect width="640" height="390" fill="#fff8e7"/>' +
+                        '<rect x="74" y="95" width="210" height="145" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/><text x="179" y="136" text-anchor="middle" fill="#9a3412" font-size="13" font-weight="800">' + (fr ? "🙋 L'Homme à la Porte" : "🙋 Man by the Gate") + '</text><text x="179" y="172" text-anchor="middle" fill="#2c1d0f" font-size="11.5" font-weight="600">' + (high ? (fr ? "« Depuis mon HABIT NEUF… »" : "“Since my NEW SHIRT…”") : (fr ? "« Je vous écoute, voisin. »" : "“How can I help, neighbor?”")) + "</text>" +
+                        '<rect x="356" y="95" width="210" height="145" rx="14" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/><text x="461" y="136" text-anchor="middle" fill="#9a3412" font-size="13" font-weight="800">' + (fr ? "🏃 Voisin Pressé" : "🏃 Rushing Neighbor") + '</text><text x="461" y="172" text-anchor="middle" fill="#2c1d0f" font-size="11.5" font-weight="600">' + (high ? (fr ? "« Mon COCHON DE NOCE ! »" : "“Seen my WEDDING PIG?!”") : (fr ? "« Avez-vous vu mon cochon ? »" : "“Seen a stray pig pass by?”")) + "</text>" +
+                        '<line x1="284" y1="168" x2="356" y2="168" stroke="' + (high ? "#f59e0b" : "#a8a29e") + '" stroke-width="4" class="' + (high ? "wia-animated-dash" : "") + '"/>' +
+                        '<rect x="110" y="285" width="420" height="22" rx="11" fill="#fde68a" stroke="#d97706" stroke-width="1.5"/><rect x="112" y="287" width="' + Math.max(12, Math.round(416 * (v / 100))) + '" height="18" rx="9" fill="' + (high ? "#ea580c" : "#15803d") + '"/>' +
+                        '<text x="320" y="338" text-anchor="middle" fill="#9a3412" font-size="12" font-weight="800">' + (high ? (fr ? "Pression de Vanité : " : "Ego Signal Level: ") + v + "% — 😂" : (fr ? "Sobriété Naturelle : " : "Grounded Humility: ") + v + "%") + "</text></svg>"
                 };
             },
             buttons: function (st, lang) {
@@ -899,15 +899,15 @@
                     controlTitle: fr ? "Les 5 Offres du Phú Ông" : "Cycle Through Phú Ông's 5 Offers",
                     pill: cur.name,
                     choices: offers.map(function (o, i) { return { label: o.icon + " #" + (i + 1), danger: false }; }),
-                    m1: { label: fr ? "Autonomie & Réalité" : "Real Value / Liberty", value: cur.freedom, tone: cur.accept ? "is-good" : "is-warn" },
+                    m1: { label: fr ? "Autonomie & Réalité" : "Real Value & Liberty", value: cur.freedom, tone: cur.accept ? "is-good" : "is-warn" },
                     m2: { label: fr ? "Verdict de Bờm" : "Bờm's Answer", value: cur.joy, tone: cur.accept ? "is-good" : "is-warn" },
                     brief: "<strong>" + esc(cur.name) + ":</strong> " + esc(cur.note),
-                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Thằng Bờm negotiation scales diagram"><rect width="640" height="390" fill="#1b1209"/>' +
-                        '<line x1="140" y1="' + (cur.accept ? 185 : 220) + '" x2="500" y2="' + (cur.accept ? 185 : 150) + '" stroke="#f6c453" stroke-width="5" stroke-linecap="round"/>' +
-                        '<polygon points="320,185 292,275 348,275" fill="#78350f" stroke="#f59e0b" stroke-width="2"/>' +
-                        '<rect x="75" y="' + (cur.accept ? 115 : 145) + '" width="150" height="84" rx="12" fill="#2e1e10" stroke="#fde68a" stroke-width="2"/><text x="150" y="' + (cur.accept ? 152 : 182) + '" text-anchor="middle" fill="#fde68a" font-size="22">🪭</text><text x="150" y="' + (cur.accept ? 180 : 210) + '" text-anchor="middle" fill="#fff7ed" font-size="11.5" font-weight="700">Quạt Mo (Bờm)</text>' +
-                        '<rect x="415" y="' + (cur.accept ? 115 : 85) + '" width="165" height="92" rx="12" fill="' + (cur.accept ? "#14532d" : "#2e1e10") + '" stroke="' + (cur.accept ? "#6ee7b7" : "#f87171") + '" stroke-width="2.5"/><text x="497" y="' + (cur.accept ? 150 : 120) + '" text-anchor="middle" fill="#fff" font-size="24">' + cur.icon + '</text><text x="497" y="' + (cur.accept ? 178 : 148) + '" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="700">' + esc(cur.name) + "</text>" +
-                        '<text x="320" y="330" text-anchor="middle" fill="' + (cur.accept ? "#86efac" : "#fcd34d") + '" font-size="12.5" font-weight="700">' + esc(cur.emoji) + "</text></svg>"
+                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Thằng Bờm negotiation scales diagram"><rect width="640" height="390" fill="#fff8e7"/>' +
+                        '<line x1="140" y1="' + (cur.accept ? 185 : 220) + '" x2="500" y2="' + (cur.accept ? 185 : 150) + '" stroke="#d97706" stroke-width="5" stroke-linecap="round"/>' +
+                        '<polygon points="320,185 292,275 348,275" fill="#b45309" stroke="#92400e" stroke-width="2"/>' +
+                        '<rect x="75" y="' + (cur.accept ? 115 : 145) + '" width="150" height="84" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/><text x="150" y="' + (cur.accept ? 152 : 182) + '" text-anchor="middle" fill="#d97706" font-size="22">🪭</text><text x="150" y="' + (cur.accept ? 180 : 210) + '" text-anchor="middle" fill="#2c1d0f" font-size="11.5" font-weight="700">Quạt Mo (Bờm)</text>' +
+                        '<rect x="415" y="' + (cur.accept ? 115 : 85) + '" width="165" height="92" rx="12" fill="' + (cur.accept ? "#dcfce7" : "#ffffff") + '" stroke="' + (cur.accept ? "#15803d" : "#dc2626") + '" stroke-width="2.5"/><text x="497" y="' + (cur.accept ? 150 : 120) + '" text-anchor="middle" font-size="24">' + cur.icon + '</text><text x="497" y="' + (cur.accept ? 178 : 148) + '" text-anchor="middle" fill="#2c1d0f" font-size="11" font-weight="700">' + esc(cur.name) + "</text>" +
+                        '<text x="320" y="330" text-anchor="middle" fill="' + (cur.accept ? "#15803d" : "#b45309") + '" font-size="12.5" font-weight="800">' + esc(cur.emoji) + "</text></svg>"
                 };
             }
         },
@@ -951,12 +951,12 @@
                     brief: showEnd
                         ? (fr ? "<strong>Chaîne complète :</strong> Oui, tu ne tenais qu'un mètre de chanvre… mais à l'autre bout tirait bel et bien le buffle du voisin !" : "<strong>Full Picture Revealed:</strong> True, his hand touched only hemp fiber—except the neighbor's stolen buffalo walked firmly on the far end!")
                         : (fr ? "<strong>Demi-vérité comique :</strong> Couper l'image à 50% fait presque passer le voleur pour victime d'une ficelle innocente." : "<strong>Cropped Framing:</strong> Cutting the scene in half makes holding an old scrap of rope look harmless—until you scroll your eyes right."),
-                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Just holding the rope cropped truth vs full chain"><rect width="640" height="390" fill="#1b1209"/>' +
-                        '<circle cx="135" cy="185" r="32" fill="#44403c" stroke="#f59e0b" stroke-width="2.5"/><text x="135" y="192" text-anchor="middle" font-size="24">🙋</text><text x="135" y="242" text-anchor="middle" fill="#fde68a" font-size="11.5" font-weight="700">' + (fr ? "L'Accusé" : "Defendant") + "</text>" +
-                        '<path d="M 168 185 Q 290 218 465 185" fill="none" stroke="#d9b05b" stroke-width="6" stroke-linecap="round"/>' +
+                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Just holding the rope cropped truth vs full chain"><rect width="640" height="390" fill="#fff8e7"/>' +
+                        '<circle cx="135" cy="185" r="32" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/><text x="135" y="192" text-anchor="middle" font-size="24">🙋</text><text x="135" y="242" text-anchor="middle" fill="#9a3412" font-size="11.5" font-weight="800">' + (fr ? "L'Accusé" : "Defendant") + "</text>" +
+                        '<path d="M 168 185 Q 290 218 465 185" fill="none" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>' +
                         (showEnd
-                            ? '<circle cx="500" cy="185" r="46" fill="#14532d" stroke="#6ee7b7" stroke-width="3"/><text x="500" y="196" text-anchor="middle" font-size="34">🐃</text><text x="500" y="255" text-anchor="middle" fill="#86efac" font-size="12" font-weight="700">' + (fr ? "Buffle du Voisin !" : "Neighbor's Buffalo!") + "</text>"
-                            : '<rect x="340" y="70" width="245" height="225" rx="14" fill="#090705" stroke="#ef4444" stroke-width="2" stroke-dasharray="6 4"/><text x="462" y="180" text-anchor="middle" fill="#fca5a5" font-size="13" font-weight="700">❓ ' + (fr ? "CENSURÉ PAR L'EXCUSE" : "HIDDEN OUT OF FRAME") + "</text>") +
+                            ? '<circle cx="500" cy="185" r="46" fill="#dcfce7" stroke="#15803d" stroke-width="3"/><text x="500" y="196" text-anchor="middle" font-size="34">🐃</text><text x="500" y="255" text-anchor="middle" fill="#15803d" font-size="12" font-weight="800">' + (fr ? "Buffle du Voisin !" : "Neighbor's Buffalo!") + "</text>"
+                            : '<rect x="340" y="70" width="245" height="225" rx="14" fill="#fef2f2" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/><text x="462" y="180" text-anchor="middle" fill="#b91c1c" font-size="13" font-weight="800">❓ ' + (fr ? "CENSURÉ PAR L'EXCUSE" : "HIDDEN OUT OF FRAME") + "</text>") +
                         "</svg>"
                 };
             }
@@ -994,19 +994,20 @@
                     pill: reality ? (fr ? "Livraison Réelle" : "Delivery Time") : (fr ? "Vente en Ligne du Ciel" : "Upfront Sale"),
                     choices: [
                         { label: fr ? "☁️ Montrer les Nuages & Encaisser" : "☁️ Point at Clouds & Take Cash", danger: true },
-                        { label: fr ? "🪵 Jour de Livraison au Champ" : "🪵 Harvest / Delivery Morning" }
+                        { label: fr ? "🪵 Jour de Livraison au Champ" : "🪵 Delivery Morning" }
                     ],
                     m1: { label: fr ? "Biens en Main" : "Real Assets Held", value: "0", tone: "is-danger" },
                     m2: { label: fr ? "Risque d'Écroulement" : "Bubble Collapse Risk", value: reality ? "100% 💥" : "95% (Masked)", tone: reality ? "is-danger" : "is-warn" },
                     brief: reality
                         ? (fr ? "<strong>Réveil brutal :</strong> Quand les acheteurs demandent leurs canards, la volée s'est envolée depuis longtemps — laissant bâtons et ridicule." : "<strong>Delivery Morning:</strong> When trusting buyers ask for their flock, wild ducks are miles over the horizon—only empty sky remains.")
                         : (fr ? "<strong>Mirage spéculatif :</strong> « Regardez ce gros vol au-dessus de l'étang, achetez-le à crédit tout de suite ! »" : "<strong>Paper Promise:</strong> Pointing confidently at wild birds gliding past clouds convinces greedy listeners to pay real silver for thin air."),
-                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Selling wild sky ducks bubble risk diagram"><rect width="640" height="390" fill="#1b1209"/>' +
-                        '<ellipse cx="220" cy="105" rx="90" ry="34" fill="#2e241b" opacity="0.75"/><ellipse cx="440" cy="95" rx="100" ry="36" fill="#2e241b" opacity="0.75"/>' +
+                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Selling wild sky ducks bubble risk diagram"><rect width="640" height="390" fill="#e0f2fe"/>' +
+                        '<path d="M 0 290 L 640 290 L 640 390 L 0 390 Z" fill="#fef3c7"/>' +
+                        '<ellipse cx="220" cy="105" rx="90" ry="34" fill="#ffffff" stroke="#bae6fd" stroke-width="2"/><ellipse cx="440" cy="95" rx="100" ry="36" fill="#ffffff" stroke="#bae6fd" stroke-width="2"/>' +
                         (reality
-                            ? '<text x="320" y="128" text-anchor="middle" fill="#fca5a5" font-size="16" font-weight="800">' + (fr ? "💨 ENVOLÉS ! CIEL VIDE !" : "💨 FLOCK GONE! EMPTY CLOUDS!") + "</text>"
-                            : '<text x="230" y="108" text-anchor="middle" fill="#fde68a" font-size="24">🦆 🦆 🦆</text><text x="440" y="98" text-anchor="middle" fill="#fde68a" font-size="24">🦆 🦆</text>') +
-                        '<line x1="60" y1="290" x2="580" y2="290" stroke="#92400e" stroke-width="4"/><text x="320" y="255" text-anchor="middle" fill="#fff7ed" font-size="13" font-weight="700">' + (reality ? (fr ? "Panier au sol : 0 canard, 100 regrets" : "Basket on Ground: 0 Ducks, Pure Embarrassment") : (fr ? "💰 Argent encaissé pendant que le bien vole encore !" : "💰 Cash Collected While 'Inventory' Flies Away!")) + "</text></svg>"
+                            ? '<text x="320" y="128" text-anchor="middle" fill="#b91c1c" font-size="16" font-weight="800">' + (fr ? "💨 ENVOLÉS ! CIEL VIDE !" : "💨 FLOCK GONE! EMPTY CLOUDS!") + "</text>"
+                            : '<text x="230" y="108" text-anchor="middle" font-size="24">🦆 🦆 🦆</text><text x="440" y="98" text-anchor="middle" font-size="24">🦆 🦆</text>') +
+                        '<line x1="60" y1="290" x2="580" y2="290" stroke="#d97706" stroke-width="4"/><text x="320" y="335" text-anchor="middle" fill="#9a3412" font-size="13" font-weight="800">' + (reality ? (fr ? "Panier au sol : 0 canard, 100 regrets" : "Basket on Ground: 0 Ducks, Pure Embarrassment") : (fr ? "💰 Argent encaissé pendant que le bien vole encore !" : "💰 Cash Collected While 'Inventory' Flies Away!")) + "</text></svg>"
                 };
             }
         }
@@ -1040,7 +1041,7 @@
             "</div>" +
             '<div class="wia-body">' +
             '<div class="wia-panel" data-wia-panel="sim"><div class="wia-sim-grid"><div class="wia-stage"><span class="wia-stage-badge"></span><div class="wia-svg-host"></div></div><div class="wia-hud"></div></div></div>' +
-            '<div class="wia-panel is-hidden" data-wia-panel="quiz"><div class="wia-quiz-box"><p class="wia-quiz-prompt"></p><div class="wia-quiz-opts"></div><p class="wia-quiz-feedback" hidden></p></div></div>' +
+            '<div class="wia-panel" data-wia-panel="quiz" hidden><div class="wia-quiz-box"><p class="wia-quiz-prompt"></p><div class="wia-quiz-opts"></div><p class="wia-quiz-feedback" hidden></p></div></div>' +
             "</div>" +
             '<div class="wia-foot"><span><strong>' + esc(labels.footPrefix) + "</strong></span><span>" + esc(labels.footNote) + "</span></div>";
 
@@ -1052,10 +1053,9 @@
             ctx.shell.appendChild(card);
         }
 
-        // Zero-CLS grid-stack tab logic with inert
+        // Compact dynamic height across Tabs (no awkward blank bottom void on Quiz tab)
         var tabBtns = Array.from(card.querySelectorAll("[data-wia-tab]"));
         var panels = Array.from(card.querySelectorAll("[data-wia-panel]"));
-        panels.forEach(function (p) { p.inert = p.classList.contains("is-hidden"); });
         tabBtns.forEach(function (btn) {
             btn.addEventListener("click", function () {
                 var target = btn.getAttribute("data-wia-tab");
@@ -1065,9 +1065,7 @@
                     b.setAttribute("aria-selected", on ? "true" : "false");
                 });
                 panels.forEach(function (p) {
-                    var on = p.getAttribute("data-wia-panel") === target;
-                    p.classList.toggle("is-hidden", !on);
-                    p.inert = !on;
+                    p.hidden = p.getAttribute("data-wia-panel") !== target;
                 });
             });
         });

@@ -1,5 +1,6 @@
 /* Vietnamese Waves™ — Unified Interactive Atlas, Physics & Cultural Studio
- * Reusable Zero-CLS Engine for Vol. I, Vol. II & Vol. III (EN / FR / Vault)
+ * Volume-Adaptive Palettes (Sunlit Amber Vol I · Morning Jade Vol II · Collector Navy Vol III)
+ * Intra-tab Zero-CLS stability + Natural Dynamic Tab Height (no empty bottom void on Quiz tab)
  */
 
 .wia-card,
@@ -14,33 +15,92 @@
     border-radius: 16px;
     border: 1.5px solid var(--wia-border, rgba(217, 176, 91, 0.55));
     background: var(--wia-bg, linear-gradient(155deg, #071427 0%, #0d2240 58%, #0a1930 100%));
-    color: #f3ead3;
-    box-shadow: 0 14px 36px rgba(5, 14, 29, 0.24);
+    color: var(--wia-text, #f3ead3);
+    box-shadow: var(--wia-shadow, 0 14px 36px rgba(5, 14, 29, 0.24));
     overflow: hidden;
     font-family: inherit;
     max-width: 100%;
 }
 
-/* Subtle Volume Accent Themes (all collector-grade, high contrast) */
+/* Vol. I: Bright, Joyful Sunlit Saffron & Warm Ivory */
 .wia-card[data-wia-vol="vol1"] {
-    --wia-border: rgba(245, 158, 11, 0.55);
-    --wia-bg: linear-gradient(155deg, #1b1209 0%, #2a1d0f 55%, #191108 100%);
-    --wia-accent: #f6c453;
-    --wia-accent-strong: #f59e0b;
+    --wia-border: rgba(217, 119, 6, 0.42);
+    --wia-bg: linear-gradient(155deg, #fffcf2 0%, #fef3d6 60%, #fde9bd 100%);
+    --wia-text: #2c1d0f;
+    --wia-muted: #6c5136;
+    --wia-accent: #c25e00;
+    --wia-accent-contrast: #ffffff;
+    --wia-head-bg: rgba(251, 191, 36, 0.16);
+    --wia-line: rgba(180, 83, 9, 0.18);
+    --wia-stage-bg: #fff8e7;
+    --wia-hud-bg: rgba(255, 255, 255, 0.88);
+    --wia-tile-bg: #fff9ec;
+    --wia-btn-bg: #ffffff;
+    --wia-btn-text: #45270b;
+    --wia-btn-active-bg: rgba(245, 158, 11, 0.2);
+    --wia-btn-active-text: #7c2d12;
+    --wia-brief-bg: rgba(254, 240, 199, 0.85);
+    --wia-slider-track: rgba(180, 83, 9, 0.22);
+    --wia-slider-thumb: #fffdf7;
+    --wia-good: #15803d;
+    --wia-warn: #b45309;
+    --wia-danger: #b91c1c;
+    --wia-foot-bg: rgba(245, 158, 11, 0.12);
+    --wia-shadow: 0 12px 30px rgba(180, 83, 9, 0.11);
 }
 
+/* Vol. II: Luminous Morning Jade & Golden Dawn */
 .wia-card[data-wia-vol="vol2"] {
-    --wia-border: rgba(52, 211, 153, 0.52);
-    --wia-bg: linear-gradient(155deg, #071b1c 0%, #0d2e2f 58%, #071819 100%);
-    --wia-accent: #6ee7b7;
-    --wia-accent-strong: #10b981;
+    --wia-border: rgba(5, 150, 105, 0.38);
+    --wia-bg: linear-gradient(155deg, #f3fcf8 0%, #e0f7ee 58%, #ccf2e4 100%);
+    --wia-text: #0d2d27;
+    --wia-muted: #356058;
+    --wia-accent: #047857;
+    --wia-accent-contrast: #ffffff;
+    --wia-head-bg: rgba(16, 185, 129, 0.1);
+    --wia-line: rgba(5, 150, 105, 0.18);
+    --wia-stage-bg: #eefcf6;
+    --wia-hud-bg: rgba(255, 255, 255, 0.9);
+    --wia-tile-bg: #f0fdf8;
+    --wia-btn-bg: #ffffff;
+    --wia-btn-text: #0c352d;
+    --wia-btn-active-bg: rgba(16, 185, 129, 0.16);
+    --wia-btn-active-text: #064e3b;
+    --wia-brief-bg: rgba(209, 250, 229, 0.72);
+    --wia-slider-track: rgba(5, 150, 105, 0.22);
+    --wia-slider-thumb: #ffffff;
+    --wia-good: #047857;
+    --wia-warn: #b45309;
+    --wia-danger: #be123c;
+    --wia-foot-bg: rgba(16, 185, 129, 0.1);
+    --wia-shadow: 0 12px 30px rgba(6, 95, 70, 0.1);
 }
 
+/* Vol. III: Historical Epics War-Room (Midnight Indigo & Antique Gold) */
 .wia-card[data-wia-vol="vol3"] {
     --wia-border: rgba(217, 176, 91, 0.55);
     --wia-bg: linear-gradient(155deg, #071427 0%, #0d2240 58%, #0a1930 100%);
+    --wia-text: #f3ead3;
+    --wia-muted: #b7c4d6;
     --wia-accent: #f0c96d;
-    --wia-accent-strong: #d9b05b;
+    --wia-accent-contrast: #071427;
+    --wia-head-bg: rgba(5, 13, 27, 0.45);
+    --wia-line: rgba(255, 255, 255, 0.14);
+    --wia-stage-bg: #061224;
+    --wia-hud-bg: rgba(8, 22, 43, 0.72);
+    --wia-tile-bg: rgba(5, 13, 27, 0.62);
+    --wia-btn-bg: rgba(17, 41, 74, 0.76);
+    --wia-btn-text: #eadfc2;
+    --wia-btn-active-bg: rgba(217, 176, 91, 0.22);
+    --wia-btn-active-text: #fff6db;
+    --wia-brief-bg: rgba(255, 255, 255, 0.06);
+    --wia-slider-track: rgba(148, 163, 184, 0.34);
+    --wia-slider-thumb: #fff3cf;
+    --wia-good: #7ee787;
+    --wia-warn: #f8ca68;
+    --wia-danger: #ff8b80;
+    --wia-foot-bg: rgba(4, 11, 22, 0.52);
+    --wia-shadow: 0 14px 36px rgba(5, 14, 29, 0.24);
 }
 
 .wia-head {
@@ -50,8 +110,8 @@
     align-items: center;
     justify-content: space-between;
     padding: 0.95rem 1.2rem;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-    background: rgba(5, 13, 27, 0.42);
+    border-bottom: 1px solid var(--wia-line);
+    background: var(--wia-head-bg);
 }
 
 .wia-head-copy {
@@ -63,9 +123,9 @@
     margin: 0 0 0.2rem;
     font-size: 0.72rem;
     font-weight: 700;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.09em;
     text-transform: uppercase;
-    color: var(--wia-accent, #f0c96d);
+    color: var(--wia-accent);
 }
 
 .wia-title {
@@ -74,7 +134,7 @@
     font-size: clamp(1.02rem, 0.92rem + 0.45vw, 1.26rem);
     line-height: 1.28;
     font-weight: 700;
-    color: #fff8e6;
+    color: var(--wia-text);
 }
 
 .wia-tabs {
@@ -85,53 +145,43 @@
 
 .wia-tab {
     appearance: none;
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    background: rgba(15, 36, 66, 0.58);
-    color: #e7dcc0;
+    border: 1px solid var(--wia-border);
+    background: var(--wia-btn-bg);
+    color: var(--wia-btn-text);
     border-radius: 999px;
-    padding: 0.42rem 0.85rem;
+    padding: 0.42rem 0.88rem;
     font-size: 0.8rem;
     font-weight: 600;
     cursor: pointer;
     min-height: 36px;
-    transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.15s ease;
+    transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
 }
 
 .wia-tab:hover {
-    border-color: var(--wia-accent, #f4d27d);
-    color: #ffffff;
+    border-color: var(--wia-accent);
 }
 
 .wia-tab.is-active {
-    background: var(--wia-accent, #d9b05b);
-    color: #071427;
-    border-color: #fff3cf;
+    background: var(--wia-accent);
+    color: var(--wia-accent-contrast);
+    border-color: var(--wia-accent);
     font-weight: 700;
 }
 
 .wia-tab:focus-visible,
 .wia-btn:focus-visible,
 .wia-quiz-opt:focus-visible {
-    outline: 2px solid #f7d982;
+    outline: 2px solid var(--wia-accent);
     outline-offset: 2px;
 }
 
-/* Zero-CLS Same-Cell Grid Stack */
 .wia-body {
     padding: 1.1rem 1.2rem 1.2rem;
-    display: grid;
 }
 
-.wia-panel {
-    grid-area: 1 / 1;
-    min-width: 0;
-    transition: opacity 0.16s ease;
-}
-
-.wia-panel.is-hidden {
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
+/* Dynamic inter-tab height: collapse hidden tab cleanly so Quiz leaves zero blank void */
+.wia-panel[hidden] {
+    display: none;
 }
 
 .wia-sim-grid {
@@ -154,20 +204,20 @@
     min-width: 0;
     inline-size: 100%;
     border-radius: 12px;
-    border: 1px solid rgba(255, 255, 255, 0.2);
-    background: #061224;
+    border: 1px solid var(--wia-line);
+    background: var(--wia-stage-bg);
     overflow: hidden;
 }
 
 .wia-stage-badge {
     display: block;
-    padding: 0.44rem 0.78rem;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-    font-size: 0.74rem;
+    padding: 0.46rem 0.78rem;
+    border-bottom: 1px solid var(--wia-line);
+    font-size: 0.75rem;
     font-weight: 700;
-    letter-spacing: 0.04em;
-    background: rgba(6, 18, 36, 0.94);
-    color: var(--wia-accent, #f7de9b);
+    letter-spacing: 0.03em;
+    background: var(--wia-head-bg);
+    color: var(--wia-accent);
 }
 
 .wia-svg-host {
@@ -189,8 +239,8 @@
     flex-direction: column;
     justify-content: space-between;
     gap: 0.78rem;
-    background: rgba(8, 22, 43, 0.65);
-    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: var(--wia-hud-bg);
+    border: 1px solid var(--wia-line);
     border-radius: 12px;
     padding: 0.9rem 1rem;
 }
@@ -209,16 +259,16 @@
     min-height: 2.35rem;
     font-size: 0.82rem;
     font-weight: 600;
-    color: #efe3c4;
+    color: var(--wia-text);
 }
 
 .wia-val-pill {
     font-variant-numeric: tabular-nums;
-    padding: 0.14rem 0.5rem;
+    padding: 0.14rem 0.52rem;
     border-radius: 6px;
-    background: rgba(217, 176, 91, 0.18);
-    border: 1px solid var(--wia-border, rgba(217, 176, 91, 0.45));
-    color: var(--wia-accent, #f8de96);
+    background: var(--wia-btn-active-bg);
+    border: 1px solid var(--wia-border);
+    color: var(--wia-accent);
     font-size: 0.78rem;
     font-weight: 700;
     white-space: nowrap;
@@ -231,9 +281,9 @@
     --slider-thumb-size: 1.25rem;
     --slider-track-radius: 999px;
     --slider-thumb-radius: 50%;
-    --slider-track-color: rgba(148, 163, 184, 0.34);
-    --slider-fill-color: var(--wia-accent, #e2b95c);
-    --slider-thumb-color: #fff3cf;
+    --slider-track-color: var(--wia-slider-track);
+    --slider-fill-color: var(--wia-accent);
+    --slider-thumb-color: var(--wia-slider-thumb);
     --slider-direction: to right;
     --attr-min: 0;
     --attr-max: 100;
@@ -273,35 +323,35 @@
     inline-size: var(--slider-thumb-size);
     block-size: var(--slider-thumb-size);
     margin-block-start: calc((var(--slider-track-size) - var(--slider-thumb-size)) / 2);
-    border: 2px solid #9e7521;
+    border: 2px solid var(--wia-accent);
     border-radius: var(--slider-thumb-radius);
     background: var(--slider-thumb-color);
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
 }
 
 .wia-range::-moz-range-track {
     block-size: var(--slider-track-size);
     border: 0;
     border-radius: var(--slider-track-radius);
-    background: var(--slider-track-color);
+    background: var(--wia-slider-track);
 }
 
 .wia-range::-moz-range-progress {
     block-size: var(--slider-track-size);
     border-radius: var(--slider-track-radius);
-    background: var(--slider-fill-color);
+    background: var(--wia-accent);
 }
 
 .wia-range::-moz-range-thumb {
     inline-size: var(--slider-thumb-size);
     block-size: var(--slider-thumb-size);
-    border: 2px solid #9e7521;
+    border: 2px solid var(--wia-accent);
     border-radius: var(--slider-thumb-radius);
-    background: var(--slider-thumb-color);
+    background: var(--wia-slider-thumb);
 }
 
 .wia-range:focus-visible {
-    outline: 2px solid #f7d982;
+    outline: 2px solid var(--wia-accent);
     outline-offset: 4px;
     border-radius: 6px;
 }
@@ -315,9 +365,9 @@
 
 .wia-btn {
     appearance: none;
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    background: rgba(17, 41, 74, 0.72);
-    color: #eadfc2;
+    border: 1px solid var(--wia-border);
+    background: var(--wia-btn-bg);
+    color: var(--wia-btn-text);
     border-radius: 8px;
     padding: 0.4rem 0.68rem;
     font-size: 0.77rem;
@@ -328,19 +378,19 @@
 }
 
 .wia-btn:hover {
-    border-color: var(--wia-accent, #f4d27d);
-    color: #ffffff;
+    border-color: var(--wia-accent);
 }
 
 .wia-btn.is-active {
-    background: rgba(217, 176, 91, 0.22);
-    border-color: var(--wia-accent, #f2cb72);
-    color: #fff6db;
+    background: var(--wia-btn-active-bg);
+    border-color: var(--wia-accent);
+    color: var(--wia-btn-active-text);
+    font-weight: 700;
 }
 
 .wia-btn.is-action {
     background: linear-gradient(135deg, #c7362b 0%, #9f241c 100%);
-    border-color: #f38f86;
+    border-color: #ef4444;
     color: #ffffff;
 }
 
@@ -353,8 +403,8 @@
 .wia-metric {
     padding: 0.52rem 0.65rem;
     border-radius: 8px;
-    background: rgba(5, 13, 27, 0.62);
-    border: 1px solid rgba(148, 163, 184, 0.22);
+    background: var(--wia-tile-bg);
+    border: 1px solid var(--wia-line);
 }
 
 .wia-metric-label {
@@ -362,7 +412,7 @@
     font-size: 0.69rem;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    color: #b4c3d8;
+    color: var(--wia-muted);
     margin-bottom: 0.15rem;
 }
 
@@ -371,32 +421,33 @@
     font-size: 0.94rem;
     font-weight: 700;
     font-variant-numeric: tabular-nums;
-    color: #fff7e0;
+    color: var(--wia-text);
 }
 
 .wia-metric-val.is-good {
-    color: #7ee787;
+    color: var(--wia-good);
 }
 
 .wia-metric-val.is-warn {
-    color: #f8ca68;
+    color: var(--wia-warn);
 }
 
 .wia-metric-val.is-danger {
-    color: #ff8b80;
+    color: var(--wia-danger);
 }
 
 .wia-brief {
     margin: 0;
     padding: 0.65rem 0.78rem;
     border-radius: 8px;
-    border-left: 3px solid var(--wia-accent, #d9b05b);
-    background: rgba(255, 255, 255, 0.06);
+    border-left: 3px solid var(--wia-accent);
+    background: var(--wia-brief-bg);
     font-size: 0.82rem;
     line-height: 1.48;
-    color: #f2e8cd;
+    color: var(--wia-text);
 }
 
+/* Lock intra-tab control geometry so toggling inside Simulator never shakes the card */
 @container waves-atlas (min-width: 680px) {
     .wia-btn-row {
         min-height: 5.25rem;
@@ -421,7 +472,7 @@
     font-size: 0.96rem;
     line-height: 1.52;
     font-weight: 600;
-    color: #fff6dc;
+    color: var(--wia-text);
 }
 
 .wia-quiz-opts {
@@ -439,9 +490,9 @@
 .wia-quiz-opt {
     appearance: none;
     text-align: left;
-    border: 1px solid rgba(255, 255, 255, 0.24);
-    background: rgba(11, 29, 55, 0.76);
-    color: #efe4c7;
+    border: 1px solid var(--wia-line);
+    background: var(--wia-hud-bg);
+    color: var(--wia-text);
     border-radius: 10px;
     padding: 0.78rem 0.88rem;
     cursor: pointer;
@@ -451,36 +502,36 @@
 }
 
 .wia-quiz-opt:hover {
-    border-color: var(--wia-accent, #f4d27d);
+    border-color: var(--wia-accent);
     transform: translateY(-1px);
 }
 
 .wia-quiz-opt strong {
     display: block;
     margin-bottom: 0.28rem;
-    color: var(--wia-accent, #f6d57f);
+    color: var(--wia-accent);
     font-size: 0.82rem;
 }
 
 .wia-quiz-opt.is-right {
-    border-color: #4ade80;
-    background: rgba(20, 83, 45, 0.45);
+    border-color: #22c55e;
+    background: rgba(34, 197, 94, 0.16);
 }
 
 .wia-quiz-opt.is-wrong {
-    border-color: #f87171;
-    background: rgba(127, 29, 29, 0.42);
+    border-color: #ef4444;
+    background: rgba(239, 68, 68, 0.14);
 }
 
 .wia-quiz-feedback {
     margin: 0;
     padding: 0.78rem 0.92rem;
     border-radius: 10px;
-    background: rgba(6, 17, 34, 0.78);
-    border: 1px solid rgba(255, 255, 255, 0.24);
+    background: var(--wia-brief-bg);
+    border: 1px solid var(--wia-border);
     font-size: 0.85rem;
     line-height: 1.54;
-    color: #f3e9cf;
+    color: var(--wia-text);
 }
 
 .wia-foot {
@@ -490,14 +541,14 @@
     justify-content: space-between;
     gap: 0.5rem 1rem;
     padding: 0.65rem 1.2rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.14);
-    background: rgba(4, 11, 22, 0.5);
+    border-top: 1px solid var(--wia-line);
+    background: var(--wia-foot-bg);
     font-size: 0.76rem;
-    color: #b7c4d6;
+    color: var(--wia-muted);
 }
 
 .wia-foot strong {
-    color: var(--wia-accent, #f2cc74);
+    color: var(--wia-accent);
 }
 
 @keyframes wiaPulseArrow {
@@ -525,8 +576,7 @@
     }
     .wia-tab,
     .wia-btn,
-    .wia-quiz-opt,
-    .wia-panel {
+    .wia-quiz-opt {
         transition: none;
     }
 }
