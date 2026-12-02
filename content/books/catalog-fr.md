@@ -24,54 +24,78 @@ images:
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Éditions Bilingues &amp; Audio QR</p>
 <h1>Toute la Collection Vietnamese Waves™</h1>
 <p class="about-lede">
-Retrouvez nos éditions bilingues illustrées <strong>Français &amp; Vietnamien</strong> (Sortie Noël 2026 sur Amazon.fr), nos best-sellers <strong>Anglais &amp; Vietnamien</strong> déjà disponibles, et 28 histoires &amp; leçons audio gratuites.
+Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</strong> (Sortie Noël 2026 sur Amazon.fr) et <strong>Anglais &amp; Vietnamien</strong> (n° 1 Amazon) — accompagnées de 28 extraits audio gratuits.
 </p>
 <div class="about-actions" aria-label="Liens rapides catalogue">
 <a href="/demo/" class="book-cta-primary">🎧 Écouter 28 Extraits Audio Gratuits</a>
 <a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Page Auteur Amazon</a>
 <a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
-<a href="#technocrat-press-fr">🏛️ Livres d'Ingénierie (2027) ↓</a>
 </div>
 </section>
 
+<div class="vw-shelf-tabs" role="group" aria-label="Filtrer les collections">
+<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Les Deux Étagères (8)</button>
+<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Français &amp; Tiếng Việt (4)</button>
+<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (4)</button>
+</div>
+
 <div class="vw-visual-shelf" aria-label="Aperçu visuel de la collection">
+<div class="vw-shelf-tier vw-shelf-tier-fr" data-shelf-group="vw-fr">
 <div class="vw-shelf-header">
-<strong><span aria-hidden="true">📚</span> 8 Éditions Illustrées (FR+VI &amp; EN+VI) — Accès Visuel Direct</strong>
-<span>Cliquez sur une couverture pour explorer l'ouvrage &amp; écouter ses pistes audio gratuites</span>
+<div class="vw-shelf-header-title">
+<strong><span aria-hidden="true">🇫🇷</span> Étagère I · Français &amp; Tiếng Việt</strong>
+<span class="vw-shelf-count-pill">4 Éditions Amazon.fr · Noël 2026 &amp; Tết</span>
+</div>
+<a class="vw-shelf-jump" href="#editions-francaises">Fiches détaillées FR+VI ↓</a>
 </div>
 <div class="vw-cover-ribbon">
 <a class="vw-cover-tile" href="/fr/books/vietnamese-folk-tales/">
 <img src="/images/books/vietnamese-folk-tales-treasury-fr.jpg" alt="Trésor des Contes Populaires du Vietnam" />
-<span class="vw-cover-cap"><b>Vol. 1 · FR+VI</b><em>🎄 Noël 2026</em></span>
+<span class="vw-cover-cap"><b>Vol. 1 · Contes FR+VI</b><em class="is-xmas">🎄 Noël 2026</em></span>
 </a>
 <a class="vw-cover-tile" href="/fr/books/vietnamese-myths/">
 <img src="/images/books/vietnamese-myths-and-legends-fr.jpg" alt="Mythes et Légendes Sacrées du Vietnam" />
-<span class="vw-cover-cap"><b>Vol. 2 · FR+VI</b><em>🎄 Noël 2026</em></span>
+<span class="vw-cover-cap"><b>Vol. 2 · Mythes FR+VI</b><em class="is-xmas">🎄 Noël 2026</em></span>
 </a>
 <a class="vw-cover-tile" href="/fr/books/learn-vietnamese/">
 <img src="/images/books/learn-vietnamese-stories-fr.jpg" alt="Apprendre le Vietnamien par les Contes" />
-<span class="vw-cover-cap"><b>Méthode · FR+VI</b><em>🎄 Noël 2026</em></span>
+<span class="vw-cover-cap"><b>Méthode · FR+VI</b><em class="is-xmas">🎄 Noël 2026</em></span>
 </a>
 <a class="vw-cover-tile" href="/fr/books/vietnamese-heroes/">
 <img src="/images/books/vietnamese-heroes-epics-fr.jpg" alt="Héros et Épopées Historiques du Vietnam" />
-<span class="vw-cover-cap"><b>Vol. 3 · FR+VI</b><em>🧧 Tết 2027</em></span>
+<span class="vw-cover-cap"><b>Vol. 3 · Héros FR+VI</b><em class="is-tet">🧧 Tết 2027</em></span>
 </a>
+</div>
+<div class="vw-shelf-ledge" aria-hidden="true"></div>
+</div>
+
+<div class="vw-shelf-tier" data-shelf-group="vw-en">
+<div class="vw-shelf-header">
+<div class="vw-shelf-header-title">
+<strong><span aria-hidden="true">🇬🇧</span> Étagère II · English &amp; Tiếng Việt</strong>
+<span class="vw-shelf-count-pill">4 Éditions Internationales · Amazon.com</span>
+</div>
+<a class="vw-shelf-jump" href="#editions-anglaises">Éditions anglaises ↓</a>
+</div>
+<div class="vw-cover-ribbon">
 <a class="vw-cover-tile" href="/books/vietnamese-folk-tales/">
 <img src="/images/books/vietnamese-folk-tales-treasury.jpg" alt="Vietnamese Folk Tales Vol. 1 EN" />
-<span class="vw-cover-cap"><b>Vol. 1 · EN+VI</b><em>⭐ #1 Amazon</em></span>
+<span class="vw-cover-cap"><b>Vol. 1 · Folk Tales</b><em class="is-live">⭐ #1 Amazon</em></span>
 </a>
 <a class="vw-cover-tile" href="/books/vietnamese-myths/">
 <img src="/images/books/vietnamese-myths-and-legends.jpg" alt="Vietnamese Myths Vol. 2 EN" />
-<span class="vw-cover-cap"><b>Vol. 2 · EN+VI</b><em>⭐ N°1 Amazon</em></span>
+<span class="vw-cover-cap"><b>Vol. 2 · Sacred Myths</b><em class="is-live">⭐ N°1 Amazon</em></span>
 </a>
 <a class="vw-cover-tile" href="/books/learn-vietnamese/">
 <img src="/images/books/learn-vietnamese-stories.jpg" alt="Learn Vietnamese Stories EN" />
-<span class="vw-cover-cap"><b>Learn VI · EN+VI</b><em>🎄 Noël 2026</em></span>
+<span class="vw-cover-cap"><b>Learn VI · Reader</b><em class="is-xmas">🎄 Noël 2026</em></span>
 </a>
 <a class="vw-cover-tile" href="/books/vietnamese-heroes/">
 <img src="/images/books/vietnamese-heroes-epics.jpg" alt="Vietnamese Heroes Vol. 3 EN" />
-<span class="vw-cover-cap"><b>Vol. 3 · EN+VI</b><em>🧧 Tết 2027</em></span>
+<span class="vw-cover-cap"><b>Vol. 3 · Heroes &amp; Epics</b><em class="is-tet">🧧 Tết 2027</em></span>
 </a>
+</div>
+<div class="vw-shelf-ledge" aria-hidden="true"></div>
 </div>
 </div>
 
@@ -97,13 +121,6 @@ Retrouvez nos éditions bilingues illustrées <strong>Français &amp; Vietnamien
 </div>
 </div>
 </section>
-
-<div class="vw-shelf-tabs" role="group" aria-label="Filtrer les collections">
-<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Toute la Collection (11)</button>
-<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Éditions Françaises FR+VI (4)</button>
-<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 Éditions Anglaises EN+VI (4)</button>
-<button type="button" class="vw-shelf-tab" data-shelf-filter="tp" aria-pressed="false">🏛️ Technocrat Press · 2027 (3)</button>
-</div>
 
 <section class="books-section books-heritage" data-shelf-group="vw-fr" id="editions-francaises">
 <h2><span aria-hidden="true">🇫🇷</span> Éditions Françaises Amazon.fr (Français &amp; Vietnamien)</h2>

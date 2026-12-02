@@ -480,87 +480,236 @@
     }
 
     .vw-visual-shelf {
-        margin: 1.35rem 0 1.15rem;
-        padding: 1.15rem 1.2rem;
-        border: 1px solid var(--border);
+        margin: 1.1rem 0 1.35rem;
+        display: flex;
+        flex-direction: column;
+        gap: 1.25rem;
+    }
+
+    .vw-shelf-tier {
+        padding: 1.25rem 1.35rem 1.05rem;
+        border: 1px solid rgba(198, 151, 44, 0.28);
         border-top: 3px solid #c6972c;
-        border-radius: 14px;
-        background: var(--entry);
+        border-radius: 16px;
+        background: linear-gradient(180deg, #fffdf9 0%, #f8fbfa 100%);
+        box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
+    }
+
+    .vw-shelf-tier-fr {
+        border-color: rgba(13, 148, 136, 0.28);
+        border-top-color: #0f766e;
+        background: linear-gradient(180deg, #f9fefd 0%, #f3faf8 100%);
+    }
+
+    .vw-shelf-tier[hidden] {
+        display: none !important;
+    }
+
+    :root[data-theme="dark"] .vw-shelf-tier,
+    .dark .vw-shelf-tier {
+        background: linear-gradient(180deg, #111927 0%, #0d1522 100%);
+        border-color: rgba(217, 176, 91, 0.30);
+        border-top-color: #d9b05b;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+    }
+
+    :root[data-theme="dark"] .vw-shelf-tier-fr,
+    .dark .vw-shelf-tier-fr {
+        background: linear-gradient(180deg, #0d1d22 0%, #0c1720 100%);
+        border-color: rgba(45, 212, 191, 0.28);
+        border-top-color: #2dd4bf;
     }
 
     .vw-shelf-header {
         display: flex;
         flex-wrap: wrap;
-        align-items: center;
+        align-items: baseline;
         justify-content: space-between;
-        gap: 0.65rem 1rem;
-        margin-bottom: 0.95rem;
+        gap: 0.45rem 1rem;
+        margin-bottom: 1.05rem;
+        padding-bottom: 0.65rem;
+        border-bottom: 1px dashed rgba(148, 163, 184, 0.35);
+    }
+
+    .vw-shelf-header-title {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.45rem 0.65rem;
     }
 
     .vw-shelf-header strong {
-        font-size: 0.95rem;
+        font-size: 1.02rem;
+        font-weight: 800;
+        letter-spacing: -0.01em;
         color: var(--primary);
     }
 
-    .vw-shelf-header span {
-        font-size: 0.82rem;
+    .vw-shelf-count-pill {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.14rem 0.58rem;
+        border-radius: 999px;
+        font-size: 0.72rem;
+        font-weight: 700;
+        color: #92400e;
+        background: rgba(217, 119, 6, 0.11);
+        border: 1px solid rgba(217, 119, 6, 0.28);
+    }
+
+    .vw-shelf-tier-fr .vw-shelf-count-pill {
+        color: #0f766e;
+        background: rgba(13, 148, 136, 0.10);
+        border-color: rgba(13, 148, 136, 0.28);
+    }
+
+    :root[data-theme="dark"] .vw-shelf-count-pill {
+        color: #fcd34d;
+        background: rgba(217, 119, 6, 0.18);
+    }
+
+    :root[data-theme="dark"] .vw-shelf-tier-fr .vw-shelf-count-pill {
+        color: #5eead4;
+        background: rgba(20, 184, 166, 0.16);
+    }
+
+    .vw-shelf-header span.vw-shelf-hint,
+    .vw-shelf-header a.vw-shelf-jump {
+        font-size: 0.81rem;
+        font-weight: 600;
         color: var(--secondary);
+        text-decoration: none;
+    }
+
+    .vw-shelf-header a.vw-shelf-jump:hover {
+        color: var(--primary);
+        text-decoration: underline;
     }
 
     .vw-cover-ribbon {
         display: grid;
-        grid-template-columns: repeat(8, minmax(0, 1fr));
-        gap: 0.62rem;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1.15rem;
         align-items: start;
+    }
+
+    .vw-shelf-ledge {
+        height: 8px;
+        margin: 0.72rem 0 0.1rem;
+        border-radius: 999px;
+        border-top: 2px solid rgba(198, 151, 44, 0.45);
+        background: linear-gradient(180deg, rgba(198, 151, 44, 0.16) 0%, rgba(198, 151, 44, 0.01) 100%);
+        pointer-events: none;
+    }
+
+    .vw-shelf-tier-fr .vw-shelf-ledge {
+        border-top-color: rgba(13, 148, 136, 0.45);
+        background: linear-gradient(180deg, rgba(13, 148, 136, 0.16) 0%, rgba(13, 148, 136, 0.02) 100%);
     }
 
     .vw-cover-tile {
         display: flex;
         flex-direction: column;
-        gap: 0.4rem;
+        gap: 0.55rem;
         text-decoration: none;
         color: var(--primary);
         min-width: 0;
         box-shadow: none !important;
-        transition: transform 0.16s ease;
+        transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .vw-cover-tile:hover {
-        transform: translateY(-3px);
+        transform: translateY(-6px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .vw-cover-tile {
+            transition: none;
+        }
+        .vw-cover-tile:hover {
+            transform: none;
+        }
     }
 
     .vw-cover-tile img {
         width: 100%;
         aspect-ratio: 2 / 3;
         object-fit: cover;
-        border-radius: 6px;
-        border: 1px solid var(--border);
-        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+        border-radius: 7px;
+        border: 1px solid rgba(15, 23, 42, 0.12);
+        box-shadow: 0 12px 24px -6px rgba(15, 23, 42, 0.26), 0 3px 8px rgba(15, 23, 42, 0.12);
         display: block;
         margin: 0 !important;
+        transition: box-shadow 0.22s ease;
+    }
+
+    .vw-cover-tile:hover img {
+        box-shadow: 0 18px 32px -8px rgba(15, 23, 42, 0.34), 0 4px 12px rgba(198, 151, 44, 0.22);
     }
 
     .vw-cover-cap {
         display: flex;
         flex-direction: column;
-        gap: 0.12rem;
-        font-size: 0.72rem;
-        line-height: 1.28;
+        align-items: flex-start;
+        gap: 0.28rem;
+        padding-top: 0.18rem;
+        font-size: 0.82rem;
+        line-height: 1.3;
     }
 
     .vw-cover-cap b {
         color: var(--primary);
         font-weight: 700;
+        width: 100%;
         overflow: hidden;
         text-overflow: ellipsis;
         white-space: nowrap;
     }
 
     .vw-cover-cap em {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.14rem 0.52rem;
+        border-radius: 999px;
         font-style: normal;
-        font-size: 0.68rem;
-        font-weight: 600;
+        font-size: 0.71rem;
+        font-weight: 700;
         color: var(--secondary);
+        background: var(--theme);
+        border: 1px solid var(--border);
+    }
+
+    .vw-cover-cap em.is-live {
+        color: #065f46;
+        background: rgba(16, 185, 129, 0.12);
+        border-color: rgba(16, 185, 129, 0.36);
+    }
+
+    .vw-cover-cap em.is-xmas {
+        color: #9a3412;
+        background: rgba(217, 119, 6, 0.11);
+        border-color: rgba(217, 119, 6, 0.36);
+    }
+
+    .vw-cover-cap em.is-tet {
+        color: #9e2a2b;
+        background: rgba(158, 42, 43, 0.10);
+        border-color: rgba(158, 42, 43, 0.35);
+    }
+
+    :root[data-theme="dark"] .vw-cover-cap em.is-live {
+        color: #6ee7b7;
+        background: rgba(16, 185, 129, 0.18);
+    }
+
+    :root[data-theme="dark"] .vw-cover-cap em.is-xmas {
+        color: #fcd34d;
+        background: rgba(217, 119, 6, 0.20);
+    }
+
+    :root[data-theme="dark"] .vw-cover-cap em.is-tet {
+        color: #fca5a5;
+        background: rgba(185, 28, 28, 0.22);
     }
 
     .vw-shelf-tabs {
@@ -1513,16 +1662,12 @@
 
         .vw-cover-ribbon {
             display: grid;
-            grid-template-columns: none;
-            grid-auto-flow: column;
-            grid-auto-columns: minmax(108px, 28vw);
-            overflow-x: auto;
-            scroll-snap-type: x proximity;
-            padding-bottom: 0.45rem;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1rem 0.85rem;
         }
 
-        .vw-cover-tile {
-            scroll-snap-align: start;
+        .vw-shelf-tier {
+            padding: 1rem 1rem 0.95rem;
         }
     }
 
