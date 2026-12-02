@@ -45,14 +45,14 @@ faqItems:
 <img src="/images/books/vietnamese-myths-and-legends.jpg" alt="Bìa sách Vietnamese Myths and Sacred Legends" class="book-showcase-cover" />
 </div>
 <div>
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Tập 2 · Phát Hành Dịp Lễ Tạ Ơn 2026</p>
+<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Tập 2 · #1 Amazon Best Seller</p>
 <h1>Vietnamese Myths &amp; Sacred Legends (Song Ngữ Anh–Việt)</h1>
 <p class="about-lede">Ba mươi sáu thiên thần thoại dựng trời lập đất, anh hùng giữ nước, sự tích ngày Tết và cổ tích nhiệm màu — kể lại bằng tiếng Anh văn chương và tiếng Việt truyền cảm cùng 41 tranh màu và 72 track audio.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">36 Thần Thoại Song Ngữ · 41 Tranh Màu · Khung Văn Hóa &amp; Bảng Phát Âm · Khổ 6 × 9" &amp; Kindle</p>
+<p class="book-specs" style="margin-top: 0.75rem;">#1 Best Seller mục Children's Asian Folk Tales · #10 Folk &amp; Myth Collections · 41 Tranh Màu · 72 Audio Tracks</p>
 <div class="about-actions" aria-label="Thao tác sách">
 <a href="/demo/myths/" class="book-cta-primary">🎧 Nghe Thử 4 Thần Thoại Miễn Phí</a>
 <a href="https://www.amazon.com/dp/B0HSGS48CS" rel="noopener noreferrer" target="_blank">📖 Bản Sách Giấy Amazon</a>
-<a href="https://www.amazon.com/dp/B0HSCX2G1J" rel="noopener noreferrer" target="_blank">📱 Bản Kindle (Miễn Phí 26–29/11)</a>
+<a href="https://www.amazon.com/dp/B0HSCX2G1J" rel="noopener noreferrer" target="_blank">📱 Bản Kindle Amazon</a>
 <a href="https://www.youtube.com/playlist?list=PLJhiyS5zNcm4" rel="noopener noreferrer" target="_blank">📺 Xem Playlist YouTube</a>
 </div>
 </div>
@@ -122,6 +122,15 @@ faqItems:
 </section>
 
 <section class="about-section">
+<h2><span aria-hidden="true">🏆</span> Dấu Mốc Thực Chứng: #1 Amazon Best Seller (30/11/2026)</h2>
+<p class="books-intro">Trong tuần mở màn Lễ Tạ Ơn (26–29/11/2026), Tập 2 chính thức nối gót Tập 1 chạm đỉnh <strong>#1 Best Seller mục Children's Asian Folk Tales</strong>, đạt <strong>#10 Children's Folk Tales &amp; Myth Collections</strong> và <strong>#53 Fairy Tales</strong> trên Amazon Kindle Store (ASIN: <code>B0HSCX2G1J</code>).</p>
+<figure class="book-gallery-card" style="max-width: 720px;">
+<img src="/images/books/previews/vol2-amazon-rank-1-proof.webp" alt="Ảnh chụp Product Details Amazon xác nhận ASIN B0HSCX2G1J đạt hạng #1 Children's Asian Folk Tales, #10 Children's Folk Tales and Myth Collections và #53 Fairy Tales ngày 30/11/2026" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
+<figcaption><strong>Xếp Hạng Thực Tế Trên Amazon.com · ASIN B0HSCX2G1J (30/11/2026)</strong>#1 Children's Asian Folk Tales · #10 Folk Tales &amp; Myth Collections · #53 Fairy Tales</figcaption>
+</figure>
+</section>
+
+<section class="about-section">
 <h2><span aria-hidden="true">🎧</span> Xem Video &amp; Trải Nghiệm 4 Thần Thoại Miễn Phí</h2>
 <p class="books-intro">Thưởng thức video Thần Trụ Trời bên dưới hoặc bấm vào 4 thẻ truyện để dùng trình nghe song ngữ từng câu kèm <strong>🔁 Loop Line</strong> và chế độ ẩn chữ luyện trí nhớ <strong>👁️ Hide EN / Hide VI</strong>.</p>
 <div class="book-video-wrap">
@@ -159,8 +168,8 @@ faqItems:
 <p>Tập 1 thiên về các mẩu chuyện ngụ ngôn, tiếu lâm ngắn gọn sắc sảo. Tập 2 là 36 thiên huyền tích có dung lượng dài và sâu hơn về cội nguồn vũ trụ, anh hùng lập quốc và cổ tích phép màu kinh điển.</p>
 </details>
 <details class="book-faq-item">
-<summary>Làm sao tải miễn phí bản Kindle dịp Lễ Tạ Ơn?</summary>
-<p>Trong 4 ngày 26–29/11/2026, bạn bấm vào nút Kindle (ASIN B0HSCX2G1J) trên trang này, kiểm tra giá hiển thị $0.00 rồi nhấn "Buy now with 1-Click" để lưu vĩnh viễn vào tài khoản Amazon Kindle của bạn.</p>
+<summary>Ấn bản và kết quả phát hành dịp Lễ Tạ Ơn 2026 trên Amazon?</summary>
+<p>Đợt ra mắt Lễ Tạ Ơn 26–29/11/2026 đã đưa bản Kindle (<code>B0HSCX2G1J</code>) lên hạng #1 Best Seller mục Children's Asian Folk Tales (#10 Folk Tales &amp; Myth Collections). Hiện cả bản Kindle lẫn sách giấy in màu 6 × 9 inch (<code>B0HSGS48CS</code>) đều đang mở bán chính thức toàn cầu.</p>
 </details>
 <details class="book-faq-item">
 <summary>Bản sách giấy tặng đối tác hay gia đình có kích thước nào?</summary>
@@ -173,9 +182,9 @@ faqItems:
 <h2><span aria-hidden="true">📚</span> Khám Phá Tiếp Bộ Sách Vietnamese Waves™</h2>
 <div class="about-actions">
 <a href="/vi/books/vietnamese-folk-tales/">🌾 Tập 1: 60 Truyện Dân Gian &amp; Tiếu Lâm →</a>
-<a href="/vi/books/learn-vietnamese/">🎓 Tập 3: Học Tiếng Việt Qua 30 Tích Cổ →</a>
+<a href="/vi/books/learn-vietnamese/">🎓 Học Tiếng Việt Qua 30 Tích Cổ →</a>
 <a href="/books/">🪷 Quay Lại Tủ Sách</a>
 </div>
 </section>
 
-{{< newsletter uid="book-vol2-vi" tag="vietnamese-waves" variant="vw" kicker="🪷 Gia Đình Độc Giả Vietnamese Waves™" title="Nhận Nhắc Lịch Tải Kindle 0 Đồng (26–29/11) & Truyện Mới" desc="Đăng ký để nhận link tải miễn phí đúng giờ mở sóng Lễ Tạ Ơn cùng truyện kể song ngữ hàng tuần." emailLabel="Email của bạn" placeholder="ten@example.com" button="Đăng Ký Miễn Phí" note="Tuyệt đối không spam · Hủy đăng ký 1 chạm." >}}
+{{< newsletter uid="book-vol2-vi" tag="vietnamese-waves" variant="vw" kicker="🪷 Gia Đình Độc Giả Vietnamese Waves™" title="Nhận Truyện Kể Song Ngữ & Lịch Phát Hành Sách Mới" desc="Đăng ký để nhận truyện kể audio song ngữ hàng tuần và thông báo ưu đãi sớm cho các đầu sách mới dịp Tết." emailLabel="Email của bạn" placeholder="ten@example.com" button="Đăng Ký Miễn Phí" note="Tuyệt đối không spam · Hủy đăng ký 1 chạm." >}}

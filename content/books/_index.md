@@ -40,7 +40,7 @@ Collector-grade illustrated bilingual editions (<strong>English &amp; Vietnamese
 </a>
 <a class="vw-cover-tile" href="/books/vietnamese-myths/">
 <img src="/images/books/vietnamese-myths-and-legends.jpg" alt="Vietnamese Myths and Sacred Legends" />
-<span class="vw-cover-cap"><b>Vol. 2 · EN+VI</b><em>✨ Released Now</em></span>
+<span class="vw-cover-cap"><b>Vol. 2 · EN+VI</b><em>⭐ #1 Amazon</em></span>
 </a>
 <a class="vw-cover-tile" href="/books/learn-vietnamese/">
 <img src="/images/books/learn-vietnamese-stories.jpg" alt="Learn Vietnamese Through Timeless Stories" />
@@ -135,14 +135,14 @@ Sixty timeless village parables and folktales presented side by side — crowned
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-live">✨ Released · Thanksgiving 2026</span>
+<span class="book-badge book-badge-live">⭐ Released · #1 Amazon Best Seller</span>
 <span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
 </div>
 <h3>Vietnamese Myths &amp; Sacred Legends</h3>
 <p class="book-subtitle">36 Timeless Illustrated Stories of Creation, Heroes &amp; Magic — Bilingual Treasury (Volume 2)</p>
-<p class="book-specs">36 Bilingual Myths · 41 Color Plates · 72-Track EN+VI Synced Audio QR · 6 × 9" Paperback &amp; Kindle · Read-Aloud Glossary</p>
+<p class="book-specs">36 Bilingual Myths · 41 Color Plates · 72-Track EN+VI Synced Audio QR · #1 Asian Folk Tales · #10 Folk &amp; Myth Collections</p>
 <p class="book-desc">
-Spanning Lạc Long Quân &amp; Âu Cơ, Sơn Tinh &amp; Thủy Tinh, Thánh Gióng, Hoàn Kiếm Lake, Tấm Cám, and Tết traditions — complete with cultural notes and a 72-track sentence-synced audio companion.
+Crowned <strong>#1 Amazon Best Seller</strong> in <em>Children's Asian Folk Tales</em> (#10 in <em>Folk Tales &amp; Myth Collections</em>), spanning Lạc Long Quân &amp; Âu Cơ, Sơn Tinh &amp; Thủy Tinh, Thánh Gióng, Hoàn Kiếm Lake, Tấm Cám, and Tết traditions with a 72-track synced audio companion.
 </p>
 <div class="book-links">
 <a href="/books/vietnamese-myths/" class="book-cta-primary">📖 Book Page &amp; Previews</a>
@@ -385,7 +385,7 @@ for enterprise architecture advisory, GEM DBA collaboration, or media/review inq
 </a>
 <a class="vw-cover-tile" href="/books/vietnamese-myths/">
 <img src="/images/books/vietnamese-myths-and-legends.jpg" alt="Vietnamese Myths Vol. 2" />
-<span class="vw-cover-cap"><b>Vol. 2 · EN+VI</b><em>✨ Paru</em></span>
+<span class="vw-cover-cap"><b>Vol. 2 · EN+VI</b><em>⭐ N°1 Amazon</em></span>
 </a>
 <a class="vw-cover-tile" href="/books/learn-vietnamese/">
 <img src="/images/books/learn-vietnamese-stories.jpg" alt="Learn Vietnamese EN" />
@@ -561,12 +561,12 @@ La trilogie et méthode originale en anglais et vietnamien publiées mondialemen
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-live">✨ Paru · Thanksgiving 2026</span>
+<span class="book-badge book-badge-live">⭐ Paru · N°1 Amazon Best Seller</span>
 <span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
 </div>
 <h3>Vietnamese Myths &amp; Sacred Legends</h3>
 <p class="book-subtitle">36 Mythes &amp; Légendes Sacrées Illustrés — Trésor Bilingue (Volume 2)</p>
-<p class="book-specs">36 Mythes · 41 Planches Couleur · 72 Pistes Audio EN+VI · Format 6 × 9"</p>
+<p class="book-specs">36 Mythes · 41 Planches Couleur · 72 Pistes Audio EN+VI · N°1 Contes d'Asie · Top 10 Recueils Mythologiques</p>
 <div class="book-links">
 <a href="/books/vietnamese-myths/" class="book-cta-primary">📖 Fiche Complète</a>
 <a href="/demo/myths/">🎧 4 Mythes Gratuits</a>
@@ -685,7 +685,7 @@ Bộ ấn phẩm di sản văn hóa Việt song ngữ minh họa màu (<strong>A
 </a>
 <a class="vw-cover-tile" href="/vi/books/vietnamese-myths/">
 <img src="/images/books/vietnamese-myths-and-legends.jpg" alt="36 Thần Thoại Việt Nam (Tập 2)" />
-<span class="vw-cover-cap"><b>Tập 2 · Anh–Việt</b><em>✨ Đã Ra Mắt</em></span>
+<span class="vw-cover-cap"><b>Tập 2 · Anh–Việt</b><em>⭐ #1 Amazon</em></span>
 </a>
 <a class="vw-cover-tile" href="/vi/books/learn-vietnamese/">
 <img src="/images/books/learn-vietnamese-stories.jpg" alt="Học Tiếng Việt Qua 30 Tích Cổ" />
@@ -777,12 +777,12 @@ Dòng sách sưu tầm khổ 6 × 9 inch in màu chuẩn 300 DPI kết hợp vă
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-live">✨ Đã Phát Hành · Lễ Tạ Ơn 2026</span>
+<span class="book-badge book-badge-live">⭐ Đã Phát Hành · #1 Amazon Best Seller</span>
 <span class="book-lang-tag">🇬🇧 Anh &amp; Việt</span>
 </div>
 <h3>Vietnamese Myths &amp; Sacred Legends</h3>
 <p class="book-subtitle">36 Huyền Tích Lập Quốc, Anh Hùng &amp; Phép Màu — Hợp Tuyển Song Ngữ (Tập 2)</p>
-<p class="book-specs">36 Thần Thoại · 41 Tranh Màu · 72 Track Audio EN+VI · Khổ 6 × 9" &amp; Kindle</p>
+<p class="book-specs">36 Thần Thoại · 41 Tranh Màu · 72 Track Audio EN+VI · #1 Asian Folk Tales · Top 10 Collections</p>
 <div class="book-links">
 <a href="/vi/books/vietnamese-myths/" class="book-cta-primary">📖 Xem Trang Sách</a>
 <a href="/demo/myths/">🎧 Nghe Thử 4 Thần Thoại</a>

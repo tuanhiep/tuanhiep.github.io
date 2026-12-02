@@ -47,14 +47,14 @@ faqItems:
 <img src="/images/books/vietnamese-myths-and-legends.jpg" alt="Cover of Vietnamese Myths and Sacred Legends" class="book-showcase-cover" />
 </div>
 <div>
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Volume 2 · Released Thanksgiving 2026</p>
+<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Volume 2 · #1 Amazon Best Seller</p>
 <h1>Vietnamese Myths &amp; Sacred Legends</h1>
 <p class="about-lede">Thirty-six illustrated tales of creation, mountain gods, golden turtles, moon lanterns, and quiet compassion — told in literary English and lyrical Vietnamese with 72 synced audio tracks.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">36 Bilingual Myths · 41 Color Plates · Heritage &amp; Mythic Soul Notes · 6 × 9" Collector Paperback &amp; Kindle</p>
+<p class="book-specs" style="margin-top: 0.75rem;">#1 Best Seller in Children's Asian Folk Tales · #10 Folk Tales &amp; Myth Collections · 41 Color Plates · 72 Audio Tracks</p>
 <div class="about-actions" aria-label="Book Actions">
 <a href="/demo/myths/" class="book-cta-primary">🎧 Try 4 Myths Free Live</a>
 <a href="https://www.amazon.com/dp/B0HSGS48CS" rel="noopener noreferrer" target="_blank">📖 Paperback on Amazon</a>
-<a href="https://www.amazon.com/dp/B0HSCX2G1J" rel="noopener noreferrer" target="_blank">📱 Kindle Edition (Free Nov 26–29)</a>
+<a href="https://www.amazon.com/dp/B0HSCX2G1J" rel="noopener noreferrer" target="_blank">📱 Kindle Edition</a>
 <a href="https://www.youtube.com/playlist?list=PLJhiyS5zNcm4" rel="noopener noreferrer" target="_blank">📺 Watch YouTube Playlist</a>
 </div>
 </div>
@@ -124,6 +124,15 @@ faqItems:
 </section>
 
 <section class="about-section">
+<h2><span aria-hidden="true">🏆</span> Amazon #1 Best Seller Milestone (Verified Nov 30, 2026)</h2>
+<p class="books-intro">During its global Thanksgiving debut week (Nov 26–29, 2026), Volume 2 joined Volume 1 at <strong>#1 in Children's Asian Folk Tales</strong>, climbing to <strong>#10 in Children's Folk Tales &amp; Myth Collections</strong> and <strong>#53 in Fairy Tales (Kindle Store)</strong> (ASIN: <code>B0HSCX2G1J</code>).</p>
+<figure class="book-gallery-card" style="max-width: 720px;">
+<img src="/images/books/previews/vol2-amazon-rank-1-proof.webp" alt="Amazon.com Product Details screenshot showing ASIN B0HSCX2G1J ranked #1 in Children's Asian Folk Tales, #10 in Children's Folk Tales and Myth Collections, and #53 in Fairy Tales" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
+<figcaption><strong>Amazon.com Verified Ranking · ASIN B0HSCX2G1J (Nov 30, 2026)</strong>#1 Children's Asian Folk Tales · #10 Folk Tales &amp; Myth Collections · #53 Fairy Tales</figcaption>
+</figure>
+</section>
+
+<section class="about-section">
 <h2><span aria-hidden="true">🎧</span> Watch &amp; Experience 4 Myths Free Live</h2>
 <p class="books-intro">Watch Myth 01 on YouTube below, or jump directly into the sentence-synced bilingual player to explore narration speeds, line looping, and active-recall masking.</p>
 <div class="book-video-wrap">
@@ -166,7 +175,7 @@ faqItems:
 </details>
 <details class="book-faq-item">
 <summary>What editions and ASINs are live on Amazon?</summary>
-<p>Collector Full-Color Paperback 6 × 9" (ASIN: B0HSGS48CS) and Kindle eBook (ASIN: B0HSCX2G1J), scheduled for a free Thanksgiving Kindle promotion November 26–29, 2026.</p>
+<p>Collector Full-Color Paperback 6 × 9" (ASIN: B0HSGS48CS) and Kindle eBook (ASIN: B0HSCX2G1J) — crowned #1 Amazon Best Seller in Children's Asian Folk Tales during Thanksgiving Launch Week (Nov 26–29, 2026) and available globally year-round.</p>
 </details>
 </div>
 </section>
@@ -175,11 +184,11 @@ faqItems:
 <h2><span aria-hidden="true">📚</span> Continue Exploring Vietnamese Waves™</h2>
 <div class="about-actions">
 <a href="/books/vietnamese-folk-tales/">🌾 Volume 1: 60 Vietnamese Folk Tales →</a>
-<a href="/books/learn-vietnamese/">🎓 Volume 3: Learn Vietnamese Through Stories →</a>
+<a href="/books/learn-vietnamese/">🎓 Learn Vietnamese Through Stories →</a>
 <a href="/books/">🪷 All Technocrat Press Books</a>
 </div>
 </section>
 
-{{< newsletter uid="book-vol2-en" tag="vietnamese-waves" variant="vw" kicker="🪷 Vietnamese Waves™ Reader Circle" title="Get Thanksgiving Promo Reminder & New Narrated Myths" desc="Join readers worldwide receiving free bilingual audio stories and seasonal $0.00 Kindle launch notifications." emailLabel="Your email address" placeholder="reader@example.com" button="Join Free Circle" note="Zero spam · Unsubscribe anytime." >}}
+{{< newsletter uid="book-vol2-en" tag="vietnamese-waves" variant="vw" kicker="🪷 Vietnamese Waves™ Reader Circle" title="Get Free Bilingual Audio Stories & New Book Launches" desc="Join readers worldwide receiving free bilingual narrated myths, seasonal gift editions, and early launch alerts." emailLabel="Your email address" placeholder="reader@example.com" button="Join Free Circle" note="Zero spam · Unsubscribe anytime." >}}
 
 </div>

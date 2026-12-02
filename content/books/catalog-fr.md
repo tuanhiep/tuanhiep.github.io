@@ -62,7 +62,7 @@ Retrouvez nos éditions bilingues illustrées <strong>Français &amp; Vietnamien
 </a>
 <a class="vw-cover-tile" href="/books/vietnamese-myths/">
 <img src="/images/books/vietnamese-myths-and-legends.jpg" alt="Vietnamese Myths Vol. 2 EN" />
-<span class="vw-cover-cap"><b>Vol. 2 · EN+VI</b><em>✨ Paru Nov 26</em></span>
+<span class="vw-cover-cap"><b>Vol. 2 · EN+VI</b><em>⭐ N°1 Amazon</em></span>
 </a>
 <a class="vw-cover-tile" href="/books/learn-vietnamese/">
 <img src="/images/books/learn-vietnamese-stories.jpg" alt="Learn Vietnamese Stories EN" />
@@ -238,12 +238,12 @@ La série originale <strong>English &amp; Vietnamese</strong> — dont le Volume
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-live">✨ Paru · Thanksgiving 2026</span>
+<span class="book-badge book-badge-live">⭐ Paru · N°1 Amazon Best Seller</span>
 <span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
 </div>
 <h3>Vietnamese Myths &amp; Sacred Legends</h3>
 <p class="book-subtitle">36 Mythes &amp; Légendes Sacrées — Édition Bilingue EN+VI (Volume 2)</p>
-<p class="book-specs">36 Mythes · 41 Planches Couleur · 72 Pistes Audio EN+VI · Format 6 × 9" Broché &amp; Kindle</p>
+<p class="book-specs">36 Mythes · 41 Planches Couleur · 72 Pistes Audio EN+VI · N°1 Contes d'Asie · Top 10 Recueils Mythologiques</p>
 <div class="book-links">
 <a href="/books/vietnamese-myths/" class="book-cta-primary">📖 Fiche Complète</a>
 <a href="/demo/myths/">🎧 4 Mythes EN+VI Gratuits</a>

@@ -127,6 +127,15 @@ faqItems:
 </section>
 
 <section class="about-section">
+<h2><span aria-hidden="true">🏆</span> L'Édition Originale EN déjà N°1 Best Seller sur Amazon.com</h2>
+<p class="books-intro">Lancée pour Thanksgiving (26–29 nov. 2026), la version anglo-vietnamienne (<code>B0HSCX2G1J</code>) s'est hissée au <strong>N°1 Children's Asian Folk Tales</strong>, <strong>N°10 Folk Tales &amp; Myth Collections</strong> et <strong>N°53 Fairy Tales</strong> — préfigurant la sortie de cette édition française à Noël 2026.</p>
+<figure class="book-gallery-card" style="max-width: 720px;">
+<img src="/images/books/previews/vol2-amazon-rank-1-proof.webp" alt="Preuve Amazon.com : édition EN B0HSCX2G1J classée N°1 Children's Asian Folk Tales et N°10 Folk Tales and Myth Collections" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
+<figcaption><strong>Classement Vérifié Amazon.com · ASIN B0HSCX2G1J (30 nov. 2026)</strong>N°1 Children's Asian Folk Tales · N°10 Folk Tales &amp; Myth Collections · N°53 Fairy Tales</figcaption>
+</figure>
+</section>
+
+<section class="about-section">
 <h2><span aria-hidden="true">🎧</span> Écoutez 4 Mythes Français–Vietnamien Gratuitement</h2>
 <p class="books-intro">Testez le lecteur bilingue FR + VI synchronisé phrase par phrase avec vitesses 0,75× / 1,0× / 1,15×, boucle de répétition et masquage bilingue.</p>
 <div class="book-demo-grid">
