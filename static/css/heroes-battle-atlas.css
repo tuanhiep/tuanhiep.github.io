@@ -96,10 +96,19 @@
 
 .hba-body {
     padding: 1.1rem 1.2rem 1.2rem;
+    display: grid;
 }
 
-.hba-panel[hidden] {
-    display: none;
+.hba-panel {
+    grid-area: 1 / 1;
+    min-width: 0;
+    transition: opacity 0.16s ease;
+}
+
+.hba-panel.is-hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
 }
 
 .hba-sim-grid {
@@ -172,8 +181,9 @@
 .hba-label-row {
     display: flex;
     justify-content: space-between;
-    align-items: baseline;
+    align-items: center;
     gap: 0.5rem;
+    min-height: 2.35rem;
     font-size: 0.82rem;
     font-weight: 600;
     color: #efe3c4;
@@ -188,6 +198,8 @@
     color: #f8de96;
     font-size: 0.78rem;
     font-weight: 700;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 /* Native Accessible Range Slider */
@@ -274,7 +286,20 @@
 .hba-btn-row {
     display: flex;
     flex-wrap: wrap;
+    align-content: flex-start;
     gap: 0.42rem;
+}
+
+@container battle-atlas (min-width: 680px) {
+    .hba-btn-row {
+        min-height: 5.25rem;
+    }
+    .hba-metric {
+        min-height: 6rem;
+    }
+    .hba-brief {
+        min-height: 7.9em;
+    }
 }
 
 .hba-btn {

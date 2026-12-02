@@ -691,11 +691,11 @@
                            '<text x="' + (n.x + (idx >= 3 ? -86 : 14)) + '" y="' + (n.y + (idx >= 3 ? -12 : 18)) + '" fill="' + (on ? '#fff6db' : '#94a3b8') + '" font-size="11" font-weight="700">' + n.lbl + '</text>';
                 }).join("") +
                 // Wet-straw rolling shield icon box bottom-right
-                '<rect x="360" y="255" width="252" height="106" rx="10" fill="rgba(12,30,58,0.9)" stroke="#d9b05b" stroke-width="1.5"/>' +
-                '<text x="376" y="278" fill="#f7de9b" font-size="11.5" font-weight="700">' + (isFr ? "🛡 Tactique Ngọc Hồi (5e matin)" : "🛡 Ngọc Hồi Shield Module (5th Dawn)") + '</text>' +
-                '<rect x="382" y="294" width="44" height="38" rx="4" fill="' + (state.wetShields ? '#785a28' : '#334155') + '" stroke="' + (state.wetShields ? '#60a5fa' : '#f87171') + '" stroke-width="2"/>' +
-                '<path d="M 438 308 L 520 308" stroke="#fca5a5" stroke-width="2" stroke-dasharray="4 3"/>' +
-                '<text x="438" y="328" fill="#cbd5e1" font-size="10.5">' + (state.wetShields ? (isFr ? "Paille mouillée : absorbe tirs !" : "Water-soaked straw absorbs musket fire!") : (isFr ? "Assaut sans bouclier : pertes !" : "Exposed charge into cannon fire!")) + '</text>' +
+                '<rect x="334" y="255" width="286" height="106" rx="10" fill="rgba(12,30,58,0.9)" stroke="#d9b05b" stroke-width="1.5"/>' +
+                '<text x="350" y="278" fill="#f7de9b" font-size="11.5" font-weight="700">' + (isFr ? "🛡 Tactique Ngọc Hồi (5e matin)" : "🛡 Ngọc Hồi Shield Module (5th Dawn)") + '</text>' +
+                '<rect x="352" y="294" width="44" height="38" rx="4" fill="' + (state.wetShields ? '#785a28' : '#334155') + '" stroke="' + (state.wetShields ? '#60a5fa' : '#f87171') + '" stroke-width="2"/>' +
+                '<path d="M 408 308 L 510 308" stroke="#fca5a5" stroke-width="2" stroke-dasharray="4 3"/>' +
+                '<text x="408" y="328" fill="#cbd5e1" font-size="10.5">' + (state.wetShields ? (isFr ? "Paille mouillée : absorbe tirs !" : "Wet straw absorbs musket fire!") : (isFr ? "Assaut exposé sans bouclier !" : "Exposed charge to cannon fire!")) + '</text>' +
                 '</svg>';
 
             hudEl.innerHTML =
@@ -766,7 +766,7 @@
             '<div class="hba-hud"></div>' +
             '</div>' +
             '</div>' +
-            '<div class="hba-panel" data-hba-panel="quiz" hidden>' +
+            '<div class="hba-panel is-hidden" data-hba-panel="quiz">' +
             '<div class="hba-quiz-box">' +
             '<p class="hba-quiz-prompt"></p>' +
             '<div class="hba-quiz-opts"></div>' +
@@ -784,9 +784,12 @@
             ctx.shell.appendChild(card);
         }
 
-        // Tabs behavior
+        // Tabs behavior (zero-CLS locked height via grid stack + inert)
         var tabBtns = Array.from(card.querySelectorAll("[data-hba-tab]"));
         var panels = Array.from(card.querySelectorAll("[data-hba-panel]"));
+        panels.forEach(function (p) {
+            p.inert = p.classList.contains("is-hidden");
+        });
         tabBtns.forEach(function (btn) {
             btn.addEventListener("click", function () {
                 var target = btn.getAttribute("data-hba-tab");
@@ -796,7 +799,9 @@
                     b.setAttribute("aria-selected", on ? "true" : "false");
                 });
                 panels.forEach(function (p) {
-                    p.hidden = p.getAttribute("data-hba-panel") !== target;
+                    var isMatch = p.getAttribute("data-hba-panel") === target;
+                    p.classList.toggle("is-hidden", !isMatch);
+                    p.inert = !isMatch;
                 });
             });
         });
