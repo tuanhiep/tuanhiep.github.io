@@ -9,7 +9,8 @@
       <stop offset="100%" stop-color="#0284C7"/>
     </linearGradient>
     <linearGradient id="orangeCrest" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="42%" stop-color="#FBBF24"/>
       <stop offset="100%" stop-color="#EA580C"/>
     </linearGradient>
     <linearGradient id="bronzeBg" x1="0" y1="0" x2="1" y2="1">
@@ -20,17 +21,52 @@
       <stop offset="0%" stop-color="#FFFBEB"/>
       <stop offset="100%" stop-color="#E0F2FE"/>
     </linearGradient>
+    <radialGradient id="haloGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#FDE047" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="haloTealGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.9"/>
+      <stop offset="52%" stop-color="#5EEAD4" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
     <clipPath id="clipEmblem"><circle cx="140" cy="124" r="102"/></clipPath>
   </defs>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .lac-wing { transform-origin: 96px 118px; animation: lacWing 4s ease-in-out infinite; }
-      .lac-tail { transform-origin: 68px 128px; animation: lacTail 4s ease-in-out infinite; }
-      .lac-lantern { transform-origin: 212px 28px; animation: lacSwing 4s ease-in-out infinite; }
-      .lac-steam { animation: lacFloat 4s ease-in-out infinite; }
+      .lac-crest { transform-origin: 105px 52px; animation: lacCrest 1.75s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; }
+      .lac-wing { transform-origin: 96px 118px; animation: lacWing 1.65s ease-in-out infinite; }
+      .lac-wing-r { transform-origin: 96px 118px; animation: lacWingRightFast 1.65s ease-in-out infinite; }
+      .lac-tail { transform-origin: 68px 128px; animation: lacTail 1.85s ease-in-out infinite; }
+      .lac-motion { transform-origin: 116px 124px; animation: lacFloatActive 2.2s ease-in-out infinite; }
+      .lac-sun { transform-origin: 128px 130px; animation: lacSunSpin 8s linear infinite; }
+      .lac-aura { transform-box: fill-box; transform-origin: center; animation: lacAuraPulse 2.4s ease-in-out infinite; }
+      .lac-aura-rays { animation: lacSpinSlow 14s linear infinite; }
+      .lac-drum-rays { animation: lacSpinSlow 18s linear infinite; }
+      .lac-sparkle { transform-box: fill-box; transform-origin: center; animation: lacTwinkle 1.6s ease-in-out infinite; }
+      .lac-lantern { transform-origin: 10px -16px; animation: lacSwing 2.2s ease-in-out infinite; }
+      .lac-steam { animation: lacFloatSteam 2.2s ease-in-out infinite; }
     }
-    @keyframes lacWing { 0%,100%{ transform: rotate(0deg); } 50%{ transform: rotate(-6deg); } }
-    @keyframes lacTail { 0%,100%{ transform: rotate(0deg); } 50%{ transform: rotate(3.5deg); } }
-    @keyframes lacSwing { 0%,100%{ transform: rotate(-2deg); } 50%{ transform: rotate(2deg); } }
-    @keyframes lacFloat { 0%,100%{ transform: translateY(0px); opacity:.85; } 50%{ transform: translateY(-4px); opacity:.4; } }
-  </style><path d="M 30 180 C 70 168, 108 188, 150 176 C 174 170, 190 178, 200 174" fill="none" stroke="#BAE6FD" stroke-width="3.2" stroke-linecap="round"/><g class="lac-rig"><g class="lac-tail"><path d="M 68 122 C 36 120, 18 100, 12 78 C 28 89, 46 92, 65 96 Z" fill="url(#waBody)"/><path d="M 68 134 C 34 140, 13 125, 8 106 C 28 117, 46 116, 68 114 Z" fill="url(#waTailMid)"/><path d="M 74 144 C 44 157, 24 149, 16 133 C 34 140, 52 138, 74 132 Z" fill="#1E3A8A" opacity="0.92"/></g><g class="lac-crest"><path d="M 114 44 C 94 14, 54 14, 32 28 C 60 30, 82 40, 98 58 Z" fill="url(#orangeCrest)"/></g><g class="lac-torso"><ellipse cx="116" cy="112" rx="48" ry="52" fill="url(#waBody)"/><ellipse cx="126" cy="122" rx="32" ry="36" fill="#FFFBEB"/><circle cx="128" cy="130" r="12" fill="none" stroke="#D97706" stroke-width="1.4" stroke-dasharray="3 2.5" opacity="0.72"/><circle cx="128" cy="130" r="4.8" fill="#F59E0B" opacity="0.82"/><path d="M 106 163 L 104 172 M 130 163 L 130 172" stroke="#D97706" stroke-width="2.6" stroke-linecap="round"/></g><g class="lac-face"><path d="M 111 71 Q 121 66 130 72" fill="none" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/><circle cx="121" cy="84" r="9.4" fill="#0F172A"/><circle cx="125" cy="82" r="3.4" fill="#FFFFFF"/><circle cx="149" cy="84" r="8.0" fill="#0F172A"/><circle cx="152" cy="82" r="2.8" fill="#FFFFFF"/><ellipse cx="109" cy="96" rx="6" ry="3.6" fill="#FCA5A5" opacity="0.65"/><path d="M 135 86 C 154 83, 174 88, 180 96 C 166 102, 148 103, 134 98 Z" fill="url(#orangeCrest)" stroke="#C2410C" stroke-width="1"/></g><g class="lac-wing"><path d="M 86 104 C 66 94, 52 108, 56 128 C 60 144, 82 146, 102 134 C 94 128, 92 118, 96 110 C 102 106, 98 118, 110 118 C 118 118, 116 104, 102 98 Z" fill="#38BDF8" stroke="#0284C7" stroke-width="1.4"/><path d="M 64 122 C 74 114, 84 116, 92 124" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/></g><g class="lac-book" transform="translate(148, 126)"><path d="M 2 6 L 22 10 L 42 6 L 42 32 L 22 36 L 2 32 Z" fill="#FFFBEB" stroke="#1E3A8A" stroke-width="2"/><line x1="22" y1="10" x2="22" y2="36" stroke="#1E3A8A" stroke-width="1.8"/><line x1="7" y1="16" x2="17" y2="18" stroke="#0D9488" stroke-width="1.6"/><line x1="27" y1="18" x2="37" y2="16" stroke="#D97706" stroke-width="1.6"/></g></g></svg>
+    @keyframes lacCrest { 0%,100%{ transform: rotate(-2deg) scaleY(1); } 35%{ transform: rotate(-11deg) scaleY(1.06); } 70%{ transform: rotate(8deg) scaleY(0.96); } }
+    @keyframes lacCrestDance { 0%,100%{ transform: rotate(0deg) scale(1); } 25%{ transform: rotate(-14deg) scale(1.08, 0.94); } 55%{ transform: rotate(10deg) scale(0.95, 1.09); } 80%{ transform: rotate(-8deg) scale(1.04, 0.98); } }
+    @keyframes lacCrestCalm { 0%,100%{ transform: rotate(0deg); } 50%{ transform: rotate(-3.5deg); } }
+    @keyframes lacWing { 0%,100%{ transform: rotate(2deg); } 50%{ transform: rotate(-15deg); } }
+    @keyframes lacWingFast { 0%,100%{ transform: rotate(6deg); } 50%{ transform: rotate(-22deg); } }
+    @keyframes lacWingRightFast { 0%,100%{ transform: rotate(-6deg); } 50%{ transform: rotate(22deg); } }
+    @keyframes lacWingCalm { 0%,100%{ transform: rotate(0deg); } 50%{ transform: rotate(-5deg); } }
+    @keyframes lacTail { 0%,100%{ transform: rotate(-5deg); } 50%{ transform: rotate(9deg); } }
+    @keyframes lacTailFast { 0%,100%{ transform: rotate(-8deg); } 50%{ transform: rotate(13deg); } }
+    @keyframes lacTailCalm { 0%,100%{ transform: rotate(0deg); } 50%{ transform: rotate(3.5deg); } }
+    @keyframes lacFloatActive { 0%,100%{ transform: translateY(0px) rotate(0deg); } 50%{ transform: translateY(-5px) rotate(-1.6deg); } }
+    @keyframes lacBounceHigh { 0%,100%{ transform: translateY(1px) scale(1); } 45%{ transform: translateY(-9px) scale(1.04) rotate(-2.5deg); } 72%{ transform: translateY(-2px) scale(0.99) rotate(1.8deg); } }
+    @keyframes lacFloatGentle { 0%,100%{ transform: translateY(0px); } 50%{ transform: translateY(-3px); } }
+    @keyframes lacSunSpin { from{ transform: rotate(0deg); } to{ transform: rotate(360deg); } }
+    @keyframes lacSpinSlow { from{ transform: rotate(0deg); } to{ transform: rotate(360deg); } }
+    @keyframes lacAuraPulse { 0%,100%{ transform: scale(0.96); opacity:0.86; } 50%{ transform: scale(1.06); opacity:1; } }
+    @keyframes lacTwinkle { 0%,100%{ transform: scale(0.8) rotate(0deg); opacity:0.75; } 50%{ transform: scale(1.3) rotate(22deg); opacity:1; } }
+    @keyframes lacConfetti { 0%,100%{ transform: translateY(0px) rotate(0deg); opacity:0.95; } 50%{ transform: translateY(-7px) rotate(14deg); opacity:1; } }
+    @keyframes lacBurstPulse { 0%{ transform: scale(0.84); opacity:0.95; } 75%{ transform: scale(1.16); opacity:0.35; } 100%{ transform: scale(1.2); opacity:0; } }
+    @keyframes lacSwing { 0%,100%{ transform: rotate(-7deg); } 50%{ transform: rotate(7deg); } }
+    @keyframes lacFloatSteam { 0%,100%{ transform: translateY(0px); opacity:.9; } 50%{ transform: translateY(-7px); opacity:.38; } }
+  </style><path d="M 30 180 C 70 168, 108 188, 150 176 C 174 170, 190 178, 200 174" fill="none" stroke="#BAE6FD" stroke-width="3.2" stroke-linecap="round"/><g class="lac-rig"><g class="lac-motion"><g class="lac-tail"><path d="M 68 122 C 36 120, 18 100, 12 78 C 28 89, 46 92, 65 96 Z" fill="url(#waBody)"/><path d="M 68 134 C 34 140, 13 125, 8 106 C 28 117, 46 116, 68 114 Z" fill="url(#waTailMid)"/><path d="M 74 144 C 44 157, 24 149, 16 133 C 34 140, 52 138, 74 132 Z" fill="#1E3A8A" opacity="0.92"/></g><g class="lac-crest"><path d="M 114 44 C 94 12, 52 12, 30 27 C 59 29, 82 40, 98 58 Z" fill="url(#orangeCrest)"/><path d="M 103 44 C 85 24, 58 22, 42 29" fill="none" stroke="#FEF9C3" stroke-width="2" stroke-linecap="round" opacity="0.72"/></g><g class="lac-torso"><ellipse cx="116" cy="112" rx="48" ry="52" fill="url(#waBody)"/><ellipse cx="126" cy="122" rx="32" ry="36" fill="#FFFBEB"/><g class="lac-sun"><circle cx="128" cy="130" r="13.5" fill="#FDE047" opacity="0.28"/><circle cx="128" cy="130" r="11.5" fill="none" stroke="#D97706" stroke-width="1.6" stroke-dasharray="3 2.5" opacity="0.88"/><circle cx="128" cy="130" r="5.2" fill="#F59E0B" opacity="0.95"/></g><path d="M 106 163 L 104 172 M 130 163 L 130 172" stroke="#D97706" stroke-width="2.6" stroke-linecap="round"/></g><g class="lac-face"><path d="M 111 71 Q 121 66 130 72" fill="none" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/><circle cx="121" cy="84" r="9.4" fill="#0F172A"/><circle cx="125" cy="82" r="3.4" fill="#FFFFFF"/><circle cx="149" cy="84" r="8.0" fill="#0F172A"/><circle cx="152" cy="82" r="2.8" fill="#FFFFFF"/><ellipse cx="108" cy="96" rx="6.6" ry="4" fill="#FB7185" opacity="0.68"/><path d="M 135 86 C 154 83, 174 88, 180 96 C 166 102, 148 103, 134 98 Z" fill="url(#orangeCrest)" stroke="#C2410C" stroke-width="1"/></g><g class="lac-wing"><path d="M 86 104 C 66 94, 52 108, 56 128 C 60 144, 82 146, 102 134 C 94 128, 92 118, 96 110 C 102 106, 98 118, 110 118 C 118 118, 116 104, 102 98 Z" fill="#38BDF8" stroke="#0284C7" stroke-width="1.4"/><path d="M 64 122 C 74 114, 84 116, 92 124" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/></g><g class="lac-book" transform="translate(148, 126)"><path d="M 2 6 L 22 10 L 42 6 L 42 32 L 22 36 L 2 32 Z" fill="#FFFBEB" stroke="#1E3A8A" stroke-width="2"/><line x1="22" y1="10" x2="22" y2="36" stroke="#1E3A8A" stroke-width="1.8"/><line x1="7" y1="16" x2="17" y2="18" stroke="#0D9488" stroke-width="1.6"/><line x1="27" y1="18" x2="37" y2="16" stroke="#D97706" stroke-width="1.6"/></g></g></g></svg>

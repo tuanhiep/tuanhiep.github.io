@@ -630,13 +630,20 @@
         width: 112px;
         height: 112px;
         border-radius: 16px;
-        background: #faf8f4;
-        border: 2px solid rgba(217, 176, 91, 0.6);
+        background: radial-gradient(circle at center, #fffbeb 0%, #faf8f4 70%, #fef3c7 100%);
+        border: 2px solid rgba(245, 158, 11, 0.72);
         display: grid;
         place-items: center;
         padding: 6px;
         overflow: hidden;
-        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+        cursor: pointer;
+        box-shadow: 0 0 22px rgba(251, 191, 36, 0.34), 0 8px 20px rgba(15, 23, 42, 0.08);
+        transition: transform 0.2s ease, box-shadow 0.25s ease;
+    }
+
+    .vw-mascot-stage:hover {
+        transform: translateY(-3px) scale(1.04);
+        box-shadow: 0 0 30px rgba(245, 158, 11, 0.56), 0 10px 24px rgba(13, 148, 136, 0.18);
     }
 
     .post-content .vw-mascot-hero,
@@ -652,12 +659,34 @@
     }
 
     @media (prefers-reduced-motion: no-preference) {
+        .vw-mascot-stage {
+            animation: vaLacBookHalo 2.6s ease-in-out infinite;
+        }
+        .vw-mascot-hero {
+            animation: vaLacBookFloat 2.4s ease-in-out infinite;
+        }
         .vw-mascot-hero:hover {
-            animation: vaLacBookFloat 4s ease-in-out infinite;
+            animation: vaLacBookBounce 1.15s cubic-bezier(0.34, 1.56, 0.64, 1) infinite;
+        }
+        .vw-mascot-stage.is-burst {
+            animation: vaLacBookBurst 0.52s cubic-bezier(0.34, 1.56, 0.64, 1) 1 !important;
+        }
+        @keyframes vaLacBookHalo {
+            0%, 100% { box-shadow: 0 0 16px rgba(251, 191, 36, 0.28), 0 8px 18px rgba(15, 23, 42, 0.08); }
+            50% { box-shadow: 0 0 28px rgba(250, 204, 21, 0.54), 0 10px 22px rgba(13, 148, 136, 0.16); }
         }
         @keyframes vaLacBookFloat {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-3px); }
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-4.5px) rotate(-1.6deg) scale(1.03); }
+        }
+        @keyframes vaLacBookBounce {
+            0%, 100% { transform: translateY(0px) scale(1); }
+            45% { transform: translateY(-7px) scale(1.08) rotate(-2.5deg); }
+        }
+        @keyframes vaLacBookBurst {
+            0% { transform: scale(0.88); }
+            45% { transform: scale(1.12) rotate(-2.5deg); }
+            100% { transform: scale(1) rotate(0deg); }
         }
     }
 
@@ -2454,15 +2483,18 @@
 
     .va-lac-stage {
         flex-shrink: 0;
-        width: 72px;
-        height: 72px;
-        border-radius: 12px;
-        background: #faf8f4;
-        border: 1.5px solid rgba(217, 176, 91, 0.55);
+        width: 76px;
+        height: 76px;
+        border-radius: 14px;
+        background: radial-gradient(circle at center, #fffbeb 0%, #faf8f4 68%, #fef3c7 100%);
+        border: 2px solid rgba(245, 158, 11, 0.72);
         display: grid;
         place-items: center;
         overflow: hidden;
         padding: 3px;
+        cursor: pointer;
+        box-shadow: 0 0 18px rgba(251, 191, 36, 0.34), 0 6px 14px rgba(13, 148, 136, 0.14);
+        transition: transform 0.2s ease, box-shadow 0.25s ease;
     }
 
     body.va-bedtime .va-lac-stage {
@@ -2478,13 +2510,24 @@
     }
 
     @media (prefers-reduced-motion: no-preference) {
+        .va-lac-stage {
+            animation: vaLacAuraIdle 2.6s ease-in-out infinite;
+        }
         .va-lac-companion.is-playing .va-lac-stage,
         .vw-mascot-hero:hover {
-            animation: vaLacFloat 4s ease-in-out infinite;
+            animation: vaLacFloat 1.55s cubic-bezier(0.34, 1.56, 0.64, 1) infinite;
+        }
+        .va-lac-stage.is-burst {
+            animation: vaLacBookBurst 0.52s cubic-bezier(0.34, 1.56, 0.64, 1) 1 !important;
+        }
+        @keyframes vaLacAuraIdle {
+            0%, 100% { transform: translateY(0px); box-shadow: 0 0 14px rgba(251, 191, 36, 0.28), 0 4px 12px rgba(13, 148, 136, 0.12); }
+            50% { transform: translateY(-3px); box-shadow: 0 0 24px rgba(250, 204, 21, 0.48), 0 8px 16px rgba(13, 148, 136, 0.2); }
         }
         @keyframes vaLacFloat {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-3px); }
+            0%, 100% { transform: translateY(0px) scale(1) rotate(0deg); }
+            42% { transform: translateY(-6px) scale(1.06) rotate(-2deg); }
+            72% { transform: translateY(-2px) scale(1.03) rotate(2deg); }
         }
     }
 
@@ -2614,56 +2657,84 @@ document.addEventListener("DOMContentLoaded", function () {
     let bedtimeTimerId = null;
     let bedtimeRemaining = 0;
 
-    // Level-4 Little Lạc Audio-Sync Companion (4s Cinemagraph + Reactive Emotions)
+    // Level-4 Little Lạc Audio-Sync Companion (Living Radiance + Reactive Joy Emotions)
     const LAC_POSES = isFr ? {
-        trong_dong: { src: "/images/mascot/01_emblem_trong_dong.svg", label: "🏮 Emblème Đông Sơn", note: "Touchez Lecture ou n'importe quelle phrase pour lire avec Little Lạc !" },
+        trong_dong: { src: "/images/mascot/01_emblem_trong_dong.svg", label: "🏮 Emblème Đông Sơn", note: "Touchez Lecture ou cliquez sur Little Lạc pour voir son halo lumineux !" },
         halong: { src: "/images/mascot/02_emblem_halong_lotus.svg", label: "🏔️ Baie d'Hạ Long", note: "Baie d'Hạ Long, lotus rose & vagues océanes." },
         non_la: { src: "/images/mascot/14_culture_non_la.svg", label: "👒 Nón Lá", note: "Little Lạc coiffé du chapeau conique traditionnel Nón Lá." },
         pho: { src: "/images/mascot/15_culture_pho_bowl.svg", label: "🍜 Phở Fumant", note: "Bol de Phở traditionnel & baguettes en bois." },
+        radiant: { src: "/images/mascot/19_plain_radiant_halo.svg", label: "☀️ Halo Radieux", note: "Énergie positive et lumière Đông Sơn — prêt à explorer !" },
+        cheering: { src: "/images/mascot/20_plain_cheering_jump.svg", label: "🎉 Hoan Hô !", note: "Victoire joyeuse ! Quel rythme magnifique !" },
+        clapping: { src: "/images/mascot/21_plain_applauding_joy.svg", label: "👏 Bravo !", note: "Little Lạc vous applaudit chaleureusement !" },
+        laughing: { src: "/images/mascot/22_plain_laughing_bright.svg", label: "😄 Rire Radieux", note: "Sourire éclatant — apprendre avec joie !" },
+        pointing: { src: "/images/mascot/23_plain_pointing_go.svg", label: "👉 En Avant !", note: "Cap sur la phrase suivante et les 6 tons !" },
+        shine: { src: "/images/mascot/24_plain_optimistic_shine.svg", label: "🌟 Optimisme", note: "Un rayon de bonne humeur pour toute la famille !" },
         welcome: { src: "/images/mascot/05_plain_welcome.svg", label: "👋 Bienvenue", note: "Touchez Lecture ou une phrase ci-dessous pour lire avec Little Lạc !" },
         singing: { src: "/images/mascot/07_plain_singing.svg", label: "🎶 Synchronisation", note: "Lecture synchronisée — suivez la phrase lumineuse et les 6 tons !" },
         curious: { src: "/images/mascot/08_plain_curious_point.svg", label: "🔎 Répétition Lente", note: "Mode lent 0,75× ou Boucle actif — écoutez chaque intonation !" },
         thinking: { src: "/images/mascot/09_plain_thinking_quiz.svg", label: "🧠 Rappel Actif", note: "Testez votre mémoire avant de toucher la ligne floutée !" },
         bedtime: { src: "/images/mascot/13_plain_bedtime_sleep.svg", label: "🌙 Mode Nuit 15m", note: "Lecture nocturne apaisante — le volume baissera doucement." },
-        proud: { src: "/images/mascot/11_plain_proud_celebrate.svg", label: "🏆 Bravo !", note: "Superbe écoute ! Créez votre certificat famille sur /demo/." }
+        proud: { src: "/images/mascot/20_plain_cheering_jump.svg", label: "🏆 Hoan Hô !", note: "Superbe écoute ! Créez votre certificat famille sur /demo/." }
     } : {
-        trong_dong: { src: "/images/mascot/01_emblem_trong_dong.svg", label: "🏮 Đông Sơn Emblem", note: "Ngoc Lu Bronze Drum & 3-wave Chim Lạc heritage seal." },
+        trong_dong: { src: "/images/mascot/01_emblem_trong_dong.svg", label: "🏮 Đông Sơn Emblem", note: "Tap Play or click Little Lạc for radiant Đông Sơn celebration poses!" },
         halong: { src: "/images/mascot/02_emblem_halong_lotus.svg", label: "🏔️ Ha Long Lotus", note: "Ha Long limestone bays, pink lotus & ocean waves." },
         non_la: { src: "/images/mascot/14_culture_non_la.svg", label: "👒 Nón Lá", note: "Little Lạc wearing traditional Vietnamese Nón Lá." },
         pho: { src: "/images/mascot/15_culture_pho_bowl.svg", label: "🍜 Phở Warmth", note: "Steaming Vietnamese Phở & wooden chopsticks." },
+        radiant: { src: "/images/mascot/19_plain_radiant_halo.svg", label: "☀️ Radiant Halo", note: "Glowing sun-halo optimism — full positive learning energy!" },
+        cheering: { src: "/images/mascot/20_plain_cheering_jump.svg", label: "🎉 Hoan Hô Cheer!", note: "Soaring joyful leap — celebrating every Vietnamese milestone!" },
+        clapping: { src: "/images/mascot/21_plain_applauding_joy.svg", label: "👏 Standing Ovation", note: "Enthusiastic wing-clap cheering your reading streak!" },
+        laughing: { src: "/images/mascot/22_plain_laughing_bright.svg", label: "😄 Bright Laugh", note: "Hearty optimistic laughter bringing warmth to every line!" },
+        pointing: { src: "/images/mascot/23_plain_pointing_go.svg", label: "👉 Let's Go!", note: "Confident forward sparkle cueing your next 6-tone breakthrough!" },
+        shine: { src: "/images/mascot/24_plain_optimistic_shine.svg", label: "🌟 Sunlit Cheer", note: "Radiant encouragement for families & heritage explorers!" },
         welcome: { src: "/images/mascot/05_plain_welcome.svg", label: "👋 Welcome", note: "Tap Play or any sentence below to read along with Little Lạc!" },
         singing: { src: "/images/mascot/07_plain_singing.svg", label: "🎶 Audio-Sync", note: "Reading aloud — follow the glowing line & 6 Vietnamese tones!" },
         curious: { src: "/images/mascot/08_plain_curious_point.svg", label: "🔎 0.75× Slow Drill", note: "Slow / Loop drill active — listen closely to tone contours!" },
         thinking: { src: "/images/mascot/09_plain_thinking_quiz.svg", label: "🧠 Active Recall", note: "Test your memory before tapping the blurred line to reveal!" },
         bedtime: { src: "/images/mascot/13_plain_bedtime_sleep.svg", label: "🌙 Bedtime 15m", note: "Warm midnight reading mode — audio will gently fade to sleep." },
-        proud: { src: "/images/mascot/11_plain_proud_celebrate.svg", label: "🏆 Completed!", note: "Wonderful listening! Visit /demo/ below to save your family Certificate." }
+        proud: { src: "/images/mascot/20_plain_cheering_jump.svg", label: "🏆 Hoan Hô! Completed!", note: "Wonderful listening! Visit /demo/ below to save your family Certificate." }
     };
     const dockEl = shell.querySelector(".va-dock");
     let lacCompanion = null;
     let lacImg = null;
+    let lacStage = null;
     let lacKicker = null;
     let lacCaption = null;
     let lacPinnedBackdrop = "";
+    const LAC_JOY_CYCLE = ["radiant", "cheering", "clapping", "laughing", "pointing", "shine"];
+    let lacJoyIdx = -1;
 
     if (dockEl && !shell.querySelector(".va-lac-companion")) {
         lacCompanion = document.createElement("div");
         lacCompanion.className = "va-lac-companion";
         lacCompanion.innerHTML =
-            '<div class="va-lac-stage"><img class="va-lac-img" id="va-lac-img" src="' + LAC_POSES.trong_dong.src + '" alt="Little Lạc Vietnamese Waves Mascot"></div>' +
+            '<div class="va-lac-stage" id="va-lac-stage" title="Click Little Lạc to cycle joyful halo poses"><img class="va-lac-img" id="va-lac-img" src="' + LAC_POSES.trong_dong.src + '" alt="Little Lạc Vietnamese Waves Mascot"></div>' +
             '<div class="va-lac-body">' +
             '<p class="va-lac-kicker" id="va-lac-kicker">' + (isFr ? "LITTLE LẠC · COMPAGNON ĐÔNG SƠN" : "LITTLE LẠC · DONG SON COMPANION") + '</p>' +
             '<p class="va-lac-caption" id="va-lac-caption">' + LAC_POSES.welcome.note + '</p>' +
             '<div class="va-lac-moods" role="group" aria-label="' + (isFr ? "Contexte culturel de Little Lạc" : "Little Lạc Cultural Context") + '">' +
             '<button type="button" class="va-lac-chip is-active" data-va-lac-ctx="auto">' + (isFr ? "✨ Auto-Réact" : "✨ Auto-React") + '</button>' +
+            '<button type="button" class="va-lac-chip" data-va-lac-ctx="radiant">☀️ Hào Quang</button>' +
+            '<button type="button" class="va-lac-chip" data-va-lac-ctx="cheering">🎉 Hoan Hô</button>' +
+            '<button type="button" class="va-lac-chip" data-va-lac-ctx="clapping">👏 Vỗ Tay</button>' +
             '<button type="button" class="va-lac-chip" data-va-lac-ctx="trong_dong">🏮 Trống Đồng</button>' +
             '<button type="button" class="va-lac-chip" data-va-lac-ctx="halong">🏔️ Hạ Long</button>' +
             '<button type="button" class="va-lac-chip" data-va-lac-ctx="non_la">👒 Nón Lá</button>' +
-            '<button type="button" class="va-lac-chip" data-va-lac-ctx="pho">🍜 Phở</button>' +
             '</div></div>';
         dockEl.insertBefore(lacCompanion, dockEl.firstChild);
+        lacStage = document.getElementById("va-lac-stage");
         lacImg = document.getElementById("va-lac-img");
         lacKicker = document.getElementById("va-lac-kicker");
         lacCaption = document.getElementById("va-lac-caption");
+        if (lacStage) {
+            lacStage.addEventListener("click", function () {
+                lacJoyIdx = (lacJoyIdx + 1) % LAC_JOY_CYCLE.length;
+                lacPinnedBackdrop = LAC_JOY_CYCLE[lacJoyIdx];
+                lacCompanion.querySelectorAll("[data-va-lac-ctx]").forEach(function (b) {
+                    b.classList.toggle("is-active", b.getAttribute("data-va-lac-ctx") === lacPinnedBackdrop);
+                });
+                updateLittleLacState(lacPinnedBackdrop);
+            });
+        }
         lacCompanion.querySelectorAll("[data-va-lac-ctx]").forEach(function (btn) {
             btn.addEventListener("click", function () {
                 const chosen = btn.getAttribute("data-va-lac-ctx");
@@ -2685,11 +2756,18 @@ document.addEventListener("DOMContentLoaded", function () {
             else if (!audio.paused && !audio.ended) {
                 key = (activeRate < 0.9 || loopLine) ? "curious" : "singing";
             } else {
-                key = "trong_dong";
+                key = "radiant";
             }
         }
-        const spec = LAC_POSES[key] || LAC_POSES.trong_dong;
-        if (!lacImg.src.endsWith(spec.src)) lacImg.src = spec.src;
+        const spec = LAC_POSES[key] || LAC_POSES.radiant;
+        if (!lacImg.src.endsWith(spec.src)) {
+            lacImg.src = spec.src;
+            if (lacStage) {
+                lacStage.classList.remove("is-burst");
+                void lacStage.offsetWidth;
+                lacStage.classList.add("is-burst");
+            }
+        }
         const langTag = activeVoice === "vi" ? " · 🇻🇳 Tiếng Việt" : (activeVoice === "fr" ? " · 🇫🇷 Français" : (activeVoice === "en" ? " · 🇺🇸 English" : ""));
         if (lacKicker) lacKicker.textContent = "LITTLE LẠC · " + spec.label + (!audio.paused && !audio.ended ? langTag : "");
         if (lacCaption) lacCaption.textContent = spec.note;
@@ -3383,23 +3461,37 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // 4. Little Lạc Mascot Interactive Pose Switcher on /books/
     document.querySelectorAll(".vw-mascot-spotlight").forEach(function (box) {
+        const stage = box.querySelector(".vw-mascot-stage");
         const heroImg = box.querySelector(".vw-mascot-hero");
         const descEl = box.querySelector(".vw-mascot-desc");
         const poseBtns = Array.from(box.querySelectorAll(".vw-mascot-pose-btn[data-pose-src]"));
         if (!heroImg || !poseBtns.length) return;
-        poseBtns.forEach(function (btn) {
-            btn.addEventListener("click", function () {
-                const nextSrc = btn.getAttribute("data-pose-src");
-                const nextNote = btn.getAttribute("data-pose-note");
-                if (nextSrc) heroImg.src = nextSrc;
-                if (nextNote && descEl) descEl.innerHTML = nextNote;
-                poseBtns.forEach(function (b) {
-                    const active = b === btn;
-                    b.classList.toggle("is-active", active);
-                    b.setAttribute("aria-pressed", active ? "true" : "false");
-                });
+        function activateBtn(btn) {
+            const nextSrc = btn.getAttribute("data-pose-src");
+            const nextNote = btn.getAttribute("data-pose-note");
+            if (nextSrc) heroImg.src = nextSrc;
+            if (nextNote && descEl) descEl.innerHTML = nextNote;
+            if (stage) {
+                stage.classList.remove("is-burst");
+                void stage.offsetWidth;
+                stage.classList.add("is-burst");
+            }
+            poseBtns.forEach(function (b) {
+                const active = b === btn;
+                b.classList.toggle("is-active", active);
+                b.setAttribute("aria-pressed", active ? "true" : "false");
             });
+        }
+        poseBtns.forEach(function (btn) {
+            btn.addEventListener("click", function () { activateBtn(btn); });
         });
+        if (stage) {
+            stage.title = "Click Little Lạc to cycle joyful poses";
+            stage.addEventListener("click", function () {
+                const curIdx = poseBtns.findIndex(function (b) { return b.classList.contains("is-active"); });
+                activateBtn(poseBtns[(curIdx + 1) % poseBtns.length]);
+            });
+        }
     });
 });
 </script>
