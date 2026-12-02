@@ -36,8 +36,8 @@
   <style>
     @media (prefers-reduced-motion: no-preference) {
       .lac-crest { transform-origin: 105px 52px; animation: lacCrest 1.75s cubic-bezier(0.34, 1.56, 0.64, 1) infinite; }
-      .lac-beak-top { transform-origin: 135px 92px; animation: lacBeakTopOpen 1.5s ease-in-out infinite; }
-      .lac-beak-bot { transform-origin: 135px 94px; animation: lacBeakBotOpen 1.5s ease-in-out infinite; }
+      .lac-beak-top { transform-origin: 138px 91px; animation: lacBeakTopOpen 1.45s ease-in-out infinite; }
+      .lac-beak-bot { transform-origin: 138px 97px; animation: lacBeakBotOpen 1.45s ease-in-out infinite; }
       .lac-beak-chirp { transform-origin: 135px 93px; animation: lacBeakChirp 2.1s ease-in-out infinite; }
       .lac-wing { transform-origin: 96px 118px; animation: lacWing 1.65s ease-in-out infinite; }
       .lac-wing-r { transform-origin: 96px 118px; animation: lacWingRightFast 1.65s ease-in-out infinite; }
