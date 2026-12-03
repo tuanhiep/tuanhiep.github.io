@@ -120,22 +120,16 @@ faqItems:
 </section>
 
 <section class="about-section">
-<h2><span aria-hidden="true">🏆</span> Dấu Mốc Thực Chứng: #1 Amazon Best Seller &amp; Top 15 Paid (Tháng 10/2026)</h2>
-<p class="books-intro">Tập 1 xác lập ngôi vị <strong>#1 Best Seller mục Children's Asian Folk Tales</strong> vượt qua Rick Riordan (#3), vươn lên <strong>#2 Jokes &amp; Riddles</strong> và đâm thủng Top 100 <strong>#94 Children's Literature</strong> toàn sàn Kindle Store — sau đó bứt phá vào <strong>#14 Bảng Bán Trả Phí (Paid)</strong> với điểm đánh giá tuyệt đối <strong>5.0 ⭐</strong> (ASIN Kindle: <code>B0HMSF6P9V</code> · Sách giấy: <code>B0HSLZ9F2L</code>).</p>
-<figure class="book-gallery-card" style="max-width: 820px; margin-bottom: 1rem;">
+<h2><span aria-hidden="true">🏆</span> Dấu Mốc Thực Chứng: #1 Amazon Best Seller (Tháng 10/2026)</h2>
+<p class="books-intro">Tập 1 xác lập ngôi vị <strong>#1 Best Seller mục Children's Asian Folk Tales</strong> vượt qua Rick Riordan (#3), vươn lên <strong>#2 Jokes &amp; Riddles</strong> và đâm thủng Top 100 với thứ hạng <strong>#94 Children's Literature</strong> toàn sàn Kindle Store (ASIN Kindle: <code>B0HMSF6P9V</code> · Sách giấy: <code>B0HSLZ9F2L</code>).</p>
+<figure class="book-gallery-card" style="max-width: 760px; margin-bottom: 1rem;">
 <img src="/images/books/previews/vol1-amazon-rank-1-board.webp" alt="Bảng xếp hạng chính thức Amazon Best Sellers hiển thị Tập 1 giữ vị trí #1 Children's Asian Folk Tales" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
 <figcaption><strong>Bảng Xếp Hạng Chính Thức Amazon Best Sellers · #1 Children's Asian Folk Tales (18/10/2026)</strong>Giữ ngôi đầu bảng vượt qua ấn phẩm của Rick Riordan (#3).</figcaption>
 </figure>
-<div class="about-grid-2">
-<figure class="book-gallery-card">
+<figure class="book-gallery-card" style="max-width: 720px;">
 <img src="/images/books/previews/vol1-amazon-rank-1-proof.webp" alt="Ảnh Product Details Amazon xác nhận ASIN B0HMSF6P9V đạt #1 Children's Asian Folk Tales, #2 Jokes &amp; Riddles và #94 Children's Literature ngày 20/10/2026" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
-<figcaption><strong>Cú Bứt Phá Top 100 · ASIN B0HMSF6P9V (20/10/2026)</strong>#1 Children's Asian Folk Tales · #2 Jokes &amp; Riddles · #94 Children's Literature</figcaption>
+<figcaption><strong>Xếp Hạng Thực Tế Trên Amazon.com · ASIN B0HMSF6P9V (20/10/2026)</strong>#1 Children's Asian Folk Tales · #2 Jokes &amp; Riddles · #94 Children's Literature (Top 100)</figcaption>
 </figure>
-<figure class="book-gallery-card">
-<img src="/images/books/previews/vol1-amazon-paid-rank-14.webp" alt="Ảnh Product Details Amazon xác nhận ASIN B0HMSF6P9V đạt #14 Paid Children's Asian Folk Tales và đánh giá 5.0 sao ngày 23/10/2026" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
-<figcaption><strong>Xếp Hạng Bán Trả Phí &amp; Đánh Giá 5.0 ⭐ · ASIN B0HMSF6P9V (23/10/2026)</strong>#14 Paid Children's Asian Folk Tales · #88 Paid Jokes &amp; Riddles · Đạt 5.0 ★★★★★</figcaption>
-</figure>
-</div>
 </section>
 
 <section class="about-section">
