@@ -130,7 +130,7 @@ faqItems:
 <section class="about-section">
 <h2><span aria-hidden="true">🏆</span> L'Édition Originale EN déjà N°1 Best Seller sur Amazon.com (Oct. 2026)</h2>
 <p class="books-intro">Classée <strong>N°1 Children's Asian Folk Tales</strong> devant des best-sellers internationaux, <strong>N°2 Jokes &amp; Riddles</strong> et entrée dans le Top 100 général <strong>N°94 Children's Literature</strong> (ASIN : <code>B0HMSF6P9V</code> · Broché : <code>B0HSLZ9F2L</code>) — l'édition française intégrale arrive pour Noël 2026.</p>
-<figure class="book-gallery-card" style="max-width: 760px; margin-bottom: 1rem;">
+<figure class="book-gallery-card" style="max-width: 720px; margin-bottom: 1rem;">
 <img src="/images/books/previews/vol1-amazon-rank-1-board.webp" alt="Classement officiel Amazon Best Sellers montrant le Volume 1 N°1 en Children's Asian Folk Tales devant Rick Riordan Presents (#3)" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
 <figcaption><strong>Classement Officiel Amazon Best Sellers · N°1 Children's Asian Folk Tales (18 oct. 2026)</strong>En tête de la catégorie devant Rick Riordan Presents (N°3).</figcaption>
 </figure>

@@ -124,7 +124,7 @@ faqItems:
 <section class="about-section">
 <h2><span aria-hidden="true">🏆</span> Amazon #1 Best Seller Milestone (Verified Oct 2026)</h2>
 <p class="books-intro">Crowned <strong>#1 in Children's Asian Folk Tales</strong> ahead of international bestsellers, climbing to <strong>#2 in Jokes &amp; Riddles</strong> and breaking into the Kindle Store Top 100 at <strong>#94 in Children's Literature</strong> (ASIN: <code>B0HMSF6P9V</code> · Paperback: <code>B0HSLZ9F2L</code>).</p>
-<figure class="book-gallery-card" style="max-width: 760px; margin-bottom: 1rem;">
+<figure class="book-gallery-card" style="max-width: 720px; margin-bottom: 1rem;">
 <img src="/images/books/previews/vol1-amazon-rank-1-board.webp" alt="Official Amazon Best Sellers chart showing The Complete Vietnamese Folk Tales and Witty Parables ranked #1 in Children's Asian Folk Tales ahead of #3 Rick Riordan Presents" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
 <figcaption><strong>Official Amazon Best Sellers Chart · #1 Children's Asian Folk Tales (Oct 18, 2026)</strong>Standing at #1 globally above Rick Riordan Presents (#3) in Kindle Children's Asian Folk Tales.</figcaption>
 </figure>

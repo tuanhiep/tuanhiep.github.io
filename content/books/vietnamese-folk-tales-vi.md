@@ -122,7 +122,7 @@ faqItems:
 <section class="about-section">
 <h2><span aria-hidden="true">🏆</span> Dấu Mốc Thực Chứng: #1 Amazon Best Seller (Tháng 10/2026)</h2>
 <p class="books-intro">Tập 1 xác lập ngôi vị <strong>#1 Best Seller mục Children's Asian Folk Tales</strong> vượt qua Rick Riordan (#3), vươn lên <strong>#2 Jokes &amp; Riddles</strong> và đâm thủng Top 100 với thứ hạng <strong>#94 Children's Literature</strong> toàn sàn Kindle Store (ASIN Kindle: <code>B0HMSF6P9V</code> · Sách giấy: <code>B0HSLZ9F2L</code>).</p>
-<figure class="book-gallery-card" style="max-width: 760px; margin-bottom: 1rem;">
+<figure class="book-gallery-card" style="max-width: 720px; margin-bottom: 1rem;">
 <img src="/images/books/previews/vol1-amazon-rank-1-board.webp" alt="Bảng xếp hạng chính thức Amazon Best Sellers hiển thị Tập 1 giữ vị trí #1 Children's Asian Folk Tales" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
 <figcaption><strong>Bảng Xếp Hạng Chính Thức Amazon Best Sellers · #1 Children's Asian Folk Tales (18/10/2026)</strong>Giữ ngôi đầu bảng vượt qua ấn phẩm của Rick Riordan (#3).</figcaption>
 </figure>
