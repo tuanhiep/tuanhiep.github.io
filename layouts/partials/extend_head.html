@@ -2093,6 +2093,24 @@
         gap: 0.4rem;
     }
 
+    .va-listening-controls {
+        flex: 1 1 100%;
+    }
+
+    .va-listening-controls .va-btn {
+        padding-inline: 0.7rem;
+    }
+
+    .va-dock.va-dock-with-hint {
+        margin-bottom: 0.5rem;
+    }
+
+    .va-shell > .va-player-hint {
+        margin: 0 0 1.25rem;
+        padding-inline: 0.75rem;
+        text-align: center;
+    }
+
     .va-btn {
         appearance: none;
         display: inline-flex;
@@ -2614,6 +2632,21 @@
         }
     }
 
+    .va-reader-row { display:flex; align-items:center; gap:.45rem; margin-bottom:.85rem }
+    .va-reader-row audio { flex:1; min-width:0; margin:0 }
+    .va-reader-row button { flex:none; min-width:44px; min-height:44px; border:1px solid var(--border); border-radius:50%; background:var(--entry); color:var(--primary); cursor:pointer }
+    .va-reader-row button img { display:block; width:40px; height:40px; margin:auto }
+    .va-reader-row [hidden], .va-reader-tools { display:none }
+    .va-lac-dialog { margin:auto; width:min(90vw, 38rem); max-height:80vh; overflow:auto; color:var(--primary); background:var(--entry); padding:.85rem; border:1px solid var(--border); border-radius:14px }
+    .va-lac-dialog::backdrop { background:rgba(16,32,32,.32) }
+    .va-lac-dialog form { text-align:end }
+    @media (max-width:640px) {
+        .va-dock.va-reader-ready { position:sticky; top:0.25rem }
+        .va-reader-stuck .va-reader-tools { display:block }
+        .va-reader-stuck:not(.va-tools-open) > :not(.va-reader-row) { display:none }
+        .va-reader-stuck .va-reader-row { margin-bottom:0 }
+    }
+
     /* Little Lạc Level-4 Interactive Companion & Bookshelf Spotlight */
     .va-lac-companion {
         display: flex;
@@ -2785,11 +2818,11 @@ document.addEventListener("DOMContentLoaded", function () {
     );
 
     if (toolbar && cueNodes.length && !toolbar.querySelector("[data-va-loop]")) {
-        const drillGroup = document.createElement("div");
-        drillGroup.className = "va-group va-drill-group";
-        drillGroup.setAttribute("role", "group");
-        drillGroup.setAttribute("aria-label", isFr ? "Boucle d'étude et rappel actif" : "Study loop and active recall drills");
-        drillGroup.innerHTML = isFr ? (
+        const listeningControls = (followBtn || chainBtn)?.closest(".va-group") || document.createElement("div");
+        listeningControls.classList.add("va-group", "va-listening-controls");
+        listeningControls.setAttribute("role", "group");
+        listeningControls.setAttribute("aria-label", isFr ? "Options de lecture et d’étude" : "Listening and study controls");
+        listeningControls.insertAdjacentHTML("beforeend", isFr ? (
             '<button type="button" class="va-btn" data-va-loop aria-pressed="false" title="Répéter la phrase active en boucle">🔁 Boucle</button>' +
             '<button type="button" class="va-btn" data-va-hide="fr" aria-pressed="false" title="Flouter le texte français pour tester votre mémoire">👁️ Masquer FR</button>' +
             '<button type="button" class="va-btn" data-va-hide="vi" aria-pressed="false" title="Flouter le texte vietnamien pour tester votre mémoire">👁️ Masquer VI</button>' +
@@ -2799,8 +2832,8 @@ document.addEventListener("DOMContentLoaded", function () {
             '<button type="button" class="va-btn" data-va-hide="en" aria-pressed="false" title="Blur English text to test recall (tap blurred line to reveal)">👁️ Hide EN</button>' +
             '<button type="button" class="va-btn" data-va-hide="vi" aria-pressed="false" title="Blur Vietnamese text to test recall (tap blurred line to reveal)">👁️ Hide VI</button>' +
             '<button type="button" class="va-btn" data-va-bedtime aria-pressed="false" title="Warm amber night reading mode + 15-minute gentle sleep timer">🌙 Bedtime 15m</button>'
-        );
-        toolbar.appendChild(drillGroup);
+        ));
+        if (!listeningControls.parentElement) toolbar.append(listeningControls);
     }
 
     const loopBtn = shell.querySelector("[data-va-loop]");
@@ -2846,7 +2879,14 @@ document.addEventListener("DOMContentLoaded", function () {
         proud: { src: "/images/mascot/20_plain_cheering_jump.svg", label: "🏆 Hoan Hô! Completed!", note: "Wonderful listening! Visit /demo/ below to save your family Certificate." }
     };
     const dockEl = shell.querySelector(".va-dock");
+    const playbackHint = dockEl?.querySelector(":scope > .va-meta");
+    if (playbackHint) {
+        dockEl.classList.add("va-dock-with-hint");
+        playbackHint.classList.add("va-player-hint");
+        dockEl.after(playbackHint);
+    }
     let lacCompanion = null;
+    let miniImg = null;
     let lacImg = null;
     let lacStage = null;
     let lacKicker = null;
@@ -2872,7 +2912,53 @@ document.addEventListener("DOMContentLoaded", function () {
             '<button type="button" class="va-lac-chip" data-va-lac-ctx="halong">🏔️ Hạ Long</button>' +
             '<button type="button" class="va-lac-chip" data-va-lac-ctx="non_la">👒 Nón Lá</button>' +
             '</div></div>';
-        dockEl.insertBefore(lacCompanion, dockEl.firstChild);
+        const home = document.createElement("div");
+        dockEl.before(home);
+        home.append(lacCompanion);
+        const row = document.createElement("div");
+        row.className = "va-reader-row";
+        audio.before(row);
+        row.innerHTML = '<button type="button" hidden aria-haspopup="dialog"><img alt=""></button>';
+        const mini = row.firstChild;
+        mini.setAttribute("aria-label", isFr ? "Ouvrir Little Lạc" : "Open Little Lạc");
+        miniImg = mini.firstChild;
+        miniImg.src = LAC_POSES.trong_dong.src;
+        row.append(audio);
+        const tools = document.createElement("button");
+        tools.type = "button";
+        tools.className = "va-reader-tools";
+        tools.textContent = "⚙";
+        tools.setAttribute("aria-label", isFr ? "Réglages de lecture" : "Reading controls");
+        tools.setAttribute("aria-expanded", "false");
+        row.append(tools);
+        tools.onclick = () => tools.setAttribute("aria-expanded", String(dockEl.classList.toggle("va-tools-open")));
+
+        function refreshDock() {
+            const stuck = home.getBoundingClientRect().bottom <= parseFloat(getComputedStyle(dockEl).top);
+            dockEl.classList.toggle("va-reader-stuck", stuck);
+            mini.hidden = !stuck;
+        }
+        dockEl.classList.add("va-reader-ready");
+        window.addEventListener("scroll", refreshDock, { passive:true });
+        window.addEventListener("resize", refreshDock);
+        refreshDock();
+
+        const dialog = document.createElement("dialog");
+        dialog.className = "va-lac-dialog";
+        dialog.setAttribute("aria-label", "Little Lạc");
+        dialog.innerHTML = '<form method="dialog"><button class="va-lac-chip">' + (isFr ? "Fermer" : "Close") + '</button></form>';
+        shell.append(dialog);
+        mini.onclick = () => {
+            home.style.height = home.getBoundingClientRect().height + "px";
+            dialog.prepend(lacCompanion);
+            dialog.showModal();
+        };
+        dialog.addEventListener("close", () => {
+            home.append(lacCompanion);
+            home.style.height = "";
+            refreshDock();
+            if (mini.hidden) audio.focus();
+        });
         lacStage = document.getElementById("va-lac-stage");
         lacImg = document.getElementById("va-lac-img");
         lacKicker = document.getElementById("va-lac-kicker");
@@ -2914,6 +3000,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const spec = LAC_POSES[key] || LAC_POSES.radiant;
         if (!lacImg.src.endsWith(spec.src)) {
             lacImg.src = spec.src;
+            if (miniImg) miniImg.src = spec.src;
             if (lacStage) {
                 lacStage.classList.remove("is-burst");
                 void lacStage.offsetWidth;
