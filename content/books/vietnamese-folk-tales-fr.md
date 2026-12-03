@@ -128,6 +128,25 @@ faqItems:
 </section>
 
 <section class="about-section">
+<h2><span aria-hidden="true">🏆</span> L'Édition Originale EN déjà N°1 Best Seller sur Amazon.com (Oct. 2026)</h2>
+<p class="books-intro">Classée <strong>N°1 Children's Asian Folk Tales</strong>, <strong>N°2 Jokes &amp; Riddles</strong> et percée dans le Top 100 général <strong>N°94 Children's Literature</strong> avant de grimper au <strong>N°14 des ventes payantes (Paid)</strong> avec une note de <strong>5,0 ⭐</strong> (ASIN : <code>B0HMSF6P9V</code> · Broché : <code>B0HSLZ9F2L</code>) — l'édition française intégrale arrive pour Noël 2026.</p>
+<figure class="book-gallery-card" style="max-width: 820px; margin-bottom: 1rem;">
+<img src="/images/books/previews/vol1-amazon-rank-1-board.webp" alt="Classement officiel Amazon Best Sellers montrant le Volume 1 N°1 en Children's Asian Folk Tales devant Rick Riordan Presents (#3)" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
+<figcaption><strong>Classement Officiel Amazon Best Sellers · N°1 Children's Asian Folk Tales (18 oct. 2026)</strong>En tête de la catégorie devant Rick Riordan Presents (N°3).</figcaption>
+</figure>
+<div class="about-grid-2">
+<figure class="book-gallery-card">
+<img src="/images/books/previews/vol1-amazon-rank-1-proof.webp" alt="Preuve Amazon.com : ASIN B0HMSF6P9V classé N°1 Children's Asian Folk Tales, N°2 Jokes and Riddles et N°94 Children's Literature" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
+<figcaption><strong>Classement Vérifié Amazon.com · ASIN B0HMSF6P9V (20 oct. 2026)</strong>N°1 Children's Asian Folk Tales · N°2 Jokes &amp; Riddles · N°94 Children's Literature</figcaption>
+</figure>
+<figure class="book-gallery-card">
+<img src="/images/books/previews/vol1-amazon-paid-rank-14.webp" alt="Preuve Amazon.com : ASIN B0HMSF6P9V classé N°14 ventes payantes avec 5,0 étoiles" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
+<figcaption><strong>Top 15 Ventes Payantes &amp; Avis 5,0 ⭐ · ASIN B0HMSF6P9V (23 oct. 2026)</strong>N°14 Paid Children's Asian Folk Tales · N°88 Paid Jokes &amp; Riddles · Note 5,0 ★★★★★</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="about-section">
 <h2><span aria-hidden="true">🎧</span> Écoutez 4 Contes Français–Vietnamien Gratuitement</h2>
 <p class="books-intro">Testez dès maintenant le lecteur bilingue FR + VI synchronisé phrase par phrase avec boucle ciblée (<strong>🔁 Loop Line</strong>) et masquage de révision active (<strong>👁️ Hide FR / Hide VI</strong>).</p>
 <div class="book-demo-grid">

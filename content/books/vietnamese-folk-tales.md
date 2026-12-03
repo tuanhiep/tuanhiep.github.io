@@ -122,6 +122,25 @@ faqItems:
 </section>
 
 <section class="about-section">
+<h2><span aria-hidden="true">🏆</span> Amazon #1 Best Seller Milestone &amp; Paid Top 15 (Verified Oct 2026)</h2>
+<p class="books-intro">Crowned <strong>#1 in Children's Asian Folk Tales</strong> ahead of international bestsellers, breaking into <strong>#94 Children's Literature</strong> (Top 100 Kindle Store) and <strong>#2 in Jokes &amp; Riddles</strong> — before surging to <strong>#14 Paid Best Seller</strong> with a <strong>5.0 ⭐</strong> reader rating (ASIN: <code>B0HMSF6P9V</code> · Paperback: <code>B0HSLZ9F2L</code>).</p>
+<figure class="book-gallery-card" style="max-width: 820px; margin-bottom: 1rem;">
+<img src="/images/books/previews/vol1-amazon-rank-1-board.webp" alt="Official Amazon Best Sellers chart showing The Complete Vietnamese Folk Tales and Witty Parables ranked #1 in Children's Asian Folk Tales ahead of #3 Rick Riordan Presents" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
+<figcaption><strong>Official Amazon Best Sellers Chart · #1 Children's Asian Folk Tales (Oct 18, 2026)</strong>Standing at #1 globally above Rick Riordan Presents (#3) in Kindle Children's Asian Folk Tales.</figcaption>
+</figure>
+<div class="about-grid-2">
+<figure class="book-gallery-card">
+<img src="/images/books/previews/vol1-amazon-rank-1-proof.webp" alt="Amazon.com Product Details screenshot showing ASIN B0HMSF6P9V ranked #1 in Children's Asian Folk Tales, #2 in Jokes &amp; Riddles, and #94 in Children's Literature" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
+<figcaption><strong>Amazon.com Category Breakthrough · ASIN B0HMSF6P9V (Oct 20, 2026)</strong>#1 Children's Asian Folk Tales · #2 Jokes &amp; Riddles · #94 Children's Literature (Top 100)</figcaption>
+</figure>
+<figure class="book-gallery-card">
+<img src="/images/books/previews/vol1-amazon-paid-rank-14.webp" alt="Amazon.com Product Details screenshot showing ASIN B0HMSF6P9V ranked #14 Paid in Children's Asian Folk Tales with 5.0 out of 5 stars" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
+<figcaption><strong>Paid Best Seller Momentum &amp; 5.0 ⭐ Reviews · ASIN B0HMSF6P9V (Oct 23, 2026)</strong>#14 Paid Children's Asian Folk Tales · #88 Paid Jokes &amp; Riddles · Rated 5.0 ★★★★★</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="about-section">
 <h2><span aria-hidden="true">🎧</span> Watch &amp; Listen Free (4 Interactive Tales Open Now)</h2>
 <p class="books-intro">Preview Tale 01 on YouTube below, or open the interactive web player to tap any sentence, toggle <strong>Loop Line</strong>, and practice <strong>Hide EN / Hide VI</strong> active recall.</p>
 <div class="book-video-wrap">
