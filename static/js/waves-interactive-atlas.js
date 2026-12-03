@@ -242,8 +242,12 @@
 
             hudEl.querySelectorAll("[data-wia-idx]").forEach(function (b) {
                 b.addEventListener("click", function () {
+                    var hadFocus = document.activeElement === b;
                     state.idx = parseInt(b.getAttribute("data-wia-idx"), 10);
                     render();
+                    if (hadFocus) {
+                        hudEl.querySelectorAll("[data-wia-idx]")[state.idx].focus({ preventScroll: true });
+                    }
                 });
             });
             var extraBtn = hudEl.querySelector("[data-wia-detail]");
@@ -1016,7 +1020,76 @@
     // ------------------------------------------------------------------
     // BOOTSTRAPPER & ZERO-CLS TAB MOUNT (BELOW TITLE, ABOVE STICKY .va-dock)
     // ------------------------------------------------------------------
+    function atlasName(lang) {
+        return lang === "fr" ? "Atlas des récits" : "Story Atlas";
+    }
+
+    function mountAtlasDirectory() {
+        if (!/^\/lib\//.test(window.location.pathname)) return;
+        var grid = document.querySelector(".va-hub-grid");
+        if (!grid) return;
+
+        var sections = { vt: "vol1", vm: "vol2", vh: "vol3" };
+        var entries = [];
+        grid.querySelectorAll(".va-hub-card[href]").forEach(function (link) {
+            var match = link.getAttribute("href").match(/^\/(vt|vm|vh)(f?)\//);
+            var number = link.querySelector(".va-hub-num");
+            var titles = link.querySelector(".va-hub-titles");
+            var title = link.querySelector(".va-hub-en");
+            if (!match || !number || !titles || !title) return;
+            var key = sections[match[1]] + ":" + number.textContent.trim().padStart(2, "0");
+            if (!STORY_REGISTRY[key]) return;
+
+            var lang = match[2] ? "fr" : "en";
+            var badge = document.createElement("span");
+            badge.className = "wia-library-badge";
+            badge.textContent = "🗺️ " + atlasName(lang);
+            titles.append(badge);
+            entries.push({ href: link.getAttribute("href"), title: title.textContent.trim(), lang: lang });
+        });
+        if (!entries.length) return;
+
+        var directory = document.createElement("section");
+        directory.className = "wia-library";
+        directory.setAttribute("aria-labelledby", "wia-library-title");
+        var heading = document.createElement("h2");
+        heading.id = "wia-library-title";
+        heading.textContent = "🗺️ " + atlasName(entries[0].lang);
+        var list = document.createElement("ul");
+        entries.forEach(function (entry) {
+            var item = document.createElement("li");
+            var link = document.createElement("a");
+            link.href = entry.href + "#wia-war-room";
+            link.textContent = entry.title;
+            item.append(link);
+            list.append(item);
+        });
+        directory.append(heading, list);
+        grid.before(directory);
+    }
+
+    function mountAtlasToggle(ctx, card) {
+        var controls = ctx.shell.querySelector(".va-listening-controls") || ctx.shell.querySelector(".va-toolbar");
+        if (!controls) return;
+
+        var toggle = document.createElement("button");
+        toggle.type = "button";
+        toggle.className = "va-btn is-active";
+        toggle.textContent = "🗺️ Atlas";
+        toggle.title = atlasName(ctx.lang);
+        toggle.setAttribute("aria-controls", card.id);
+        toggle.setAttribute("aria-expanded", "true");
+        toggle.addEventListener("click", function () {
+            card.hidden = !card.hidden;
+            toggle.classList.toggle("is-active", !card.hidden);
+            toggle.setAttribute("aria-expanded", String(!card.hidden));
+            if (!card.hidden) card.scrollIntoView({ block: "start" });
+        });
+        controls.append(toggle);
+    }
+
     function initAtlasStudio() {
+        mountAtlasDirectory();
         var ctx = detectContext();
         if (!ctx) return;
         if (document.getElementById("wia-war-room")) return;
@@ -1045,8 +1118,10 @@
             "</div>" +
             '<div class="wia-foot"><span><strong>' + esc(labels.footPrefix) + "</strong></span><span>" + esc(labels.footNote) + "</span></div>";
 
-        // Mount strictly ABOVE sticky Little Lạc + Audio Dock (.va-dock) so scrolling never occludes it
-        var anchor = ctx.shell.querySelector(".va-dock") || ctx.shell.querySelector(".va-story-pane");
+        var companion = ctx.shell.querySelector(".va-lac-companion");
+        var dock = ctx.shell.querySelector(".va-dock");
+        var anchor = companion && companion.parentElement !== dock ? companion.parentElement : dock;
+        anchor = anchor || ctx.shell.querySelector(".va-story-pane");
         if (anchor && anchor.parentNode) {
             anchor.parentNode.insertBefore(card, anchor);
         } else {
@@ -1102,11 +1177,17 @@
             });
             qOpts.appendChild(b);
         });
+
+        mountAtlasToggle(ctx, card);
+        if (window.location.hash === "#" + card.id) {
+            card.scrollIntoView({ block: "start" });
+        }
     }
 
-    if (document.readyState === "loading") {
-        document.addEventListener("DOMContentLoaded", initAtlasStudio);
-    } else {
+    // The reader builds its toolbar in DOMContentLoaded before this deferred script runs.
+    if (document.readyState === "complete") {
         initAtlasStudio();
+    } else {
+        document.addEventListener("DOMContentLoaded", initAtlasStudio, { once: true });
     }
 })();
