@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Red Tunics & Lightning Dawn' (Vua Quang Trung Nguyễn Huệ) from Vietnamese Heroes & Historical Epics. Sentence-synced English &…"
 audioDemoSrc: "/audio/demo/heroes-26-en.mp3"
 bookShowcaseUrl: "/books/vietnamese-heroes/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/heroes-26/"
+  fr: "/demo/heros-vietnamiens-26/"
+  vi: "/demo/heroes-26/?lang=vi"
 robotsNoIndex: false
 ---
 

@@ -57,6 +57,8 @@ faqItems:
 </div>
 </section>
 
+{{< waves-atlas-preview "learning" >}}
+
 <section class="vw-mascot-spotlight" aria-label="Little Lạc Book Host — Learn Vietnamese Through Timeless Stories">
 <div class="vw-mascot-stage">
 <img class="vw-mascot-hero" src="/images/mascot/07_plain_singing.svg" alt="Little Lạc singing Vietnamese tones hosting Learn Vietnamese Through Timeless Stories" loading="lazy" />

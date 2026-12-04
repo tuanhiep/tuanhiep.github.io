@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Le Seigneur Dragon et la Fée des Montagnes' (Lạc Long Quân và Âu Cơ) from Mythes & Légendes Sacrées du Vietnam. Sentence-synced…"
 audioDemoSrc: "/audio/demo/mythes-vietnamiens-02-fr.mp3"
 bookShowcaseUrl: "/fr/books/vietnamese-myths/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/myths-02/"
+  fr: "/demo/mythes-vietnamiens-02/"
+  vi: "/demo/myths-02/?lang=vi"
 robotsNoIndex: false
 ---
 

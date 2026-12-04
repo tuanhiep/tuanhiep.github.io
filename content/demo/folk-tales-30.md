@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Bờm And The Rich Man' (Thằng Bờm Và Phú Ông) from The Complete Vietnamese Folk Tales & Witty Parables. Sentence-synced English &…"
 audioDemoSrc: "/audio/demo/folk-tales-30-en.mp3"
 bookShowcaseUrl: "/books/vietnamese-folk-tales/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/folk-tales-30/"
+  fr: "/demo/contes-vietnamiens-30/"
+  vi: "/demo/folk-tales-30/?lang=vi"
 robotsNoIndex: false
 ---
 

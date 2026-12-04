@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'La Citadelle en spirale de Cổ Loa' (Vua An Dương Vương và Thành Cổ Loa) from Héros & Épopées Historiques du Vietnam. Sentence-synced…"
 audioDemoSrc: "/audio/demo/heros-vietnamiens-fr.mp3"
 bookShowcaseUrl: "/fr/books/vietnamese-heroes/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/heroes/"
+  fr: "/demo/heros-vietnamiens/"
+  vi: "/demo/heroes/?lang=vi"
 robotsNoIndex: false
 ---
 

@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'The Prized Pig And The Show-Off Shirt' (Lợn Cưới Áo Mới) from The Complete Vietnamese Folk Tales & Witty Parables. Sentence-synced…"
 audioDemoSrc: "/audio/demo/folk-tales-en.mp3"
 bookShowcaseUrl: "/books/vietnamese-folk-tales/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/folk-tales/"
+  fr: "/demo/contes-vietnamiens/"
+  vi: "/demo/folk-tales/?lang=vi"
 robotsNoIndex: false
 ---
 

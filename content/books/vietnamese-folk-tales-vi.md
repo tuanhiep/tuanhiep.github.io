@@ -50,13 +50,15 @@ faqItems:
 <p class="about-lede">Sáu mươi tích cổ giàu tiếng cười và minh triết làng quê Việt Nam trình bày song ngữ Anh–Việt đối chiếu, đi kèm 64 tranh màu minh họa và kho 120 track audio đồng bộ từng câu.</p>
 <p class="book-specs" style="margin-top: 0.75rem;">#1 Amazon Best Seller mục Children's Asian Folk Tales · Đánh giá 5.0 ⭐ · Khổ 6 × 9" In Màu &amp; Kindle</p>
 <div class="about-actions" aria-label="Thao tác sách">
-<a href="/demo/folk-tales/" class="book-cta-primary">🎧 Nghe Thử 4 Truyện Miễn Phí</a>
+<a href="/demo/folk-tales/?lang=vi" class="book-cta-primary">🎧 Nghe Thử 4 Truyện Miễn Phí</a>
 <a href="https://www.amazon.com/dp/B0HSLZ9F2L" rel="noopener noreferrer" target="_blank">📖 Bản Sách Giấy Amazon</a>
 <a href="https://www.amazon.com/dp/B0HMSF6P9V" rel="noopener noreferrer" target="_blank">📱 Bản Kindle eBook</a>
 <a href="https://www.youtube.com/playlist?list=PLbiJMqQoSja0" rel="noopener noreferrer" target="_blank">📺 Xem Playlist YouTube</a>
 </div>
 </div>
 </section>
+
+{{< waves-atlas-preview "folk-tales" >}}
 
 <section class="vw-mascot-spotlight" aria-label="Little Lạc Dẫn Chuyện — Tập 1 Truyện Dân Gian">
 <div class="vw-mascot-stage">
@@ -71,7 +73,7 @@ faqItems:
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/22_plain_laughing_bright.svg" data-pose-note="<strong>Tích tớ cười nghiêng ngả nhất:</strong> Anh chàng khoe áo mới quên mất câu hỏi lợn cưới, hay <em>Thằng Bờm</em> nhất mực chê trâu bò vàng bạc chỉ đổi lấy nắm xôi!">😄 Trào Lộng Dân Gian</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Nhấn nghe trực tiếp 4 truyện mẫu miễn phí để trải nghiệm giọng Anh chuẩn văn học &amp; giọng Bắc Hà Nội (0.75×–1.15×).">🎉 120 Track Audio</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/16_culture_lotus_reading.svg" data-pose-note="Mỗi trang đều trình bày văn xuôi tiếng Anh truyền cảm, hộp rút ra Bài Học Đạo Lý và nguyên tác tiếng Việt chuẩn mực ngay bên dưới.">📖 Đọc Song Ngữ</button>
-<a href="/demo/folk-tales/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Nghe Thử Cùng Tớ →</a>
+<a href="/demo/folk-tales/?lang=vi" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Nghe Thử Cùng Tớ →</a>
 </div>
 </div>
 </section>
@@ -139,22 +141,22 @@ faqItems:
 <iframe src="https://www.youtube-nocookie.com/embed/QpkdWH_TGgk" title="Video song ngữ Lợn Cưới Áo Mới" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 <div class="book-demo-grid">
-<a class="book-demo-card" href="/demo/folk-tales/">
+<a class="book-demo-card" href="/demo/folk-tales/?lang=vi">
 <span class="book-demo-tag">▶ NGHE THỬ MIỄN PHÍ · TRUYỆN 01</span>
 <span class="book-demo-title">The Prized Pig And The Show-Off Shirt</span>
 <span class="book-demo-vi">Lợn Cưới Áo Mới · Audio Đồng Bộ Anh + Việt</span>
 </a>
-<a class="book-demo-card" href="/demo/folk-tales-30/">
+<a class="book-demo-card" href="/demo/folk-tales-30/?lang=vi">
 <span class="book-demo-tag">▶ NGHE THỬ MIỄN PHÍ · TRUYỆN 30</span>
 <span class="book-demo-title">Bờm And The Rich Man</span>
 <span class="book-demo-vi">Thằng Bờm Và Phú Ông · Audio Đồng Bộ Anh + Việt</span>
 </a>
-<a class="book-demo-card" href="/demo/folk-tales-39/">
+<a class="book-demo-card" href="/demo/folk-tales-39/?lang=vi">
 <span class="book-demo-tag">▶ NGHE THỬ MIỄN PHÍ · TRUYỆN 39</span>
 <span class="book-demo-title">Just Holding The Rope</span>
 <span class="book-demo-vi">Cầm Sợi Dây Thừng · Audio Đồng Bộ Anh + Việt</span>
 </a>
-<a class="book-demo-card" href="/demo/folk-tales-41/">
+<a class="book-demo-card" href="/demo/folk-tales-41/?lang=vi">
 <span class="book-demo-tag">▶ NGHE THỬ MIỄN PHÍ · TRUYỆN 41</span>
 <span class="book-demo-title">Selling The Impossible</span>
 <span class="book-demo-vi">Buôn Vịt Trời · Audio Đồng Bộ Anh + Việt</span>

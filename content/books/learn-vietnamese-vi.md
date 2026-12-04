@@ -49,12 +49,14 @@ faqItems:
 <p class="about-lede">Thay vì học vẹt danh sách từ vựng rời rạc, người nước ngoài và thế hệ trẻ toàn cầu nắm bắt 6 thanh điệu tiếng Việt qua 30 tích cổ giàu tiếng cười — kèm 300 thẻ từ cốt lõi, ngữ pháp trọng tâm và 60 file audio hai giọng Hà Nội.</p>
 <p class="book-specs" style="margin-top: 0.75rem;">30 Bài Học Phân Cấp (A1–B1+) · 300 Từ Vựng Cốt Lõi · 34 Tranh Màu · Giọng Nữ &amp; Nam Chuẩn Bắc (0.75×–1.15×)</p>
 <div class="about-actions" aria-label="Thao tác sách">
-<a href="/demo/learn-vietnamese/" class="book-cta-primary">🎧 Học Thử 4 Bài Audio Miễn Phí</a>
+<a href="/demo/learn-vietnamese/?lang=vi" class="book-cta-primary">🎧 Học Thử 4 Bài Audio Miễn Phí</a>
 <a href="https://www.youtube.com/playlist?list=PLOR1tbt6SRuI" rel="noopener noreferrer" target="_blank">📺 Xem Playlist YouTube</a>
 <a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">🔔 Theo Dõi Amazon (Nhận Tin Noel)</a>
 </div>
 </div>
 </section>
+
+{{< waves-atlas-preview "learning" >}}
 
 <section class="vw-mascot-spotlight" aria-label="Little Lạc Dẫn Chuyện — Học Tiếng Việt Qua Truyện Cổ">
 <div class="vw-mascot-stage">
@@ -69,7 +71,7 @@ faqItems:
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/15_culture_pho_bowl.svg" data-pose-note="<strong>Tiếng Việt đời thực ấm áp:</strong> làm chủ cách xưng hô gia đình (<em>anh, chị, em, bác</em>) và thành ngữ dân gian tự nhiên như bên mâm Phở sáng.">🍜 Giao Tiếp Tự Nhiên</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Vỗ tay cổ vũ từng bài:</strong> bật chế độ che chữ <em>Active Recall</em> và lặp từng câu ngay trong trình phát để bật phản xạ nghe nói nhanh gấp đôi.">👏 Phản Xạ Ghi Nhớ</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Đã mở miễn phí trọn vẹn 4 bài học song ngữ Anh–Việt kèm đáp án và audio giọng Bắc để bạn học thử ngay hôm nay.">🎉 Học Thử 4 Bài</button>
-<a href="/demo/learn-vietnamese/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Học Bài 14 Ngay →</a>
+<a href="/demo/learn-vietnamese/?lang=vi" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Học Bài 14 Ngay →</a>
 </div>
 </div>
 </section>
@@ -127,22 +129,22 @@ faqItems:
 <iframe src="https://www.youtube-nocookie.com/embed/qmi7-19kDfA" title="Video minh họa Bài 01 Học Tiếng Việt Qua Truyện Cổ" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 <div class="book-demo-grid">
-<a class="book-demo-card" href="/demo/learn-vietnamese/">
+<a class="book-demo-card" href="/demo/learn-vietnamese/?lang=vi">
 <span class="book-demo-tag">▶ BÀI HỌC MIỄN PHÍ 01 · A1 CƠ BẢN</span>
 <span class="book-demo-title">The Prized Pig &amp; The Show-Off Shirt</span>
 <span class="book-demo-vi">Lợn Cưới Áo Mới · 10 Từ Cốt Lõi + Audio 2 Giọng</span>
 </a>
-<a class="book-demo-card" href="/demo/learn-vietnamese-14/">
+<a class="book-demo-card" href="/demo/learn-vietnamese-14/?lang=vi">
 <span class="book-demo-tag">▶ BÀI HỌC MIỄN PHÍ 14 · A2 THÀNH NGỮ</span>
 <span class="book-demo-title">Bờm And The Rich Man</span>
 <span class="book-demo-vi">Thằng Bờm Và Phú Ông · 10 Từ Cốt Lõi + Audio 2 Giọng</span>
 </a>
-<a class="book-demo-card" href="/demo/learn-vietnamese-23/">
+<a class="book-demo-card" href="/demo/learn-vietnamese-23/?lang=vi">
 <span class="book-demo-tag">▶ BÀI HỌC MIỄN PHÍ 23 · B1 VĂN HÓA TẾT</span>
 <span class="book-demo-title">The Earth Cake and the Heaven Cake</span>
 <span class="book-demo-vi">Sự Tích Bánh Chưng Bánh Dày · 10 Từ Cốt Lõi + Audio 2 Giọng</span>
 </a>
-<a class="book-demo-card" href="/demo/learn-vietnamese-25/">
+<a class="book-demo-card" href="/demo/learn-vietnamese-25/?lang=vi">
 <span class="book-demo-tag">▶ BÀI HỌC MIỄN PHÍ 25 · B1+ ANH HÙNG CA</span>
 <span class="book-demo-title">The Iron Hero of Phù Đổng</span>
 <span class="book-demo-vi">Thánh Gióng · 10 Từ Cốt Lõi + Audio 2 Giọng</span>

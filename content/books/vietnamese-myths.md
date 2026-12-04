@@ -60,6 +60,8 @@ faqItems:
 </div>
 </section>
 
+{{< waves-atlas-preview "myths" >}}
+
 <section class="vw-mascot-spotlight" aria-label="Little Lạc Book Host — Volume 2 Myths and Sacred Legends">
 <div class="vw-mascot-stage">
 <img class="vw-mascot-hero" src="/images/mascot/19_plain_radiant_halo.svg" alt="Little Lạc glowing inside Dong Son Halo introducing Vietnamese Myths Volume 2" loading="lazy" />

@@ -6,6 +6,11 @@ ShowToc: false
 description: "Free interactive bilingual audio lesson: Leçon 1 : Le Cochon de Noce et la Tunique Neuve (Lợn Cưới Áo Mới) (Lợn Cưới Áo Mới). Northern Vietnamese dual…"
 audioDemoSrc: "/audio/demo/apprendre-le-vietnamien-female.mp3"
 bookShowcaseUrl: "/fr/books/learn-vietnamese/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/learn-vietnamese/"
+  fr: "/demo/apprendre-le-vietnamien/"
+  vi: "/demo/learn-vietnamese/?lang=vi"
 robotsNoIndex: false
 ---
 

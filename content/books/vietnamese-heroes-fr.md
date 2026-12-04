@@ -62,6 +62,8 @@ faqItems:
 </div>
 </section>
 
+{{< waves-atlas-preview "heroes" >}}
+
 <section class="vw-mascot-spotlight" aria-label="Little Lạc Présentateur — Volume 3 Héros et Épopées">
 <div class="vw-mascot-stage">
 <img class="vw-mascot-hero" src="/images/mascot/23_plain_pointing_go.svg" alt="Little Lạc montrant la voie pour présenter Héros et Épopées Historiques du Vietnam" loading="lazy" />

@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'The Golden Slipper and the River Goby' (Truyện Tấm Cám) from Vietnamese Myths & Sacred Legends. Sentence-synced English & Vietnamese…"
 audioDemoSrc: "/audio/demo/myths-25-en.mp3"
 bookShowcaseUrl: "/books/vietnamese-myths/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/myths-25/"
+  fr: "/demo/mythes-vietnamiens-25/"
+  vi: "/demo/myths-25/?lang=vi"
 robotsNoIndex: false
 ---
 

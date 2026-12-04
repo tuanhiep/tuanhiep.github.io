@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Tunique pourpre et aube fulgurante' (Vua Quang Trung Nguyễn Huệ) from Héros & Épopées Historiques du Vietnam. Sentence-synced English…"
 audioDemoSrc: "/audio/demo/heros-vietnamiens-26-fr.mp3"
 bookShowcaseUrl: "/fr/books/vietnamese-heroes/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/heroes-26/"
+  fr: "/demo/heros-vietnamiens-26/"
+  vi: "/demo/heroes-26/?lang=vi"
 robotsNoIndex: false
 ---
 

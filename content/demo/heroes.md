@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'The Spiral Citadel of Cổ Loa' (Vua An Dương Vương và Thành Cổ Loa) from Vietnamese Heroes & Historical Epics. Sentence-synced English…"
 audioDemoSrc: "/audio/demo/heroes-en.mp3"
 bookShowcaseUrl: "/books/vietnamese-heroes/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/heroes/"
+  fr: "/demo/heros-vietnamiens/"
+  vi: "/demo/heroes/?lang=vi"
 robotsNoIndex: false
 ---
 

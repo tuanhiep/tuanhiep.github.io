@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Just Holding The Rope' (Cầm Sợi Dây Thừng) from The Complete Vietnamese Folk Tales & Witty Parables. Sentence-synced English &…"
 audioDemoSrc: "/audio/demo/folk-tales-39-en.mp3"
 bookShowcaseUrl: "/books/vietnamese-folk-tales/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/folk-tales-39/"
+  fr: "/demo/contes-vietnamiens-39/"
+  vi: "/demo/folk-tales-39/?lang=vi"
 robotsNoIndex: false
 ---
 

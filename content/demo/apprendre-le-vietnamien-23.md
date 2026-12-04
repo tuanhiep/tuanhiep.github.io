@@ -6,6 +6,11 @@ ShowToc: false
 description: "Free interactive bilingual audio lesson: Leçon 23 : Le Gâteau de la Terre et le Gâteau du Ciel (Sự Tích Bánh Chưng Bánh Dày) (Sự Tích Bánh Chưng Bánh Dày).…"
 audioDemoSrc: "/audio/demo/apprendre-le-vietnamien-23-female.mp3"
 bookShowcaseUrl: "/fr/books/learn-vietnamese/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/learn-vietnamese-23/"
+  fr: "/demo/apprendre-le-vietnamien-23/"
+  vi: "/demo/learn-vietnamese-23/?lang=vi"
 robotsNoIndex: false
 ---
 

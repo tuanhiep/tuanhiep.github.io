@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Le Gâteau de la Terre et le Gâteau du Ciel' (Sự Tích Bánh Chưng Bánh Dày) from Mythes & Légendes Sacrées du Vietnam. Sentence-synced…"
 audioDemoSrc: "/audio/demo/mythes-vietnamiens-05-fr.mp3"
 bookShowcaseUrl: "/fr/books/vietnamese-myths/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/myths-05/"
+  fr: "/demo/mythes-vietnamiens-05/"
+  vi: "/demo/myths-05/?lang=vi"
 robotsNoIndex: false
 ---
 

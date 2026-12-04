@@ -33,7 +33,7 @@
             {{- end }}
 
             {{- $isSov := or (strings.Contains .RelPermalink "/sovereignty-gov") (strings.Contains .RelPermalink "/sovereign-governance") (strings.Contains .RelPermalink "/governance") (in .Params.categories "Sovereign Governance") (in .Params.categories "Governance") (in .Params.categories "Sovereignty & Governance") -}}
-            {{- $hasAlts := .Params.seoAlternates -}}
+            {{- $hasAlts := .Params.seoAlternates | default .Params.demoLanguagePaths -}}
             {{- $isTrilingual := or $isSov $hasAlts (eq .RelPermalink "/about/") (eq .RelPermalink "/sovera/") (eq .RelPermalink "/sovera-engine/") (eq .RelPermalink "/books/") -}}
             {{- $lsenabled := or (not site.Params.disableThemeToggle) $isTrilingual -}}
             {{- if $lsenabled }}

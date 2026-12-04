@@ -60,6 +60,8 @@ faqItems:
 </div>
 </section>
 
+{{< waves-atlas-preview "folk-tales" >}}
+
 <section class="vw-mascot-spotlight" aria-label="Little Lạc Book Host — Volume 1 Folk Tales">
 <div class="vw-mascot-stage">
 <img class="vw-mascot-hero" src="/images/mascot/14_culture_non_la.svg" alt="Little Lạc wearing Nón Lá hosting Vietnamese Folk Tales Volume 1" loading="lazy" />

@@ -45,13 +45,15 @@ faqItems:
 <p class="about-lede">Ba mươi thiên sử thi sống động về những bậc nữ kiệt, danh tướng đọc thủy triều, danh sĩ giữ khí tiết và nhà cải cách mở đường — kết hợp văn chương tiếng Anh giàu nhạc điệu, bản kể tiếng Việt trang trọng cùng 60 track audio đồng bộ.</p>
 <p class="book-specs" style="margin-top: 0.75rem;">30 Anh Hùng Lịch Sử · Khung Bình Giải Chiến Lược · 60 Track Audio EN+VI · Niên Biểu Triều Đại · Khổ 6 × 9"</p>
 <div class="about-actions" aria-label="Thao tác sách">
-<a href="/demo/heroes/" class="book-cta-primary">🎧 Nghe Thử 4 Chương Sử Miễn Phí</a>
+<a href="/demo/heroes/?lang=vi" class="book-cta-primary">🎧 Nghe Thử 4 Chương Sử Miễn Phí</a>
 <a href="#book-vol3-waitlist">🔔 Đăng Ký Chờ Mua Dịp Tết</a>
 <a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Theo Dõi Amazon</a>
 <a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 Kênh @VietnameseWaves</a>
 </div>
 </div>
 </section>
+
+{{< waves-atlas-preview "heroes" >}}
 
 <section class="vw-mascot-spotlight" aria-label="Little Lạc Dẫn Chuyện — Tập 3 Anh Hùng Dân Tộc">
 <div class="vw-mascot-stage">
@@ -66,7 +68,7 @@ faqItems:
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/04_emblem_temple_lantern.svg" data-pose-note="<strong>Dưới ánh đèn Khuê Văn Các:</strong> mỗi chương có khung Bình Giải Chiến Lược giải mã nghệ thuật thủy chiến, hội nghị <em>Diên Hồng</em> và <em>Bình Ngô Đại Cáo</em>.">🏮 Bình Giải Sử</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Vỗ tay tri ân tiền nhân:</strong> trình bày song ngữ Anh–Việt trang trọng cùng Niên Biểu Triều Đại mạch lạc giúp thế hệ trẻ dễ nhớ, tự hào cội nguồn.">👏 Niên Biểu Rõ Nét</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Bốn thiên anh hùng ca tiêu biểu đã mở sẵn bản audio đồng bộ miễn phí cho bạn nghe thử trước Tết Đinh Mùi 2027.">🎉 Nghe 4 Chương Sử</button>
-<a href="/demo/heroes/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Nghe Thử Sử Thi →</a>
+<a href="/demo/heroes/?lang=vi" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Nghe Thử Sử Thi →</a>
 </div>
 </div>
 </section>
@@ -119,22 +121,22 @@ faqItems:
 <h2><span aria-hidden="true">🧭</span> Trải Nghiệm 4 Chương Audio Song Ngữ + Bản Đồ Chiến Thuật Tương Tác</h2>
 <p class="books-intro">Tương tác trực tiếp trên <strong>Bản Đồ Tác Chiến &amp; Mô Phỏng Chiến Lược</strong> (Thành xoắn Cổ Loa, Thủy triều Bạch Đằng 938, Chiến tranh phi đối xứng Trần Hưng Đạo, 5 cánh quân thần tốc Quang Trung) cùng âm thanh đối chiếu câu Anh–Việt (0.75×–1.15×):</p>
 <div class="book-demo-grid">
-<a class="book-demo-card" href="/demo/heroes/">
+<a class="book-demo-card" href="/demo/heroes/?lang=vi">
 <span class="book-demo-tag">▶ NGHE THỬ MIỄN PHÍ · CHƯƠNG 01</span>
 <span class="book-demo-title">Thành Cổ Loa &amp; Vua An Dương Vương</span>
 <span class="book-demo-vi">The Spiral Citadel of Cổ Loa · Audio EN+VI</span>
 </a>
-<a class="book-demo-card" href="/demo/heroes-07/">
+<a class="book-demo-card" href="/demo/heroes-07/?lang=vi">
 <span class="book-demo-tag">▶ NGHE THỬ MIỄN PHÍ · CHƯƠNG 07</span>
 <span class="book-demo-title">Ngô Quyền &amp; Trận Bạch Đằng 938</span>
 <span class="book-demo-vi">Iron Stakes Beneath the Tide · Audio EN+VI</span>
 </a>
-<a class="book-demo-card" href="/demo/heroes-14/">
+<a class="book-demo-card" href="/demo/heroes-14/?lang=vi">
 <span class="book-demo-tag">▶ NGHE THỬ MIỄN PHÍ · CHƯƠNG 14</span>
 <span class="book-demo-title">Trần Hưng Đạo &amp; Hội Nghị Diên Hồng</span>
 <span class="book-demo-vi">The Sage Commander · Audio EN+VI</span>
 </a>
-<a class="book-demo-card" href="/demo/heroes-26/">
+<a class="book-demo-card" href="/demo/heroes-26/?lang=vi">
 <span class="book-demo-tag">▶ NGHE THỬ MIỄN PHÍ · CHƯƠNG 26</span>
 <span class="book-demo-title">Vua Quang Trung &amp; Trận Ngọc Hồi – Đống Đa</span>
 <span class="book-demo-vi">Red Tunics &amp; Lightning Dawn · Audio EN+VI</span>

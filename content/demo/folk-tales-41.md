@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Selling The Impossible' (Buôn Vịt Trời) from The Complete Vietnamese Folk Tales & Witty Parables. Sentence-synced English &…"
 audioDemoSrc: "/audio/demo/folk-tales-41-en.mp3"
 bookShowcaseUrl: "/books/vietnamese-folk-tales/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/folk-tales-41/"
+  fr: "/demo/contes-vietnamiens-41/"
+  vi: "/demo/folk-tales-41/?lang=vi"
 robotsNoIndex: false
 ---
 

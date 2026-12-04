@@ -3,7 +3,7 @@ title: "Catalogue Livres — Vietnamese Waves™ & Technocrat Press"
 url: "/fr/books/"
 date: 2026-11-26
 summary: "Collection complète Vietnamese Waves™ (éditions françaises pour Noël 2026 et éditions anglaises bilingues avec audio synchronisé) ainsi que les monographies techniques Technocrat Press."
-description: "Découvrez les éditions bilingues français-vietnamien (Sortie Noël 2026) et anglais-vietnamien de Vietnamese Waves™, avec 28 extraits audio interactifs gratuits."
+description: "Découvrez les éditions bilingues français-vietnamien (Sortie Noël 2026) et anglais-vietnamien de Vietnamese Waves™, avec 32 extraits gratuits à lire et à écouter, chacun accompagné d’un atlas."
 cleanHub: true
 bookShelf: true
 layout: "about"
@@ -24,10 +24,10 @@ images:
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Éditions Bilingues &amp; Audio QR</p>
 <h1>Toute la Collection Vietnamese Waves™</h1>
 <p class="about-lede">
-Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</strong> (Sortie Noël 2026 sur Amazon.fr) et <strong>Anglais &amp; Vietnamien</strong> (n° 1 Amazon) — accompagnées de 28 extraits audio gratuits.
+Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</strong> (Sortie Noël 2026 sur Amazon.fr) et <strong>Anglais &amp; Vietnamien</strong> (n° 1 Amazon) — avec 32 extraits à lire, à écouter et à explorer dans leurs atlas.
 </p>
 <div class="about-actions" aria-label="Liens rapides catalogue">
-<a href="/demo/" class="book-cta-primary">🎧 Écouter 28 Extraits Audio Gratuits</a>
+<a href="/demo/" class="book-cta-primary">🎧 Écouter 32 extraits gratuits avec audio et atlas</a>
 <a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Page Auteur Amazon</a>
 <a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
 </div>

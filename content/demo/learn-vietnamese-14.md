@@ -6,6 +6,11 @@ ShowToc: false
 description: "Free interactive bilingual audio lesson: Lesson 14: Bờm And The Rich Man (Thằng Bờm Và Phú Ông) (Thằng Bờm Và Phú Ông). Northern Vietnamese dual voices at…"
 audioDemoSrc: "/audio/demo/learn-vietnamese-14-female.mp3"
 bookShowcaseUrl: "/books/learn-vietnamese/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/learn-vietnamese-14/"
+  fr: "/demo/apprendre-le-vietnamien-14/"
+  vi: "/demo/learn-vietnamese-14/?lang=vi"
 robotsNoIndex: false
 ---
 

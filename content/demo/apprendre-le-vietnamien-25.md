@@ -6,6 +6,11 @@ ShowToc: false
 description: "Free interactive bilingual audio lesson: Leçon 25 : Le Héros de Fer de Phù Đổng (Thánh Gióng) (Thánh Gióng). Northern Vietnamese dual voices at 0.75x-1.15x…"
 audioDemoSrc: "/audio/demo/apprendre-le-vietnamien-25-female.mp3"
 bookShowcaseUrl: "/fr/books/learn-vietnamese/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/learn-vietnamese-25/"
+  fr: "/demo/apprendre-le-vietnamien-25/"
+  vi: "/demo/learn-vietnamese-25/?lang=vi"
 robotsNoIndex: false
 ---
 

@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'The Earth Cake and the Heaven Cake' (Sự Tích Bánh Chưng Bánh Dày) from Vietnamese Myths & Sacred Legends. Sentence-synced English &…"
 audioDemoSrc: "/audio/demo/myths-05-en.mp3"
 bookShowcaseUrl: "/books/vietnamese-myths/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/myths-05/"
+  fr: "/demo/mythes-vietnamiens-05/"
+  vi: "/demo/myths-05/?lang=vi"
 robotsNoIndex: false
 ---
 

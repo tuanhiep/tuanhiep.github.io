@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Bờm et le Riche Propriétaire' (Thằng Bờm Và Phú Ông) from Trésor des Contes Populaires du Vietnam. Sentence-synced English &…"
 audioDemoSrc: "/audio/demo/contes-vietnamiens-30-fr.mp3"
 bookShowcaseUrl: "/fr/books/vietnamese-folk-tales/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/folk-tales-30/"
+  fr: "/demo/contes-vietnamiens-30/"
+  vi: "/demo/folk-tales-30/?lang=vi"
 robotsNoIndex: false
 ---
 

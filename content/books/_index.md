@@ -15,13 +15,13 @@ images:
 
 <div class="lang-panel" data-lang-panel="en" lang="en" data-shelf-scope>
 <section class="about-hero books-hero">
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Collector Bilingual Library</p>
+<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Interactive Heritage Editions</p>
 <h1>Books Shelf</h1>
 <p class="about-lede">
-Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (live #1 Amazon Best Sellers) and <strong>French &amp; Vietnamese</strong> (launching Christmas 2026 on Amazon.fr) — each paired with synced studio audio QR.
+Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (live #1 Amazon Best Sellers) and <strong>French &amp; Vietnamese</strong> (launching Christmas 2026 on Amazon.fr) — with a book QR code for synced audio and an interactive Atlas in every chapter.
 </p>
 <div class="about-actions" aria-label="Shelf Quick Links">
-<a href="/demo/" class="book-cta-primary">🎧 Try 28 Free Audio Chapters</a>
+<a href="/demo/" class="book-cta-primary">🎧 Try 32 Free Audio &amp; Atlas Previews</a>
 <a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Amazon Author Central</a>
 <a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
 </div>
@@ -360,13 +360,13 @@ for enterprise architecture advisory, GEM DBA collaboration, or media/review inq
 
 <div class="lang-panel" data-lang-panel="fr" lang="fr" hidden data-shelf-scope>
 <section class="about-hero books-hero">
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Bibliothèque Bilingue Collector</p>
+<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Éditions interactives du patrimoine vietnamien</p>
 <h1>Livres &amp; Éditions</h1>
 <p class="about-lede">
 Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</strong> (Noël 2026 sur Amazon.fr) et <strong>Anglais &amp; Vietnamien</strong> (n° 1 des ventes Amazon) — chacune enrichie d'un compagnon audio QR.
 </p>
 <div class="about-actions" aria-label="Liens rapides">
-<a href="/demo/" class="book-cta-primary">🎧 28 Extraits Audio Gratuits</a>
+<a href="/demo/" class="book-cta-primary">🎧 32 extraits gratuits avec audio et atlas</a>
 <a href="/fr/books/">🇫🇷 Hub Catalogue Français (/fr/books/)</a>
 <a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Page Auteur Amazon</a>
 <a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
@@ -700,7 +700,7 @@ pour toute sollicitation en architecture d'entreprise ou collaboration GEM DBA, 
 Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 Amazon Best Seller) và <strong>Pháp–Việt</strong> (ra mắt Giáng Sinh 2026 trên Amazon.fr) — đi kèm kho audio đồng bộ từng câu qua mã QR.
 </p>
 <div class="about-actions" aria-label="Liên kết nhanh">
-<a href="/demo/" class="book-cta-primary">🎧 Nghe Thử 28 Chương Audio Miễn Phí</a>
+<a href="/demo/" class="book-cta-primary">🎧 Thử 32 chương có audio và Atlas</a>
 <a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Trang Tác Giả Amazon</a>
 <a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
 </div>

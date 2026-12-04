@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Le Géant qui souleva le Ciel' (Thần Trụ Trời) from Mythes & Légendes Sacrées du Vietnam. Sentence-synced English & Vietnamese audio…"
 audioDemoSrc: "/audio/demo/mythes-vietnamiens-fr.mp3"
 bookShowcaseUrl: "/fr/books/vietnamese-myths/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/myths/"
+  fr: "/demo/mythes-vietnamiens/"
+  vi: "/demo/myths/?lang=vi"
 robotsNoIndex: false
 ---
 

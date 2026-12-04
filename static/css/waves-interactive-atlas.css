@@ -555,3 +555,100 @@ body.va-bedtime .wia-card {
         transition: none;
     }
 }
+
+.wia-learning .wia-head {
+    flex-wrap: nowrap;
+}
+
+.wia-learning-emblem {
+    flex: none;
+    border-radius: 50%;
+    background: #fffaf0;
+}
+
+.wia-learning-body {
+    display: grid;
+    gap: 0.65rem;
+    padding: 1rem 1.2rem 1.15rem;
+}
+
+.wia-learning-body p {
+    margin: 0;
+}
+
+.wia-learning-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.wia-learning .wia-quiz-opt,
+.wia-learning .wia-btn {
+    min-height: 44px;
+}
+
+.wia-learning .wia-quiz-opt {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.wia-learning :is(button, [tabindex]):focus-visible {
+    outline: 2px solid var(--wia-accent);
+    outline-offset: 3px;
+}
+
+.wia-learning-feedback {
+    color: var(--wia-muted);
+    font-size: 0.88rem;
+}
+
+.wia-learning-feedback:empty,
+.wia-learning .va-audio-status:empty,
+.wia-learning .wia-quiz-opts:empty {
+    display: none;
+}
+
+.wia-learning-feedback[data-state="match"] {
+    color: var(--wia-good);
+}
+
+.wia-learning [data-model] {
+    border-inline-start: 3px solid var(--wia-accent);
+    padding: 0.65rem 0.85rem;
+    background: var(--wia-brief-bg);
+    border-radius: 0.45rem;
+}
+
+.wia-learning [data-next] {
+    justify-self: start;
+}
+
+.wia-learning-phrase {
+    font-weight: 700;
+}
+
+.wia-learning-gloss {
+    color: var(--wia-muted);
+    font-size: 0.9rem;
+}
+
+.wia-preview-note {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .35rem 1rem;
+    padding: .65rem 1rem;
+    color: var(--wia-muted);
+    background: var(--wia-foot-bg);
+}
+
+.wia-preview-note p {
+    flex: 1 1 20rem;
+    margin: 0;
+}
+
+.va-audio-status {
+    margin: 0;
+    font-size: .85rem;
+}

@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'The Sage Commander & the Call at Diên Hồng' (Hưng Đạo Vương Trần Quốc Tuấn) from Vietnamese Heroes & Historical Epics.…"
 audioDemoSrc: "/audio/demo/heroes-14-en.mp3"
 bookShowcaseUrl: "/books/vietnamese-heroes/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/heroes-14/"
+  fr: "/demo/heros-vietnamiens-14/"
+  vi: "/demo/heroes-14/?lang=vi"
 robotsNoIndex: false
 ---
 

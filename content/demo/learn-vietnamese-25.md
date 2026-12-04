@@ -6,6 +6,11 @@ ShowToc: false
 description: "Free interactive bilingual audio lesson: Lesson 25: The Iron Hero of Phù Đổng (Thánh Gióng) (Thánh Gióng). Northern Vietnamese dual voices at 0.75x-1.15x…"
 audioDemoSrc: "/audio/demo/learn-vietnamese-25-female.mp3"
 bookShowcaseUrl: "/books/learn-vietnamese/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/learn-vietnamese-25/"
+  fr: "/demo/apprendre-le-vietnamien-25/"
+  vi: "/demo/learn-vietnamese-25/?lang=vi"
 robotsNoIndex: false
 ---
 

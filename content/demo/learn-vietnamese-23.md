@@ -6,6 +6,11 @@ ShowToc: false
 description: "Free interactive bilingual audio lesson: Lesson 23: The Earth Cake and the Heaven Cake (Sự Tích Bánh Chưng Bánh Dày) (Sự Tích Bánh Chưng Bánh Dày). Northern…"
 audioDemoSrc: "/audio/demo/learn-vietnamese-23-female.mp3"
 bookShowcaseUrl: "/books/learn-vietnamese/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/learn-vietnamese-23/"
+  fr: "/demo/apprendre-le-vietnamien-23/"
+  vi: "/demo/learn-vietnamese-23/?lang=vi"
 robotsNoIndex: false
 ---
 

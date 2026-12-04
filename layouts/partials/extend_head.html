@@ -238,6 +238,14 @@
         line-height: 1.7;
     }
 
+    .waves-atlas-preview {
+        padding: clamp(1rem, 2.5vw, 1.6rem);
+        border: 1px solid var(--border);
+        border-inline-start: 3px solid #aa7b42;
+        border-radius: 14px;
+        background: var(--entry);
+    }
+
     .about-section {
         margin-top: 2.5rem;
     }
@@ -3078,6 +3086,9 @@ document.addEventListener("DOMContentLoaded", function () {
     let loopCueId = null;
     let loopVoice = activeVoice;
     let currentCue = null;
+    let atlasClipEnd = null;
+    let atlasPreview = false;
+    let atlasFrame;
 
     const prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -3116,7 +3127,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 }
             }
         });
-        if (scrollCandidate && autoFollow) {
+        if (scrollCandidate && autoFollow && !atlasPreview) {
             scrollCueSafely(scrollCandidate);
         }
     }
@@ -3133,26 +3144,181 @@ document.addEventListener("DOMContentLoaded", function () {
         return hit;
     }
 
-    function seekToTime(t, autoPlay) {
-        const apply = function () {
-            try {
-                audio.currentTime = Math.max(0, t);
-            } catch (e) {}
-            audio.playbackRate = activeRate;
-            if (autoPlay) {
-                const p = audio.play();
-                if (p && typeof p.catch === "function") p.catch(function () {});
-            }
-        };
-        if (audio.readyState >= 1) {
-            apply();
-        } else {
-            audio.addEventListener("loadedmetadata", apply, { once: true });
+    let pendingSeek = null;
+    let seekStatusTimer;
+    const audioStatus = document.createElement("p");
+    audioStatus.className = "va-audio-status";
+    audioStatus.setAttribute("role", "status");
+    const audioStatusAnchor = audio.closest(".va-reader-row") || audio;
+    audioStatusAnchor.after(audioStatus);
+
+    function finishSeek() {
+        pendingSeek = null;
+        clearTimeout(seekStatusTimer);
+        audioStatus.textContent = "";
+    }
+
+    function failSeek() {
+        atlasClipEnd = null;
+        finishSeek();
+        audioStatus.textContent = isFr
+            ? "Impossible d’atteindre ce passage. Réessayez."
+            : "Couldn’t load this passage. Try again.";
+    }
+
+    // Some deployed audio responses omit byte-range support. A local blob is seekable
+    // once fetched, and the in-flight download can be shared by successive cue taps.
+    const bufferedTracks = new Map();
+
+    function bufferTrackForSeek(request) {
+        const source = request.source;
+        if (request.buffering || new URL(source).origin !== window.location.origin) return;
+        request.buffering = true;
+        if (!bufferedTracks.has(source)) {
+            const load = fetch(source).then(function (response) {
+                if (!response.ok) throw new Error("Could not fetch audio");
+                return response.blob();
+            }).then(function (blob) {
+                if (!blob.size) throw new Error("Empty audio response");
+                return URL.createObjectURL(blob);
+            }).catch(function (error) {
+                bufferedTracks.delete(source);
+                throw error;
+            });
+            bufferedTracks.set(source, load);
+        }
+        bufferedTracks.get(source).then(function (localSource) {
+            if (pendingSeek !== request) return;
+            request.source = localSource;
+            audio.src = localSource;
             audio.load();
+        }).catch(function () {
+            if (pendingSeek === request) failSeek();
+        });
+    }
+
+    window.addEventListener("pagehide", function (event) {
+        if (event.persisted) return;
+        bufferedTracks.forEach(function (load) {
+            load.then(function (source) { URL.revokeObjectURL(source); }, function () {});
+        });
+    });
+
+    function applyPendingSeek() {
+        const request = pendingSeek;
+        if (!request || audio.readyState < 1 || audio.currentSrc !== audio.src) return;
+
+        const target = Number.isFinite(audio.duration)
+            ? Math.min(request.time, audio.duration)
+            : request.time;
+        if (!request.positioned) {
+            if (Math.abs(audio.currentTime - target) > 0.01) {
+                const ranges = audio.seekable;
+                const inRange = Array.from({ length: ranges.length }, function (_, i) {
+                    return ranges.start(i) <= target && target <= ranges.end(i);
+                }).some(Boolean);
+                if (!inRange) {
+                    audio.preload = "auto";
+                    if (audio.readyState >= 2 && !audio.seeking && !request.source.startsWith("blob:") &&
+                        (ranges.length === 0 || ranges.end(ranges.length - 1) === 0)) {
+                        bufferTrackForSeek(request);
+                    }
+                    return;
+                }
+                request.positioned = true;
+                try {
+                    audio.currentTime = target;
+                } catch (_) {
+                    failSeek();
+                    return;
+                }
+            }
+        }
+
+        if (audio.seeking) return;
+        if (Math.abs(audio.currentTime - target) > 0.05) {
+            failSeek();
+            return;
+        }
+
+        audio.playbackRate = activeRate;
+        finishSeek();
+        if (request.autoPlay) {
+            audio.play().catch(function (error) {
+                if (error.name === "NotAllowedError" && !pendingSeek && audio.paused &&
+                    audio.currentSrc === request.source && Math.abs(audio.currentTime - target) <= 0.05) {
+                    audioStatus.textContent = isFr ? "Appuyez sur Lecture." : "Press Play to listen.";
+                }
+            });
         }
     }
 
-    function switchVoice(nextVoice, targetTime, autoPlay) {
+    function seekToTime(t, autoPlay, clipEnd = null) {
+        audio.pause();
+        cancelAnimationFrame(atlasFrame);
+        atlasClipEnd = clipEnd;
+        atlasPreview = clipEnd !== null;
+        finishSeek();
+        const atlasActions = clipEnd !== null && shell.querySelector(".wia-learning-actions");
+        if (atlasActions) atlasActions.after(audioStatus);
+        else if (audioStatus.previousElementSibling !== audioStatusAnchor) audioStatusAnchor.after(audioStatus);
+        pendingSeek = { time: Math.max(0, t), source: audio.src, autoPlay, positioned: false };
+        seekStatusTimer = setTimeout(function () {
+            audioStatus.textContent = isFr ? "Chargement du passage…" : "Loading passage…";
+        }, 300);
+        applyPendingSeek();
+    }
+
+    audio.addEventListener("loadedmetadata", applyPendingSeek);
+    audio.addEventListener("seeked", applyPendingSeek);
+    audio.addEventListener("progress", applyPendingSeek);
+    audio.addEventListener("canplay", applyPendingSeek);
+    audio.addEventListener("error", function () {
+        if (pendingSeek) failSeek();
+    });
+    function stopAtlasClip() {
+        if (atlasClipEnd === null) return;
+        atlasClipEnd = null;
+        cancelAnimationFrame(atlasFrame);
+        if (pendingSeek) finishSeek();
+        audio.pause();
+    }
+
+    function checkAtlasClip() {
+        if (atlasClipEnd === null || pendingSeek || audio.paused) return;
+        if (audio.currentTime >= atlasClipEnd) {
+            stopAtlasClip();
+        } else {
+            atlasFrame = requestAnimationFrame(checkAtlasClip);
+        }
+    }
+
+    shell.addEventListener("va:atlas-listen", function (event) {
+        const detail = typeof event.detail === "string" ? { cue: event.detail } : event.detail;
+        if (!detail) return;
+        const range = getCueRanges(detail.voice)[detail.cue];
+        if (!range) return;
+        if (detail.voice && detail.voice !== activeVoice) switchVoice(detail.voice, range[0], true, range[1]);
+        else seekToTime(range[0], true, range[1]);
+    });
+    shell.addEventListener("va:atlas-stop", stopAtlasClip);
+
+    audio.addEventListener("seeking", function () {
+        // Native scrubs hand control back to normal continuous playback.
+        if (!pendingSeek) {
+            atlasClipEnd = null;
+            atlasPreview = false;
+            cancelAnimationFrame(atlasFrame);
+        }
+    });
+    audio.addEventListener("playing", function () {
+        if (!pendingSeek) audioStatus.textContent = "";
+        if (atlasClipEnd === null) atlasPreview = false;
+        cancelAnimationFrame(atlasFrame);
+        checkAtlasClip();
+    });
+
+    function switchVoice(nextVoice, targetTime, autoPlay, clipEnd = null) {
         const btn = voiceBtns.find(function (b) {
             return b.getAttribute("data-va-voice") === nextVoice;
         });
@@ -3177,12 +3343,8 @@ document.addEventListener("DOMContentLoaded", function () {
         });
 
         audio.src = nextSrc;
-        audio.load();
+        seekToTime(targetTime, autoPlay, clipEnd);
         updateLittleLacState();
-        audio.addEventListener("loadedmetadata", function () {
-            seekToTime(targetTime, autoPlay);
-            updateLittleLacState();
-        }, { once: true });
         return true;
     }
 
@@ -3192,7 +3354,8 @@ document.addEventListener("DOMContentLoaded", function () {
             const nextSrc = btn.getAttribute("data-src");
             if (!nextVoice || !nextSrc || nextVoice === activeVoice) return;
 
-            const wasPlaying = !audio.paused && !audio.ended;
+            const wasPlaying = atlasClipEnd === null &&
+                (pendingSeek ? pendingSeek.autoPlay : !audio.paused && !audio.ended);
             const prevTime = audio.currentTime || 0;
             const prevDuration = audio.duration || 0;
             const cueToRestore = currentCue || findCueAtTime(prevTime);
@@ -3285,6 +3448,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     function activateCueNode(el) {
+        stopAtlasClip();
         const id = el.getAttribute("data-va-cue");
         const trackVoice = el.getAttribute("data-va-track");
         if (!id) return;
@@ -3321,6 +3485,11 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     audio.addEventListener("timeupdate", function () {
+        if (pendingSeek) return;
+        if (atlasPreview) {
+            if (atlasClipEnd !== null && audio.currentTime >= atlasClipEnd && !audio.ended) stopAtlasClip();
+            return;
+        }
         if (loopLine && loopCueId && loopVoice === activeVoice && !audio.paused) {
             const pair = getCueRanges()[loopCueId];
             if (pair && pair.length === 2 && audio.currentTime >= pair[1] - 0.04 && audio.currentTime <= pair[1] + 0.65) {
@@ -3340,6 +3509,10 @@ document.addEventListener("DOMContentLoaded", function () {
     audio.addEventListener("pause", function () { updateLittleLacState(); });
 
     audio.addEventListener("ended", function () {
+        if (atlasClipEnd !== null) {
+            stopAtlasClip();
+            return;
+        }
         if (loopLine && loopCueId && loopVoice === activeVoice) {
             const pair = getCueRanges()[loopCueId];
             if (pair && pair.length === 2) {
@@ -3557,9 +3730,11 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 });
 </script>
-<link rel="stylesheet" href="/css/waves-interactive-atlas.css?v=little-lac-1">
+<link rel="stylesheet" href="/css/waves-interactive-atlas.css?v=20261204-preview-atlas">
 <style>.wia-card[hidden] { display: none !important; }</style>
-<script defer src="/js/waves-interactive-atlas.js?v=20261204-story-atlas4"></script>
+<script defer src="/js/waves-learning-atlas.js?v=20261204-public"></script>
+<script defer src="/js/waves-demo-atlas-vi.js?v=20261204-public"></script>
+<script defer src="/js/waves-interactive-atlas.js?v=20261204-preview-atlas"></script>
 {{ end }}
 
 <script>
@@ -3611,6 +3786,17 @@ document.addEventListener("DOMContentLoaded", function () {
     const langPanels = document.querySelectorAll("[data-lang-panel]");
     const i18nNodes = document.querySelectorAll("[data-i18n-en]");
     const supportedLangs = ["en", "fr", "vi"];
+
+    const atlasLanguage = new URLSearchParams(window.location.search).get("lang");
+    const demoLanguageSwitch = document.querySelector("[data-demo-atlas-preview]");
+    if (demoLanguageSwitch && atlasLanguage === "vi") {
+        langLinks.forEach(function (link) {
+            const active = link.dataset.langLink === "vi";
+            link.classList.toggle("active", active);
+            if (active) link.setAttribute("aria-current", "page");
+            else link.removeAttribute("aria-current");
+        });
+    }
 
     langLinks.forEach(function (lnk) {
         lnk.addEventListener("click", function () {

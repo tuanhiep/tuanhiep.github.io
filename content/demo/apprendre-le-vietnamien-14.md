@@ -6,6 +6,11 @@ ShowToc: false
 description: "Free interactive bilingual audio lesson: Leçon 14 : Bờm et le Riche Notable (Thằng Bờm Và Phú Ông) (Thằng Bờm Và Phú Ông). Northern Vietnamese dual voices…"
 audioDemoSrc: "/audio/demo/apprendre-le-vietnamien-14-female.mp3"
 bookShowcaseUrl: "/fr/books/learn-vietnamese/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/learn-vietnamese-14/"
+  fr: "/demo/apprendre-le-vietnamien-14/"
+  vi: "/demo/learn-vietnamese-14/?lang=vi"
 robotsNoIndex: false
 ---
 

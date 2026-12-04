@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'The Dragon Lord and the Mountain Fairy' (Lạc Long Quân và Âu Cơ) from Vietnamese Myths & Sacred Legends. Sentence-synced English &…"
 audioDemoSrc: "/audio/demo/myths-02-en.mp3"
 bookShowcaseUrl: "/books/vietnamese-myths/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/myths-02/"
+  fr: "/demo/mythes-vietnamiens-02/"
+  vi: "/demo/myths-02/?lang=vi"
 robotsNoIndex: false
 ---
 

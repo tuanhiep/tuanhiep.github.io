@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Iron Stakes Beneath the Tide' (Ngô Quyền và Trận Bạch Đằng Năm 938) from Vietnamese Heroes & Historical Epics. Sentence-synced…"
 audioDemoSrc: "/audio/demo/heroes-07-en.mp3"
 bookShowcaseUrl: "/books/vietnamese-heroes/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/heroes-07/"
+  fr: "/demo/heros-vietnamiens-07/"
+  vi: "/demo/heroes-07/?lang=vi"
 robotsNoIndex: false
 ---
 

@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Commerce de Canards Sauvages' (Buôn Vịt Trời) from Trésor des Contes Populaires du Vietnam. Sentence-synced English & Vietnamese…"
 audioDemoSrc: "/audio/demo/contes-vietnamiens-41-fr.mp3"
 bookShowcaseUrl: "/fr/books/vietnamese-folk-tales/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/folk-tales-41/"
+  fr: "/demo/contes-vietnamiens-41/"
+  vi: "/demo/folk-tales-41/?lang=vi"
 robotsNoIndex: false
 ---
 

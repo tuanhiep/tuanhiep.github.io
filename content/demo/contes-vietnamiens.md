@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Le Cochon de noce et l'Habit neuf' (Lợn Cưới Áo Mới) from Trésor des Contes Populaires du Vietnam. Sentence-synced English &…"
 audioDemoSrc: "/audio/demo/contes-vietnamiens-fr.mp3"
 bookShowcaseUrl: "/fr/books/vietnamese-folk-tales/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/folk-tales/"
+  fr: "/demo/contes-vietnamiens/"
+  vi: "/demo/folk-tales/?lang=vi"
 robotsNoIndex: false
 ---
 

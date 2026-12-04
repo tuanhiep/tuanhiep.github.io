@@ -1,0 +1,14 @@
+{{- $preview := site.Data.waves_preview -}}
+{{- $lang := .Page.Params.pageLang | default "en" -}}
+{{- $edition := index $preview.editions (.Get 0) -}}
+{{- $copy := index $edition $lang -}}
+{{- $query := cond (eq $lang "vi") "?lang=vi" "" -}}
+<section class="about-section waves-atlas-preview" aria-labelledby="waves-atlas-preview-title">
+    <p class="about-kicker">{{ index $preview.brand $lang }}</p>
+    <h2 id="waves-atlas-preview-title">{{ $copy.heading }}</h2>
+    <p>{{ $copy.invitation }}</p>
+    <p>{{ $copy.full }}</p>
+    <div class="about-actions">
+        <a class="book-cta-primary" href="{{ .Page.Params.demoPreviewUrl }}{{ $query }}#wia-war-room">{{ $copy.action }} <span aria-hidden="true">→</span></a>
+    </div>
+</section>

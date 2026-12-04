@@ -66,6 +66,8 @@ faqItems:
 </div>
 </section>
 
+{{< waves-atlas-preview "folk-tales" >}}
+
 <section class="vw-mascot-spotlight" aria-label="Little Lạc Présentateur — Volume 1 Contes Populaires">
 <div class="vw-mascot-stage">
 <img class="vw-mascot-hero" src="/images/mascot/14_culture_non_la.svg" alt="Little Lạc coiffé d'un Nón Lá présentant les Contes Populaires du Vietnam" loading="lazy" />

@@ -2,6 +2,9 @@
 <article class="post-single about-page">
     <div class="post-content">
         {{ .Content }}
+        {{- with .Params.bookShowcaseUrl }}
+        <span hidden data-demo-atlas-preview data-book-url="{{ . }}"></span>
+        {{- end }}
     </div>
 </article>
 {{- end }}

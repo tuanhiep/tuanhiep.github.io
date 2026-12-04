@@ -26,6 +26,11 @@
         );
     }
 
+    function demoLang(isFr) {
+        if (new URLSearchParams(window.location.search).get("lang") === "vi") return "vi";
+        return isFr ? "fr" : "en";
+    }
+
     function detectContext() {
         var shell = document.querySelector(".va-shell");
         if (!shell) return null;
@@ -59,7 +64,7 @@
             vol: vol,
             lesson: lesson,
             key: key,
-            lang: isFr ? "fr" : "en"
+            lang: demoLang(isFr)
         };
     }
 
@@ -1076,7 +1081,8 @@
         toggle.type = "button";
         toggle.className = "va-btn is-active";
         toggle.textContent = "🗺️ Atlas";
-        toggle.title = atlasName(ctx.lang);
+        toggle.title = ctx.lang === "vi" ? "Mở hoặc thu gọn Atlas" : card.classList.contains("wia-learning")
+            ? (ctx.lang === "fr" ? "Atlas d’apprentissage" : "Learning Atlas") : atlasName(ctx.lang);
         toggle.setAttribute("aria-controls", card.id);
         toggle.setAttribute("aria-expanded", "true");
         toggle.addEventListener("click", function () {
@@ -1084,17 +1090,78 @@
             toggle.classList.toggle("is-active", !card.hidden);
             toggle.setAttribute("aria-expanded", String(!card.hidden));
             if (!card.hidden) card.scrollIntoView({ block: "start" });
+            else ctx.shell.dispatchEvent(new Event("va:atlas-stop"));
         });
         controls.append(toggle);
     }
 
+    function placeDemoAtlas(ctx, card) {
+        var shell = ctx.shell;
+        card.lang = ctx.lang;
+        var companion = shell.querySelector(".va-lac-companion");
+        var dock = shell.querySelector(".va-dock");
+        var anchor = companion && companion.parentElement !== dock ? companion.parentElement : dock;
+        anchor = anchor || shell.querySelector(".va-story-pane");
+        if (anchor && anchor.parentNode) {
+            anchor.parentNode.insertBefore(card, anchor);
+        } else {
+            shell.appendChild(card);
+        }
+
+
+        var data = document.querySelector("[data-demo-atlas-preview]");
+        if (!data) return;
+        var isLesson = card.classList.contains("wia-learning");
+        var copy = {
+            en: [isLesson ? "Listen to a word, choose its meaning, then try the line aloud. The full book includes a Learning Atlas in every lesson."
+                : "Listen to the story, then use the Atlas to look again at a scene or choice. The full book includes an Atlas in every chapter.", "Explore the book"],
+            fr: [isLesson ? "Écoutez le mot, retrouvez son sens, puis dites la phrase à voix haute. Un atlas accompagne chaque leçon du livre."
+                : "Écoutez le récit, puis ouvrez l’atlas pour revenir sur une scène ou un choix. Un atlas accompagne chaque chapitre du livre.", "Découvrir le livre"],
+            vi: [isLesson ? "Nghe một từ, chọn nghĩa rồi nói thử cả câu. Trong sách, bài nào cũng có Atlas để luyện theo nhịp riêng."
+                : "Nghe truyện trước, rồi dùng Atlas để đọc lại một cảnh hay một lựa chọn. Mỗi chương trong sách đều có Atlas đồng hành.", "Xem ấn bản đầy đủ"]
+        }[ctx.lang];
+        var note = document.createElement("div");
+        note.className = "wia-preview-note";
+        var text = document.createElement("p");
+        text.textContent = copy[0];
+        var link = document.createElement("a");
+        link.className = "wia-btn";
+        link.href = ctx.lang === "vi" ? data.dataset.bookUrl.replace(/^\/(?:fr\/)?books\//, "/vi/books/") : data.dataset.bookUrl;
+        link.textContent = copy[1] + " →";
+        note.append(text, link);
+        card.append(note);
+        if (ctx.lang === "vi") {
+            shell.querySelectorAll('nav a[href^="/demo/"]').forEach(function (anchor) {
+                var url = new URL(anchor.href);
+                url.searchParams.set("lang", "vi");
+                anchor.href = url.pathname + url.search + url.hash;
+            });
+        }
+    }
+
+    function finishDemoAtlas(ctx, card) {
+        mountAtlasToggle(ctx, card);
+        if (window.location.hash === "#" + card.id) card.scrollIntoView({ block: "start" });
+    }
+
     function initAtlasStudio() {
         mountAtlasDirectory();
+        var learning = window.location.pathname.match(/^\/demo\/(learn-vietnamese|apprendre-le-vietnamien)(?:-\d+)?\//);
+        if (learning && window.WavesLearningAtlas) {
+            var shell = document.querySelector(".va-shell[data-va-lesson]");
+            var lang = demoLang(learning[1] === "apprendre-le-vietnamien");
+            var lessonCard = shell && window.WavesLearningAtlas.build(shell, lang);
+            if (!lessonCard) return;
+            var lesson = { shell: shell, lang: lang };
+            placeDemoAtlas(lesson, lessonCard);
+            finishDemoAtlas(lesson, lessonCard);
+            return;
+        }
         var ctx = detectContext();
         if (!ctx) return;
         if (document.getElementById("wia-war-room")) return;
 
-        var spec = STORY_REGISTRY[ctx.key];
+        var spec = ctx.lang === "vi" && window.WavesDemoAtlasVi(ctx.key) || STORY_REGISTRY[ctx.key];
         var meta = spec.meta(ctx.lang === "fr");
         var labels = getUiLabels(ctx.vol, ctx.lang);
 
@@ -1107,26 +1174,18 @@
         card.innerHTML =
             '<div class="wia-head">' +
             '<div class="wia-head-copy"><p class="wia-kicker">' + esc(meta.kicker) + '</p><h2 class="wia-title">' + esc(meta.title) + "</h2></div>" +
-            '<div class="wia-tabs" role="tablist" aria-label="Interactive modes">' +
-            '<button type="button" class="wia-tab is-active" role="tab" aria-selected="true" data-wia-tab="sim">' + esc(labels.tabSim) + "</button>" +
-            '<button type="button" class="wia-tab" role="tab" aria-selected="false" data-wia-tab="quiz">' + esc(labels.tabQuiz) + "</button>" +
+            '<div class="wia-tabs" role="tablist" aria-label="' + (ctx.lang === "vi" ? "Chế độ Atlas" : ctx.lang === "fr" ? "Modes de l’atlas" : "Interactive modes") + '">' +
+            '<button type="button" class="wia-tab is-active" role="tab" aria-selected="true" data-wia-tab="sim">' + esc(meta.simLabel || labels.tabSim) + "</button>" +
+            '<button type="button" class="wia-tab" role="tab" aria-selected="false" data-wia-tab="quiz">' + esc(meta.quizLabel || labels.tabQuiz) + "</button>" +
             "</div>" +
             "</div>" +
             '<div class="wia-body">' +
             '<div class="wia-panel" data-wia-panel="sim"><div class="wia-sim-grid"><div class="wia-stage"><span class="wia-stage-badge"></span><div class="wia-svg-host"></div></div><div class="wia-hud"></div></div></div>' +
-            '<div class="wia-panel" data-wia-panel="quiz" hidden><div class="wia-quiz-box"><p class="wia-quiz-prompt"></p><div class="wia-quiz-opts"></div><p class="wia-quiz-feedback" hidden></p></div></div>' +
+            '<div class="wia-panel" data-wia-panel="quiz" hidden><div class="wia-quiz-box"><p class="wia-quiz-prompt"></p><div class="wia-quiz-opts"></div><p class="wia-quiz-feedback" role="status" hidden></p></div></div>' +
             "</div>" +
-            '<div class="wia-foot"><span><strong>' + esc(labels.footPrefix) + "</strong></span><span>" + esc(labels.footNote) + "</span></div>";
+            '<div class="wia-foot"><span><strong>' + esc((meta.footer || {}).title || labels.footPrefix) + "</strong></span><span>" + esc((meta.footer || {}).note || labels.footNote) + "</span></div>";
 
-        var companion = ctx.shell.querySelector(".va-lac-companion");
-        var dock = ctx.shell.querySelector(".va-dock");
-        var anchor = companion && companion.parentElement !== dock ? companion.parentElement : dock;
-        anchor = anchor || ctx.shell.querySelector(".va-story-pane");
-        if (anchor && anchor.parentNode) {
-            anchor.parentNode.insertBefore(card, anchor);
-        } else {
-            ctx.shell.appendChild(card);
-        }
+        placeDemoAtlas(ctx, card);
 
         // Compact dynamic height across Tabs (no awkward blank bottom void on Quiz tab)
         var tabBtns = Array.from(card.querySelectorAll("[data-wia-tab]"));
@@ -1168,20 +1227,17 @@
             var span = document.createElement("span");
             span.textContent = opt.text;
             b.appendChild(strong);
-            b.appendChild(span);
+            if (opt.text) b.appendChild(span);
             b.addEventListener("click", function () {
                 Array.from(qOpts.children).forEach(function (el) { el.classList.remove("is-right", "is-wrong"); });
                 b.classList.add(opt.ok ? "is-right" : "is-wrong");
                 qFeedback.hidden = false;
-                qFeedback.textContent = (opt.ok ? labels.correctPrefix : labels.wrongPrefix) + opt.feedback;
+                qFeedback.textContent = (meta.quiz.plainFeedback ? "" : opt.ok ? labels.correctPrefix : labels.wrongPrefix) + opt.feedback;
             });
             qOpts.appendChild(b);
         });
 
-        mountAtlasToggle(ctx, card);
-        if (window.location.hash === "#" + card.id) {
-            card.scrollIntoView({ block: "start" });
-        }
+        finishDemoAtlas(ctx, card);
     }
 
     // The reader builds its toolbar in DOMContentLoaded before this deferred script runs.

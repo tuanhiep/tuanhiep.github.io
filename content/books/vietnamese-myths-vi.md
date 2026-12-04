@@ -50,13 +50,15 @@ faqItems:
 <p class="about-lede">Ba mươi sáu thiên thần thoại dựng trời lập đất, anh hùng giữ nước, sự tích ngày Tết và cổ tích nhiệm màu — kể lại bằng tiếng Anh văn chương và tiếng Việt truyền cảm cùng 41 tranh màu và 72 track audio.</p>
 <p class="book-specs" style="margin-top: 0.75rem;">#1 Best Seller mục Children's Asian Folk Tales · #10 Folk &amp; Myth Collections · 41 Tranh Màu · 72 Audio Tracks</p>
 <div class="about-actions" aria-label="Thao tác sách">
-<a href="/demo/myths/" class="book-cta-primary">🎧 Nghe Thử 4 Thần Thoại Miễn Phí</a>
+<a href="/demo/myths/?lang=vi" class="book-cta-primary">🎧 Nghe Thử 4 Thần Thoại Miễn Phí</a>
 <a href="https://www.amazon.com/dp/B0HSGS48CS" rel="noopener noreferrer" target="_blank">📖 Bản Sách Giấy Amazon</a>
 <a href="https://www.amazon.com/dp/B0HSCX2G1J" rel="noopener noreferrer" target="_blank">📱 Bản Kindle Amazon</a>
 <a href="https://www.youtube.com/playlist?list=PLJhiyS5zNcm4" rel="noopener noreferrer" target="_blank">📺 Xem Playlist YouTube</a>
 </div>
 </div>
 </section>
+
+{{< waves-atlas-preview "myths" >}}
 
 <section class="vw-mascot-spotlight" aria-label="Little Lạc Dẫn Chuyện — Tập 2 Thần Thoại và Truyền Thuyết">
 <div class="vw-mascot-stage">
@@ -71,7 +73,7 @@ faqItems:
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/02_emblem_halong_lotus.svg" data-pose-note="<strong>Non nước nhiệm màu:</strong> giải mã nguồn gốc chiếc <em>Bánh Chưng</em> vuông vức, sự tích Dưa Hấu Đỏ của Mai An Tiêm và cây Nêu ngày Tết.">🏔️ Đất Việt Thiêng</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Vỗ tay tán thưởng Quyển III:</strong> gặp lại tiếng đàn thần của <em>Thạch Sanh</em>, Chim Phượng Hoàng Cây Khế Vàng và lòng từ bi <em>Quan Âm Thị Kính</em>.">👏 Tích Cổ Nhân Ái</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Bạn có thể mở nghe thử miễn phí ngay 4 truyền thuyết trọn vẹn cả tiếng Anh lẫn tiếng Việt bên dưới!">🎉 Nghe Thử Ngay</button>
-<a href="/demo/myths/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Mở 4 Truyền Thuyết →</a>
+<a href="/demo/myths/?lang=vi" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Mở 4 Truyền Thuyết →</a>
 </div>
 </div>
 </section>
@@ -137,22 +139,22 @@ faqItems:
 <iframe src="https://www.youtube-nocookie.com/embed/AZU9LK8_wIM" title="Video song ngữ Thần Trụ Trời" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
 <div class="book-demo-grid">
-<a class="book-demo-card" href="/demo/myths/">
+<a class="book-demo-card" href="/demo/myths/?lang=vi">
 <span class="book-demo-tag">▶ NGHE THỬ MIỄN PHÍ · TÍCH 01</span>
 <span class="book-demo-title">The Giant Who Lifted the Sky</span>
 <span class="book-demo-vi">Thần Trụ Trời · Audio Đồng Bộ Anh + Việt</span>
 </a>
-<a class="book-demo-card" href="/demo/myths-02/">
+<a class="book-demo-card" href="/demo/myths-02/?lang=vi">
 <span class="book-demo-tag">▶ NGHE THỬ MIỄN PHÍ · TÍCH 02</span>
 <span class="book-demo-title">The Dragon Lord and the Mountain Fairy</span>
 <span class="book-demo-vi">Lạc Long Quân và Âu Cơ · Audio Đồng Bộ Anh + Việt</span>
 </a>
-<a class="book-demo-card" href="/demo/myths-05/">
+<a class="book-demo-card" href="/demo/myths-05/?lang=vi">
 <span class="book-demo-tag">▶ NGHE THỬ MIỄN PHÍ · TÍCH 05</span>
 <span class="book-demo-title">The Earth Cake and the Heaven Cake</span>
 <span class="book-demo-vi">Sự Tích Bánh Chưng Bánh Dày · Audio Đồng Bộ Anh + Việt</span>
 </a>
-<a class="book-demo-card" href="/demo/myths-25/">
+<a class="book-demo-card" href="/demo/myths-25/?lang=vi">
 <span class="book-demo-tag">▶ NGHE THỬ MIỄN PHÍ · TÍCH 25</span>
 <span class="book-demo-title">The Golden Slipper and the River Goby</span>
 <span class="book-demo-vi">Truyện Tấm Cám · Audio Đồng Bộ Anh + Việt</span>

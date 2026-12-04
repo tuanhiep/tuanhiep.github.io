@@ -63,6 +63,8 @@ faqItems:
 </div>
 </section>
 
+{{< waves-atlas-preview "myths" >}}
+
 <section class="vw-mascot-spotlight" aria-label="Little Lạc Présentateur — Volume 2 Mythes et Légendes">
 <div class="vw-mascot-stage">
 <img class="vw-mascot-hero" src="/images/mascot/19_plain_radiant_halo.svg" alt="Little Lạc auréolé de lumière Đông Sơn présentant Mythes et Légendes Sacrées" loading="lazy" />

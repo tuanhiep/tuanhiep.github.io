@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Le Soulier d'Or et le Goujon du Puits' (Truyện Tấm Cám) from Mythes & Légendes Sacrées du Vietnam. Sentence-synced English &…"
 audioDemoSrc: "/audio/demo/mythes-vietnamiens-25-fr.mp3"
 bookShowcaseUrl: "/fr/books/vietnamese-myths/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/myths-25/"
+  fr: "/demo/mythes-vietnamiens-25/"
+  vi: "/demo/myths-25/?lang=vi"
 robotsNoIndex: false
 ---
 

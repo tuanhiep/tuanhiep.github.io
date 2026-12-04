@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Je Ne Tenais Que la Corde' (Cầm Sợi Dây Thừng) from Trésor des Contes Populaires du Vietnam. Sentence-synced English & Vietnamese…"
 audioDemoSrc: "/audio/demo/contes-vietnamiens-39-fr.mp3"
 bookShowcaseUrl: "/fr/books/vietnamese-folk-tales/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/folk-tales-39/"
+  fr: "/demo/contes-vietnamiens-39/"
+  vi: "/demo/folk-tales-39/?lang=vi"
 robotsNoIndex: false
 ---
 

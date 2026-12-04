@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Des pieux de fer sous la marée' (Ngô Quyền và Trận Bạch Đằng Năm 938) from Héros & Épopées Historiques du Vietnam. Sentence-synced…"
 audioDemoSrc: "/audio/demo/heros-vietnamiens-07-fr.mp3"
 bookShowcaseUrl: "/fr/books/vietnamese-heroes/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/heroes-07/"
+  fr: "/demo/heros-vietnamiens-07/"
+  vi: "/demo/heroes-07/?lang=vi"
 robotsNoIndex: false
 ---
 

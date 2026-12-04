@@ -57,6 +57,8 @@ faqItems:
 </div>
 </section>
 
+{{< waves-atlas-preview "heroes" >}}
+
 <section class="vw-mascot-spotlight" aria-label="Little Lạc Book Host — Volume 3 Historical Epics">
 <div class="vw-mascot-stage">
 <img class="vw-mascot-hero" src="/images/mascot/23_plain_pointing_go.svg" alt="Little Lạc pointing forward hosting Vietnamese Heroes and Historical Epics Volume 3" loading="lazy" />

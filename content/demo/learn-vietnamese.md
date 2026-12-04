@@ -6,6 +6,11 @@ ShowToc: false
 description: "Free interactive bilingual audio lesson: Lesson 1: The Prized Pig & The Show-Off Shirt (Lợn Cưới Áo Mới) (Lợn Cưới Áo Mới). Northern Vietnamese dual voices…"
 audioDemoSrc: "/audio/demo/learn-vietnamese-female.mp3"
 bookShowcaseUrl: "/books/learn-vietnamese/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/learn-vietnamese/"
+  fr: "/demo/apprendre-le-vietnamien/"
+  vi: "/demo/learn-vietnamese/?lang=vi"
 robotsNoIndex: false
 ---
 

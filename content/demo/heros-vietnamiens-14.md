@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'Le Commandant Sage et le Cri de Diên Hồng' (Hưng Đạo Vương Trần Quốc Tuấn) from Héros & Épopées Historiques du Vietnam.…"
 audioDemoSrc: "/audio/demo/heros-vietnamiens-14-fr.mp3"
 bookShowcaseUrl: "/fr/books/vietnamese-heroes/"
+pageLang: fr
+demoLanguagePaths:
+  en: "/demo/heroes-14/"
+  fr: "/demo/heros-vietnamiens-14/"
+  vi: "/demo/heroes-14/?lang=vi"
 robotsNoIndex: false
 ---
 

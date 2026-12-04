@@ -63,6 +63,8 @@ faqItems:
 </div>
 </section>
 
+{{< waves-atlas-preview "learning" >}}
+
 <section class="vw-mascot-spotlight" aria-label="Little Lạc Présentateur — Apprendre le Vietnamien par les Contes">
 <div class="vw-mascot-stage">
 <img class="vw-mascot-hero" src="/images/mascot/07_plain_singing.svg" alt="Little Lạc chantant les 6 tons présentant Apprendre le Vietnamien par les Contes" loading="lazy" />

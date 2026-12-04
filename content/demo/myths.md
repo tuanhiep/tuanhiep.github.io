@@ -6,6 +6,11 @@ ShowToc: false
 description: "Read & listen free to 'The Giant Who Lifted the Sky' (Thần Trụ Trời) from Vietnamese Myths & Sacred Legends. Sentence-synced English & Vietnamese audio with…"
 audioDemoSrc: "/audio/demo/myths-en.mp3"
 bookShowcaseUrl: "/books/vietnamese-myths/"
+pageLang: en
+demoLanguagePaths:
+  en: "/demo/myths/"
+  fr: "/demo/mythes-vietnamiens/"
+  vi: "/demo/myths/?lang=vi"
 robotsNoIndex: false
 ---
 
