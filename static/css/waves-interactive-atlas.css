@@ -1,7 +1,4 @@
-/* Vietnamese Waves™ — Unified Interactive Atlas, Physics & Cultural Studio
- * Volume-Adaptive Palettes (Sunlit Amber Vol I · Morning Jade Vol II · Collector Navy Vol III)
- * Intra-tab Zero-CLS stability + Natural Dynamic Tab Height (no empty bottom void on Quiz tab)
- */
+/* Vietnamese Waves™ Story Atlas · Little Lạc palette and controls */
 
 .wia-card,
 .wia-card * {
@@ -22,9 +19,7 @@
     max-width: 100%;
 }
 
-/* Vol. I & Vol. II: Matched directly to Little Lạc Companion (.va-lac-companion Ivory -> Jade Mint) */
-.wia-card[data-wia-vol="vol1"],
-.wia-card[data-wia-vol="vol2"] {
+.wia-card {
     --wia-border: rgba(13, 148, 136, 0.35);
     --wia-bg: linear-gradient(135deg, #fffdf7 0%, #f0fdfa 100%);
     --wia-text: #132a27;
@@ -38,7 +33,7 @@
     --wia-tile-bg: #f4fbfa;
     --wia-btn-bg: #ffffff;
     --wia-btn-text: #134e4a;
-    --wia-btn-active-bg: #0d9488;
+    --wia-btn-active-bg: #0f766e;
     --wia-btn-active-text: #ffffff;
     --wia-brief-bg: #f0fdfa;
     --wia-slider-track: rgba(13, 148, 136, 0.22);
@@ -46,12 +41,15 @@
     --wia-good: #0f766e;
     --wia-warn: #b45309;
     --wia-danger: #be123c;
+    --wia-action-bg: #fff1cd;
+    --wia-action-text: #704417;
+    --wia-action-border: #d6a653;
     --wia-foot-bg: rgba(13, 148, 136, 0.05);
     --wia-shadow: 0 8px 24px rgba(13, 148, 136, 0.08);
 }
 
-body.va-bedtime .wia-card[data-wia-vol="vol1"],
-body.va-bedtime .wia-card[data-wia-vol="vol2"] {
+:root[data-theme="dark"] .wia-card,
+body.va-bedtime .wia-card {
     --wia-border: rgba(217, 176, 91, 0.4);
     --wia-bg: linear-gradient(135deg, #111929 0%, #0f2036 100%);
     --wia-text: #f3ead3;
@@ -65,7 +63,7 @@ body.va-bedtime .wia-card[data-wia-vol="vol2"] {
     --wia-tile-bg: rgba(10, 20, 38, 0.72);
     --wia-btn-bg: rgba(17, 41, 74, 0.76);
     --wia-btn-text: #eadfc2;
-    --wia-btn-active-bg: #0d9488;
+    --wia-btn-active-bg: #0f766e;
     --wia-btn-active-text: #ffffff;
     --wia-brief-bg: rgba(255, 255, 255, 0.06);
     --wia-slider-track: rgba(148, 163, 184, 0.34);
@@ -73,34 +71,10 @@ body.va-bedtime .wia-card[data-wia-vol="vol2"] {
     --wia-good: #5eead4;
     --wia-warn: #fbbf24;
     --wia-danger: #fca5a5;
+    --wia-action-bg: #513c22;
+    --wia-action-text: #fff2d0;
+    --wia-action-border: #bc914f;
     --wia-foot-bg: rgba(5, 13, 27, 0.45);
-}
-
-/* Vol. III: Historical Epics War-Room (Midnight Indigo & Antique Gold) */
-.wia-card[data-wia-vol="vol3"] {
-    --wia-border: rgba(217, 176, 91, 0.55);
-    --wia-bg: linear-gradient(155deg, #071427 0%, #0d2240 58%, #0a1930 100%);
-    --wia-text: #f3ead3;
-    --wia-muted: #b7c4d6;
-    --wia-accent: #f0c96d;
-    --wia-accent-contrast: #071427;
-    --wia-head-bg: rgba(5, 13, 27, 0.45);
-    --wia-line: rgba(255, 255, 255, 0.14);
-    --wia-stage-bg: #061224;
-    --wia-hud-bg: rgba(8, 22, 43, 0.72);
-    --wia-tile-bg: rgba(5, 13, 27, 0.62);
-    --wia-btn-bg: rgba(17, 41, 74, 0.76);
-    --wia-btn-text: #eadfc2;
-    --wia-btn-active-bg: rgba(217, 176, 91, 0.22);
-    --wia-btn-active-text: #fff6db;
-    --wia-brief-bg: rgba(255, 255, 255, 0.06);
-    --wia-slider-track: rgba(148, 163, 184, 0.34);
-    --wia-slider-thumb: #fff3cf;
-    --wia-good: #7ee787;
-    --wia-warn: #f8ca68;
-    --wia-danger: #ff8b80;
-    --wia-foot-bg: rgba(4, 11, 22, 0.52);
-    --wia-shadow: 0 14px 36px rgba(5, 14, 29, 0.24);
 }
 
 .wia-head {
@@ -145,6 +119,7 @@ body.va-bedtime .wia-card[data-wia-vol="vol2"] {
 
 .wia-tab {
     appearance: none;
+    font-family: inherit;
     border: 1px solid var(--wia-border);
     background: var(--wia-btn-bg);
     color: var(--wia-btn-text);
@@ -153,7 +128,7 @@ body.va-bedtime .wia-card[data-wia-vol="vol2"] {
     font-size: 0.8rem;
     font-weight: 600;
     cursor: pointer;
-    min-height: 36px;
+    min-height: 44px;
     transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
 }
 
@@ -165,7 +140,6 @@ body.va-bedtime .wia-card[data-wia-vol="vol2"] {
     background: var(--wia-accent);
     color: var(--wia-accent-contrast);
     border-color: var(--wia-accent);
-    font-weight: 700;
 }
 
 .wia-tab:focus-visible,
@@ -365,15 +339,16 @@ body.va-bedtime .wia-card[data-wia-vol="vol2"] {
 
 .wia-btn {
     appearance: none;
+    font-family: inherit;
     border: 1px solid var(--wia-border);
     background: var(--wia-btn-bg);
     color: var(--wia-btn-text);
-    border-radius: 8px;
+    border-radius: 999px;
     padding: 0.4rem 0.68rem;
     font-size: 0.77rem;
     font-weight: 600;
     cursor: pointer;
-    min-height: 36px;
+    min-height: 44px;
     transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
 }
 
@@ -385,13 +360,12 @@ body.va-bedtime .wia-card[data-wia-vol="vol2"] {
     background: var(--wia-btn-active-bg);
     border-color: var(--wia-accent);
     color: var(--wia-btn-active-text);
-    font-weight: 700;
 }
 
 .wia-btn.is-action {
-    background: linear-gradient(135deg, #c7362b 0%, #9f241c 100%);
-    border-color: #ef4444;
-    color: #ffffff;
+    background: var(--wia-action-bg);
+    border-color: var(--wia-action-border);
+    color: var(--wia-action-text);
 }
 
 .wia-metrics {
@@ -489,6 +463,7 @@ body.va-bedtime .wia-card[data-wia-vol="vol2"] {
 
 .wia-quiz-opt {
     appearance: none;
+    font-family: inherit;
     text-align: left;
     border: 1px solid var(--wia-line);
     background: var(--wia-hud-bg);
