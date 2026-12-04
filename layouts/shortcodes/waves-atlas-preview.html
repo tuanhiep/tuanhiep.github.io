@@ -1,4 +1,4 @@
-{{- $preview := site.Data.waves_preview -}}
+{{- $preview := resources.Get "waves_preview.yaml" | transform.Unmarshal -}}
 {{- $lang := .Page.Params.pageLang | default "en" -}}
 {{- $edition := index $preview.editions (.Get 0) -}}
 {{- $copy := index $edition $lang -}}
