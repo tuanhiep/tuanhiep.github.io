@@ -116,10 +116,17 @@ body.va-bedtime .wia-card {
     gap: 0.4rem;
 }
 
-@container waves-atlas (min-width: 680px) {
+@container waves-atlas (min-width: 720px) {
+    .wia-head:has(> .wia-tabs) {
+        grid-template-columns: minmax(0, 1fr) fit-content(15rem);
+        align-items: center;
+        column-gap: 1.15rem;
+    }
+
     .wia-head > .wia-tabs {
+        display: grid;
         justify-self: end;
-        justify-content: flex-end;
+        inline-size: 100%;
     }
 }
 
