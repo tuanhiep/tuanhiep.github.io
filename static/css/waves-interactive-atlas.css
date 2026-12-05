@@ -177,18 +177,6 @@ body.va-bedtime .wia-card {
     background: var(--wia-head-bg);
 }
 
-.wia-map-wide .wia-panel .wia-guide {
-    min-inline-size: 0;
-    margin-block: -0.55rem 0;
-    padding: 0.4rem 0.5rem;
-    border: 1px solid var(--wia-line);
-    border-radius: 10px;
-}
-
-.wia-map-wide [data-wia-panel=quiz] > .wia-guide {
-    margin-block: 0 0.75rem;
-}
-
 .wia-map-toolbar .wia-tabs {
     justify-content: center;
 }
@@ -450,26 +438,19 @@ body.va-bedtime .wia-card {
     min-block-size: 2.3rem;
 }
 
-.wia-guide {
-    display: flex;
-    align-items: center;
-    gap: 0.65rem;
-    padding: 0.58rem clamp(0.75rem, 2.5cqi, 1.15rem);
-    border-block-end: 1px solid var(--wia-line);
-    background: var(--wia-foot-bg);
-    color: var(--wia-text);
+.wia-card .wia-narrated {
+    position: relative;
+    min-block-size: 2.55rem;
+    padding-inline-start: 3rem;
 }
 
-.wia-guide img {
-    flex: none;
-    display: block;
+.wia-guide-icon {
+    position: absolute;
+    inset-inline-start: 0.55rem;
+    inset-block-start: 0.3rem;
+    inline-size: 32px;
+    block-size: 32px;
     object-fit: contain;
-}
-
-.wia-guide p {
-    margin: 0;
-    font-size: 0.81rem;
-    line-height: 1.45;
 }
 
 /* Dilemma / Reflection Panel */
