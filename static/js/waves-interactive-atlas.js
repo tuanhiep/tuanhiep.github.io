@@ -26,6 +26,13 @@
         );
     }
 
+    function framedSvg(opts, fallbackSvg) {
+        if (window.WavesAtlasComponents && typeof window.WavesAtlasComponents.framedScene === "function") {
+            return window.WavesAtlasComponents.framedScene(opts);
+        }
+        return fallbackSvg || "";
+    }
+
     function demoLang(isFr) {
         if (new URLSearchParams(window.location.search).get("lang") === "vi") return "vi";
         return isFr ? "fr" : "en";
@@ -639,16 +646,20 @@
                     brief: carved
                         ? tr(lang, "<strong>Room to Breathe:</strong> With the dome anchored high, shattering the stone pillar scatters boulders into hills, karst islands, and fertile river valleys.", "<strong>Espace libéré :</strong> Ciel et Terre étant séparés par la colonne, le géant brise le pilier ; ses éclats deviennent hauts plateaux, rochers karstiques et fleuves chantants.", "<strong>Khai mở không gian:</strong> Khi trời đã cao, Thần đập vỡ cột đá; đất đá tung ra thành núi cao, đảo đá và đồng bằng trù phú.")
                         : tr(lang, "<strong>Smothered Void:</strong> Low gray mist crushes the dark clay below. Raise the pillar to separate heaven and earth.", "<strong>Monde étouffé :</strong> Le ciel bas presse sur la boue froide sans lumière ni vent. Poussez le curseur ou lancez l'élévation pour ouvrir l'horizon.", "<strong>Thuở hỗn mang:</strong> Trời sát mặt đất tối tăm ẩm lạnh. Kéo thanh trượt hoặc bấm nút để nâng cột tách trời đất."),
-                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Thần Trụ Trời lifting the sky pillar simulator">' +
-                        '<defs><linearGradient id="wiaDawnSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="' + (carved ? "#fef9c3" : "#cbd5e1") + '"/><stop offset="100%" stop-color="' + (carved ? "#d1fae5" : "#94a3b8") + '"/></linearGradient></defs>' +
-                        '<rect width="640" height="390" fill="url(#wiaDawnSky)"/>' +
-                        '<circle cx="495" cy="' + (skyY + 38) + '" r="34" fill="#f59e0b" opacity="' + sunOp + '"/>' +
-                        '<path d="M 0 ' + skyY + ' Q 320 ' + (skyY - 26) + ' 640 ' + skyY + ' L 640 0 L 0 0 Z" fill="#0f766e" opacity="0.88"/>' +
-                        '<line x1="0" y1="' + skyY + '" x2="640" y2="' + skyY + '" stroke="#10b981" stroke-width="2.5"/>' +
-                        '<rect x="292" y="' + skyY + '" width="56" height="' + (322 - skyY) + '" fill="#a16207" stroke="#fde68a" stroke-width="2"/>' +
-                        '<path d="M 0 322 Q 95 ' + (322 - p * 0.6) + ' 175 322 T 465 ' + (322 - p * 0.52) + ' T 640 322 L 640 390 L 0 390 Z" fill="#15803d" stroke="#047857" stroke-width="2"/>' +
-                        '<text x="320" y="' + Math.max(28, skyY - 12) + '" text-anchor="middle" fill="#ffffff" font-size="11.5" font-weight="700">' + tr(lang, "Sky Canopy", "Voûte Céleste", "Vòm Trời") + "</text>" +
-                        '<text x="320" y="362" text-anchor="middle" fill="#fef9c3" font-size="11.5" font-weight="700">' + (carved ? tr(lang, "Mountains, Valleys & River Deltas", "Montagnes, Rivières & Îles de l'Éclat", "Núi non, Thung lũng & Đồng bằng") : tr(lang, "Primordial Clay Earth", "Terre d'Argile Primordiale", "Đất bùn sơ khai")) + "</text></svg>"
+                    svg: framedSvg({
+                        label: "Thần Trụ Trời lifting the sky pillar",
+                        topPill: carved ? tr(lang, "☀️ Horizon Lifted · Peaks & Rivers Carved", "☀️ Voûte Dégagée · Monts & Fleuves Sculptés", "☀️ Vòm Trời Mở Rộng · Non Sông Thành Hình") : tr(lang, "🪨 Hoisting Sky Pillar · Elevation: ", "🪨 Élévation du Pilier · Hauteur : ", "🪨 Đắp Cột Chống Trời · Cao độ: ") + Math.round(p * 1.2) + " km",
+                        footerNote: carved ? tr(lang, "Original Art · Pillar Shattered into Limestone Karsts & River Deltas", "Illustration Originale · Montagnes & Fleuves Façonnés", "Tranh Gốc · Đá văng muôn phương hóa núi non & sông biển") : tr(lang, "Raise slider to lift the sky dome above primordial mist (" + p + "%)", "Montez le curseur pour élever la voûte céleste (" + p + "%)", "Kéo thanh trượt để nâng vòm trời khỏi màn sương (" + p + "%)"),
+                        backdrop: { top: carved ? "#ecfdf5" : "#e2e8f0", bottom: carved ? "#fef9c3" : "#f1f5f9" },
+                        frames: [
+                            { shape: "triangle", x: 340, y: 54, w: 266, h: 244, src: "/images/books/previews/vol2-myth-01.jpg", fx: 67, fy: 35, zoom: 1.38, dimmed: !carved, badge: tr(lang, "🪨 Giant & Pillar", "🪨 Géant & Pilier", "🪨 Thần Trụ Trời"), caption: Math.round(p * 1.2) + " km" },
+                            { shape: "circle", x: 34, y: 66, w: 224, h: 224, src: "/images/books/previews/vol2-myth-01.jpg", fx: 22, fy: 64, zoom: 1.34, dimmed: !carved, accent: carved ? "jade" : "gold", badge: carved ? tr(lang, "🏔️ Peaks & Rivers", "🏔️ Monts & Fleuves", "🏔️ Núi Non & Sông") : tr(lang, "🌫️ Clay & Mist", "🌫️ Brume Épaisse", "🌫️ Sương Mù Sơ Khai") }
+                        ],
+                        extraSvg: '<rect x="278" y="88" width="44" height="196" rx="12" fill="#e2e8f0" stroke="#0f766e" stroke-width="2"/>' +
+                            '<rect x="281" y="' + Math.round(280 - (p / 100) * 188) + '" width="38" height="' + Math.max(8, Math.round((p / 100) * 188)) + '" rx="9" fill="' + (carved ? "#10b981" : "#d97706") + '"/>' +
+                            '<text x="300" y="79" text-anchor="middle" fill="#0f766e" font-size="11" font-weight="800">' + p + '%</text>' +
+                            '<text x="300" y="305" text-anchor="middle" font-size="22">' + (carved ? "☀️" : "☁️") + "</text>"
+                    })
                 };
             },
             buttons: function (st, lang) {
@@ -719,17 +730,19 @@
                     brief: bal
                         ? tr(lang, "<strong>Balanced Ecosystem:</strong> Âu Cơ leads 50 sons & daughters through misty Phong Châu highlands while Lạc Long Quân anchors 50 along coasts and estuaries—bound by Đồng Bào aid.", "<strong>Complémentarité :</strong> Âu Cơ guide les 50 fils des hautes terres (Phong Châu) tandis que Lạc Long Quân veille sur les 50 enfants des mers — unidos dès qu'une crise surgit.", "<strong>Thế cân bằng non nước:</strong> Âu Cơ đưa 50 con lên vùng đồi núi Phong Châu, Lạc Long Quân dẫn 50 con giữ vùng cửa biển — nương tựa lẫn nhau lúc biến cố.")
                         : tr(lang, "<strong>Lopsided Concentration:</strong> Crowding 90% into one biome leaves maritime trade routes and coastal mouths undefended.", "<strong>Angle mort écologique :</strong> Réunir 90% des tribus en un seul milieu prive le pays des fleuves, pêches et cols stratégiques.", "<strong>Thế lệch:</strong> Dồn 90% về một phía khiến tuyến sông biển và cửa ngõ giao thương bị bỏ trống."),
-                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Lạc Long Quân and Âu Cơ 50 Highlands 50 Seas alliance atlas"><rect width="640" height="390" fill="#ecfdf5"/>' +
-                        '<circle cx="540" cy="64" r="32" fill="#fde68a" stroke="#f59e0b" stroke-width="2"/>' +
-                        '<path d="M 0 185 L 125 88 L 220 155 L 305 110 L 360 225 L 0 225 Z" fill="#15803d" opacity="0.9"/>' +
-                        '<path d="M 320 225 Q 480 205 640 225 L 640 390 L 0 390 L 0 225 Z" fill="#0284c7" opacity="0.88"/>' +
-                        '<circle cx="170" cy="145" r="' + (bal ? 26 : 38) + '" fill="#a7f3d0" opacity="0.4" stroke="#ffffff" stroke-width="2.5"/><circle cx="475" cy="285" r="' + (bal ? 26 : 14) + '" fill="#bae6fd" opacity="0.4" stroke="#ffffff" stroke-width="2.5"/>' +
-                        '<path d="M 190 160 Q 320 195 455 272" stroke="#fde047" stroke-width="' + (s >= 3 && bal ? 4 : 2) + '" fill="none" class="wia-animated-dash"/>' +
-                        '<text x="170" y="149" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">⛰️ ' + highlands + tr(lang, " Peaks", " Monts", " Non") + "</text>" +
-                        '<text x="170" y="196" text-anchor="middle" fill="#ecfdf5" font-size="11" font-weight="700">Âu Cơ · Phong Châu</text>' +
-                        '<text x="475" y="289" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">🌊 ' + sea + tr(lang, " Seas", " Mers", " Biển") + "</text>" +
-                        '<text x="475" y="334" text-anchor="middle" fill="#e0f2fe" font-size="11" font-weight="700">Lạc Long Quân · Biển Đông</text>' +
-                        '<text x="275" y="54" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="800">' + (s >= 3 ? tr(lang, "Đồng Bào Pact: Mutual Aid Across Peaks & Waves", "Đồng Bào : Un Seul Sang, Deux Royaumes", "Đồng Bào: Một bọc chung, hai miền nương tựa") : tr(lang, "Sacred Hundred Eggs", "Les Cent Œufs Sacrés · Bọc Trăm Trứng", "Bọc Trăm Trứng Thiêng")) + "</text></svg>"
+                    svg: framedSvg({
+                        label: "Lạc Long Quân and Âu Cơ 50 Highlands 50 Seas covenant",
+                        topPill: labels[s - 1],
+                        footerNote: bal ? tr(lang, "⛰️ " + highlands + " Highlands + 🌊 " + sea + " Seas · Đồng Bào Mutual Pact", "⛰️ " + highlands + " Monts + 🌊 " + sea + " Mers · Pacte Đồng Bào", "⛰️ " + highlands + " Lên Non + 🌊 " + sea + " Xuống Biển · Lời Hẹn Đồng Bào") : tr(lang, "⚠️ " + highlands + "/" + sea + " Split: Sea Trade & Estuaries Left Unprotected", "⚠️ Partage " + highlands + "/" + sea + " : Façade Maritime Exposée", "⚠️ Lệch " + highlands + "/" + sea + ": Cửa Biển Thiếu Người Trấn Giữ"),
+                        frames: [
+                            { shape: "circle", x: 34, y: 66, w: 224, h: 224, src: "/images/books/previews/vol2-myth-02.jpg", fx: 27, fy: 70, zoom: 1.38, badge: tr(lang, "🥚 100 Sacred Eggs", "🥚 Cent Œufs Sacrés", "🥚 Bọc Trăm Trứng"), caption: highlands + " ⛰️ · " + sea + " 🌊" },
+                            { shape: "hexagon", x: 368, y: 54, w: 242, h: 244, src: "/images/books/previews/vol2-myth-02.jpg", fx: 69, fy: 45, zoom: 1.32, dimmed: !bal, accent: bal ? "gold" : "danger", badge: tr(lang, "🐉 Dragon & Fairy", "🐉 Dragon & Fée", "🐉 Tiên – Rồng"), caption: bal ? "100% Đồng Bào" : tr(lang, "Exposed Coast", "Côtes Isolées", "Thiếu phòng biển") }
+                        ],
+                        extraSvg: '<path d="M 262 178 Q 313 134 364 178" fill="none" stroke="' + (bal ? "#059669" : "#dc2626") + '" stroke-width="4" class="' + (s >= 3 && bal ? "wia-animated-dash" : "") + '"/>' +
+                            '<circle cx="313" cy="156" r="24" fill="#ffffff" stroke="' + (bal ? "#f59e0b" : "#dc2626") + '" stroke-width="2.5"/>' +
+                            '<text x="313" y="164" text-anchor="middle" font-size="22">' + (bal ? "🤝" : "⚠️") + "</text>" +
+                            '<text x="313" y="216" text-anchor="middle" fill="' + (bal ? "#065f46" : "#b91c1c") + '" font-size="11.5" font-weight="800">' + (s >= 3 ? "Đồng Bào" : "50 / 50") + "</text>"
+                    })
                 };
             },
             onToggle: function (id, st) { st.balanced = id === "balanced"; }
@@ -782,17 +795,34 @@
                     brief: duo
                         ? tr(lang, "<strong>Sacred Geometry:</strong> Square emerald <em>Bánh Chưng</em> (Earth wrapped in dong leaves, sticky rice, mung bean & pork) paired with round white <em>Bánh Dầy</em> (Heaven) crowns Lang Liêu.", "<strong>Sagesse du Têt :</strong> <em>Bánh Chưng</em> carré (Terre riche, feuille verte de dong, riz, haricot, porc) et <em>Bánh Dầy</em> blanc rond (Ciel pur) unissent ciel, terre et paysans.", "<strong>Hồn cốt ngày Tết:</strong> <em>Bánh Chưng</em> xanh vuông tượng Đất (lá dong, gạo nếp, đỗ xanh, thịt) sánh cùng <em>Bánh Dầy</em> trắng tròn tượng Trời kết nối đạo hiếu và nghề nông.")
                         : tr(lang, "<strong>Status Illusion:</strong> Sea delicacies dazzle banquet tables yet sever kingship from the humble rice paddies sustaining every village.", "<strong>Illusion de richesse :</strong> Perles et gibiers lointains impressionnent les yeux mais oublient le bol de riz qui fait vivre tout le royaume.", "<strong>Ảo ảnh sang trọng:</strong> Ngọc ngà và cao lương làm lóa mắt bàn tiệc nhưng quên mất hạt gạo nuôi sống muôn dân."),
-                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Bánh Chưng Earth Square and Bánh Dầy Heaven Circle sacred geometry diagram"><rect width="640" height="390" fill="#eefcf6"/>' +
-                        (duo
-                            ? '<g><rect x="86" y="94" width="176" height="176" rx="14" fill="#15803d" stroke="#065f46" stroke-width="3"/><line x1="86" y1="182" x2="262" y2="182" stroke="#fde047" stroke-width="2.5" stroke-dasharray="6 4"/><line x1="174" y1="94" x2="174" y2="270" stroke="#fde047" stroke-width="2.5" stroke-dasharray="6 4"/>' +
-                              (st.detailMode ? '<rect x="114" y="122" width="120" height="120" rx="8" fill="#fef3c7"/><rect x="136" y="144" width="76" height="76" rx="5" fill="#facc15"/><rect x="154" y="162" width="40" height="40" rx="4" fill="#b45309"/>' : "") +
-                              '<text x="174" y="302" text-anchor="middle" fill="#065f46" font-size="13" font-weight="800">⬛ Bánh Chưng (' + tr(lang, "Square Earth", "Terre Carrée", "Đất Vuông") + ')</text>' +
-                              '<text x="174" y="320" text-anchor="middle" fill="#047857" font-size="10.5" font-weight="600">' + (st.detailMode ? tr(lang, "Dong Leaf → Rice → Bean → Pork", "Lá Dong → Nếp → Đỗ Xanh → Thịt", "Lá dong → Gạo nếp → Đỗ xanh → Thịt") : tr(lang, "Emerald Fields & Harvest Bounty", "Émeraude des champs & moissons", "Màu xanh đồng ruộng & mùa màng")) + '</text>' +
-                              '<circle cx="466" cy="182" r="88" fill="#ffffff" stroke="#d97706" stroke-width="3.5"/><circle cx="466" cy="182" r="72" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>' +
-                              '<text x="466" y="302" text-anchor="middle" fill="#92400e" font-size="13" font-weight="800">⚪ Bánh Dầy (' + tr(lang, "Round Heaven", "Ciel Rond", "Trời Tròn") + ')</text>' +
-                              '<text x="466" y="320" text-anchor="middle" fill="#b45309" font-size="10.5" font-weight="600">' + tr(lang, "Pure Vault of Sky · Harmony", "Voûte céleste pure · Harmonie", "Vòm trời thanh khiết · Hòa hợp") + "</text></g>"
-                            : '<g><circle cx="215" cy="180" r="78" fill="#fef3c7" stroke="#d97706" stroke-width="2.5" stroke-dasharray="6 4"/><circle cx="425" cy="180" r="78" fill="#fef3c7" stroke="#d97706" stroke-width="2.5" stroke-dasharray="6 4"/><text x="215" y="185" text-anchor="middle" fill="#92400e" font-size="14" font-weight="700">💎 ' + tr(lang, "Rare Gems", "Perles Rares", "Ngọc Quý") + '</text><text x="425" y="185" text-anchor="middle" fill="#92400e" font-size="14" font-weight="700">🦌 ' + tr(lang, "Exotic Meats", "Mets Lointains", "Sơn Hào Lạ") + '</text><text x="320" y="306" text-anchor="middle" fill="#b91c1c" font-size="12.5" font-weight="700">' + tr(lang, "Impressive Wealth — Disconnected From Daily Rice", "Impressionne les yeux, mais détaché du peuple", "Hào nhoáng nhưng xa rời hạt gạo thường ngày") + "</text></g>") +
-                        "</svg>"
+                    svg: duo
+                        ? framedSvg({
+                            label: "Bánh Chưng Square Earth and Bánh Dầy Round Heaven",
+                            topPill: tr(lang, "🎍 Sacred Harmony: Square Earth & Round Sky", "🎍 Géométrie Sacrée : Terre Carrée & Ciel Rond", "🎍 Hồn Cốt Dân Gian: Đất Vuông & Trời Tròn"),
+                            footerNote: st.detailMode ? tr(lang, "Layers: 🌿 Dong Leaf → 🍚 Sticky Rice → 🟡 Mung Bean → 🥩 Savory Pork", "Couches : 🌿 Feuille Dong → 🍚 Riz Gluant → 🟡 Haricot Mungo → 🥩 Porc", "4 lớp: 🌿 Lá Dong → 🍚 Gạo Nếp → 🟡 Đỗ Xanh → 🥩 Thịt Mỡ") : tr(lang, "Original Art · Lang Liêu Honors Harvest Grain & Filial Piety", "Illustration Originale · Lang Liêu Honore Récoltes & Piété Filiale", "Tranh Gốc · Lang Liêu Dùng Hạt Gạo Quê Hương Dâng Vua"),
+                            frames: [
+                                { shape: "square", x: 36, y: 60, w: 236, h: 236, src: "/images/books/previews/vol2-myth-05.jpg", fx: 49, fy: 52, zoom: 1.5, accent: "jade", badge: tr(lang, "⬛ Square Earth", "⬛ Terre Carrée", "⬛ Đất Vuông"), caption: "Bánh Chưng" },
+                                { shape: "circle", x: 368, y: 60, w: 236, h: 236, src: "/images/books/previews/vol2-myth-05.jpg", fx: 72, fy: 45, zoom: 1.38, badge: tr(lang, "⚪ Round Sky", "⚪ Ciel Rond", "⚪ Trời Tròn"), caption: tr(lang, "Bánh Dầy & King Hùng", "Bánh Dầy & Roi Hùng", "Bánh Dầy & Vua Hùng") }
+                            ],
+                            extraSvg: '<line x1="278" y1="178" x2="362" y2="178" stroke="#f59e0b" stroke-width="3" stroke-dasharray="6 4"/>' +
+                                '<circle cx="320" cy="178" r="24" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/><text x="320" y="185" text-anchor="middle" font-size="22">☯️</text>' +
+                                (st.detailMode ? '<rect x="274" y="218" width="92" height="58" rx="10" fill="#fffbeb" stroke="#059669" stroke-width="2"/><text x="320" y="238" text-anchor="middle" fill="#065f46" font-size="10.5" font-weight="800">🌿 + 🍚</text><text x="320" y="256" text-anchor="middle" fill="#b45309" font-size="10.5" font-weight="800">🟡 + 🥩</text>' : "")
+                        })
+                        : framedSvg({
+                            label: "20 Princes exotic luxuries vs Lang Liêu",
+                            topPill: tr(lang, "👑 Exotic Feasts: High Cost, Zero Roots", "👑 Mets Exotiques : Luxe Sans Racines", "👑 Sơn Hào Hải Vị: Đắt Đỏ Nhưng Xa Dân"),
+                            footerNote: tr(lang, "Rare sea pearls dazzle eyes yet forget the farmer's rice bowl", "Les perles flattent le regard mais oublient le bol de riz quotidien", "Ngọc ngà hào nhoáng nhưng rời xa hạt gạo nuôi sống muôn dân"),
+                            backdrop: { top: "#fef2f2", bottom: "#fffbeb" },
+                            frames: [
+                                { shape: "rect", x: 40, y: 66, w: 290, h: 230, src: "/images/books/previews/vol2-myth-05.jpg", fx: 30, fy: 50, zoom: 1.25, dimmed: true, accent: "danger", badge: tr(lang, "🎍 Quiet Humility", "🎍 Humilité", "🎍 Lòng Thành") }
+                            ],
+                            extraSvg: '<rect x="362" y="72" width="236" height="96" rx="16" fill="#ffffff" stroke="#d97706" stroke-width="2.5"/>' +
+                                '<text x="480" y="114" text-anchor="middle" font-size="24">💎 🪸 👑</text>' +
+                                '<text x="480" y="146" text-anchor="middle" fill="#92400e" font-size="13" font-weight="800">' + tr(lang, "20 Princes: Rare Pearls", "20 Princes : Perles Rares", "20 Hoàng Tử: Trân Bảo") + "</text>" +
+                                '<rect x="362" y="186" width="236" height="96" rx="16" fill="#fff1f2" stroke="#e11d48" stroke-width="2" stroke-dasharray="6 4"/>' +
+                                '<text x="480" y="226" text-anchor="middle" font-size="22">🥀 💨</text>' +
+                                '<text x="480" y="258" text-anchor="middle" fill="#be123c" font-size="12.5" font-weight="800">' + tr(lang, "Detached From Daily Rice", "Coupé du Peuple", "Xa Rời Hạt Lúa Quê") + "</text>"
+                        })
                 };
             }
         },
@@ -848,13 +878,29 @@
                     brief: hon
                         ? tr(lang, "<strong>Resilience Through Care:</strong> Quiet kindness—sharing rice with the small pond goby, weaving cleanly, preparing fragrant betel leaves—carries truth across every trial.", "<strong>Résilience vivante :</strong> Chaque geste de soin sincère envers le petit poisson et les arbres de la cour survit aux coups du sort.", "<strong>Sức bền từ lòng thiện:</strong> Từ bát cơm sẻ cho cá bống đến miếng trầu têm cánh phượng, sự chăm chút thật tâm luôn tìm được đường về.")
                         : tr(lang, "<strong>Stolen Credit Collapses:</strong> Tricking someone out of a fish basket brings temporary boasting that fails the moment genuine fit is tested.", "<strong>Vol de panier :</strong> Les trophées pris à autrui s'effondrent au premier test véritable du soulier d'or.", "<strong>Công cướp không bền:</strong> Trút giỏ tép hay mượn áo đẹp chỉ hào nhoáng chốc lát, rồi tự lộ trước phép thử thật."),
-                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Tấm Cám constellation of resilience and golden slipper"><rect width="640" height="390" fill="#eefcf6"/>' +
-                        '<polyline points="' + pts + '" fill="none" stroke="' + (hon ? "#059669" : "#dc2626") + '" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"' + (hon ? ' class="wia-animated-dash"' : "") + "/>" +
-                        nodes.map(function (n, idx) {
-                            var on = idx + 1 <= s;
-                            return '<circle cx="' + n.x + '" cy="' + n.y + '" r="' + (on ? 12 : 8) + '" fill="' + (on ? (hon ? "#10b981" : "#dc2626") : "#d1fae5") + '" stroke="' + (on ? "#d97706" : "#6ee7b7") + '" stroke-width="2.5"/><text x="' + n.x + '" y="' + (n.y - 20) + '" text-anchor="middle" fill="' + (on ? "#064e3b" : "#6b7280") + '" font-size="11.5" font-weight="700">' + n.l + "</text>";
-                        }).join("") +
-                        '<text x="320" y="346" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="800">' + (hon ? tr(lang, "True Character Endures Across Every Transformation", "La bonté authentique demeure à travers chaque épreuve", "Cốt cách chân thật bền bỉ qua mọi hóa thân") : tr(lang, "Envy & Borrowed Merit Cannot Pass the Final Test", "L'envie ne tient pas face à la vérité", "Đố kỵ và công mượn khó vượt qua phép thử cuối")) + "</text></svg>"
+                    svg: framedSvg({
+                        label: "Tấm Cám golden-framed milestones",
+                        topPill: nodes[s - 1].l,
+                        footerNote: hon ? tr(lang, "True Character Endures Across Every Transformation", "La bonté authentique demeure à travers chaque épreuve", "Cốt cách chân thật bền bỉ qua mọi hóa thân") : tr(lang, "Envy & Borrowed Merit Cannot Pass the Final Test", "L'envie ne tient pas face à la vérité", "Đố kỵ và công mượn khó vượt qua phép thử cuối"),
+                        backdrop: { top: hon ? "#eefcf6" : "#fff1f2", bottom: "#fef9e7" },
+                        frames: [
+                            s === 1 ? { shape: "circle", x: 38, y: 58, w: 244, h: 244, src: "/images/books/previews/vol2-myth-25.jpg", fx: 39, fy: 73, zoom: 1.48, dimmed: !hon, badge: "🐟 Cá Bống", caption: tr(lang, "Stone Well Friend", "Puits de Pierre", "Giếng Đá Quê") }
+                            : s === 2 ? { shape: "hexagon", x: 38, y: 58, w: 256, h: 244, src: "/images/books/previews/vol2-myth-25.jpg", fx: 75, fy: 85, zoom: 1.5, dimmed: !hon, badge: "👠 Hài Thêu", caption: tr(lang, "Golden Slipper", "Soulier d'Or", "Đôi Hài Vàng") }
+                            : s === 3 ? { shape: "square", x: 38, y: 58, w: 244, h: 244, src: "/images/books/previews/vol2-myth-25.jpg", fx: 63, fy: 43, zoom: 1.35, dimmed: !hon, badge: "🪷 Tấm & Bụt", caption: tr(lang, "Gentle Resilience", "Persévérance", "Thiện Tâm") }
+                            : { shape: "rect", x: 34, y: 66, w: 294, h: 226, src: "/images/books/previews/vol2-myth-25.jpg", fx: 54, fy: 54, zoom: 1.12, dimmed: !hon, accent: hon ? "jade" : "danger", badge: "✨ True Reunion", caption: tr(lang, "Full Tableau", "Tableau Complet", "Trọn Vẹn Sum Vầy") }
+                        ],
+                        extraSvg: '<rect x="348" y="64" width="256" height="240" rx="18" fill="#ffffff" stroke="' + (hon ? "#0d9488" : "#e11d48") + '" stroke-width="2"/>' +
+                            '<polyline points="' + nodes.slice(0, s).map(function (_, idx) { return (378 + idx * 62) + "," + (idx % 2 === 0 ? 156 : 112); }).join(" ") + '" fill="none" stroke="' + (hon ? "#059669" : "#dc2626") + '" stroke-width="3.5" class="' + (hon ? "wia-animated-dash" : "") + '"/>' +
+                            nodes.map(function (n, idx) {
+                                var on = idx + 1 <= s;
+                                var nx = 378 + idx * 62, ny = idx % 2 === 0 ? 156 : 112;
+                                var icons = ["🐟", "👠", "🐦", "🍃"];
+                                return '<circle cx="' + nx + '" cy="' + ny + '" r="' + (on ? 19 : 13) + '" fill="' + (on ? (hon ? "#dcfce7" : "#ffe4e6") : "#f1f5f9") + '" stroke="' + (on ? "#d97706" : "#94a3b8") + '" stroke-width="2.2"/><text x="' + nx + '" y="' + (ny + 6) + '" text-anchor="middle" font-size="' + (on ? 17 : 12) + '">' + icons[idx] + "</text>";
+                            }).join("") +
+                            '<text x="476" y="218" text-anchor="middle" fill="#134e4a" font-size="13" font-weight="800">' + esc(nodes[s - 1].l) + "</text>" +
+                            '<text x="476" y="246" text-anchor="middle" fill="' + (hon ? "#047857" : "#be123c") + '" font-size="11.5" font-weight="700">' + (hon ? tr(lang, "Living Allies · Fit Verified ✓", "Alliés fidèles · Vérité", "Trợ duyên thiện tâm · Chân thật") : tr(lang, "Borrowed Glory Collapses ✕", "Éclat volé fragile", "Công cướp không bền")) + "</text>" +
+                            '<text x="476" y="276" text-anchor="middle" font-size="18">' + (hon ? "🪷 🤝 ✨" : "⚠️ 💔") + "</text>"
+                    })
                 };
             },
             onToggle: function (id, st) { st.honest = id === "honest"; }
@@ -903,12 +949,32 @@
                     brief: high
                         ? tr(lang, "<strong>Satire Mirror:</strong> One man poses by his gate all day dying to mention his brand-new shirt; a passing neighbor yells about his “wedding pig”—two egos shouting past each other.", "<strong>Effet miroir :</strong> « Depuis ce matin que j'ai mis mon habit neuf… » croise « Avez-vous vu mon cochon de noce passer ? » — plus on force l'éloge, plus la vanité saute aux yeux.", "<strong>Gương soi hài hước:</strong> Một người đứng cổng cả buổi chỉ chờ khoe chiếc áo mới; người kia chạy ngang hỏi tìm con lợn cưới — hai cái tôi nói chệch sang nhau.")
                         : tr(lang, "<strong>Plain Speech:</strong> “Seen a lost pig?” “No, sorry!” Direct, modest, and free of awkward status flexing.", "<strong>Sobriété :</strong> « Avez-vous vu un cochon ? — Non, désolé ! » Aucun détail sur l'habit, aucune fanfaronnade : la vie passe paisiblement.", "<strong>Lời ăn tiếng nói mộc mạc:</strong> “Bác có thấy con lợn chạy qua đây không?” — “Tôi không thấy!” Gọn gàng, thẳng thắn, không phô trương."),
-                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Show-Off Shirt and Prized Pig satire meter"><rect width="640" height="390" fill="#f7fcfb"/>' +
-                        '<rect x="74" y="95" width="210" height="145" rx="14" fill="#ffffff" stroke="#0d9488" stroke-width="2.5"/><text x="179" y="136" text-anchor="middle" fill="#0f766e" font-size="13" font-weight="800">' + tr(lang, "🙋 Man by the Gate", "🙋 L'Homme à la Porte", "🙋 Anh Áo Mới Ở Cổng") + '</text><text x="179" y="172" text-anchor="middle" fill="#132a27" font-size="11.5" font-weight="600">' + (high ? tr(lang, "“Since my NEW SHIRT…”", "« Depuis mon HABIT NEUF… »", "“Từ lúc mặc ÁO MỚI…”") : tr(lang, "“How can I help, neighbor?”", "« Je vous écoute, voisin. »", "“Bác hỏi việc gì thế?”")) + "</text>" +
-                        '<rect x="356" y="95" width="210" height="145" rx="14" fill="#ffffff" stroke="#0d9488" stroke-width="2.5"/><text x="461" y="136" text-anchor="middle" fill="#0f766e" font-size="13" font-weight="800">' + tr(lang, "🏃 Rushing Neighbor", "🏃 Voisin Pressé", "🏃 Anh Lợn Cưới Chạy Ngang") + '</text><text x="461" y="172" text-anchor="middle" fill="#132a27" font-size="11.5" font-weight="600">' + (high ? tr(lang, "“Seen my WEDDING PIG?!”", "« Mon COCHON DE NOCE ! »", "“Thấy LỢN CƯỚI đâu không?!”") : tr(lang, "“Seen a stray pig pass by?”", "« Avez-vous vu mon cochon ? »", "“Có thấy con lợn chạy qua?”")) + "</text>" +
-                        '<line x1="284" y1="168" x2="356" y2="168" stroke="' + (high ? "#f59e0b" : "#94a3b8") + '" stroke-width="4" class="' + (high ? "wia-animated-dash" : "") + '"/>' +
-                        '<rect x="110" y="285" width="420" height="22" rx="11" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/><rect x="112" y="287" width="' + Math.max(12, Math.round(416 * (v / 100))) + '" height="18" rx="9" fill="' + (high ? "#f59e0b" : "#0f766e") + '"/>' +
-                        '<text x="320" y="338" text-anchor="middle" fill="#0f766e" font-size="12" font-weight="800">' + (high ? tr(lang, "Ego Signal Level: ", "Pression de Vanité : ", "Mức độ khoe khoang: ") + v + "% — 😂" : tr(lang, "Grounded Humility: ", "Sobriété Naturelle : ", "Giản dị tự nhiên: ") + v + "%") + "</text></svg>"
+                    svg: high
+                        ? framedSvg({
+                            label: "Show-Off Shirt and Prized Pig golden frame character confrontation",
+                            topPill: tr(lang, "😄 Comic Clash · Two Egos Speaking Past Each Other", "😄 Choc Comique · Deux Vanités Croisées", "😄 Đỉnh Điểm Hài Hước · Kẻ Khoe Áo Gặp Người Khoe Lợn"),
+                            footerNote: tr(lang, "Ego Signal Level: ", "Pression de Vanité : ", "Mức độ khoe khoang: ") + v + "% — 🐷 + 👕 😂",
+                            frames: [
+                                { shape: "triangle", x: 24, y: 54, w: 236, h: 224, src: "/images/books/previews/vol1-story-01.jpg", fx: 23, fy: 42, zoom: 1.36, badge: "🏃‍♂️ + 🐷", caption: tr(lang, "“Seen my WEDDING pig?!”", "« Mon cochon de NOCE ! »", "« Thấy LỢN CƯỚI đâu?! »") },
+                                { shape: "hexagon", x: 378, y: 54, w: 238, h: 224, src: "/images/books/previews/vol1-story-01.jpg", fx: 70, fy: 36, zoom: 1.36, badge: "🧥 ✨", caption: tr(lang, "“Since my NEW shirt…”", "« Depuis mon habit NEUF… »", "« Từ lúc mặc ÁO MỚI… »") }
+                            ],
+                            extraSvg: '<circle cx="319" cy="146" r="38" fill="#fffbeb" stroke="#f59e0b" stroke-width="3"/><text x="319" y="156" text-anchor="middle" font-size="28">💥</text>' +
+                                '<rect x="140" y="294" width="360" height="22" rx="11" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>' +
+                                '<rect x="142" y="296" width="' + Math.max(16, Math.round(356 * (v / 100))) + '" height="18" rx="9" fill="#f59e0b"/>'
+                        })
+                        : framedSvg({
+                            label: "Modest neighbor chat without bragging",
+                            topPill: tr(lang, "🙂 Modest Dialogue · Simple Question, Direct Answer", "🙂 Dialogue Sobre · Zéro Vanité", "🙂 Lời Đáp Mộc Mạc · Không Phô Trương"),
+                            footerNote: tr(lang, "Grounded Humility: ", "Sobriété Naturelle : ", "Giản dị tự nhiên: ") + v + "% — 🙂",
+                            frames: [
+                                { shape: "rect", x: 54, y: 58, w: 326, h: 228, src: "/images/books/previews/vol1-story-01.jpg", fx: 48, fy: 48, zoom: 1.05, accent: "jade", badge: tr(lang, "🏡 Village Gate", "🏡 Au Portail", "🏡 Đầu Ngõ Làng"), caption: tr(lang, "Original Art · Full Scene", "Scène Originale", "Toàn Cảnh Truyện") }
+                            ],
+                            extraSvg: '<rect x="404" y="76" width="204" height="192" rx="18" fill="#ffffff" stroke="#0d9488" stroke-width="2"/>' +
+                                '<text x="506" y="120" text-anchor="middle" font-size="28">🙂 🤝</text>' +
+                                '<text x="506" y="158" text-anchor="middle" fill="#0f766e" font-size="12.5" font-weight="800">' + tr(lang, "No boast needed:", "Parole simple :", "Thẳng thắn:") + "</text>" +
+                                '<text x="506" y="182" text-anchor="middle" fill="#132a27" font-size="11.5" font-weight="600">' + tr(lang, "“Seen a lost pig?”", "« Vu un cochon ? »", "“Thấy con lợn nào không?”") + "</text>" +
+                                '<text x="506" y="204" text-anchor="middle" fill="#059669" font-size="11.5" font-weight="700">' + tr(lang, "“No, sorry!”", "« Non, désolé ! »", "“Tôi không thấy!”") + "</text>"
+                        })
                 };
             },
             buttons: function (st, lang) {
@@ -980,12 +1046,32 @@
                     m1: { label: tr(lang, "Real Value & Liberty", "Autonomie & Réalité", "Giá trị thật & Tự do"), value: cur.freedom, tone: cur.accept ? "is-good" : "is-warn" },
                     m2: { label: tr(lang, "Bờm's Answer", "Verdict de Bờm", "Phản ứng của Bờm"), value: cur.joy, tone: cur.accept ? "is-good" : "is-warn" },
                     brief: "<strong>" + esc(cur.name) + ":</strong> " + esc(cur.note),
-                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Thằng Bờm negotiation scales diagram"><rect width="640" height="390" fill="#f7fcfb"/>' +
-                        '<line x1="140" y1="' + (cur.accept ? 185 : 220) + '" x2="500" y2="' + (cur.accept ? 185 : 150) + '" stroke="#0d9488" stroke-width="5" stroke-linecap="round"/>' +
-                        '<polygon points="320,185 292,275 348,275" fill="#0f766e" stroke="#115e59" stroke-width="2"/>' +
-                        '<rect x="75" y="' + (cur.accept ? 115 : 145) + '" width="150" height="84" rx="12" fill="#ffffff" stroke="#0d9488" stroke-width="2.5"/><text x="150" y="' + (cur.accept ? 152 : 182) + '" text-anchor="middle" fill="#0f766e" font-size="22">🪭</text><text x="150" y="' + (cur.accept ? 180 : 210) + '" text-anchor="middle" fill="#132a27" font-size="11.5" font-weight="700">Quạt Mo (Bờm)</text>' +
-                        '<rect x="415" y="' + (cur.accept ? 115 : 85) + '" width="165" height="92" rx="12" fill="' + (cur.accept ? "#dcfce7" : "#ffffff") + '" stroke="' + (cur.accept ? "#059669" : "#e11d48") + '" stroke-width="2.5"/><text x="497" y="' + (cur.accept ? 150 : 120) + '" text-anchor="middle" font-size="24">' + cur.icon + '</text><text x="497" y="' + (cur.accept ? 178 : 148) + '" text-anchor="middle" fill="#132a27" font-size="11" font-weight="700">' + esc(cur.name) + "</text>" +
-                        '<text x="320" y="330" text-anchor="middle" fill="' + (cur.accept ? "#047857" : "#b45309") + '" font-size="12.5" font-weight="800">' + esc(cur.emoji) + "</text></svg>"
+                    svg: cur.accept
+                        ? framedSvg({
+                            label: "Thằng Bờm sticky rice joyful exchange",
+                            topPill: tr(lang, "🍙 Offer #5 Accepted: Warm Sticky Rice Wins!", "🍙 Offre #5 Acceptée : Poignée de Xôi Chaud !", "🍙 Món #5 Chốt Đổi: Nắm Xôi Thật Tay!"),
+                            footerNote: cur.emoji,
+                            frames: [
+                                { shape: "rect", x: 46, y: 58, w: 356, h: 256, src: "/images/books/previews/vol1-story-30.jpg", fx: 52, fy: 44, zoom: 1.16, accent: "jade", badge: "🪭 ↔ 🍙", caption: tr(lang, "Fair Honest Joy · Deal Struck!", "Accord Joyeux · Vérité Réelle", "Cười Vui Chốt Đổi!") }
+                            ],
+                            extraSvg: '<rect x="424" y="76" width="184" height="220" rx="18" fill="#ecfdf5" stroke="#059669" stroke-width="2.5"/>' +
+                                '<text x="516" y="130" text-anchor="middle" font-size="38">🍙 🤝 🪭</text>' +
+                                '<text x="516" y="176" text-anchor="middle" fill="#065f46" font-size="14" font-weight="800">' + esc(cur.name) + "</text>" +
+                                '<text x="516" y="208" text-anchor="middle" fill="#047857" font-size="12" font-weight="700">' + esc(cur.freedom) + "</text>" +
+                                '<text x="516" y="252" text-anchor="middle" fill="#b45309" font-size="13" font-weight="800">' + esc(cur.joy) + "</text>"
+                        })
+                        : framedSvg({
+                            label: "Thằng Bờm rejects flashy promises",
+                            topPill: cur.name + " · " + cur.joy,
+                            footerNote: cur.emoji,
+                            frames: [
+                                { shape: "circle", x: 30, y: 60, w: 222, h: 222, src: "/images/books/previews/vol1-story-30.jpg", fx: 25, fy: 43, zoom: 1.35, accent: "gold", badge: tr(lang, "Phú Ông Offer", "Offre du Riche", "Phú Ông gạ đổi"), caption: cur.icon + " " + cur.name },
+                                { shape: "hexagon", x: 386, y: 60, w: 224, h: 222, src: "/images/books/previews/vol1-story-30.jpg", fx: 78, fy: 36, zoom: 1.36, accent: "jade", badge: tr(lang, "Bờm & Palm Fan", "Bờm & Quạt Mo", "Bờm & Quạt Mo"), caption: "😄 🪭" }
+                            ],
+                            extraSvg: '<line x1="256" y1="186" x2="380" y2="154" stroke="#e11d48" stroke-width="4.5" stroke-linecap="round"/>' +
+                                '<circle cx="318" cy="170" r="24" fill="#fff1f2" stroke="#e11d48" stroke-width="2.5"/><text x="318" y="178" text-anchor="middle" font-size="22">⚖️</text>' +
+                                '<text x="318" y="216" text-anchor="middle" fill="#b45309" font-size="11.5" font-weight="800">' + esc(cur.freedom) + "</text>"
+                        })
                 };
             }
         },
@@ -1036,13 +1122,30 @@
                     brief: showEnd
                         ? tr(lang, "<strong>Full Picture Revealed:</strong> True, his hand touched only hemp fiber—except the neighbor's stolen buffalo walked firmly on the far end!", "<strong>Chaîne complète :</strong> Oui, tu ne tenais qu'un mètre de chanvre… mais à l'autre bout tirait bel et bien le buffle du voisin !", "<strong>Khi nhìn đủ hai đầu dây:</strong> Đúng là tay chỉ cầm đoạn dây gai, nhưng đầu dây kia buộc nguyên con trâu nhà hàng xóm!")
                         : tr(lang, "<strong>Cropped Framing:</strong> Cutting the scene in half makes holding an old scrap of rope look harmless—until you scroll your eyes right.", "<strong>Demi-vérité comique :</strong> Couper l'image à 50% fait presque passer le voleur pour victime d'une ficelle innocente.", "<strong>Nửa khung hình khéo léo:</strong> Cắt mất nửa bên phải thì chuyện cầm sợi dây nghe vô hại lạ thường."),
-                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Just holding the rope cropped truth vs full chain"><rect width="640" height="390" fill="#f7fcfb"/>' +
-                        '<circle cx="135" cy="185" r="32" fill="#ffffff" stroke="#0d9488" stroke-width="2.5"/><text x="135" y="192" text-anchor="middle" font-size="24">🙋</text><text x="135" y="242" text-anchor="middle" fill="#0f766e" font-size="11.5" font-weight="800">' + tr(lang, "Defendant", "L'Accusé", "Người Bị Hỏi") + "</text>" +
-                        '<path d="M 168 185 Q 290 218 465 185" fill="none" stroke="#b45309" stroke-width="6" stroke-linecap="round"/>' +
-                        (showEnd
-                            ? '<circle cx="500" cy="185" r="46" fill="#dcfce7" stroke="#059669" stroke-width="3"/><text x="500" y="196" text-anchor="middle" font-size="34">🐃</text><text x="500" y="255" text-anchor="middle" fill="#047857" font-size="12" font-weight="800">' + tr(lang, "Neighbor's Buffalo!", "Buffle du Voisin !", "Con trâu ở đầu dây!") + "</text>"
-                            : '<rect x="340" y="70" width="245" height="225" rx="14" fill="#fff1f2" stroke="#e11d48" stroke-width="2" stroke-dasharray="6 4"/><text x="462" y="180" text-anchor="middle" fill="#be123c" font-size="13" font-weight="800">❓ ' + tr(lang, "HIDDEN OUT OF FRAME", "CENSURÉ PAR L'EXCUSE", "BỊ GIẤU NGOÀI KHUNG") + "</text>") +
-                        "</svg>"
+                    svg: showEnd
+                        ? framedSvg({
+                            label: "Just holding the rope full context reveals buffalo",
+                            topPill: tr(lang, "🐃 Full Chain Revealed: Rope Leads Straight to Buffalo!", "🐃 Chaîne Complète : Le Buffle est Bien Au Bout !", "🐃 Nhìn Đủ Cả Hai Đầu: Con Trâu Buộc Ngay Đầu Dây!"),
+                            footerNote: tr(lang, "Un-cropping the scene exposes selective truth wordplay instantly", "Dézoomer le cadre révèle toute la vérité de la situation", "Mở rộng khung hình là lộ rõ ngụy biện nửa sự thật"),
+                            frames: [
+                                { shape: "rect", x: 26, y: 58, w: 348, h: 254, src: "/images/books/previews/vol1-story-39.jpg", fx: 46, fy: 49, zoom: 1.04, accent: "jade", badge: tr(lang, "Full Frame", "Vue Complète", "Toàn Khung"), caption: tr(lang, "Rope in Hand + Witness", "Main + Corde", "Tay Cầm Dây + Nhân Chứng") },
+                                { shape: "hexagon", x: 392, y: 60, w: 222, h: 250, src: "/images/books/previews/vol1-story-39.jpg", fx: 86, fy: 52, zoom: 1.44, accent: "gold", badge: "🐃 Proof!", caption: tr(lang, "Neighbor's Buffalo!", "Buffle du Voisin !", "Con Trâu Hàng Xóm!") }
+                            ],
+                            extraSvg: '<path d="M 358 186 L 402 186" stroke="#d97706" stroke-width="5" stroke-dasharray="6 4"/>'
+                        })
+                        : framedSvg({
+                            label: "Just holding the rope cropped framing excuse",
+                            topPill: tr(lang, "🪢 Cropped Framing: 'Only Touching Hemp Rope!'", "🪢 Cadrage Sélectif : « Juste un bout de corde ! »", "🪢 Cắt Khung Hình: “Tôi Chỉ Cầm Sợi Dây Thôi!”"),
+                            footerNote: tr(lang, "Click 'Trace Full Chain' to reveal what sits outside this cropped square!", "Cliquez « Révéler Toute la Corde » pour voir hors cadre !", "Bấm « Lần sang đầu dây kia » để xem phần bị che ngoài khung!"),
+                            backdrop: { top: "#fff1f2", bottom: "#fef9e7" },
+                            frames: [
+                                { shape: "square", x: 42, y: 58, w: 256, h: 256, src: "/images/books/previews/vol1-story-39.jpg", fx: 49, fy: 50, zoom: 1.42, accent: "gold", badge: tr(lang, "Selective Crop", "Cadrage Coupé", "Cắt Cúp Khung"), caption: "🪢 “Just a rope!”" }
+                            ],
+                            extraSvg: '<rect x="330" y="72" width="270" height="228" rx="18" fill="#fff1f2" stroke="#e11d48" stroke-width="2.5" stroke-dasharray="8 5"/>' +
+                                '<text x="465" y="158" text-anchor="middle" font-size="38">❓ ✂️ ❓</text>' +
+                                '<text x="465" y="198" text-anchor="middle" fill="#be123c" font-size="13.5" font-weight="800">' + tr(lang, "HIDDEN OUT OF FRAME", "CENSURÉ HORS CADRE", "BỊ GIẤU NGOÀI KHUNG") + "</text>" +
+                                '<text x="465" y="226" text-anchor="middle" fill="#9f1239" font-size="11.5" font-weight="600">' + tr(lang, "What is tied to the other end?", "Qu'y a-t-il à l'autre bout ?", "Đầu dây bên kia đang buộc gì?") + "</text>"
+                        })
                 };
             }
         },
@@ -1093,13 +1196,30 @@
                     brief: reality
                         ? tr(lang, "<strong>Delivery Morning:</strong> When trusting buyers ask for their flock, wild ducks are miles over the horizon—only empty sky remains.", "<strong>Réveil brutal :</strong> Quand les acheteurs demandent leurs canards, la volée s'est envolée depuis longtemps — laissant bâtons et ridicule.", "<strong>Thực tế phũ phàng:</strong> Đến lúc cần giao hàng, đàn vịt trời đã bay khuất chân mây — chỉ còn bầu trời trống rỗng.")
                         : tr(lang, "<strong>Paper Promise:</strong> Pointing confidently at wild birds gliding past clouds convinces greedy listeners to pay real silver for thin air.", "<strong>Mirage spéculatif :</strong> « Regardez ce gros vol au-dessus de l'étang, achetez-le à crédit tout de suite ! »", "<strong>Lời hứa mây gió:</strong> Chỉ tay đầy tự tin lên đàn chim đang bay cũng đủ khiến người nhẹ dạ rút tiền thật."),
-                    svg: '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="Selling wild sky ducks bubble risk diagram"><rect width="640" height="390" fill="#effcfc"/>' +
-                        '<path d="M 0 290 L 640 290 L 640 390 L 0 390 Z" fill="#ecfdf5"/>' +
-                        '<ellipse cx="220" cy="105" rx="90" ry="34" fill="#ffffff" stroke="#99f6e4" stroke-width="2"/><ellipse cx="440" cy="95" rx="100" ry="36" fill="#ffffff" stroke="#99f6e4" stroke-width="2"/>' +
-                        (reality
-                            ? '<text x="320" y="128" text-anchor="middle" fill="#be123c" font-size="16" font-weight="800">' + tr(lang, "💨 FLOCK GONE! EMPTY CLOUDS!", "💨 ENVOLÉS ! CIEL VIDE !", "💨 BAY MẤT DẠNG! TRỜI TRỐNG KHÔNG!") + "</text>"
-                            : '<text x="230" y="108" text-anchor="middle" font-size="24">🦆 🦆 🦆</text><text x="440" y="98" text-anchor="middle" font-size="24">🦆 🦆</text>') +
-                        '<line x1="60" y1="290" x2="580" y2="290" stroke="#0d9488" stroke-width="4"/><text x="320" y="335" text-anchor="middle" fill="#0f766e" font-size="13" font-weight="800">' + (reality ? tr(lang, "Basket on Ground: 0 Ducks, Pure Embarrassment", "Panier au sol : 0 canard, 100 regrets", "Giỏ đặt trên đất: 0 con vịt, ngàn nỗi ngẩn ngơ") : tr(lang, "💰 Cash Collected While 'Inventory' Flies Away!", "💰 Argent encaissé pendant que le bien vole encore !", "💰 Thu tiền thật trong khi 'hàng' còn bay trên mây!")) + "</text></svg>"
+                    svg: reality
+                        ? framedSvg({
+                            label: "Selling wild sky ducks delivery morning reality check",
+                            topPill: tr(lang, "💨 Delivery Day: Flock Vanished, Angry Buyers!", "💨 Jour J : Ciel Vide & Colère !", "💨 Sáng Giao Hàng: Vịt Bay Mất, Trống Trơn!"),
+                            footerNote: tr(lang, "0 Ducks Caught in Basket · Paper Promises Collapse", "0 Canard en Main · L'illusion s'envole", "Giỏ trống không · Lời rao mây gió sụp đổ"),
+                            backdrop: { top: "#fff1f2", bottom: "#fef9e7" },
+                            frames: [
+                                { shape: "square", x: 34, y: 58, w: 266, h: 256, src: "/images/books/previews/vol1-story-41.jpg", fx: 62, fy: 52, zoom: 1.24, accent: "danger", badge: "🪵 Reality Check", caption: tr(lang, "Bamboozled Buyers!", "Acheteurs Furieux", "Chủ Nhà Đòi Vịt!") },
+                                { shape: "circle", x: 334, y: 66, w: 264, h: 240, src: "/images/books/previews/vol1-story-41.jpg", fx: 25, fy: 52, zoom: 1.32, badge: "🏃‍♂️💨 Escaping", caption: tr(lang, "Trickster Cornered", "Ruse Démasquée", "Lộ Mánh Buôn Vịt Trời") }
+                            ]
+                        })
+                        : framedSvg({
+                            label: "Selling wild sky ducks upfront hype clouds",
+                            topPill: tr(lang, "☁️ Upfront Hype: Selling Uncaught Wild Ducks!", "☁️ Mirage Spéculatif : Vente en Vol !", "☁️ Lúc Rao Bán: Chốt Đơn Trên Mây!"),
+                            footerNote: tr(lang, "💰 Real cash handed over while 'inventory' flies past clouds!", "💰 Argent encaissé pendant que le bien vole encore !", "💰 Thu tiền thật trong khi 'hàng' còn bay trên trời!"),
+                            frames: [
+                                { shape: "hexagon", x: 38, y: 58, w: 274, h: 256, src: "/images/books/previews/vol1-story-41.jpg", fx: 82, fy: 15, zoom: 1.54, badge: "🦆 Wild Sky Flock", caption: tr(lang, "Flying Past Clouds", "En Plein Vol", "Đàn Vịt Trên Mây") }
+                            ],
+                            extraSvg: '<rect x="338" y="72" width="266" height="228" rx="18" fill="#ffffff" stroke="#0d9488" stroke-width="2.5"/>' +
+                                '<text x="471" y="128" text-anchor="middle" font-size="36">🦆 🦆 ☁️</text>' +
+                                '<text x="471" y="172" text-anchor="middle" fill="#b45309" font-size="14" font-weight="800">' + tr(lang, "Real Assets Held: 0", "Biens en Main : 0", "Hàng Thật: 0 Con") + "</text>" +
+                                '<text x="471" y="204" text-anchor="middle" fill="#be123c" font-size="12" font-weight="700">' + tr(lang, "95% Bubble Collapse Risk!", "95% Risque de Bulle !", "95% Nguy Cơ Vỡ Trận!") + "</text>" +
+                                '<text x="471" y="246" text-anchor="middle" font-size="22">💰 ➡ 💨</text>'
+                        })
                 };
             }
         }
@@ -1134,7 +1254,12 @@
         controls.append(toggle);
         var caption = ctx.shell.querySelector(".va-lac-caption");
         if (caption) {
-            caption.dataset.atlasWelcome = {
+            var hasGamify = Boolean(controls.querySelector("[data-va-gamify]"));
+            caption.dataset.atlasWelcome = hasGamify ? {
+                en: "Tap ▶ or a sentence to listen, tap 🎮 Play for puzzles or 🗺️ Atlas to explore scenes with Little Lạc!",
+                fr: "Touchez Lecture ou une phrase pour écouter, 🎮 Jouer pour les mini-jeux ou 🗺️ Atlas pour explorer.",
+                vi: "Chạm Phát hoặc một câu để nghe, chạm 🎮 Chơi Game để giải đố hoặc 🗺️ Atlas để khám phá truyện."
+            }[ctx.lang || "en"] : {
                 en: "Tap ▶ or a sentence to listen, tap 🗺️ to show or hide atlas, enjoy your journey with Little Lạc!",
                 fr: "Touchez Lecture ou une phrase pour écouter. 🗺️ Atlas affiche ou masque l’atlas.",
                 vi: "Chạm Phát hoặc một câu để nghe. Chạm 🗺️ Atlas để mở hoặc thu gọn."
