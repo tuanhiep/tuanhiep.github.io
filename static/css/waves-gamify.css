@@ -59,6 +59,11 @@
     transition: gap 0.35s ease, padding 0.35s ease, border-color 0.35s ease;
 }
 
+.wgm-lego-grid.is-cover-aspect {
+    aspect-ratio: 2 / 3;
+    max-width: 390px;
+}
+
 .wgm-lego-grid.is-solved {
     gap: 0;
     padding: 0;

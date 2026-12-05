@@ -2119,12 +2119,15 @@
         padding-inline: 0.65rem;
     }
 
+    .va-listening-controls > [data-va-bedtime],
     .va-listening-controls > [data-va-gamify],
     .va-listening-controls > [aria-controls="wia-war-room"] {
         margin-inline-start: auto;
     }
 
-    .va-listening-controls > [data-va-gamify] + [aria-controls="wia-war-room"] {
+    .va-listening-controls > [data-va-bedtime] ~ [data-va-gamify],
+    .va-listening-controls > [data-va-bedtime] ~ [aria-controls="wia-war-room"],
+    .va-listening-controls > [data-va-gamify] ~ [aria-controls="wia-war-room"] {
         margin-inline-start: 0;
     }
 
@@ -3759,13 +3762,13 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 });
 </script>
-<link rel="stylesheet" href="/css/waves-interactive-atlas.css?v=20261206c">
-<link rel="stylesheet" href="/css/waves-gamify.css?v=20261206c">
+<link rel="stylesheet" href="/css/waves-interactive-atlas.css?v=20261206d">
+<link rel="stylesheet" href="/css/waves-gamify.css?v=20261206d">
 <style>.wia-card[hidden] { display: none !important; }</style>
-<script defer src="/js/waves-atlas-components.js?v=20261206b"></script>
+<script defer src="/js/waves-atlas-components.js?v=20261206d"></script>
 <script defer src="/js/waves-learning-atlas.js?v=20261204-public"></script>
 <script defer src="/js/waves-atlas-guide.js?v=20261206a"></script>
-<script defer src="/js/waves-gamify.js?v=20261206c"></script>
+<script defer src="/js/waves-gamify.js?v=20261206d"></script>
 <script defer src="/js/waves-interactive-atlas.js?v=20261206c"></script>
 {{ end }}
 

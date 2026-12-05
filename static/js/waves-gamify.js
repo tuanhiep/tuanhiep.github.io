@@ -274,6 +274,39 @@
             .replace(/"/g, "&quot;");
     }
 
+    var VAULT_BOOK_LESSONS = {
+        vol1: {
+            en: "Vietnamese folk humor mirrors everyday choices with warmth, wit, and grounded common sense!",
+            fr: "L’humour populaire vietnamien reflète nos choix quotidiens avec finesse, chaleur et bon sens !",
+            vi: "Tiếng cười dân gian gửi gắm sự hóm hỉnh, tinh tế và triết lý sống sâu sắc của ông cha!"
+        },
+        vol2: {
+            en: "Sacred legends preserve the courage, gratitude, and natural harmony woven into Vietnamese roots.",
+            fr: "Les légendes sacrées préservent le courage, la gratitude et l’harmonie inscrits dans les racines du Vietnam.",
+            vi: "Truyền thuyết nguồn cội giữ gìn lòng nhân hậu, nghĩa đồng bào và hồn thiêng non sông nước Việt."
+        },
+        learn: {
+            en: "Every sentence you practice out loud tunes your ear deeper into Vietnam's living melody and 6 tones!",
+            fr: "Chaque phrase pratiquée à voix haute accorde votre oreille à la mélodie vivante des 6 tons vietnamiens !",
+            vi: "Mỗi câu thực hành đều đặn giúp bạn làm chủ thanh điệu và nhịp nói tiếng Việt tự nhiên hơn!"
+        },
+        vol3: {
+            en: "Vietnamese history proves how unity, strategic foresight, and calm courage protect peace across generations.",
+            fr: "L’histoire vietnamienne montre comment l’union, la stratégie et le courage serein protègent la paix.",
+            vi: "Trang sử hào hùng nhắc ta sức mạnh của lòng dân đồng thuận, trí tuệ và khí phách quật cường!"
+        },
+        kitchen: {
+            en: "Every traditional dish blends patience, family warmth, and balanced flavors across generations!",
+            fr: "Chaque plat traditionnel unit patience, chaleur familiale et harmonie des saveurs à travers le temps !",
+            vi: "Mỗi món ăn truyền thống là câu chuyện về sự khéo léo, gia phong và hương vị ấm áp quây quần!"
+        },
+        proverbs: {
+            en: "Vietnamese proverbs and ca dao carry centuries of rhythm, poetry, and timeless family wisdom.",
+            fr: "Proverbes et ca dao transmettent des siècles de rythme poétique et de sagesse familiale.",
+            vi: "Tục ngữ và ca dao cô đọng bao kinh nghiệm ứng xử, tình quê hương và nét đẹp ngôn từ Việt!"
+        }
+    };
+
     function detectDemoSpec(doc) {
         var d = doc || document;
         var loc = (d.defaultView && d.defaultView.location) ? d.defaultView.location : window.location;
@@ -284,31 +317,77 @@
 
         var rawLesson = shell.getAttribute("data-va-lesson") || "01";
         var lesson = String(rawLesson).padStart(2, "0");
+        var lessonNum = parseInt(lesson, 10) || 1;
         var isViQuery = new URLSearchParams(search).get("lang") === "vi";
         var isFr = /^\/(?:fr\/)?demo\/(?:contes-vietnamiens|mythes-vietnamiens|heros-vietnamiens|apprendre-le-vietnamien)/.test(path) ||
+            /^\/(?:vtf|vmf|vhf|vaf|fr)\b/.test(path) ||
             (d.documentElement && d.documentElement.lang === "fr");
         var lang = isViQuery ? "vi" : (isFr ? "fr" : "en");
 
         var key = null;
+        var vol = null;
         var isLearning = false;
+        var artUrl = null;
+        var isAspectWide = true;
+
+        // 1) Public Demo pages (blog)
         if (/^\/demo\/(?:learn-vietnamese|apprendre-le-vietnamien)/.test(path)) {
-            key = "learn:" + lesson;
-            isLearning = true;
+            key = "learn:" + lesson; vol = "learn"; isLearning = true;
         } else if (/^\/demo\/(?:folk-tales|contes-vietnamiens)/.test(path)) {
-            key = "vol1:" + lesson;
+            key = "vol1:" + lesson; vol = "vol1";
         } else if (/^\/demo\/(?:myths|mythes-vietnamiens)/.test(path)) {
-            key = "vol2:" + lesson;
+            key = "vol2:" + lesson; vol = "vol2";
         } else if (/^\/demo\/(?:heroes|heros-vietnamiens)/.test(path)) {
-            key = "vol3:" + lesson;
+            key = "vol3:" + lesson; vol = "vol3";
+        } else if (/^\/vtf?\//.test(path)) {
+            key = "vol1:" + lesson; vol = "vol1";
+            artUrl = "/images/story-art/vol1/" + lesson + ".jpg";
+        } else if (/^\/vmf?\//.test(path)) {
+            key = "vol2:" + lesson; vol = "vol2";
+            artUrl = "/images/story-art/vol2/" + lesson + ".jpg";
+        } else if (/^\/vaf?\//.test(path)) {
+            key = "learn:" + lesson; vol = "learn"; isLearning = true;
+            artUrl = "/images/story-art/learn/" + lesson + ".jpg";
+        } else if (/^\/vhf?\//.test(path)) {
+            key = "vol3:" + lesson; vol = "vol3";
+            if (lessonNum >= 1 && lessonNum <= 15) {
+                artUrl = "/images/story-art/vol3/" + lesson + ".jpg";
+            } else {
+                artUrl = isFr ? "/images/books/vietnamese-heroes-epics-fr.jpg" : "/images/books/vietnamese-heroes-epics.jpg";
+                isAspectWide = false;
+            }
+        } else if (/^\/vk\//.test(path)) {
+            key = "kitchen:" + lesson; vol = "kitchen";
+            artUrl = "/images/books/vietnamese-kitchen-stories.jpg";
+            isAspectWide = false;
+        } else if (/^\/vp\//.test(path)) {
+            key = "proverbs:" + lesson; vol = "proverbs";
+            artUrl = "/images/books/vietnamese-proverbs-cadao.jpg";
+            isAspectWide = false;
         }
-        if (!key || !STORY_ART_MAP[key]) return null;
+
+        if (!key || !vol) return null;
+
+        var reg = STORY_ART_MAP[key];
+        if (/^\/demo\//.test(path)) {
+            if (!reg) return null;
+            artUrl = reg.art;
+        }
+        var heroEl = shell.querySelector(".va-hero h1");
+        var chapterTitle = heroEl ? heroEl.textContent.replace(/\s+/g, " ").trim() : "";
 
         return {
             shell: shell,
             key: key,
+            vol: vol,
             lang: lang,
             isLearning: isLearning,
-            spec: STORY_ART_MAP[key]
+            chapterTitle: chapterTitle,
+            spec: {
+                art: artUrl,
+                isPortraitCover: !isAspectWide,
+                lesson: reg ? reg.lesson : null
+            }
         };
     }
 
@@ -380,6 +459,12 @@
                         rawItems.push({ id: rawItems.length, primary: text, gloss: "" });
                     }
                 });
+                if (!rawItems.length) {
+                    Array.from(targetPane.querySelectorAll(".va-para, p")).forEach(function (p) {
+                        var t = p.textContent.replace(/\s+/g, " ").trim();
+                        if (t) rawItems.push({ id: rawItems.length, primary: t, gloss: "" });
+                    });
+                }
             }
         }
 
@@ -405,10 +490,16 @@
         };
     }
 
-    function pickCelebrationLesson(key, lang, rng) {
+    function pickCelebrationLesson(key, lang, rng, ctxMeta) {
         var entry = STORY_ART_MAP[key];
         var l = (lang === "fr" || lang === "vi") ? lang : "en";
         var mainMsg = (entry && entry.lesson && entry.lesson[l]) || "";
+        if (!mainMsg && key) {
+            var vol = key.split(":")[0];
+            var volLesson = (VAULT_BOOK_LESSONS[vol] && VAULT_BOOK_LESSONS[vol][l]) || VAULT_BOOK_LESSONS.vol1[l];
+            var chTitle = ctxMeta && ctxMeta.chapterTitle ? "«" + ctxMeta.chapterTitle + "» — " : "";
+            mainMsg = chTitle + volLesson;
+        }
         var pool = CHEER_POOL[l] || CHEER_POOL.en;
         var r = rng || Math.random;
         var bonus = pool[Math.floor(r() * pool.length)];
@@ -560,7 +651,7 @@
             legoState.moves += 1;
             if (isSolvedOrder(legoState.order)) {
                 legoState.solved = true;
-                legoState.winMsg = pickCelebrationLesson(ctx.key, lang);
+                legoState.winMsg = pickCelebrationLesson(ctx.key, lang, null, ctx);
                 triggerCompanionCheer(shell, lang, legoState.winMsg.storyLesson);
             }
             renderLego();
@@ -618,7 +709,7 @@
                 '<span class="wia-pill">' + esc(ui.blocks) + ": <strong>" + placed + " / " + total + "</strong></span>" +
                 "</div>" +
                 '<div class="wgm-stage-wrap">' +
-                '<div class="wgm-lego-grid' + (legoState.solved ? " is-solved" : "") + '" style="--wgm-cols:' + legoState.cols + ';--wgm-rows:' + legoState.rows + ';">' +
+                '<div class="wgm-lego-grid' + (legoState.solved ? " is-solved" : "") + (ctx.spec.isPortraitCover ? " is-cover-aspect" : "") + '" style="--wgm-cols:' + legoState.cols + ';--wgm-rows:' + legoState.rows + ';">' +
                 tilesHtml +
                 "</div>" +
                 (legoState.peek ? '<div class="wgm-peek-box"><img src="' + esc(ctx.spec.art) + '" alt="Original story artwork preview"></div>' : "") +
@@ -724,7 +815,7 @@
             seqState.checked = true;
             if (isSolvedOrder(seqState.order)) {
                 seqState.solved = true;
-                seqState.winMsg = pickCelebrationLesson(ctx.key, lang);
+                seqState.winMsg = pickCelebrationLesson(ctx.key, lang, null, ctx);
                 triggerCompanionCheer(shell, lang, seqState.winMsg.storyLesson);
             }
             renderSeq();
