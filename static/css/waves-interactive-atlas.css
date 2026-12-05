@@ -169,18 +169,6 @@ body.va-bedtime .wia-card {
     align-items: start;
 }
 
-.wia-map-toolbar {
-    display: grid;
-    gap: 0.65rem;
-    padding: 0.75rem 1.2rem;
-    border-block-start: 1px solid var(--wia-line);
-    background: var(--wia-head-bg);
-}
-
-.wia-map-toolbar .wia-tabs {
-    justify-content: center;
-}
-
 .wia-stage {
     position: relative;
     display: flex;
@@ -435,7 +423,7 @@ body.va-bedtime .wia-card {
 }
 
 .wia-hud .wia-btn {
-    min-block-size: 2.3rem;
+    min-block-size: 2.5rem;
 }
 
 .wia-card .wia-narrated {
@@ -444,10 +432,14 @@ body.va-bedtime .wia-card {
     padding-inline-start: 3rem;
 }
 
+.wia-quiz-prompt.wia-narrated {
+    padding-block: 0.2rem;
+}
+
 .wia-guide-icon {
     position: absolute;
     inset-inline-start: 0.55rem;
-    inset-block-start: 0.3rem;
+    inset-block-start: 0.25rem;
     inline-size: 32px;
     block-size: 32px;
     object-fit: contain;

@@ -96,15 +96,9 @@
         }
 
         var stage = card.querySelector(".wia-sim-grid > .wia-stage");
-        var tabs = head.querySelector(".wia-tabs");
-        var hasVisualModes = stage && tabs;
-        if (hasVisualModes) {
+        if (stage) {
+            // Preserve the full-width illustration-first layout while keeping tabs anchored in .wia-head.
             card.classList.add("wia-map-wide");
-            var toolbar = document.createElement("div");
-            toolbar.className = "wia-map-toolbar";
-            card.querySelector(".wia-body").after(toolbar);
-            toolbar.append(tabs);
-
         }
 
         card.querySelectorAll("[data-wia-tab]").forEach(function (tab) {
@@ -112,13 +106,10 @@
                 quizOpen = tab.dataset.wiaTab === "quiz";
                 showPose(quizOpen ? "quiz" : "welcome");
                 placeIcon();
-                if (hasVisualModes) {
-                    var panel = card.querySelector("[data-wia-panel]:not([hidden])");
-                    if (panel) {
-                        panel.tabIndex = -1;
-                        panel.focus({ preventScroll: true });
-                        panel.scrollIntoView({ block: "start" });
-                    }
+                var panel = card.querySelector("[data-wia-panel]:not([hidden])");
+                if (panel) {
+                    panel.tabIndex = -1;
+                    panel.focus({ preventScroll: true });
                 }
             });
         });
