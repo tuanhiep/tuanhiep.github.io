@@ -487,14 +487,14 @@
         card.innerHTML =
             '<div class="wia-head">' +
             '<div class="wia-head-copy"><p class="wia-kicker">' + esc(ui.kicker) + '</p><h2 class="wia-title">' + esc(ui.title) + "</h2></div>" +
-            '<div class="wia-tabs" role="tablist" aria-label="' + esc(ui.title) + '">' +
-            '<button type="button" class="wia-tab is-active" role="tab" aria-selected="true" data-wgm-tab="lego">' + esc(ui.tabLego) + "</button>" +
-            '<button type="button" class="wia-tab" role="tab" aria-selected="false" data-wgm-tab="seq">' + esc(ui.tabSeq) + "</button>" +
-            "</div>" +
             "</div>" +
             '<div class="wia-body wgm-body">' +
             '<div class="wia-panel" data-wgm-panel="lego"></div>' +
             '<div class="wia-panel" data-wgm-panel="seq" hidden></div>' +
+            "</div>" +
+            '<div class="wia-tabs" role="tablist" aria-label="' + esc(ui.title) + '">' +
+            '<button type="button" class="wia-tab is-active" role="tab" aria-selected="true" data-wgm-tab="lego">' + esc(ui.tabLego) + "</button>" +
+            '<button type="button" class="wia-tab" role="tab" aria-selected="false" data-wgm-tab="seq">' + esc(ui.tabSeq) + "</button>" +
             "</div>" +
             '<div class="wia-foot"><span><strong>' + esc(ui.footLeft) + "</strong></span><span>" + esc(ui.footRight) + "</span></div>";
 

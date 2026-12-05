@@ -2090,15 +2090,25 @@
     .va-toolbar {
         display: flex;
         flex-wrap: wrap;
-        gap: 0.55rem;
+        gap: 0.48rem 0.45rem;
         align-items: center;
-        justify-content: space-between;
+        justify-content: flex-start;
     }
 
     .va-group {
         display: flex;
         flex-wrap: wrap;
-        gap: 0.4rem;
+        gap: 0.35rem;
+    }
+
+    .va-toolbar .va-btn {
+        padding: 0.38rem 0.58rem;
+        font-size: 0.8rem;
+        white-space: nowrap;
+    }
+
+    .va-toolbar > .va-rate-controls {
+        margin-inline-start: auto;
     }
 
     .va-listening-controls {
@@ -2106,7 +2116,7 @@
     }
 
     .va-listening-controls .va-btn {
-        padding-inline: 0.7rem;
+        padding-inline: 0.65rem;
     }
 
     .va-listening-controls > [data-va-gamify],
@@ -2835,19 +2845,33 @@ document.addEventListener("DOMContentLoaded", function () {
     );
 
     if (toolbar && cueNodes.length && !toolbar.querySelector("[data-va-loop]")) {
+        const voiceGroup = voiceBtns[0]?.closest(".va-group");
+        const rateGroup = rateBtns[0]?.closest(".va-group");
+        if (rateGroup) rateGroup.classList.add("va-rate-controls");
+
+        const hideGroup = document.createElement("div");
+        hideGroup.className = "va-group va-hide-controls";
+        hideGroup.setAttribute("role", "group");
+        hideGroup.setAttribute("aria-label", isFr ? "Masquer les langues pour réviser" : "Hide text to test recall");
+        hideGroup.innerHTML = isFr ? (
+            '<button type="button" class="va-btn" data-va-hide="fr" aria-pressed="false" title="Flouter le texte français pour tester votre mémoire">👁️ Masquer FR</button>' +
+            '<button type="button" class="va-btn" data-va-hide="vi" aria-pressed="false" title="Flouter le texte vietnamien pour tester votre mémoire">👁️ Masquer VI</button>'
+        ) : (
+            '<button type="button" class="va-btn" data-va-hide="en" aria-pressed="false" title="Blur English text to test recall (tap blurred line to reveal)">👁️ Hide EN</button>' +
+            '<button type="button" class="va-btn" data-va-hide="vi" aria-pressed="false" title="Blur Vietnamese text to test recall (tap blurred line to reveal)">👁️ Hide VI</button>'
+        );
+        if (voiceGroup) voiceGroup.after(hideGroup);
+        else toolbar.prepend(hideGroup);
+
         const listeningControls = (followBtn || chainBtn)?.closest(".va-group") || document.createElement("div");
         listeningControls.classList.add("va-group", "va-listening-controls");
         listeningControls.setAttribute("role", "group");
         listeningControls.setAttribute("aria-label", isFr ? "Options de lecture et d’étude" : "Listening and study controls");
         listeningControls.insertAdjacentHTML("beforeend", isFr ? (
             '<button type="button" class="va-btn" data-va-loop aria-pressed="false" title="Répéter la phrase active en boucle">🔁 Boucle</button>' +
-            '<button type="button" class="va-btn" data-va-hide="fr" aria-pressed="false" title="Flouter le texte français pour tester votre mémoire">👁️ Masquer FR</button>' +
-            '<button type="button" class="va-btn" data-va-hide="vi" aria-pressed="false" title="Flouter le texte vietnamien pour tester votre mémoire">👁️ Masquer VI</button>' +
             '<button type="button" class="va-btn" data-va-bedtime aria-pressed="false" title="Mode lecture nocturne ambré + minuterie douce 15 min">🌙 Nuit 15m</button>'
         ) : (
             '<button type="button" class="va-btn" data-va-loop aria-pressed="false" title="Repeat the active sentence continuously">🔁 Loop Line</button>' +
-            '<button type="button" class="va-btn" data-va-hide="en" aria-pressed="false" title="Blur English text to test recall (tap blurred line to reveal)">👁️ Hide EN</button>' +
-            '<button type="button" class="va-btn" data-va-hide="vi" aria-pressed="false" title="Blur Vietnamese text to test recall (tap blurred line to reveal)">👁️ Hide VI</button>' +
             '<button type="button" class="va-btn" data-va-bedtime aria-pressed="false" title="Warm amber night reading mode + 15-minute gentle sleep timer">🌙 Bedtime 15m</button>'
         ));
         if (!listeningControls.parentElement) toolbar.append(listeningControls);
@@ -3735,14 +3759,14 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 });
 </script>
-<link rel="stylesheet" href="/css/waves-interactive-atlas.css?v=20261206b">
-<link rel="stylesheet" href="/css/waves-gamify.css?v=20261206b">
+<link rel="stylesheet" href="/css/waves-interactive-atlas.css?v=20261206c">
+<link rel="stylesheet" href="/css/waves-gamify.css?v=20261206c">
 <style>.wia-card[hidden] { display: none !important; }</style>
 <script defer src="/js/waves-atlas-components.js?v=20261206b"></script>
 <script defer src="/js/waves-learning-atlas.js?v=20261204-public"></script>
 <script defer src="/js/waves-atlas-guide.js?v=20261206a"></script>
-<script defer src="/js/waves-gamify.js?v=20261206b"></script>
-<script defer src="/js/waves-interactive-atlas.js?v=20261206b"></script>
+<script defer src="/js/waves-gamify.js?v=20261206c"></script>
+<script defer src="/js/waves-interactive-atlas.js?v=20261206c"></script>
 {{ end }}
 
 <script>

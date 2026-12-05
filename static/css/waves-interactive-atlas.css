@@ -111,14 +111,20 @@ body.va-bedtime .wia-card {
 }
 
 .wia-tabs {
-    display: inline-flex;
+    display: flex;
     flex-wrap: wrap;
-    gap: 0.4rem;
+    justify-content: center;
+    gap: 0.5rem;
 }
 
 .wia-head > .wia-tabs {
     justify-self: center;
-    justify-content: center;
+}
+
+.wia-card > .wia-tabs {
+    padding: 0.75rem 1.2rem 0.9rem;
+    border-top: 1px solid var(--wia-line);
+    background: var(--wia-head-bg);
 }
 
 .wia-tab {

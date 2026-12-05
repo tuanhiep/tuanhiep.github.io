@@ -1349,14 +1349,14 @@
         card.innerHTML =
             '<div class="wia-head">' +
             '<div class="wia-head-copy"><p class="wia-kicker">' + esc(meta.kicker) + '</p><h2 class="wia-title">' + esc(meta.title) + "</h2></div>" +
-            '<div class="wia-tabs" role="tablist" aria-label="' + (ctx.lang === "vi" ? "Chế độ Atlas" : ctx.lang === "fr" ? "Modes de l’atlas" : "Interactive modes") + '">' +
-            '<button type="button" class="wia-tab is-active" role="tab" aria-selected="true" data-wia-tab="sim">' + esc(meta.simLabel || labels.tabSim) + "</button>" +
-            '<button type="button" class="wia-tab" role="tab" aria-selected="false" data-wia-tab="quiz">' + esc(meta.quizLabel || labels.tabQuiz) + "</button>" +
-            "</div>" +
             "</div>" +
             '<div class="wia-body">' +
             '<div class="wia-panel" data-wia-panel="sim"><div class="wia-sim-grid"><div class="wia-stage"><span class="wia-stage-badge"></span><div class="wia-svg-host"></div></div><div class="wia-hud"></div></div></div>' +
             '<div class="wia-panel" data-wia-panel="quiz" hidden><div class="wia-quiz-box"><p class="wia-quiz-prompt"></p><div class="wia-quiz-opts"></div><p class="wia-quiz-feedback" role="status" hidden></p></div></div>' +
+            "</div>" +
+            '<div class="wia-tabs" role="tablist" aria-label="' + (ctx.lang === "vi" ? "Chế độ Atlas" : ctx.lang === "fr" ? "Modes de l’atlas" : "Interactive modes") + '">' +
+            '<button type="button" class="wia-tab is-active" role="tab" aria-selected="true" data-wia-tab="sim">' + esc(meta.simLabel || labels.tabSim) + "</button>" +
+            '<button type="button" class="wia-tab" role="tab" aria-selected="false" data-wia-tab="quiz">' + esc(meta.quizLabel || labels.tabQuiz) + "</button>" +
             "</div>" +
             '<div class="wia-foot"><span><strong>' + esc((meta.footer || {}).title || labels.footPrefix) + "</strong></span><span>" + esc((meta.footer || {}).note || labels.footNote) + "</span></div>";
 
