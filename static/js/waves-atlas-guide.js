@@ -127,7 +127,8 @@
             var toolbar = document.createElement("div");
             toolbar.className = "wia-map-toolbar";
             card.querySelector(".wia-body").after(toolbar);
-            toolbar.append(note, tabs);
+            toolbar.append(tabs);
+            stage.after(note);
         } else if (stage) {
             visual = document.createElement("div");
             visual.className = "wia-visual-column";
@@ -143,6 +144,10 @@
                 if (visual) {
                     if (quiz) head.after(note);
                     else visual.append(note);
+                }
+                if (tab.closest(".wia-map-toolbar")) {
+                    if (quiz) card.querySelector("[data-wia-panel=quiz]").prepend(note);
+                    else stage.after(note);
                 }
                 showPose(quiz ? "quiz" : "welcome");
                 line.textContent = quiz ? reflection[lang] : guide[1][lang];

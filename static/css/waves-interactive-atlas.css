@@ -187,11 +187,16 @@ body.va-bedtime .wia-card {
     background: var(--wia-head-bg);
 }
 
-.wia-map-toolbar .wia-guide {
+.wia-map-wide .wia-panel .wia-guide {
     min-inline-size: 0;
+    margin-block: -0.55rem 0;
     padding: 0.4rem 0.5rem;
     border: 1px solid var(--wia-line);
     border-radius: 10px;
+}
+
+.wia-map-wide [data-wia-panel=quiz] > .wia-guide {
+    margin-block: 0 0.75rem;
 }
 
 .wia-map-toolbar .wia-tabs {
