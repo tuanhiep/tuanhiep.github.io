@@ -1140,6 +1140,7 @@
     }
 
     function finishDemoAtlas(ctx, card) {
+        window.WavesAtlasGuide(card, ctx);
         mountAtlasToggle(ctx, card);
         if (window.location.hash === "#" + card.id) card.scrollIntoView({ block: "start" });
     }

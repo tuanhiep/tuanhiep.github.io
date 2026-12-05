@@ -167,7 +167,7 @@ body.va-bedtime .wia-card {
 
 @container waves-atlas (min-width: 680px) {
     .wia-sim-grid {
-        grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr);
+        grid-template-columns: minmax(0, 1fr) minmax(16rem, 36%);
     }
 }
 
@@ -196,7 +196,6 @@ body.va-bedtime .wia-card {
 
 .wia-svg-host {
     inline-size: 100%;
-    aspect-ratio: 640 / 390;
     line-height: 0;
 }
 
@@ -211,8 +210,7 @@ body.va-bedtime .wia-card {
     inline-size: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    gap: 0.78rem;
+    gap: 0.62rem;
     background: var(--wia-hud-bg);
     border: 1px solid var(--wia-line);
     border-radius: 12px;
@@ -421,17 +419,40 @@ body.va-bedtime .wia-card {
     color: var(--wia-text);
 }
 
-/* Lock intra-tab control geometry so toggling inside Simulator never shakes the card */
-@container waves-atlas (min-width: 680px) {
-    .wia-btn-row {
-        min-height: 5.25rem;
-    }
-    .wia-metric {
-        min-height: 6.9rem;
-    }
-    .wia-brief {
-        min-height: 9.6em;
-    }
+/* Give the illustration its natural aspect ratio and size the HUD to its content. */
+.wia-hud > * {
+    margin-block: 0;
+}
+
+.wia-hud .wia-btn {
+    min-block-size: 2.3rem;
+}
+
+.wia-guide {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.58rem clamp(0.75rem, 2.5cqi, 1.15rem);
+    border-block-end: 1px solid var(--wia-line);
+    background: var(--wia-foot-bg);
+    color: var(--wia-text);
+}
+
+.wia-guide img {
+    flex: none;
+    display: block;
+    object-fit: contain;
+}
+
+.wia-guide p {
+    margin: 0;
+    font-size: 0.81rem;
+    line-height: 1.45;
+}
+
+.wia-guide strong {
+    display: block;
+    color: var(--wia-accent);
 }
 
 /* Dilemma / Reflection Panel */
