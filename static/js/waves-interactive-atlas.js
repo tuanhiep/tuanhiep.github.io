@@ -1096,7 +1096,7 @@
         var caption = ctx.shell.querySelector(".va-lac-caption");
         if (caption) {
             caption.dataset.atlasWelcome = {
-                en: "Tap Play or a sentence to listen. Tap 🗺️ Atlas to show or hide it.",
+                en: "Tap Play or a sentence to listen, tap 🗺️ to show or hide atlas, enjoy your journey with Little Lạc!",
                 fr: "Touchez Lecture ou une phrase pour écouter. 🗺️ Atlas affiche ou masque l’atlas.",
                 vi: "Chạm Phát hoặc một câu để nghe. Chạm 🗺️ Atlas để mở hoặc thu gọn."
             }[ctx.lang || "en"];
