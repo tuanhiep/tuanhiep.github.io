@@ -126,7 +126,7 @@
             card.classList.add("wia-map-wide");
             var toolbar = document.createElement("div");
             toolbar.className = "wia-map-toolbar";
-            tabs.before(toolbar);
+            card.querySelector(".wia-body").after(toolbar);
             toolbar.append(note, tabs);
         } else if (stage) {
             visual = document.createElement("div");
@@ -146,6 +146,14 @@
                 }
                 showPose(quiz ? "quiz" : "welcome");
                 line.textContent = quiz ? reflection[lang] : guide[1][lang];
+                if (tab.closest(".wia-map-toolbar")) {
+                    var panel = card.querySelector("[data-wia-panel]:not([hidden])");
+                    if (panel) {
+                        panel.tabIndex = -1;
+                        panel.focus({ preventScroll: true });
+                        panel.scrollIntoView({ block: "start" });
+                    }
+                }
             });
         });
 
