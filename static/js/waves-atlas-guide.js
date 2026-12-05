@@ -120,8 +120,15 @@
         text.append(line);
         note.append(icon, text);
         var stage = card.querySelector(".wia-sim-grid > .wia-stage");
+        var tabs = head.querySelector(".wia-tabs");
         var visual;
-        if (stage) {
+        if (stage && tabs && ctx.vol === "vol3") {
+            card.classList.add("wia-map-wide");
+            var toolbar = document.createElement("div");
+            toolbar.className = "wia-map-toolbar";
+            tabs.before(toolbar);
+            toolbar.append(note, tabs);
+        } else if (stage) {
             visual = document.createElement("div");
             visual.className = "wia-visual-column";
             stage.before(visual);

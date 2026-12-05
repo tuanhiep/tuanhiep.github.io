@@ -175,6 +175,39 @@ body.va-bedtime .wia-card {
     }
 }
 
+.wia-map-wide .wia-sim-grid {
+    grid-template-columns: minmax(0, 1fr);
+}
+
+.wia-map-toolbar {
+    display: grid;
+    gap: 0.65rem;
+    align-items: center;
+    inline-size: 100%;
+}
+
+.wia-map-toolbar .wia-guide {
+    min-inline-size: 0;
+    padding: 0.4rem 0.5rem;
+    border: 1px solid var(--wia-line);
+    border-radius: 10px;
+}
+
+.wia-map-toolbar .wia-tabs {
+    justify-content: center;
+}
+
+@container waves-atlas (min-width: 720px) {
+    .wia-map-toolbar {
+        grid-template-columns: minmax(0, 1fr) fit-content(23rem);
+        column-gap: 0.9rem;
+    }
+
+    .wia-map-toolbar .wia-tabs {
+        justify-content: flex-end;
+    }
+}
+
 .wia-stage {
     position: relative;
     display: flex;
