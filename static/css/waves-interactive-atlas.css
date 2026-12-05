@@ -116,6 +116,13 @@ body.va-bedtime .wia-card {
     gap: 0.4rem;
 }
 
+@container waves-atlas (min-width: 680px) {
+    .wia-head > .wia-tabs {
+        justify-self: end;
+        justify-content: flex-end;
+    }
+}
+
 .wia-tab {
     appearance: none;
     font-family: inherit;
