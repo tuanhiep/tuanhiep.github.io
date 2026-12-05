@@ -277,7 +277,7 @@
             min: 0, max: 100, step: 2, initialState: { val: 88, showCanals: true, volley: false },
             meta: function (fr) {
                 return {
-                    kicker: fr ? "🧭 Atlas Tactique 01 · Cổ Loa (~257–179 av. J.-C.)" : "🧭 Interactive Battle Atlas 01 · Cổ Loa (~257–179 BCE)",
+                    kicker: fr ? "🧭 Atlas Tactique 01 · Cổ Loa (~257⁠–⁠179 av. J.⁠-⁠C.)" : "🧭 Interactive Battle Atlas 01 · Cổ Loa (~257⁠–⁠179 BCE)",
                     title: fr ? "Citadelle en spirale, arbalète de bronze & paradoxe de la vigilance" : "Spiral Earthworks, Repeating Crossbow & The Vigilance Paradox",
                     quiz: fr ? {
                         prompt: "Triệu Đà propose une trêve et un mariage princier tandis que des courtisans jugent Cao Lỗ trop sévère en temps de paix. Quelle décision protège Âu Lạc ?",

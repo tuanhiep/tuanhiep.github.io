@@ -78,11 +78,9 @@ body.va-bedtime .wia-card {
 }
 
 .wia-head {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.75rem 1rem;
-    align-items: center;
-    justify-content: space-between;
+    display: grid;
+    gap: 0.55rem;
+    justify-items: start;
     padding: 0.95rem 1.2rem;
     border-bottom: 1px solid var(--wia-line);
     background: var(--wia-head-bg);
@@ -90,7 +88,7 @@ body.va-bedtime .wia-card {
 
 .wia-head-copy {
     min-width: 0;
-    flex: 1 1 260px;
+    inline-size: 100%;
 }
 
 .wia-kicker {
@@ -107,6 +105,7 @@ body.va-bedtime .wia-card {
     padding: 0 !important;
     font-size: clamp(1.02rem, 0.92rem + 0.45vw, 1.26rem);
     line-height: 1.28;
+    text-wrap: balance;
     font-weight: 700;
     color: var(--wia-text);
 }
@@ -460,11 +459,6 @@ body.va-bedtime .wia-card {
     margin: 0;
     font-size: 0.81rem;
     line-height: 1.45;
-}
-
-.wia-guide strong {
-    display: block;
-    color: var(--wia-accent);
 }
 
 /* Dilemma / Reflection Panel */
