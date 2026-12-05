@@ -121,19 +121,14 @@
         note.append(icon, text);
         var stage = card.querySelector(".wia-sim-grid > .wia-stage");
         var tabs = head.querySelector(".wia-tabs");
-        var visual;
-        if (stage && tabs && ctx.vol === "vol3") {
+        var hasVisualModes = stage && tabs;
+        if (hasVisualModes) {
             card.classList.add("wia-map-wide");
             var toolbar = document.createElement("div");
             toolbar.className = "wia-map-toolbar";
             card.querySelector(".wia-body").after(toolbar);
             toolbar.append(tabs);
             stage.after(note);
-        } else if (stage) {
-            visual = document.createElement("div");
-            visual.className = "wia-visual-column";
-            stage.before(visual);
-            visual.append(stage, note);
         } else {
             head.after(note);
         }
@@ -141,17 +136,13 @@
         card.querySelectorAll("[data-wia-tab]").forEach(function (tab) {
             tab.addEventListener("click", function () {
                 var quiz = tab.dataset.wiaTab === "quiz";
-                if (visual) {
-                    if (quiz) head.after(note);
-                    else visual.append(note);
-                }
-                if (tab.closest(".wia-map-toolbar")) {
+                if (hasVisualModes) {
                     if (quiz) card.querySelector("[data-wia-panel=quiz]").prepend(note);
                     else stage.after(note);
                 }
                 showPose(quiz ? "quiz" : "welcome");
                 line.textContent = quiz ? reflection[lang] : guide[1][lang];
-                if (tab.closest(".wia-map-toolbar")) {
+                if (hasVisualModes) {
                     var panel = card.querySelector("[data-wia-panel]:not([hidden])");
                     if (panel) {
                         panel.tabIndex = -1;

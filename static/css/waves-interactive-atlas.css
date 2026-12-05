@@ -169,16 +169,6 @@ body.va-bedtime .wia-card {
     align-items: start;
 }
 
-@container waves-atlas (min-width: 680px) {
-    .wia-sim-grid {
-        grid-template-columns: minmax(0, 1fr) minmax(16rem, 36%);
-    }
-}
-
-.wia-map-wide .wia-sim-grid {
-    grid-template-columns: minmax(0, 1fr);
-}
-
 .wia-map-toolbar {
     display: grid;
     gap: 0.65rem;
@@ -449,18 +439,6 @@ body.va-bedtime .wia-card {
     font-size: 0.82rem;
     line-height: 1.48;
     color: var(--wia-text);
-}
-
-/* Keep the guide with the illustration on both wide and stacked layouts. */
-.wia-visual-column {
-    min-inline-size: 0;
-}
-
-.wia-visual-column .wia-guide {
-    margin-block-start: 0.45rem;
-    border: 1px solid var(--wia-line);
-    border-radius: 10px;
-    padding-inline: 0.65rem;
 }
 
 /* Size the HUD to its content. */
