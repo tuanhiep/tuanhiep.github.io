@@ -1095,15 +1095,12 @@
         controls.append(toggle);
         var caption = ctx.shell.querySelector(".va-lac-caption");
         if (caption) {
-            var hint = document.createElement("p");
-            hint.className = "va-lac-caption va-lac-atlas-hint";
-            hint.lang = ctx.lang || "en";
-            hint.textContent = {
-                en: "Tap 🗺️ Atlas to explore. Tap again to tuck it away.",
-                fr: "Touchez 🗺️ Atlas pour l’explorer, puis touchez de nouveau pour le replier.",
-                vi: "Chạm 🗺️ Atlas để khám phá. Chạm lần nữa để thu gọn."
-            }[hint.lang];
-            caption.after(hint);
+            caption.dataset.atlasWelcome = {
+                en: "Tap Play or a sentence to listen. Tap 🗺️ Atlas to show or hide it.",
+                fr: "Touchez Lecture ou une phrase pour écouter. 🗺️ Atlas affiche ou masque l’atlas.",
+                vi: "Chạm Phát hoặc một câu để nghe. Chạm 🗺️ Atlas để mở hoặc thu gọn."
+            }[ctx.lang || "en"];
+            caption.textContent = caption.dataset.atlasWelcome;
         }
 
     }

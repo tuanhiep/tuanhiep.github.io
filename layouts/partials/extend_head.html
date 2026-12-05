@@ -2755,8 +2755,6 @@
         color: var(--primary);
     }
 
-    .va-lac-atlas-hint { min-height: 0; }
-
     .va-lac-moods {
         display: flex;
         flex-wrap: wrap;
@@ -3023,7 +3021,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
         const langTag = activeVoice === "vi" ? " · 🇻🇳 Tiếng Việt" : (activeVoice === "fr" ? " · 🇫🇷 Français" : (activeVoice === "en" ? " · 🇺🇸 English" : ""));
         if (lacKicker) lacKicker.textContent = "LITTLE LẠC · " + spec.label + (!audio.paused && !audio.ended ? langTag : "");
-        if (lacCaption) lacCaption.textContent = spec.note;
+        if (lacCaption) lacCaption.textContent = (key === "welcome" && lacCaption.dataset.atlasWelcome) || spec.note;
         if (lacCompanion) lacCompanion.classList.toggle("is-playing", !audio.paused && !audio.ended);
     }
 
@@ -3737,7 +3735,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <script defer src="/js/waves-learning-atlas.js?v=20261204-public"></script>
 <script defer src="/js/waves-demo-atlas-vi.js?v=20261204-public"></script>
 <script defer src="/js/waves-atlas-guide.js?v=20261205-atlas-inline-lac"></script>
-<script defer src="/js/waves-interactive-atlas.js?v=20261205-atlas-hint"></script>
+<script defer src="/js/waves-interactive-atlas.js?v=20261205-atlas-short-hint"></script>
 {{ end }}
 
 <script>
