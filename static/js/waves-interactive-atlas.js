@@ -1164,6 +1164,7 @@
 
         var spec = ctx.lang === "vi" && window.WavesDemoAtlasVi(ctx.key) || STORY_REGISTRY[ctx.key];
         var meta = spec.meta(ctx.lang === "fr");
+        ctx.guide = spec.guide;
         var labels = getUiLabels(ctx.vol, ctx.lang);
 
         var card = document.createElement("section");
