@@ -419,7 +419,19 @@ body.va-bedtime .wia-card {
     color: var(--wia-text);
 }
 
-/* Give the illustration its natural aspect ratio and size the HUD to its content. */
+/* Keep the guide with the illustration on both wide and stacked layouts. */
+.wia-visual-column {
+    min-inline-size: 0;
+}
+
+.wia-visual-column .wia-guide {
+    margin-block-start: 0.45rem;
+    border: 1px solid var(--wia-line);
+    border-radius: 10px;
+    padding-inline: 0.65rem;
+}
+
+/* Size the HUD to its content. */
 .wia-hud > * {
     margin-block: 0;
 }

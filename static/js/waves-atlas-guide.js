@@ -69,11 +69,24 @@
         line.textContent = guide[1][lang];
         text.append(name, line);
         note.append(icon, text);
-        head.after(note);
+        var stage = card.querySelector(".wia-sim-grid > .wia-stage");
+        var visual;
+        if (stage) {
+            visual = document.createElement("div");
+            visual.className = "wia-visual-column";
+            stage.before(visual);
+            visual.append(stage, note);
+        } else {
+            head.after(note);
+        }
 
         card.querySelectorAll("[data-wia-tab]").forEach(function (tab) {
             tab.addEventListener("click", function () {
                 var quiz = tab.dataset.wiaTab === "quiz";
+                if (visual) {
+                    if (quiz) head.after(note);
+                    else visual.append(note);
+                }
                 icon.src = "/images/mascot/" + (quiz ? "09_plain_thinking_quiz" : guide[0]) + ".svg";
                 line.textContent = quiz ? reflection[lang] : guide[1][lang];
             });
