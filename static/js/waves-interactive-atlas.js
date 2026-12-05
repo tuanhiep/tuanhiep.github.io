@@ -1093,6 +1093,19 @@
             else ctx.shell.dispatchEvent(new Event("va:atlas-stop"));
         });
         controls.append(toggle);
+        var caption = ctx.shell.querySelector(".va-lac-caption");
+        if (caption) {
+            var hint = document.createElement("p");
+            hint.className = "va-lac-caption va-lac-atlas-hint";
+            hint.lang = ctx.lang || "en";
+            hint.textContent = {
+                en: "Tap 🗺️ Atlas to explore. Tap again to tuck it away.",
+                fr: "Touchez 🗺️ Atlas pour l’explorer, puis touchez de nouveau pour le replier.",
+                vi: "Chạm 🗺️ Atlas để khám phá. Chạm lần nữa để thu gọn."
+            }[hint.lang];
+            caption.after(hint);
+        }
+
     }
 
     function placeDemoAtlas(ctx, card) {
