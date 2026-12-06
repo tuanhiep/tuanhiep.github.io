@@ -1569,7 +1569,7 @@
             svg: window.WavesAtlasComponents.framedScene({
                 label: storyTitle + " — Full Original Illustration",
                 topPill: storyTitle.slice(0, 48),
-                footerNote: tr(ctx.lang, "Original Full-Scene Illustration · Uncropped", "Illustration Originale Complète · Couleurs 300 DPI", "Tranh Màu Gốc Toàn Cảnh · Không Cắt Xén"),
+                footerNote: tr(ctx.lang, "Original Full-Scene Illustration", "Illustration Originale Complète", "Tranh Màu Gốc Toàn Cảnh"),
                 frames: [
                     { shape: "rect", x: 98, y: 47, w: 444, h: 296, src: artUrl, fx: 50, fy: 50, zoom: 1.0, aspectRatio: 1.5, accent: "gold" }
                 ]

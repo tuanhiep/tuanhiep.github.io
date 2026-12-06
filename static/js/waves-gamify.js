@@ -724,8 +724,7 @@
                   '<p class="wgm-cheer-lesson">' + esc(legoState.winMsg.storyLesson) + "</p>" +
                   '<p class="wgm-cheer-spark">✨ ' + esc(legoState.winMsg.encouragement) + "</p>" +
                   '<div class="wia-btn-row">' +
-                  '<button type="button" class="wia-btn is-active" data-wgm-next="seq">' + esc(ui.nextToSeq) + "</button>" +
-                  '<button type="button" class="wia-btn" data-wgm-action="reshuffle">' + esc(ui.playAgain) + "</button>" +
+                  '<button type="button" class="wia-btn is-active" data-wgm-action="reshuffle">' + esc(ui.playAgain) + "</button>" +
                   "</div></div></div>"
                 : "";
 
@@ -893,8 +892,7 @@
                   '<p class="wgm-cheer-lesson">' + esc(seqState.winMsg.storyLesson) + "</p>" +
                   '<p class="wgm-cheer-spark">✨ ' + esc(seqState.winMsg.encouragement) + "</p>" +
                   '<div class="wia-btn-row">' +
-                  '<button type="button" class="wia-btn is-active" data-wgm-next="lego">' + esc(ui.nextToLego) + "</button>" +
-                  '<button type="button" class="wia-btn" data-wgm-seq="replay">' + esc(ui.playAgain) + "</button>" +
+                  '<button type="button" class="wia-btn is-active" data-wgm-seq="replay">' + esc(ui.playAgain) + "</button>" +
                   "</div></div></div>"
                 : "";
 
