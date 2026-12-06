@@ -52,6 +52,10 @@
             vol = "vol2";
         } else if (/^\/(?:fr\/)?demo\/hero/.test(path) || /^\/vhf?\//.test(path) || /vol\.\s*iii\b|historical epics|épopées historiques/i.test(kicker)) {
             vol = "vol3";
+        } else if (/^\/(?:fr\/)?demo\/kitchen-stories/.test(path) || /^\/vk\//.test(path)) {
+            vol = "kitchen";
+        } else if (/^\/(?:fr\/)?demo\/proverbs-cadao/.test(path) || /^\/vp\//.test(path)) {
+            vol = "proverbs";
         }
         if (!vol) return null;
 
@@ -98,6 +102,26 @@
                 footNote: tr(lang, "Explore the origin myths, sacred symbols, and enduring cultural values of Vietnam.", "Explorez les forces originelles, symboles et choix qui façonnent la culture vietnamienne.", "Khám phá biểu tượng khởi nguyên và giá trị văn hóa Việt Nam qua từng bước."),
                 correctPrefix: tr(lang, "✅ Confirmed — Heritage Principle: ", "✅ Exact — Héritage Confirmé : ", "✅ Chính xác — Mạch nguồn di sản: "),
                 wrongPrefix: tr(lang, "🔍 Myth Reality Check: ", "🔍 Détail du Mythe : ", "🔍 Chi tiết truyền thuyết: ")
+            };
+        }
+        if (vol === "kitchen") {
+            return {
+                tabSim: tr(lang, "🍲 Culinary Broth Lab", "🍲 Atelier Culinaire", "🍲 Bếp Lửa & Tỷ Lệ"),
+                tabQuiz: tr(lang, "⚖️ Kitchen Science", "⚖️ Science de Cuisine", "⚖️ Bí Quyết Nấu Chuẩn"),
+                footPrefix: tr(lang, "Interactive Cooking Atlas · Kitchen Stories", "Atlas Culinaire · Kitchen Stories", "Atlas Ẩm Thực · Gian Bếp Việt"),
+                footNote: tr(lang, "Slide simmer temperature to see why bare simmering keeps Hanoi pho broth crystal clear.", "Ajustez la température pour comprendre la clarté ambrée du bouillon phở.", "Kéo nhiệt độ nồi nước dùng để thấy vì sao lửa liu riu giữ nước phở trong vắt."),
+                correctPrefix: tr(lang, "✅ Confirmed — Kitchen Law: ", "✅ Exact — Secret de Cuisine : ", "✅ Chuẩn xác — Lời dặn của bếp: "),
+                wrongPrefix: tr(lang, "🔍 Broth Check: ", "🔍 Vérification : ", "🔍 Kiểm tra bếp: ")
+            };
+        }
+        if (vol === "proverbs") {
+            return {
+                tabSim: tr(lang, "🎋 Lục Bát Prosody Lab", "🎋 Atelier de Rythme", "🎋 Nhịp Thơ Lục Bát"),
+                tabQuiz: tr(lang, "⚖️ Living Wisdom", "⚖️ Sagesse Orale", "⚖️ Ý Nghĩa Ca Dao"),
+                footPrefix: tr(lang, "Interactive Poetry Atlas · Ca Dao & Proverbs", "Atlas Poétique · Ca Dao", "Atlas Ca Dao · Tục Ngữ"),
+                footNote: tr(lang, "Compare classical 6–8 rhyme chains against Southern folk variations preserved since 1897.", "Comparez la chaîne de rimes 6–8 classique aux variantes chantées du Sud.", "So sánh cách gieo vần 6–8 cổ điển và biến thể vần lưng Nam Bộ."),
+                correctPrefix: tr(lang, "✅ Confirmed — Prosody & Meaning: ", "✅ Exact — Rythme & Sagesse : ", "✅ Chuẩn xác — Nhịp & Đạo lý: "),
+                wrongPrefix: tr(lang, "🔍 Verse Check: ", "🔍 Détail du Vers : ", "🔍 Kiểm tra câu ca dao: ")
             };
         }
         return {
@@ -1220,6 +1244,157 @@
                                 '<text x="471" y="204" text-anchor="middle" fill="#be123c" font-size="12" font-weight="700">' + tr(lang, "95% Bubble Collapse Risk!", "95% Risque de Bulle !", "95% Nguy Cơ Vỡ Trận!") + "</text>" +
                                 '<text x="471" y="246" text-anchor="middle" font-size="22">💰 ➡ 💨</text>'
                         })
+                };
+            }
+        },
+
+        "kitchen:01": {
+            type: "threshold",
+            min: 65, max: 100, step: 1, initialState: { val: 88 },
+            meta: function (lang) {
+                return {
+                    kicker: tr(lang, "🍜 Culinary Physics Atlas 01 · Phở Bò Hà Nội", "🍜 Atlas Culinaire 01 · Phở Bò de Hanoï", "🍜 Sa Bàn Bếp 01 · Phở Bò Hà Nội"),
+                    title: tr(lang, "Bone Broth Clarity: Why Bare Simmer Beats Rapid Boil", "Clarté du Bouillon : Mijotage Doux vs Ébullition", "Bí Quyết Nước Dùng Trong Vắt Như Hổ Phách"),
+                    quiz: tr(lang, {
+                        prompt: "Why does Hanoi Phở forbid rapid boiling with a snapped-shut lid?",
+                        options: [
+                            { tag: "Option A · Emulsified Fat Clouds Broth", text: "Rapid churning droplets emulsify marrow fat into murky brown turbidity instead of amber clarity.", ok: true, feedback: "Exact: after the 15-minute blanch, steady 85–90°C bare simmering uncovers pure marrow sweetness." },
+                            { tag: "Option B · Cinnamon Evaporates", text: "Whole spices vanish unless trapped under high steam pressure.", ok: false, feedback: "Charred ginger and star anise infuse cleanly in gentle simmering broth." },
+                            { tag: "Option C · Noodles Melt Inside", text: "Rice noodles cook directly in the bone pot.", ok: false, feedback: "Bánh phở are always scalded separately right before ladling boiling-hot clear stock." }
+                        ]
+                    }, {
+                        prompt: "Pourquoi le phở traditionnel d'Hanoï interdit-il l'ébullition forte à couvert ?",
+                        options: [
+                            { tag: "Option A · Émulsion des graisses", text: "L'ébullition agitée émulsionne la graisse de moelle et trouble le bouillon au lieu de le garder limpide.", ok: true, feedback: "Exact ! Après le blanchiment, un doux frémissement entre 85 et 90 °C préserve la limpidité ambrée." },
+                            { tag: "Option B · Pression trop faible", text: "Sans couvercle fermé, la cannelle perd tout arôme.", ok: false, feedback: "Les épices grillées infusent parfaitement à feu doux découvert." },
+                            { tag: "Option C · Cuisson des nouilles", text: "Les nouilles de riz cuisent dans la marmite d'os.", ok: false, feedback: "Les nouilles sont blanchies séparément avant de verser le bouillon clair." }
+                        ]
+                    }, {
+                        prompt: "Vì sao nước dùng Phở Bò Hà Nội kiêng đun sôi sùng sục và đậy vung kín?",
+                        options: [
+                            { tag: "Phương án A · Chống đục do nhũ hóa mỡ", text: "Sóng sôi mạnh đánh tan váng mỡ hòa lẫn vào nước dùng khiến nước đục ngầu, mất độ trong hổ phách.", ok: true, feedback: "Chuẩn xác: sau khi chần xương 15 phút, giữ lửa liu riu mở vung 85–90°C giữ vị ngọt thanh và nước trong vắt." },
+                            { tag: "Phương án B · Mất mùi hồi quế", text: "Không đậy vung thì thảo quả bay hết mùi.", ok: false, feedback: "Gừng hành nướng đã tiết hương đậm ngay ở lửa liu riu." },
+                            { tag: "Phương án C · Sợi phở bị nát", text: "Sợi phở được ninh chung với xương bò 6 tiếng.", ok: false, feedback: "Bánh phở chỉ được chần riêng lúc chan tô ăn ngay." }
+                        ]
+                    })
+                };
+            },
+            buttons: function (st, lang) {
+                return [
+                    { act: "simmer", label: tr(lang, "✨ 88°C Bare Simmer", "✨ 88 °C Frémissement", "✨ 88°C Liu Riu"), cls: st.val >= 80 && st.val <= 92 ? "is-active" : "" },
+                    { act: "boil", label: tr(lang, "🫧 100°C Rolling Boil", "🫧 100 °C Ébullition", "🫧 100°C Sôi Mạnh"), cls: st.val >= 95 ? "is-action" : "" }
+                ];
+            },
+            onAction: function (act, st, render, stopAnim) {
+                stopAnim();
+                st.val = act === "simmer" ? 88 : 100;
+                render();
+            },
+            compute: function (st, lang) {
+                var temp = st.val;
+                var zone = temp < 80 ? "under" : (temp <= 92 ? "golden" : "boil");
+                var clarity = zone === "golden" ? "98% Amber Clear" : (zone === "under" ? "Under-Extracted" : "Cloudy Emulsified");
+                var badge = zone === "golden"
+                    ? tr(lang, "✨ Sweet Bare Simmer (" + temp + "°C): Crystal Marrow Clarity", "✨ Frémissement Idéal (" + temp + " °C) : Limpide", "✨ Lửa Liu Riu Chuẩn (" + temp + "°C): Nước Trong Hổ Phách")
+                    : (zone === "under"
+                        ? tr(lang, "🌡️ Too Cool (" + temp + "°C): Marrow Flavor Stays Locked", "🌡️ Trop Froid (" + temp + " °C) : Extraction Faible", "🌡️ Chưa Đủ Nhiệt (" + temp + "°C): Chưa Ra Hết Ngọt Xương")
+                        : tr(lang, "🫧 Rolling Boil (" + temp + "°C): Fat Churning Clouds Broth!", "🫧 Grosse Ébullition (" + temp + " °C) : Bouillon Trouble !", "🫧 Sôi Sùng Sục (" + temp + "°C): Nhũ Hóa Mỡ Gây Đục Nước!"));
+                var brothColor = zone === "golden" ? "#eab308" : (zone === "under" ? "#fde047" : "#a16207");
+                var potWave = zone === "boil" ? "M 185 162 Q 245 144 310 162 T 435 162" : "M 185 164 Q 245 160 310 164 T 435 164";
+                var bubbles = zone === "boil"
+                    ? '<circle cx="240" cy="186" r="6" fill="#fef9c3"/><circle cx="290" cy="176" r="8" fill="#fef9c3"/><circle cx="345" cy="188" r="7" fill="#fef9c3"/><circle cx="385" cy="172" r="5" fill="#fef9c3"/>'
+                    : (zone === "golden"
+                        ? '<circle cx="255" cy="172" r="2.5" fill="#fef9c3" opacity="0.8"/><circle cx="340" cy="170" r="2.5" fill="#fef9c3" opacity="0.8"/>'
+                        : '');
+                return {
+                    badge: badge,
+                    sliderLabel: tr(lang, "Simmer Pot Temperature", "Température du Bouillon", "Nhiệt độ nồi nước dùng"),
+                    sliderPill: temp + " °C",
+                    m1: { label: tr(lang, "Broth Clarity", "Clarté", "Độ trong nước dùng"), value: clarity, tone: zone === "golden" ? "is-good" : (zone === "boil" ? "is-danger" : "is-warn") },
+                    m2: { label: tr(lang, "Flavor Balance", "Extraction", "Ngọt xương & gia vị"), value: zone === "golden" ? "Pure Sweet Marrow" : (zone === "under" ? "Flat / Thin" : "Greasy & Cloudy"), tone: zone === "golden" ? "is-good" : "is-warn" },
+                    brief: zone === "golden"
+                        ? tr(lang, "<strong>85–90°C Open-Lid Bare Simmer:</strong> Only gentle pinhead ripples rise to the surface. Collagen melts cleanly while marrow stays crystal gold.", "<strong>85–90 °C à découvert :</strong> De minuscules bulles affleurent sans troubler la graisse — pureté dorée garantie.", "<strong>85–90°C mở vung liu riu:</strong> Chỉ lăn tăn bọt tăm, tủy xương tiết ngọt mà nước vẫn giữ màu hổ phách trong veo.")
+                        : tr(lang, "<strong>Adjust toward 85–90°C:</strong> Under 80°C barely extracts bone collagen; boiling above 95°C traps fat droplets into brown cloudiness.", "<strong>Réglez vers 85–90 °C :</strong> En dessous l'os ne donne pas tout son parfum ; au-dessus le bouillon se trouble.", "<strong>Điều chỉnh về 85–90°C:</strong> Dưới 80°C không ra hết ngọt xương; sôi mạnh trên 95°C làm mỡ đánh tan gây đục."),
+                    svg: '<svg viewBox="0 0 620 340" role="img" aria-label="Pho simmering temperature clarity cross section">' +
+                        '<defs><linearGradient id="pk-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fffbeb"/><stop offset="100%" stop-color="#f8fafc"/></linearGradient></defs>' +
+                        '<rect width="620" height="340" rx="16" fill="url(#pk-sky)"/>' +
+                        '<rect x="175" y="136" width="270" height="128" rx="16" fill="#334155" stroke="#94a3b8" stroke-width="3"/>' +
+                        '<rect x="185" y="156" width="250" height="98" rx="10" fill="' + brothColor + '" opacity="' + (zone === "boil" ? "0.75" : "0.92") + '"/>' +
+                        '<path d="' + potWave + '" fill="none" stroke="#fef9c3" stroke-width="3"/>' +
+                        bubbles +
+                        '<ellipse cx="262" cy="224" rx="34" ry="15" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="2"/><ellipse cx="352" cy="226" rx="30" ry="13" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="2"/>' +
+                        '<circle cx="310" cy="220" r="12" fill="#92400e"/><text x="310" y="224" text-anchor="middle" fill="#fef3c7" font-size="10">★</text>' +
+                        '<path d="M 225 282 L 395 282" stroke="#f97316" stroke-width="6" stroke-linecap="round" opacity="' + (zone === "boil" ? "1" : "0.45") + '"/>' +
+                        '<rect x="44" y="42" width="150" height="58" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>' +
+                        '<text x="119" y="66" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="800">' + temp + '°C</text>' +
+                        '<text x="119" y="86" text-anchor="middle" fill="#64748b" font-size="11">' + tr(lang, "Open-Lid Pot", "Sans Couvercle", "Mở Vung") + '</text>' +
+                        '<rect x="426" y="42" width="160" height="58" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>' +
+                        '<text x="506" y="66" text-anchor="middle" fill="' + (zone === "golden" ? "#0d9488" : "#be123c") + '" font-size="12.5" font-weight="800">' + clarity + '</text>' +
+                        '<text x="506" y="86" text-anchor="middle" fill="#64748b" font-size="11">' + tr(lang, "Hanoi Target: 88°C", "Cible : 88 °C", "Chuẩn: 85–90°C") + '</text>' +
+                        '</svg>'
+                };
+            }
+        },
+
+        "proverbs:01": {
+            type: "tradeoff",
+            defaultIdx: 0,
+            meta: function (lang) {
+                return {
+                    kicker: tr(lang, "🎋 Ca Dao Prosody Lab 01 · Công Cha Nghĩa Mẹ", "🎋 Atlas Poétique 01 · Công Cha Nghĩa Mẹ", "🎋 Sa Bàn Ca Dao 01 · Công Cha Nghĩa Mẹ"),
+                    title: tr(lang, "Lục Bát (6–8) Meter: Classical Rhyme vs. Southern Folk Rhyme", "Mètre Lục Bát (6–8) : Rime Classique vs Variante du Sud", "Cấu Trúc Gieo Vần Lục Bát: Vần Chuẩn 6–6 & Vần Lưng 6–4"),
+                    quiz: tr(lang, {
+                        prompt: "In strict Vietnamese lục bát (6–8) meter, how do the two lines link their chime?",
+                        options: [
+                            { tag: "Option A · 6th-Syllable Level Rhyme", text: "The 6th syllable of line one rhymes on a level bằng tone with the 6th syllable of line two.", ok: true, feedback: "Exact: e.g., Sơn ↔ nguồn (vần thông) or tranh ↔ đành, then line two's 8th syllable launches the next couplet." },
+                            { tag: "Option B · Strict 10-Syllable Rhyming", text: "Every line contains 10 syllables with identical end rhymes.", ok: false, feedback: "Lục bát strictly alternates a 6-syllable line (lục) and an 8-syllable line (bát)." },
+                            { tag: "Option C · Pure Prose Without Tone Rules", text: "Syllable tones do not matter in oral ca dao.", ok: false, feedback: "Tone alternation (bằng–trắc) creates the gentle cradle-hammock melody." }
+                        ]
+                    }, {
+                        prompt: "Dans la versification lục bát (6–8), comment s'enchaînent les deux vers ?",
+                        options: [
+                            { tag: "Option A · Rime à la 6e syllabe", text: "La 6e syllabe du vers de 6 pieds rime sur un ton plat (bằng) avec la 6e syllabe du vers de 8 pieds.", ok: true, feedback: "Exact ! Par exemple Sơn ↔ nguồn ou tranh ↔ đành — le rythme imite le balancement d'un hamac." },
+                            { tag: "Option B · Alexandrins", text: "Chaque vers compte douze syllabes sans règle tonale.", ok: false, feedback: "Le lục bát alterne strictement 6 puis 8 syllabes." },
+                            { tag: "Option C · Sans tons", text: "Les six tons ne jouent aucun rôle dans les ca dao.", ok: false, feedback: "La mélodie tonale permet la mémorisation orale millénaire." }
+                        ]
+                    }, {
+                        prompt: "Trong thể thơ Lục Bát truyền thống, chữ thứ 6 của câu sáu thường gieo vần với chữ nào ở câu tám?",
+                        options: [
+                            { tag: "Phương án A · Chữ thứ 6 (thanh bằng)", text: "Chữ thứ 6 câu lục vần với chữ thứ 6 câu bát (hoặc vần lưng 6–4 ở dị bản dân gian), đều mang thanh bằng.", ok: true, feedback: "Chuẩn xác: như 'Sơn ↔ nguồn', 'tranh ↔ đành' tạo nhịp đưa võng êm ái dễ thuộc qua bao thế hệ." },
+                            { tag: "Phương án B · Chữ đầu câu bát", text: "Chữ cuối câu lục luôn vần với chữ thứ nhất câu bát.", ok: false, feedback: "Quy luật lục bát neo ở chữ thứ 6 (hoặc vần lưng chữ 4) chứ không phải chữ thứ 1." },
+                            { tag: "Phương án C · Không cần vần", text: "Ca dao đọc tự do như văn xuôi.", ok: false, feedback: "Chính hệ vần điệu 6–8 giúp người dân truyền khẩu nguyên vẹn suốt nhiều thế kỷ." }
+                        ]
+                    })
+                };
+            },
+            compute: function (st, lang) {
+                var southern = st.idx === 1;
+                return {
+                    badge: southern ? tr(lang, "🌾 1897 Saigon Variant (6–4 Inner Rhyme): ôi ↔ trời", "🌾 Variante du Sud (1897) : rime intérieure 6–4", "🌾 Dị Bản Nam Bộ 1897 (Vần Lưng 6–4): ôi ↔ trời") : tr(lang, "⛰️ Classical Lục Bát (6–6 Chime): Thái Sơn ↔ nguồn", "⛰️ Lục Bát Classique (6–6) : Thái Sơn ↔ nguồn", "⛰️ Lục Bát Chuẩn (Vần 6–6): Thái Sơn ↔ nguồn"),
+                    controlTitle: tr(lang, "Inspect Oral Lục Bát Meter", "Comparer Deux Cadences Lục Bát", "Soi nhịp gieo vần qua hai dị bản"),
+                    pill: southern ? "1897 Của (6–4)" : "Classic (6–6)",
+                    choices: [
+                        { label: tr(lang, "⛰️ Classical (Sơn ↔ Nguồn)", "⛰️ Classique (Sơn ↔ Nguồn)", "⛰️ Bản Chuẩn (Sơn ↔ Nguồn)") },
+                        { label: tr(lang, "🌾 Southern 1897 (Ôi ↔ Trời)", "🌾 Sud 1897 (Ôi ↔ Trời)", "🌾 Nam Bộ 1897 (Ôi ↔ Trời)") }
+                    ],
+                    m1: { label: tr(lang, "Rhyme Bridge", "Lien de Rime", "Cầu nối vần"), value: southern ? "Beat 6 → Beat 4 (Vần Lưng)" : "Beat 6 → Beat 6 (Vần Thông)", tone: "is-good" },
+                    m2: { label: tr(lang, "Voice Register", "Registre", "Sắc thái vùng miền"), value: southern ? "Saigon Dialect (trượng, ngãi)" : "Pan-Vietnamese Standard", tone: "is-warn" },
+                    brief: southern
+                        ? tr(lang, "<strong>Huỳnh Tịnh Paulus Của (1897):</strong> Southern singers used warm dialect words (<em>ôi, trượng, ngãi</em>) and chimed early at Beat 4 (<em>ôi ↔ trời</em>) to match delta lullaby breath.", "<strong>Saïgon 1897 :</strong> Les variantes chantées du Sud emploient <em>ôi, trượng, ngãi</em> et riment dès la 4e syllabe.", "<strong>Câu hát góp 1897:</strong> Giọng Nam mộc mạc (<em>trượng, ôi, ngãi</em>) gieo vần lưng ngay chữ thứ 4 câu bát rất thuận hơi ru.")
+                        : tr(lang, "<strong>National Classic (6–6 Near-Rhyme):</strong> <em>Công cha như núi Thái Sơn / Nghĩa mẹ như nước trong nguồn chảy ra</em> pairs Mount Tai with an unbroken spring.", "<strong>Classique national (6–6) :</strong> Le Mont Tai face à la source éternelle — rime douce à la 6e syllabe.", "<strong>Khuôn vàng thước ngọc 6–8:</strong> Cặp vần <em>Sơn ↔ nguồn</em> kết nối công cha vững chãi và nghĩa mẹ tuôn chảy không ngừng."),
+                    svg: '<svg viewBox="0 0 620 340" role="img" aria-label="Luc bat six-eight rhyme diagram">' +
+                        '<rect width="620" height="340" rx="16" fill="#0f172a"/>' +
+                        '<text x="310" y="42" text-anchor="middle" fill="#f3dfad" font-size="14" font-weight="800">' + (southern ? "Công cha trượng lắm cha ÔI (6) · Ngãi mẹ bằng TRỜI chín tháng cưu mang (8)" : "Công cha như núi Thái SƠN (6) · Nghĩa mẹ như nước trong NGUỒN chảy ra (8)") + '</text>' +
+                        '<rect x="65" y="76" width="490" height="62" rx="12" fill="#1e293b" stroke="#d9b05b" stroke-width="1.8"/>' +
+                        '<text x="310" y="102" text-anchor="middle" fill="#cbd5e1" font-size="12">LINE 1 · LỤC (6 Syllables · Ends on Beat 6)</text>' +
+                        '<text x="310" y="126" text-anchor="middle" fill="#f8fafc" font-size="16" font-weight="700">' + (southern ? "Công [1] cha [2] trượng [3] lắm [4] cha [5]  [ÔI 6]" : "Công [1] cha [2] như [3] núi [4] Thái [5]  [SƠN 6]") + '</text>' +
+                        '<rect x="40" y="198" width="540" height="68" rx="12" fill="#1e293b" stroke="#0d9488" stroke-width="1.8"/>' +
+                        '<text x="310" y="224" text-anchor="middle" fill="#99f6e4" font-size="12">LINE 2 · BÁT (8 Syllables · ' + (southern ? "Chimes at Beat 4" : "Chimes at Beat 6") + ')</text>' +
+                        '<text x="310" y="250" text-anchor="middle" fill="#f8fafc" font-size="15.5" font-weight="700">' + (southern ? "Ngãi [1] mẹ [2] bằng [3]  [TRỜI 4]  chín [5] tháng [6] cưu [7] mang [8]" : "Nghĩa [1] mẹ [2] như [3] nước [4] trong [5]  [NGUỒN 6]  chảy [7] ra [8]") + '</text>' +
+                        '<path d="' + (southern ? "M 450 138 C 450 172, 260 166, 260 198" : "M 450 138 L 415 198") + '" fill="none" stroke="#f59e0b" stroke-width="4" stroke-dasharray="6 4"/>' +
+                        '<circle cx="450" cy="138" r="6" fill="#f59e0b"/><circle cx="' + (southern ? "260" : "415") + '" cy="198" r="6" fill="#f59e0b"/>' +
+                        '<text x="310" y="305" text-anchor="middle" fill="#cbd5e1" font-size="12">' + tr(lang, "Bằng (level) tone anchor keeps oral verse intact across centuries", "La rime sur ton plat fixe la mémoire orale", "Vần thanh bằng giúp truyền khẩu nguyên vẹn nhiều thế kỷ") + '</text>' +
+                        '</svg>'
                 };
             }
         }

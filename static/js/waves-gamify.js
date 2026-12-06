@@ -155,6 +155,24 @@
                 fr: "Comme le jeune Thánh Gióng grandissant par courage, chaque phrase pratiquée renforce votre voix !",
                 vi: "Như cậu bé làng Gióng vươn vai lớn dậy, từng câu tiếng Việt luyện đều đặn sẽ giúp bạn tiến bộ vượt bậc!"
             }
+        },
+        "kitchen:01": {
+            art: "/images/books/vietnamese-kitchen-stories.jpg",
+            isPortraitCover: true,
+            lesson: {
+                en: "Clear Hanoi phở broth begins with patience: blanch the bones clean first, then keep an open pot at a gentle 85–90°C bare simmer!",
+                fr: "Un bouillon de phở limpide naît de la patience : blanchir les os d'abord, puis laisser frémir doucement à découvert entre 85 et 90 °C.",
+                vi: "Nước dùng phở Hà Nội trong vắt như hổ phách đến từ sự kiên nhẫn: chần sạch xương rồi mở vung giữ lửa liu riu 85–90°C!"
+            }
+        },
+        "proverbs:01": {
+            art: "/images/books/vietnamese-proverbs-cadao.jpg",
+            isPortraitCover: true,
+            lesson: {
+                en: "Six-eight lục bát verses act like a portable family library—carrying filial love and daily wisdom effortlessly across generations.",
+                fr: "Les couplets lục bát (6–8) forment une bibliothèque orale portative qui transmet tendresse familiale et sagesse à travers les âges.",
+                vi: "Nhịp thơ lục bát sáu-tám như thư viện bỏ túi của người Việt, chở nặng nghĩa tình cha mẹ và đạo lý làm người qua bao đời."
+            }
         }
     };
 
@@ -339,6 +357,10 @@
             key = "vol2:" + lesson; vol = "vol2";
         } else if (/^\/demo\/(?:heroes|heros-vietnamiens)/.test(path)) {
             key = "vol3:" + lesson; vol = "vol3";
+        } else if (/^\/demo\/kitchen-stories/.test(path)) {
+            key = "kitchen:" + lesson; vol = "kitchen"; isAspectWide = false;
+        } else if (/^\/demo\/proverbs-cadao/.test(path)) {
+            key = "proverbs:" + lesson; vol = "proverbs"; isAspectWide = false;
         } else if (/^\/vtf?\//.test(path)) {
             key = "vol1:" + lesson; vol = "vol1";
             artUrl = "/images/story-art/vol1/" + lesson + ".jpg";
@@ -380,7 +402,7 @@
             chapterTitle: chapterTitle,
             spec: {
                 art: artUrl,
-                isPortraitCover: !isAspectWide,
+                isPortraitCover: (reg && typeof reg.isPortraitCover === "boolean") ? reg.isPortraitCover : !isAspectWide,
                 lesson: reg ? reg.lesson : null
             }
         };
@@ -618,14 +640,18 @@
             t.addEventListener("click", function () { switchTab(t.getAttribute("data-wgm-tab")); });
         });
 
-        btn.addEventListener("click", function () {
+        function openGamify(shouldScroll) {
             card.hidden = !card.hidden;
             btn.classList.toggle("is-active", !card.hidden);
             btn.setAttribute("aria-expanded", String(!card.hidden));
-            if (!card.hidden && typeof card.scrollIntoView === "function") {
+            if (shouldScroll && !card.hidden && typeof card.scrollIntoView === "function") {
                 card.scrollIntoView({ behavior: "smooth", block: "nearest" });
             }
-        });
+        }
+        btn.addEventListener("click", function () { openGamify(true); });
+        if ((window.location.search || "").indexOf("gamify=1") !== -1 || window.location.hash === "#gamify") {
+            openGamify(false);
+        }
 
         // -------------------- GAME 1: LEGO PICTURE MOSAIC --------------------
         var legoState = {

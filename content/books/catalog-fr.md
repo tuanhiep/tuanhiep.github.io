@@ -3,7 +3,7 @@ title: "Catalogue Livres — Vietnamese Waves™ & Technocrat Press"
 url: "/fr/books/"
 date: 2026-11-26
 summary: "Collection complète Vietnamese Waves™ (éditions françaises pour Noël 2026 et éditions anglaises bilingues avec audio synchronisé) ainsi que les monographies techniques Technocrat Press."
-description: "Découvrez les éditions bilingues français-vietnamien (Sortie Noël 2026) et anglais-vietnamien de Vietnamese Waves™, avec 32 extraits gratuits à lire et à écouter, chacun accompagné d’un atlas."
+description: "Découvrez les éditions bilingues français-vietnamien (Sortie Noël 2026) et anglais-vietnamien de Vietnamese Waves™, avec 34 extraits gratuits à lire, écouter et explorer (audio synchronisé, atlas et gamification)."
 cleanHub: true
 bookShelf: true
 layout: "about"
@@ -24,19 +24,19 @@ images:
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Éditions Bilingues &amp; Audio QR</p>
 <h1>Toute la Collection Vietnamese Waves™</h1>
 <p class="about-lede">
-Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</strong> (Sortie Noël 2026 sur Amazon.fr) et <strong>Anglais &amp; Vietnamien</strong> (n° 1 Amazon) — avec 32 extraits à lire, à écouter et à explorer dans leurs atlas.
+Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</strong> (Sortie Noël 2026 sur Amazon.fr) et <strong>Anglais &amp; Vietnamien</strong> (n° 1 Amazon) — avec 34 extraits gratuits à lire, écouter, explorer dans leurs atlas et jouer en famille.
 </p>
 <div class="about-actions" aria-label="Liens rapides catalogue">
-<a href="/demo/" class="book-cta-primary">🎧 Écouter 32 extraits gratuits avec audio et atlas</a>
+<a href="/demo/" class="book-cta-primary">🎧 Écouter 34 extraits gratuits avec audio, atlas &amp; jeux</a>
 <a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Page Auteur Amazon</a>
 <a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
 </div>
 </section>
 
 <div class="vw-shelf-tabs" role="group" aria-label="Filtrer les collections">
-<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Les Deux Étagères (8)</button>
-<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Français &amp; Tiếng Việt (4)</button>
-<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (4)</button>
+<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Les Deux Étagères (12)</button>
+<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Français &amp; Tiếng Việt (5)</button>
+<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (7)</button>
 </div>
 
 <div class="vw-visual-shelf" aria-label="Aperçu visuel de la collection">
@@ -44,7 +44,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇫🇷</span> Étagère I · Français &amp; Tiếng Việt</strong>
-<span class="vw-shelf-count-pill">4 Éditions Amazon.fr · Noël 2026 &amp; Tết</span>
+<span class="vw-shelf-count-pill">5 Éditions Amazon.fr · Noël 2026 &amp; 2027</span>
 </div>
 <a class="vw-shelf-jump" href="#editions-francaises">Fiches détaillées FR+VI ↓</a>
 </div>
@@ -65,6 +65,10 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <img src="/images/books/vietnamese-heroes-epics-fr.jpg" alt="Héros et Épopées Historiques du Vietnam" />
 <span class="vw-cover-cap"><b>Vol. 3 · Héros FR+VI</b><em class="is-tet">🧧 Tết 2027</em></span>
 </a>
+<a class="vw-cover-tile" href="/fr/books/vietnamese-omnibus/">
+<img src="/images/books/vietnamese-folklore-omnibus-fr.jpg" alt="Intégrale Contes et Mythes du Vietnam FR+VI" />
+<span class="vw-cover-cap"><b>Intégrale · 96 Récits</b><em class="is-tet">🎁 Début 2027</em></span>
+</a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
 </div>
@@ -73,7 +77,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇬🇧</span> Étagère II · English &amp; Tiếng Việt</strong>
-<span class="vw-shelf-count-pill">4 Éditions Internationales · Amazon.com</span>
+<span class="vw-shelf-count-pill">7 Éditions Internationales · Amazon.com &amp; 2027</span>
 </div>
 <a class="vw-shelf-jump" href="#editions-anglaises">Éditions anglaises ↓</a>
 </div>
@@ -94,10 +98,43 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <img src="/images/books/vietnamese-heroes-epics.jpg" alt="Vietnamese Heroes Vol. 3 EN" />
 <span class="vw-cover-cap"><b>Vol. 3 · Heroes &amp; Epics</b><em class="is-tet">🧧 Tết 2027</em></span>
 </a>
+<a class="vw-cover-tile" href="/books/vietnamese-omnibus/">
+<img src="/images/books/vietnamese-folklore-omnibus.jpg" alt="Omnibus EN" />
+<span class="vw-cover-cap"><b>Omnibus · 96 Tales</b><em class="is-tet">🎁 Early 2027</em></span>
+</a>
+<a class="vw-cover-tile" href="/books/vietnamese-kitchen-stories/">
+<img src="/images/books/vietnamese-kitchen-stories.jpg" alt="Vietnamese Kitchen Stories" />
+<span class="vw-cover-cap"><b>Kitchen · 25 Dishes</b><em class="is-tet">🍜 Spring 2027</em></span>
+</a>
+<a class="vw-cover-tile" href="/books/vietnamese-proverbs-cadao/">
+<img src="/images/books/vietnamese-proverbs-cadao.jpg" alt="Vietnamese Proverbs, Ca Dao" />
+<span class="vw-cover-cap"><b>Proverbs · Ca Dao</b><em class="is-tet">🎋 Summer 2027</em></span>
+</a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
 </div>
 </div>
+
+<section class="about-section" aria-label="Les trois atouts inclus dans chaque livre">
+<h2><span aria-hidden="true">💎</span> Un Livre, Trois Technologies Incluses à Vie (Sans Abonnement)</h2>
+<div class="about-grid">
+<article class="atlas-sd" style="border-top-width: 3px;">
+<span class="book-badge">🎧 Audio Synchronisé</span>
+<h3>Écoute Phrase par Phrase (0,75× · 1,0× · 1,15×)</h3>
+<p>Touchez chaque phrase en français, anglais ou vietnamien du Nord avec suivi automatique, répétition en boucle, masquage de langue et minuteur Nuit 15 min.</p>
+</article>
+<article class="atlas-arch" style="border-top-width: 3px;">
+<span class="book-badge">🗺️ Atlas Interactifs par Chapitre</span>
+<h3>Stratégie, Cuisine &amp; Métrique Poétique</h3>
+<p>Explorez cartes tactiques vectorielles, simulateurs culinaires et schémas de rimes <em>lục bát</em> directement dans votre compagnon web.</p>
+</article>
+<article class="atlas-sov" style="border-top-width: 3px;">
+<span class="book-badge">🎮 Mini-Jeux Culturels</span>
+<h3>Lego d'Image &amp; Remise en Ordre</h3>
+<p>Reconstituez les tableaux originaux et recomposez les phrases avec Little Lạc — idéal pour transmettre la langue en famille sur plusieurs générations.</p>
+</article>
+</div>
+</section>
 
 <section class="vw-mascot-spotlight" aria-label="Découvrez Little Lạc — Mascotte Vietnamese Waves">
 <div class="vw-mascot-stage">
@@ -219,6 +256,28 @@ Couronne la trilogie collector franco-vietnamienne pour le <strong>Nouvel An Lun
 </div>
 </div>
 </article>
+
+<article class="book-card">
+<div class="book-cover-wrap">
+<img src="/images/books/vietnamese-folklore-omnibus-fr.jpg" alt="Couverture Trésor des Contes et Mythes du Vietnam Intégrale" class="book-cover" loading="lazy" />
+</div>
+<div class="book-details">
+<div class="book-badge-row">
+<span class="book-badge book-badge-tet">🎁 Début 2027 · Intégrale Collector 96 Récits</span>
+<span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
+</div>
+<h3>Trésor des Contes &amp; Mythes du Vietnam (Intégrale)</h3>
+<p class="book-subtitle">Volumes I &amp; II réunis (60 Contes + 36 Mythes · 192 Pistes Audio FR+VI · 96 Chapitres Gamify)</p>
+<p class="book-desc">
+L'édition familiale de référence réunissant nos deux premiers volumes dans un coffret broché et Kindle unique avec double hub QR, atlas interactifs et jeux Picture Lego.
+</p>
+<div class="book-links">
+<a href="/fr/books/vietnamese-omnibus/" class="book-cta-primary">📖 Fiche Intégrale</a>
+<a href="/demo/contes-vietnamiens/">🎧 Écouter des Extraits</a>
+<a href="#books-fr-catalog-waitlist">🔔 Alerte Sortie 2027</a>
+</div>
+</div>
+</article>
 </div>
 </section>
 
@@ -306,6 +365,59 @@ La série originale <strong>English &amp; Vietnamese</strong> — dont le Volume
 <a href="/books/vietnamese-heroes/" class="book-cta-primary">📖 Fiche EN &amp; Extraits</a>
 <a href="/demo/heroes/">🎧 4 Épopées Gratuites</a>
 <a href="#books-fr-catalog-waitlist">🔔 Liste d'Attente Tết 2027</a>
+</div>
+</div>
+</article>
+
+<article class="book-card">
+<div class="book-cover-wrap">
+<img src="/images/books/vietnamese-folklore-omnibus.jpg" alt="Couverture Omnibus EN" class="book-cover" loading="lazy" />
+</div>
+<div class="book-details">
+<div class="book-badge-row">
+<span class="book-badge book-badge-tet">🎁 Début 2027 · Intégrale 96 Récits</span>
+<span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
+</div>
+<h3>Vietnamese Folklore &amp; Mythology Treasury (Omnibus)</h3>
+<p class="book-subtitle">Volumes 1 &amp; 2 réunis (60 Contes + 36 Mythes · 192 Pistes Audio)</p>
+<div class="book-links">
+<a href="/books/vietnamese-omnibus/" class="book-cta-primary">📖 Fiche Omnibus</a>
+</div>
+</div>
+</article>
+
+<article class="book-card">
+<div class="book-cover-wrap">
+<img src="/images/books/vietnamese-kitchen-stories.jpg" alt="Couverture Vietnamese Kitchen Stories" class="book-cover" loading="lazy" />
+</div>
+<div class="book-details">
+<div class="book-badge-row">
+<span class="book-badge book-badge-tet">🍜 Printemps 2027 · 25 Atlas Culinaires</span>
+<span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
+</div>
+<h3>Vietnamese Kitchen Stories</h3>
+<p class="book-subtitle">25 Plats Emblématiques, Histoire Culinaire &amp; 50 Pistes Audio (101 Phrases)</p>
+<div class="book-links">
+<a href="/books/vietnamese-kitchen-stories/" class="book-cta-primary">📖 Fiche &amp; Extraits</a>
+<a href="/demo/kitchen-stories/">🎧 Essayer Phở Bò</a>
+</div>
+</div>
+</article>
+
+<article class="book-card">
+<div class="book-cover-wrap">
+<img src="/images/books/vietnamese-proverbs-cadao.jpg" alt="Couverture Vietnamese Proverbs Ca Dao" class="book-cover" loading="lazy" />
+</div>
+<div class="book-details">
+<div class="book-badge-row">
+<span class="book-badge book-badge-tet">🎋 Été 2027 · 30 Atlas Poétiques</span>
+<span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
+</div>
+<h3>Vietnamese Proverbs, Ca Dao &amp; Folk Songs</h3>
+<p class="book-subtitle">30 Chapitres de Sagesse Orale, Lục Bát &amp; Chants Populaires (60 Pistes Audio)</p>
+<div class="book-links">
+<a href="/books/vietnamese-proverbs-cadao/" class="book-cta-primary">📖 Fiche &amp; Extraits</a>
+<a href="/demo/proverbs-cadao/">🎧 Essayer Chapitre 01</a>
 </div>
 </div>
 </article>
