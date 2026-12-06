@@ -728,7 +728,7 @@
                         footerNote: carved ? tr(lang, "Original Art · Pillar Shattered into Limestone Karsts & River Deltas", "Illustration Originale · Montagnes & Fleuves Façonnés", "Tranh Gốc · Đá văng muôn phương hóa núi non & sông biển") : tr(lang, "Raise slider to lift the sky dome above primordial mist (" + p + "%)", "Montez le curseur pour élever la voûte céleste (" + p + "%)", "Kéo thanh trượt để nâng vòm trời khỏi màn sương (" + p + "%)"),
                         backdrop: { top: carved ? "#ecfdf5" : "#e2e8f0", bottom: carved ? "#fef9c3" : "#f1f5f9" },
                         frames: [
-                            { shape: "hexagon", x: 340, y: 54, w: 266, h: 244, src: "/images/books/previews/vol2-myth-01.jpg", fx: 67, fy: 35, zoom: 1.38, dimmed: !carved, badge: tr(lang, "🪨 Giant & Pillar", "🪨 Géant & Pilier", "🪨 Thần Trụ Trời"), caption: Math.round(p * 1.2) + " km" },
+                            { shape: "rect", x: 340, y: 54, w: 266, h: 244, src: "/images/books/previews/vol2-myth-01.jpg", fx: 67, fy: 32, zoom: 1.24, dimmed: !carved, badge: tr(lang, "🪨 Giant & Pillar", "🪨 Géant & Pilier", "🪨 Thần Trụ Trời"), caption: Math.round(p * 1.2) + " km" },
                             { shape: "circle", x: 34, y: 66, w: 224, h: 224, src: "/images/books/previews/vol2-myth-01.jpg", fx: 22, fy: 64, zoom: 1.34, dimmed: !carved, accent: carved ? "jade" : "gold", badge: carved ? tr(lang, "🏔️ Peaks & Rivers", "🏔️ Monts & Fleuves", "🏔️ Núi Non & Sông") : tr(lang, "🌫️ Clay & Mist", "🌫️ Brume Épaisse", "🌫️ Sương Mù Sơ Khai") }
                         ],
                         extraSvg: '<rect x="278" y="88" width="44" height="196" rx="12" fill="#e2e8f0" stroke="#0f766e" stroke-width="2"/>' +
@@ -1031,8 +1031,8 @@
                             topPill: tr(lang, "😄 Comic Clash · Two Egos Speaking Past Each Other", "😄 Choc Comique · Deux Vanités Croisées", "😄 Đỉnh Điểm Hài Hước · Kẻ Khoe Áo Gặp Người Khoe Lợn"),
                             footerNote: tr(lang, "Ego Signal Level: ", "Pression de Vanité : ", "Mức độ khoe khoang: ") + v + "% — 🐷 + 👕 😂",
                             frames: [
-                                { shape: "hexagon", x: 24, y: 54, w: 236, h: 224, src: "/images/books/previews/vol1-story-01.jpg", fx: 23, fy: 42, zoom: 1.36, badge: "🏃‍♂️ + 🐷", caption: tr(lang, "“Seen my WEDDING pig?!”", "« Mon cochon de NOCE ! »", "« Thấy LỢN CƯỚI đâu?! »") },
-                                { shape: "hexagon", x: 378, y: 54, w: 238, h: 224, src: "/images/books/previews/vol1-story-01.jpg", fx: 70, fy: 36, zoom: 1.36, badge: "🧥 ✨", caption: tr(lang, "“Since my NEW shirt…”", "« Depuis mon habit NEUF… »", "« Từ lúc mặc ÁO MỚI… »") }
+                                { shape: "rect", x: 24, y: 54, w: 236, h: 224, src: "/images/books/previews/vol1-story-01.jpg", fx: 27, fy: 26, zoom: 1.15, badge: "🏃‍♂️ + 🐷", caption: tr(lang, "“Seen my WEDDING pig?!”", "« Mon cochon de NOCE ! »", "« Thấy LỢN CƯỚI đâu?! »") },
+                                { shape: "rect", x: 378, y: 54, w: 238, h: 224, src: "/images/books/previews/vol1-story-01.jpg", fx: 69, fy: 22, zoom: 1.15, badge: "🧥 ✨", caption: tr(lang, "“Since my NEW shirt…”", "« Depuis mon habit NEUF… »", "« Từ lúc mặc ÁO MỚI… »") }
                             ],
                             extraSvg: '<circle cx="319" cy="146" r="38" fill="#fffbeb" stroke="#f59e0b" stroke-width="3"/><text x="319" y="156" text-anchor="middle" font-size="28">💥</text>' +
                                 '<rect x="140" y="294" width="360" height="22" rx="11" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>' +
