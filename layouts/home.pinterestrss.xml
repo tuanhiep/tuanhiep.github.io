@@ -7,19 +7,17 @@
     <language>en-us</language>
     <lastBuildDate>{{ now.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>
     <atom:link href="{{ "pinterest.xml" | absURL }}" rel="self" type="application/rss+xml" />
-    {{- $allPages := where .Site.AllPages "Kind" "page" -}}
+    {{- $allPages := where .Site.RegularPages "Params.robotsNoIndex" "ne" true -}}
     {{- range $allPages -}}
-      {{- if ne .Params.robotsNoIndex true -}}
       {{- $isBook := eq .Section "books" -}}
       {{- $isDemo := eq .Section "demo" -}}
       {{- $hasImg := isset .Params "images" -}}
-      {{- $hasCover := isset .Params "cover" -}}
-      {{- if or $isBook $isDemo $hasImg $hasCover -}}
+      {{- if or $isBook $isDemo $hasImg -}}
         {{- $img := "" -}}
-        {{- if $hasImg -}}
+        {{- if and $hasImg (gt (len .Params.images) 0) -}}
           {{- $img = index .Params.images 0 -}}
-        {{- else if and $hasCover (isset .Params.cover "image") -}}
-          {{- $img = .Params.cover.image -}}
+        {{- else if .Params.coverImage -}}
+          {{- $img = .Params.coverImage -}}
         {{- else if $isDemo -}}
           {{- $rp := .RelPermalink -}}
           {{- /* Story-specific high-res preview art first, then FR/EN book cover fallback */ -}}
@@ -85,7 +83,6 @@
       <media:content url="{{ $absImg }}" medium="image" />
     </item>
         {{- end -}}
-      {{- end -}}
       {{- end -}}
     {{- end }}
   </channel>
