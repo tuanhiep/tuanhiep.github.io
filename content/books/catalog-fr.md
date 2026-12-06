@@ -34,7 +34,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </section>
 
 <div class="vw-shelf-tabs" role="group" aria-label="Filtrer les collections">
-<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Les Deux Étagères (10)</button>
+<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Toutes les Étagères (10)</button>
 <button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Français &amp; Tiếng Việt (5)</button>
 <button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (5)</button>
 </div>
@@ -43,7 +43,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-shelf-tier vw-shelf-tier-fr" data-shelf-group="vw-fr">
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
-<strong><span aria-hidden="true">🇫🇷</span> Étagère I · Français &amp; Tiếng Việt</strong>
+<strong><span aria-hidden="true">🇫🇷</span> Étagère Français &amp; Tiếng Việt</strong>
 <span class="vw-shelf-count-pill">5 Éditions Amazon.fr · Noël 2026 &amp; 2027</span>
 </div>
 <a class="vw-shelf-jump" href="#editions-francaises">Fiches détaillées FR+VI ↓</a>
@@ -76,7 +76,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-shelf-tier" data-shelf-group="vw-en">
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
-<strong><span aria-hidden="true">🇬🇧</span> Étagère II · English &amp; Tiếng Việt</strong>
+<strong><span aria-hidden="true">🇬🇧</span> Étagère English &amp; Tiếng Việt</strong>
 <span class="vw-shelf-count-pill">5 Éditions Internationales · Amazon.com &amp; 2027</span>
 </div>
 <a class="vw-shelf-jump" href="#editions-anglaises">Éditions anglaises ↓</a>
@@ -284,7 +284,7 @@ L'édition familiale de référence réunissant nos deux premiers volumes dans u
 <details class="books-drawer">
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
-<h2><span aria-hidden="true">🪷</span> Éditions Anglaises Collector (Anglais &amp; Vietnamien)</h2>
+<h2><span aria-hidden="true">🇬🇧</span> Éditions Anglaises Collector (Anglais &amp; Vietnamien)</h2>
 <p class="books-drawer-sub">La collection originale English &amp; Vietnamese publiée mondialement sur Amazon (Vol. 1–2 parus #1 Amazon, Méthode Noël 2026, Vol. 3 &amp; Omnibus 2027).</p>
 </div>
 <span class="books-drawer-pill"><span class="is-closed-label">5 Éditions · Ouvrir ▾</span><span class="is-open-label">Réduire ▴</span></span>

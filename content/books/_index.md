@@ -15,7 +15,7 @@ images:
 
 <div class="lang-panel" data-lang-panel="en" lang="en" data-shelf-scope>
 <section class="about-hero books-hero">
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Interactive Heritage Editions</p>
+<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Interactive Audio-Visual Editions</p>
 <h1>Books Shelf</h1>
 <p class="about-lede">
 Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (live #1 Amazon Best Sellers) and <strong>French &amp; Vietnamese</strong> (launching Christmas 2026 on Amazon.fr) — with a book QR code for synced audio and an interactive Atlas in every chapter.
@@ -28,7 +28,7 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (l
 </section>
 
 <div class="vw-shelf-tabs" role="group" aria-label="Filter Vietnamese Waves shelves">
-<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Both Shelves (10)</button>
+<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 All Shelves (10)</button>
 <button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (5)</button>
 <button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Français &amp; Tiếng Việt (5)</button>
 </div>
@@ -37,7 +37,7 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (l
 <div class="vw-shelf-tier" data-shelf-group="vw-en">
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
-<strong><span aria-hidden="true">🇬🇧</span> Shelf I · English &amp; Tiếng Việt</strong>
+<strong><span aria-hidden="true">🇬🇧</span> Shelf English &amp; Tiếng Việt</strong>
 <span class="vw-shelf-count-pill">5 Collector Editions · Amazon.com &amp; 2027</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-en">Full specs &amp; audio demos ↓</a>
@@ -70,7 +70,7 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (l
 <div class="vw-shelf-tier vw-shelf-tier-fr" data-shelf-group="vw-fr">
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
-<strong><span aria-hidden="true">🇫🇷</span> Shelf II · Français &amp; Tiếng Việt</strong>
+<strong><span aria-hidden="true">🇫🇷</span> Shelf Français &amp; Tiếng Việt</strong>
 <span class="vw-shelf-count-pill">5 Éditions Amazon.fr · Noël 2026 &amp; 2027</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-fr">Éditions françaises ↓</a>
@@ -150,7 +150,7 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (l
 <details class="books-drawer">
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
-<h2><span aria-hidden="true">🪷</span> Vietnamese Waves™ — English &amp; Vietnamese Collector Editions</h2>
+<h2><span aria-hidden="true">🇬🇧</span> Vietnamese Waves™ — English &amp; Vietnamese Collector Editions</h2>
 <p class="books-drawer-sub">Full-color 6 × 9" collector volumes pairing literary English, clean modern Vietnamese, original storybook plates, and private sentence-synced EN+VI audio QR libraries.</p>
 </div>
 <span class="books-drawer-pill"><span class="is-closed-label">5 Volumes · Expand ▾</span><span class="is-open-label">Collapse ▴</span></span>
@@ -454,7 +454,7 @@ for enterprise architecture advisory, GEM DBA collaboration, or media/review inq
 
 <div class="lang-panel" data-lang-panel="fr" lang="fr" hidden data-shelf-scope>
 <section class="about-hero books-hero">
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Éditions interactives du patrimoine vietnamien</p>
+<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Éditions Audio-Visuelles Interactives</p>
 <h1>Livres &amp; Éditions</h1>
 <p class="about-lede">
 Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</strong> (Noël 2026 sur Amazon.fr) et <strong>Anglais &amp; Vietnamien</strong> (n° 1 des ventes Amazon) — chacune enrichie d'un compagnon audio QR.
@@ -468,7 +468,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </section>
 
 <div class="vw-shelf-tabs" role="group" aria-label="Filtrer par collection">
-<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Les Deux Étagères (10)</button>
+<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Toutes les Étagères (10)</button>
 <button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Français &amp; Tiếng Việt (5)</button>
 <button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (5)</button>
 </div>
@@ -477,7 +477,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-shelf-tier vw-shelf-tier-fr" data-shelf-group="vw-fr">
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
-<strong><span aria-hidden="true">🇫🇷</span> Étagère I · Français &amp; Tiếng Việt</strong>
+<strong><span aria-hidden="true">🇫🇷</span> Étagère Français &amp; Tiếng Việt</strong>
 <span class="vw-shelf-count-pill">5 Éditions Amazon.fr · Noël 2026 &amp; 2027</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-fr-panel">Fiches détaillées FR+VI ↓</a>
@@ -510,7 +510,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-shelf-tier" data-shelf-group="vw-en">
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
-<strong><span aria-hidden="true">🇬🇧</span> Étagère II · English &amp; Tiếng Việt</strong>
+<strong><span aria-hidden="true">🇬🇧</span> Étagère English &amp; Tiếng Việt</strong>
 <span class="vw-shelf-count-pill">5 Éditions Internationales · Amazon.com</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-en-frpanel">Éditions anglaises ↓</a>
@@ -715,7 +715,7 @@ Adaptation franco-vietnamienne du Volume 3 prévue pour le <strong>Nouvel An Lun
 <details class="books-drawer">
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
-<h2><span aria-hidden="true">🪷</span> Vietnamese Waves™ — Éditions Anglaises (Anglais &amp; Vietnamien)</h2>
+<h2><span aria-hidden="true">🇬🇧</span> Vietnamese Waves™ — Éditions Anglaises (Anglais &amp; Vietnamien)</h2>
 <p class="books-drawer-sub">La série originale en anglais et vietnamien publiée mondialement sur Amazon.</p>
 </div>
 <span class="books-drawer-pill"><span class="is-closed-label">5 Éditions · Ouvrir ▾</span><span class="is-open-label">Réduire ▴</span></span>
@@ -887,7 +887,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 </section>
 
 <div class="vw-shelf-tabs" role="group" aria-label="Lọc theo kệ sách">
-<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Cả Hai Kệ Sách (10)</button>
+<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Tất Cả Kệ Sách (10)</button>
 <button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 Bộ Anh–Việt (5)</button>
 <button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Bộ Pháp–Việt (5)</button>
 </div>
@@ -896,7 +896,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 <div class="vw-shelf-tier" data-shelf-group="vw-en">
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
-<strong><span aria-hidden="true">🇬🇧</span> Kệ I · Song Ngữ Anh–Việt (EN+VI)</strong>
+<strong><span aria-hidden="true">🇬🇧</span> Kệ Song Ngữ Anh–Việt (EN+VI)</strong>
 <span class="vw-shelf-count-pill">5 Ấn Bản Sưu Tầm · Amazon.com &amp; 2027</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-vi-en">Xem mô tả &amp; nghe thử ↓</a>
@@ -929,7 +929,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 <div class="vw-shelf-tier vw-shelf-tier-fr" data-shelf-group="vw-fr">
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
-<strong><span aria-hidden="true">🇫🇷</span> Kệ II · Song Ngữ Pháp–Việt (FR+VI)</strong>
+<strong><span aria-hidden="true">🇫🇷</span> Kệ Song Ngữ Pháp–Việt (FR+VI)</strong>
 <span class="vw-shelf-count-pill">5 Ấn Bản Amazon.fr · Giáng Sinh &amp; 2027</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-vi-fr">Xem bộ Pháp–Việt ↓</a>
@@ -1009,7 +1009,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 <details class="books-drawer">
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
-<h2><span aria-hidden="true">🪷</span> Vietnamese Waves™ — Bộ Sách Di Sản Song Ngữ Anh–Việt</h2>
+<h2><span aria-hidden="true">🇬🇧</span> Vietnamese Waves™ — Bộ Sách Song Ngữ Anh–Việt</h2>
 <p class="books-drawer-sub">Dòng sách sưu tầm khổ 6 × 9 inch in màu chuẩn 300 DPI kết hợp văn phong tiếng Anh giàu hình ảnh, bản gốc tiếng Việt trang trọng và kho audio đồng bộ từng câu.</p>
 </div>
 <span class="books-drawer-pill"><span class="is-closed-label">5 Đầu Sách · Mở chi tiết ▾</span><span class="is-open-label">Thu gọn ▴</span></span>
