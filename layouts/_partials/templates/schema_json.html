@@ -38,6 +38,14 @@
 {{- if .Params.bookSchema -}}
 {{- $authorObj := dict "@type" "Person" "name" "Tuan-Hiep TRAN" "url" "https://www.amazon.com/author/tuanhieptran" -}}
 {{- $pubObj := dict "@type" "Organization" "name" "Technocrat Press · Vietnamese Waves™" "url" site.Home.Permalink -}}
+{{- $bookLang := .Params.pageLang | default "" -}}
+{{- if not $bookLang -}}
+  {{- if strings.HasPrefix .RelPermalink "/fr/" -}}{{- $bookLang = "fr" -}}
+  {{- else if strings.HasPrefix .RelPermalink "/vi/" -}}{{- $bookLang = "vi" -}}
+  {{- else -}}{{- $bookLang = .Language.Lang | default "en" -}}{{- end -}}
+{{- end -}}
+{{- $inLangList := slice $bookLang "vi" -}}
+{{- if eq $bookLang "vi" -}}{{- $inLangList = slice "vi" "en" -}}{{- end -}}
 {{- $bookDict := dict
     "@context" "https://schema.org"
     "@type" "Book"
@@ -45,7 +53,7 @@
     "alternateName" (.Params.bookSubtitle | default "")
     "description" (.Description | plainify)
     "url" .Permalink
-    "inLanguage" (slice "en" "vi")
+    "inLanguage" $inLangList
     "bookFormat" (slice "https://schema.org/Paperback" "https://schema.org/EBook")
     "author" $authorObj
     "publisher" $pubObj
@@ -57,7 +65,7 @@
   {{- $bookDict = merge $bookDict (dict "sameAs" .) -}}
 {{- end -}}
 {{- with .Params.demoPreviewUrl -}}
-  {{- $bookDict = merge $bookDict (dict "workExample" (dict "@type" "AudioObject" "name" "Interactive Bilingual Audio Companion Preview" "url" (. | absURL) "inLanguage" (slice "en" "vi"))) -}}
+  {{- $bookDict = merge $bookDict (dict "workExample" (dict "@type" "AudioObject" "name" "Interactive Bilingual Audio Companion Preview" "url" (. | absURL) "inLanguage" $inLangList)) -}}
 {{- end -}}
 <script type="application/ld+json">{{ $bookDict | jsonify | safeJS }}</script>
 
@@ -87,17 +95,25 @@
 
 {{- /* 3. Interactive Bilingual Audio Demo Page Schema (LearningResource + AudioObject) */ -}}
 {{- else if .Params.audioDemoSrc -}}
+{{- $demoLang := .Params.pageLang | default "" -}}
+{{- if not $demoLang -}}
+  {{- if or (strings.HasPrefix .RelPermalink "/fr/") (in .RelPermalink "contes-vietnamiens") (in .RelPermalink "mythes-vietnamiens") (in .RelPermalink "apprendre-le-vietnamien") (in .RelPermalink "heros-vietnamiens") -}}
+    {{- $demoLang = "fr" -}}
+  {{- else -}}
+    {{- $demoLang = .Language.Lang | default "en" -}}
+  {{- end -}}
+{{- end -}}
 {{- $lrDict := dict
     "@context" "https://schema.org"
     "@type" "LearningResource"
     "name" .Title
     "description" (.Description | plainify)
     "url" .Permalink
-    "inLanguage" (slice "en" "vi")
+    "inLanguage" (slice $demoLang "vi")
     "learningResourceType" "Bilingual Audio Story"
     "isAccessibleForFree" true
     "author" (dict "@type" "Person" "name" "Tuan-Hiep TRAN")
-    "associatedMedia" (dict "@type" "AudioObject" "contentUrl" (.Params.audioDemoSrc | absURL) "encodingFormat" "audio/mpeg" "inLanguage" (slice "en" "vi"))
+    "associatedMedia" (dict "@type" "AudioObject" "contentUrl" (.Params.audioDemoSrc | absURL) "encodingFormat" "audio/mpeg" "inLanguage" (slice $demoLang "vi"))
 -}}
 {{- with .Params.bookShowcaseUrl -}}
   {{- $lrDict = merge $lrDict (dict "isPartOf" (dict "@type" "Book" "url" (. | absURL))) -}}

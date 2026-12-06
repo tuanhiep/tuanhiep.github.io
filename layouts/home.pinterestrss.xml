@@ -7,24 +7,61 @@
     <language>en-us</language>
     <lastBuildDate>{{ now.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>
     <atom:link href="{{ "pinterest.xml" | absURL }}" rel="self" type="application/rss+xml" />
-    {{- $allPages := where .Site.RegularPages "Params.robotsNoIndex" "ne" true -}}
+    {{- $allPages := where .Site.AllPages "Kind" "page" -}}
     {{- range $allPages -}}
+      {{- if ne .Params.robotsNoIndex true -}}
       {{- $isBook := eq .Section "books" -}}
       {{- $isDemo := eq .Section "demo" -}}
       {{- $hasImg := isset .Params "images" -}}
-      {{- if or $isBook $isDemo $hasImg -}}
+      {{- $hasCover := isset .Params "cover" -}}
+      {{- if or $isBook $isDemo $hasImg $hasCover -}}
         {{- $img := "" -}}
         {{- if $hasImg -}}
           {{- $img = index .Params.images 0 -}}
+        {{- else if and $hasCover (isset .Params.cover "image") -}}
+          {{- $img = .Params.cover.image -}}
         {{- else if $isDemo -}}
           {{- $rp := .RelPermalink -}}
-          {{- if in $rp "folk-tales" -}}
-            {{- $img = "/images/books/vietnamese-folk-tales-treasury.jpg" -}}
+          {{- /* Story-specific high-res preview art first, then FR/EN book cover fallback */ -}}
+          {{- if or (in $rp "folk-tales-30") (in $rp "contes-vietnamiens-30") -}}
+            {{- $img = "/images/books/previews/vol1-story-30.jpg" -}}
+          {{- else if or (in $rp "folk-tales-39") (in $rp "contes-vietnamiens-39") -}}
+            {{- $img = "/images/books/previews/vol1-story-39.jpg" -}}
+          {{- else if or (in $rp "folk-tales-41") (in $rp "contes-vietnamiens-41") -}}
+            {{- $img = "/images/books/previews/vol1-story-41.jpg" -}}
+          {{- else if in $rp "folk-tales" -}}
+            {{- $img = "/images/books/previews/vol1-story-01.jpg" -}}
+          {{- else if in $rp "contes-vietnamiens" -}}
+            {{- $img = "/images/books/vietnamese-folk-tales-treasury-fr.jpg" -}}
+          {{- else if or (in $rp "myths-02") (in $rp "mythes-vietnamiens-02") -}}
+            {{- $img = "/images/books/previews/vol2-myth-02.jpg" -}}
+          {{- else if or (in $rp "myths-05") (in $rp "mythes-vietnamiens-05") -}}
+            {{- $img = "/images/books/previews/vol2-myth-05.jpg" -}}
+          {{- else if or (in $rp "myths-25") (in $rp "mythes-vietnamiens-25") -}}
+            {{- $img = "/images/books/previews/vol2-myth-25.jpg" -}}
           {{- else if in $rp "myths" -}}
-            {{- $img = "/images/books/vietnamese-myths-and-legends.jpg" -}}
+            {{- $img = "/images/books/previews/vol2-myth-01.jpg" -}}
+          {{- else if in $rp "mythes-vietnamiens" -}}
+            {{- $img = "/images/books/vietnamese-myths-and-legends-fr.jpg" -}}
+          {{- else if or (in $rp "learn-vietnamese-14") (in $rp "apprendre-le-vietnamien-14") -}}
+            {{- $img = "/images/books/previews/vol3-lesson-14.jpg" -}}
+          {{- else if or (in $rp "learn-vietnamese-25") (in $rp "apprendre-le-vietnamien-25") -}}
+            {{- $img = "/images/books/previews/vol3-lesson-25.jpg" -}}
           {{- else if in $rp "learn-vietnamese" -}}
-            {{- $img = "/images/books/learn-vietnamese-stories.jpg" -}}
+            {{- $img = "/images/books/previews/vol3-lesson-01.jpg" -}}
+          {{- else if in $rp "apprendre-le-vietnamien" -}}
+            {{- $img = "/images/books/learn-vietnamese-stories-fr.jpg" -}}
+          {{- else if or (in $rp "heroes-07") (in $rp "heros-vietnamiens-07") -}}
+            {{- $img = "/images/books/previews/vol3-heroes-07.jpg" -}}
+          {{- else if or (in $rp "heroes-14") (in $rp "heros-vietnamiens-14") -}}
+            {{- $img = "/images/books/previews/vol3-heroes-14.jpg" -}}
           {{- else if in $rp "heroes" -}}
+            {{- $img = "/images/books/previews/vol3-heroes-01.jpg" -}}
+          {{- else if in $rp "heros-vietnamiens" -}}
+            {{- $img = "/images/books/vietnamese-heroes-epics-fr.jpg" -}}
+          {{- else if or (in $rp "kitchen") (in $rp "cuisine") -}}
+            {{- $img = "/images/books/vietnamese-folk-tales-treasury.jpg" -}}
+          {{- else if or (in $rp "proverbs") (in $rp "proverbes") -}}
             {{- $img = "/images/books/vietnamese-heroes-epics.jpg" -}}
           {{- end -}}
         {{- end -}}
@@ -37,9 +74,10 @@
           {{- if $pub.IsZero -}}{{- $pub = now -}}{{- end -}}
           {{- $mime := "image/jpeg" -}}
           {{- if hasSuffix (lower $img) ".png" -}}{{- $mime = "image/png" -}}{{- end }}
+          {{- if hasSuffix (lower $img) ".webp" -}}{{- $mime = "image/webp" -}}{{- end }}
     <item>
       <title>{{ $cleanTitle }}</title>
-      <link>{{ .Permalink }}</link>
+      <link>{{ .Permalink }}?utm_source=pinterest&amp;utm_medium=rss&amp;utm_campaign={{ .Section | default "blog" }}</link>
       <guid isPermaLink="true">{{ .Permalink }}</guid>
       <pubDate>{{ $pub.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
       <description><![CDATA[{{ $cleanDesc }}]]></description>
@@ -47,6 +85,7 @@
       <media:content url="{{ $absImg }}" medium="image" />
     </item>
         {{- end -}}
+      {{- end -}}
       {{- end -}}
     {{- end }}
   </channel>

@@ -33,6 +33,58 @@ jobs:
       - name: Build
         run: hugo --minify
 
+      - name: Generate dynamic IndexNow payload from sitemap
+        run: |
+          python3 - <<'PY'
+          import json
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          urls = ["https://tuanhiep.github.io/"]
+          sitemap = Path("public/sitemap.xml")
+          if sitemap.exists():
+              root = ET.fromstring(sitemap.read_text(encoding="utf-8"))
+              ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+              locs = [el.text.strip() for el in root.findall(".//s:loc", ns) if el.text]
+              # Include sub-sitemaps (e.g. /en/sitemap.xml, /fr/sitemap.xml, /vi/sitemap.xml) if sitemapindex
+              for el in root.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}sitemap/{http://www.sitemaps.org/schemas/sitemap/0.9}loc"):
+                  pass
+              for u in locs:
+                  if u.endswith("/sitemap.xml") or u.endswith(".xml"):
+                      rel = u.replace("https://tuanhiep.github.io/", "", 1).lstrip("/")
+                      sub = Path("public") / rel
+                      if sub.exists():
+                          sroot = ET.fromstring(sub.read_text(encoding="utf-8"))
+                          for sel in sroot.findall(".//s:loc", ns):
+                              if sel.text and sel.text.strip().startswith("https://tuanhiep.github.io/"):
+                                  urls.append(sel.text.strip())
+                  elif u.startswith("https://tuanhiep.github.io/"):
+                      urls.append(u)
+
+          seen = []
+          seen_set = set()
+          for u in urls:
+              if u not in seen_set and len(seen) < 9999:
+                  seen_set.add(u)
+                  seen.append(u)
+
+          payload = {
+              "host": "tuanhiep.github.io",
+              "key": "d4a8e7c21b954f839c62a01748e3b921",
+              "keyLocation": "https://tuanhiep.github.io/d4a8e7c21b954f839c62a01748e3b921.txt",
+              "urlList": seen,
+          }
+          Path("/tmp/indexnow_payload.json").write_text(json.dumps(payload, indent=2), encoding="utf-8")
+          print(f"[IndexNow] Prepared {len(seen)} unique URL(s) from public/sitemap.xml")
+          PY
+
+      - name: Upload IndexNow payload
+        uses: actions/upload-artifact@v4
+        with:
+          name: indexnow-payload
+          path: /tmp/indexnow_payload.json
+          retention-days: 1
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
@@ -55,60 +107,14 @@ jobs:
     runs-on: ubuntu-latest
     continue-on-error: true
     steps:
+      - name: Download dynamic IndexNow payload
+        uses: actions/download-artifact@v4
+        with:
+          name: indexnow-payload
+          path: /tmp
+
       - name: Notify IndexNow Search Engines
         run: |
-          curl -sS --max-time 15 -X POST "https://api.indexnow.org/indexnow" \
+          curl -sS --max-time 20 -w "\n[IndexNow] HTTP %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" \
             -H "Content-Type: application/json; charset=utf-8" \
-            -d '{
-              "host": "tuanhiep.github.io",
-              "key": "d4a8e7c21b954f839c62a01748e3b921",
-              "keyLocation": "https://tuanhiep.github.io/d4a8e7c21b954f839c62a01748e3b921.txt",
-              "urlList": [
-                "https://tuanhiep.github.io/",
-                "https://tuanhiep.github.io/books/",
-                "https://tuanhiep.github.io/fr/books/",
-                "https://tuanhiep.github.io/books/vietnamese-folk-tales/",
-                "https://tuanhiep.github.io/books/vietnamese-myths/",
-                "https://tuanhiep.github.io/books/learn-vietnamese/",
-                "https://tuanhiep.github.io/books/vietnamese-heroes/",
-                "https://tuanhiep.github.io/fr/books/vietnamese-folk-tales/",
-                "https://tuanhiep.github.io/fr/books/vietnamese-myths/",
-                "https://tuanhiep.github.io/fr/books/learn-vietnamese/",
-                "https://tuanhiep.github.io/fr/books/vietnamese-heroes/",
-                "https://tuanhiep.github.io/vi/books/vietnamese-folk-tales/",
-                "https://tuanhiep.github.io/vi/books/vietnamese-myths/",
-                "https://tuanhiep.github.io/vi/books/learn-vietnamese/",
-                "https://tuanhiep.github.io/vi/books/vietnamese-heroes/",
-                "https://tuanhiep.github.io/demo/",
-                "https://tuanhiep.github.io/demo/folk-tales/",
-                "https://tuanhiep.github.io/demo/folk-tales-30/",
-                "https://tuanhiep.github.io/demo/folk-tales-39/",
-                "https://tuanhiep.github.io/demo/folk-tales-41/",
-                "https://tuanhiep.github.io/demo/myths/",
-                "https://tuanhiep.github.io/demo/myths-02/",
-                "https://tuanhiep.github.io/demo/myths-05/",
-                "https://tuanhiep.github.io/demo/myths-25/",
-                "https://tuanhiep.github.io/demo/learn-vietnamese/",
-                "https://tuanhiep.github.io/demo/learn-vietnamese-14/",
-                "https://tuanhiep.github.io/demo/learn-vietnamese-23/",
-                "https://tuanhiep.github.io/demo/learn-vietnamese-25/",
-                "https://tuanhiep.github.io/demo/heroes/",
-                "https://tuanhiep.github.io/demo/heroes-07/",
-                "https://tuanhiep.github.io/demo/heroes-14/",
-                "https://tuanhiep.github.io/demo/heroes-26/",
-                "https://tuanhiep.github.io/demo/contes-vietnamiens/",
-                "https://tuanhiep.github.io/demo/contes-vietnamiens-30/",
-                "https://tuanhiep.github.io/demo/contes-vietnamiens-39/",
-                "https://tuanhiep.github.io/demo/contes-vietnamiens-41/",
-                "https://tuanhiep.github.io/demo/mythes-vietnamiens/",
-                "https://tuanhiep.github.io/demo/mythes-vietnamiens-02/",
-                "https://tuanhiep.github.io/demo/mythes-vietnamiens-05/",
-                "https://tuanhiep.github.io/demo/mythes-vietnamiens-25/",
-                "https://tuanhiep.github.io/demo/apprendre-le-vietnamien/",
-                "https://tuanhiep.github.io/demo/apprendre-le-vietnamien-14/",
-                "https://tuanhiep.github.io/demo/apprendre-le-vietnamien-23/",
-                "https://tuanhiep.github.io/demo/apprendre-le-vietnamien-25/",
-                "https://tuanhiep.github.io/sovera/",
-                "https://tuanhiep.github.io/about/"
-              ]
-            }'
+            -d @/tmp/indexnow_payload.json
