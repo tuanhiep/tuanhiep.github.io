@@ -676,7 +676,7 @@
                         footerNote: carved ? tr(lang, "Original Art · Pillar Shattered into Limestone Karsts & River Deltas", "Illustration Originale · Montagnes & Fleuves Façonnés", "Tranh Gốc · Đá văng muôn phương hóa núi non & sông biển") : tr(lang, "Raise slider to lift the sky dome above primordial mist (" + p + "%)", "Montez le curseur pour élever la voûte céleste (" + p + "%)", "Kéo thanh trượt để nâng vòm trời khỏi màn sương (" + p + "%)"),
                         backdrop: { top: carved ? "#ecfdf5" : "#e2e8f0", bottom: carved ? "#fef9c3" : "#f1f5f9" },
                         frames: [
-                            { shape: "triangle", x: 340, y: 54, w: 266, h: 244, src: "/images/books/previews/vol2-myth-01.jpg", fx: 67, fy: 35, zoom: 1.38, dimmed: !carved, badge: tr(lang, "🪨 Giant & Pillar", "🪨 Géant & Pilier", "🪨 Thần Trụ Trời"), caption: Math.round(p * 1.2) + " km" },
+                            { shape: "hexagon", x: 340, y: 54, w: 266, h: 244, src: "/images/books/previews/vol2-myth-01.jpg", fx: 67, fy: 35, zoom: 1.38, dimmed: !carved, badge: tr(lang, "🪨 Giant & Pillar", "🪨 Géant & Pilier", "🪨 Thần Trụ Trời"), caption: Math.round(p * 1.2) + " km" },
                             { shape: "circle", x: 34, y: 66, w: 224, h: 224, src: "/images/books/previews/vol2-myth-01.jpg", fx: 22, fy: 64, zoom: 1.34, dimmed: !carved, accent: carved ? "jade" : "gold", badge: carved ? tr(lang, "🏔️ Peaks & Rivers", "🏔️ Monts & Fleuves", "🏔️ Núi Non & Sông") : tr(lang, "🌫️ Clay & Mist", "🌫️ Brume Épaisse", "🌫️ Sương Mù Sơ Khai") }
                         ],
                         extraSvg: '<rect x="278" y="88" width="44" height="196" rx="12" fill="#e2e8f0" stroke="#0f766e" stroke-width="2"/>' +
@@ -979,7 +979,7 @@
                             topPill: tr(lang, "😄 Comic Clash · Two Egos Speaking Past Each Other", "😄 Choc Comique · Deux Vanités Croisées", "😄 Đỉnh Điểm Hài Hước · Kẻ Khoe Áo Gặp Người Khoe Lợn"),
                             footerNote: tr(lang, "Ego Signal Level: ", "Pression de Vanité : ", "Mức độ khoe khoang: ") + v + "% — 🐷 + 👕 😂",
                             frames: [
-                                { shape: "triangle", x: 24, y: 54, w: 236, h: 224, src: "/images/books/previews/vol1-story-01.jpg", fx: 23, fy: 42, zoom: 1.36, badge: "🏃‍♂️ + 🐷", caption: tr(lang, "“Seen my WEDDING pig?!”", "« Mon cochon de NOCE ! »", "« Thấy LỢN CƯỚI đâu?! »") },
+                                { shape: "hexagon", x: 24, y: 54, w: 236, h: 224, src: "/images/books/previews/vol1-story-01.jpg", fx: 23, fy: 42, zoom: 1.36, badge: "🏃‍♂️ + 🐷", caption: tr(lang, "“Seen my WEDDING pig?!”", "« Mon cochon de NOCE ! »", "« Thấy LỢN CƯỚI đâu?! »") },
                                 { shape: "hexagon", x: 378, y: 54, w: 238, h: 224, src: "/images/books/previews/vol1-story-01.jpg", fx: 70, fy: 36, zoom: 1.36, badge: "🧥 ✨", caption: tr(lang, "“Since my NEW shirt…”", "« Depuis mon habit NEUF… »", "« Từ lúc mặc ÁO MỚI… »") }
                             ],
                             extraSvg: '<circle cx="319" cy="146" r="38" fill="#fffbeb" stroke="#f59e0b" stroke-width="3"/><text x="319" y="156" text-anchor="middle" font-size="28">💥</text>' +
@@ -1494,6 +1494,67 @@
         if (window.location.hash === "#" + card.id) card.scrollIntoView({ block: "start" });
     }
 
+    function resolveStoryArtSrc(ctx) {
+        if (!ctx || !ctx.vol || !ctx.lesson) return "";
+        if (ctx.vol === "vol1") return "/images/books/previews/vol1-story-" + ctx.lesson + ".jpg";
+        if (ctx.vol === "vol2") return "/images/books/previews/vol2-myth-" + ctx.lesson + ".jpg";
+        if (ctx.vol === "vol3") return "/images/books/previews/vol3-heroes-" + ctx.lesson + ".jpg";
+        return "";
+    }
+
+    function mountStoryIntro(stageHost, hudEl, badgeEl, ctx, meta, enterLab) {
+        var artUrl = resolveStoryArtSrc(ctx);
+        if (!artUrl || !window.WavesAtlasComponents || typeof window.WavesAtlasComponents.framedScene !== "function") {
+            enterLab(false);
+            return;
+        }
+        var h1 = ctx.shell && ctx.shell.querySelector(".va-hero h1");
+        var sub = ctx.shell && ctx.shell.querySelector(".va-meta");
+        var storyTitle = h1 ? h1.textContent.trim() : meta.title;
+        var storyLead = sub ? sub.textContent.trim() : "";
+
+        badgeEl.textContent = tr(ctx.lang, "🖼️ Original Art · With Little Lạc", "🖼️ Illustration Originale · Little Lạc", "🖼️ Tranh Màu Gốc · Cùng Little Lạc");
+        stageHost.innerHTML = window.WavesAtlasComponents.framedScene({
+            label: storyTitle + " — Full Original Illustration",
+            topPill: storyTitle.slice(0, 48),
+            footerNote: tr(ctx.lang, "Original Full-Scene Illustration · Uncropped", "Illustration Originale Complète · Couleurs 300 DPI", "Tranh Màu Gốc Toàn Cảnh · Không Cắt Xén"),
+            frames: [
+                {
+                    shape: "rect",
+                    x: 98,
+                    y: 47,
+                    w: 444,
+                    h: 296,
+                    src: artUrl,
+                    fx: 50,
+                    fy: 50,
+                    zoom: 1.0,
+                    aspectRatio: 1.5,
+                    accent: "gold"
+                }
+            ]
+        });
+
+        var leadHtml = storyLead
+            ? "<strong>" + esc(storyTitle) + "</strong> — " + esc(storyLead) + tr(ctx.lang,
+                " Enjoy the full illustrated scene first with Little Lạc, then open the interactive lab to explore every turn of the tale.",
+                " Admirez d’abord la scène complète avec Little Lạc, puis ouvrez l’atelier interactif pour explorer chaque détail.",
+                " Cùng Little Lạc thưởng thức trọn bức tranh màu gốc trước, rồi bấm vào bản đồ tương tác khám phá từng chi tiết truyện.")
+            : "<strong>" + esc(storyTitle) + "</strong> — " + tr(ctx.lang,
+                "Take in the complete illustration with Little Lạc before stepping into the interactive exploration.",
+                "Découvrez la scène complète avec Little Lạc avant de passer à l’exploration interactive.",
+                "Xem trọn tranh gốc cùng Little Lạc trước khi khám phá các tình tiết tương tác.");
+
+        hudEl.innerHTML =
+            '<div class="wia-brief">' + leadHtml + "</div>" +
+            '<div class="wia-btn-row"><button type="button" class="wia-btn is-active" data-wia-enter>' +
+            tr(ctx.lang, "🗺️ Explore Interactive Lab →", "🗺️ Explorer l’Atlas Interactif →", "🗺️ Mở Tương Tác Truyện →") +
+            "</button></div>";
+        hudEl.querySelector("[data-wia-enter]").addEventListener("click", function () {
+            enterLab(true);
+        });
+    }
+
     function initAtlasStudio() {
         var learning = window.location.pathname.match(/^\/demo\/(learn-vietnamese|apprendre-le-vietnamien)(?:-\d+)?\//);
         if (learning && window.WavesLearningAtlas) {
@@ -1554,14 +1615,31 @@
             });
         });
 
-        // Dispatch reusable primitive engine
+        // Dispatch reusable primitive engine with Step 0 Original Art + Little Lạc scene
         var stageHost = card.querySelector(".wia-svg-host");
         var badgeEl = card.querySelector(".wia-stage-badge");
         var hudEl = card.querySelector(".wia-hud");
 
-        if (spec.type === "threshold") mountThresholdEngine(stageHost, hudEl, badgeEl, ctx.lang, spec);
-        else if (spec.type === "stage_map") mountStageMapEngine(stageHost, hudEl, badgeEl, ctx.lang, spec);
-        else if (spec.type === "tradeoff") mountTradeoffEngine(stageHost, hudEl, badgeEl, ctx.lang, spec);
+        function mountLab(withBackBtn) {
+            if (spec.type === "threshold") mountThresholdEngine(stageHost, hudEl, badgeEl, ctx.lang, spec);
+            else if (spec.type === "stage_map") mountStageMapEngine(stageHost, hudEl, badgeEl, ctx.lang, spec);
+            else if (spec.type === "tradeoff") mountTradeoffEngine(stageHost, hudEl, badgeEl, ctx.lang, spec);
+            if (withBackBtn && resolveStoryArtSrc(ctx)) {
+                var backRow = document.createElement("div");
+                backRow.className = "wia-intro-back";
+                var backBtn = document.createElement("button");
+                backBtn.type = "button";
+                backBtn.className = "wia-btn";
+                backBtn.textContent = tr(ctx.lang, "🖼️ Back to Full Illustration", "🖼️ Revoir l’Illustration Complète", "🖼️ Xem Lại Tranh Gốc");
+                backBtn.addEventListener("click", function () {
+                    mountStoryIntro(stageHost, hudEl, badgeEl, ctx, meta, mountLab);
+                });
+                backRow.appendChild(backBtn);
+                hudEl.appendChild(backRow);
+            }
+        }
+
+        mountStoryIntro(stageHost, hudEl, badgeEl, ctx, meta, mountLab);
 
         // Render Wisdom/Dilemma tab
         var qPrompt = card.querySelector(".wia-quiz-prompt");

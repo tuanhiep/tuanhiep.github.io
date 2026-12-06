@@ -669,3 +669,26 @@ body.va-bedtime .wia-card {
     margin: 0;
     font-size: .85rem;
 }
+
+.wia-learning-art-wrap {
+    margin: 0 0 0.35rem;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(201, 168, 76, 0.36);
+    background: #14221d;
+    max-width: 560px;
+}
+
+.wia-learning-art {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.wia-intro-back {
+    margin-top: 0.35rem;
+    display: flex;
+    justify-content: flex-start;
+}

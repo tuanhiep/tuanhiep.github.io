@@ -78,6 +78,9 @@
                 </div>
             </header>
             <div class="wia-body wia-learning-body">
+                <figure class="wia-learning-art-wrap">
+                    <img class="wia-learning-art" src="/images/books/previews/vol3-lesson-${String(shell.dataset.vaLesson).padStart(2, "0")}.jpg" alt="">
+                </figure>
                 <p class="wia-kicker" data-step tabindex="-1"></p>
                 <p data-prompt></p>
                 <div class="wia-learning-actions">
