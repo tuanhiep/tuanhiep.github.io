@@ -596,7 +596,7 @@
 
     .vw-cover-ribbon {
         display: grid;
-        grid-template-columns: repeat(6, minmax(0, 1fr));
+        grid-template-columns: repeat(5, minmax(0, 1fr));
         gap: 0.92rem;
         align-items: start;
     }
@@ -921,8 +921,86 @@
     }
 
     .books-tp-reserve {
-        margin-top: 2.75rem;
-        padding-top: 1.75rem;
+        margin-top: 2.25rem;
+        padding-top: 0;
+        border-top: none;
+    }
+
+    details.books-drawer {
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        background: var(--entry);
+        padding: 1rem 1.35rem;
+        transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    details.books-drawer[open] {
+        padding-bottom: 1.5rem;
+        box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
+    }
+
+    details.books-drawer > summary.books-drawer-summary {
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 0.75rem 1rem;
+        cursor: pointer;
+        user-select: none;
+    }
+
+    details.books-drawer > summary.books-drawer-summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .books-drawer-heading {
+        display: flex;
+        flex-direction: column;
+        gap: 0.28rem;
+        flex: 1 1 320px;
+        min-width: 0;
+    }
+
+    .books-drawer-heading h2 {
+        margin: 0 !important;
+        font-size: 1.24rem;
+    }
+
+    .books-drawer-sub {
+        margin: 0;
+        color: var(--secondary);
+        font-size: 0.9rem;
+        line-height: 1.45;
+    }
+
+    .books-drawer-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.34rem 0.82rem;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        color: var(--primary);
+        background: var(--theme);
+        white-space: nowrap;
+        transition: background 0.18s ease, border-color 0.18s ease;
+    }
+
+    details.books-drawer > summary:hover .books-drawer-pill {
+        border-color: rgba(13, 148, 136, 0.55);
+        background: rgba(13, 148, 136, 0.08);
+    }
+
+    .books-drawer-pill .is-open-label { display: none; }
+    details.books-drawer[open] > summary .books-drawer-pill .is-closed-label { display: none; }
+    details.books-drawer[open] > summary .books-drawer-pill .is-open-label { display: inline; }
+
+    .books-drawer-body {
+        margin-top: 1.25rem;
+        padding-top: 1.15rem;
         border-top: 1px solid var(--border);
     }
 
@@ -3911,7 +3989,12 @@ document.addEventListener("DOMContentLoaded", function () {
         function applyShelf(filterVal) {
             shelves.forEach(function (sec) {
                 const grp = sec.getAttribute("data-shelf-group");
-                sec.hidden = !(filterVal === "all" || grp === filterVal);
+                const visible = filterVal === "all" || grp === filterVal;
+                sec.hidden = !visible;
+                if (visible && filterVal !== "all") {
+                    const dr = sec.querySelector("details.books-drawer");
+                    if (dr) dr.open = true;
+                }
             });
             tabs.forEach(function (t) {
                 const active = t.getAttribute("data-shelf-filter") === filterVal;
@@ -3925,6 +4008,24 @@ document.addEventListener("DOMContentLoaded", function () {
                 applyShelf(tab.getAttribute("data-shelf-filter") || "all");
             });
         });
+
+        scope.querySelectorAll('a.vw-shelf-jump[href^="#"]').forEach(function (link) {
+            link.addEventListener("click", function () {
+                const targetId = link.getAttribute("href").slice(1);
+                const targetEl = document.getElementById(targetId);
+                if (!targetEl) return;
+                const dr = targetEl.querySelector("details.books-drawer");
+                if (dr) dr.open = true;
+            });
+        });
+
+        if (window.location.hash && window.location.hash.length > 1) {
+            const hashTarget = document.getElementById(window.location.hash.slice(1));
+            if (hashTarget && scope.contains(hashTarget)) {
+                const dr = hashTarget.querySelector("details.books-drawer");
+                if (dr) dr.open = true;
+            }
+        }
     });
 
     // 4. Little Lạc Mascot Interactive Pose Switcher on /books/

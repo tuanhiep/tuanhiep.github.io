@@ -3,7 +3,7 @@ title: "Catalogue Livres — Vietnamese Waves™ & Technocrat Press"
 url: "/fr/books/"
 date: 2026-11-26
 summary: "Collection complète Vietnamese Waves™ (éditions françaises pour Noël 2026 et éditions anglaises bilingues avec audio synchronisé) ainsi que les monographies techniques Technocrat Press."
-description: "Découvrez les éditions bilingues français-vietnamien (Sortie Noël 2026) et anglais-vietnamien de Vietnamese Waves™, avec 34 extraits gratuits à lire, écouter et explorer (audio synchronisé, atlas et gamification)."
+description: "Découvrez les éditions bilingues français-vietnamien (Sortie Noël 2026) et anglais-vietnamien de Vietnamese Waves™, avec 32 extraits gratuits à lire, écouter et explorer (audio synchronisé, atlas et gamification)."
 cleanHub: true
 bookShelf: true
 layout: "about"
@@ -24,19 +24,19 @@ images:
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Éditions Bilingues &amp; Audio QR</p>
 <h1>Toute la Collection Vietnamese Waves™</h1>
 <p class="about-lede">
-Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</strong> (Sortie Noël 2026 sur Amazon.fr) et <strong>Anglais &amp; Vietnamien</strong> (n° 1 Amazon) — avec 34 extraits gratuits à lire, écouter, explorer dans leurs atlas et jouer en famille.
+Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</strong> (Sortie Noël 2026 sur Amazon.fr) et <strong>Anglais &amp; Vietnamien</strong> (n° 1 Amazon) — avec 32 extraits gratuits à lire, écouter, explorer dans leurs atlas et jouer en famille.
 </p>
 <div class="about-actions" aria-label="Liens rapides catalogue">
-<a href="/demo/" class="book-cta-primary">🎧 Écouter 34 extraits gratuits avec audio, atlas &amp; jeux</a>
+<a href="/demo/" class="book-cta-primary">🎧 Écouter 32 extraits gratuits avec audio, atlas &amp; jeux</a>
 <a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Page Auteur Amazon</a>
 <a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
 </div>
 </section>
 
 <div class="vw-shelf-tabs" role="group" aria-label="Filtrer les collections">
-<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Les Deux Étagères (12)</button>
+<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Les Deux Étagères (10)</button>
 <button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Français &amp; Tiếng Việt (5)</button>
-<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (7)</button>
+<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (5)</button>
 </div>
 
 <div class="vw-visual-shelf" aria-label="Aperçu visuel de la collection">
@@ -77,7 +77,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇬🇧</span> Étagère II · English &amp; Tiếng Việt</strong>
-<span class="vw-shelf-count-pill">7 Éditions Internationales · Amazon.com &amp; 2027</span>
+<span class="vw-shelf-count-pill">5 Éditions Internationales · Amazon.com &amp; 2027</span>
 </div>
 <a class="vw-shelf-jump" href="#editions-anglaises">Éditions anglaises ↓</a>
 </div>
@@ -102,14 +102,6 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <img src="/images/books/vietnamese-folklore-omnibus.jpg" alt="Omnibus EN" />
 <span class="vw-cover-cap"><b>Omnibus · 96 Tales</b><em class="is-tet">🎁 Early 2027</em></span>
 </a>
-<a class="vw-cover-tile" href="/books/vietnamese-kitchen-stories/">
-<img src="/images/books/vietnamese-kitchen-stories.jpg" alt="Vietnamese Kitchen Stories" />
-<span class="vw-cover-cap"><b>Kitchen · 25 Dishes</b><em class="is-tet">🍜 Spring 2027</em></span>
-</a>
-<a class="vw-cover-tile" href="/books/vietnamese-proverbs-cadao/">
-<img src="/images/books/vietnamese-proverbs-cadao.jpg" alt="Vietnamese Proverbs, Ca Dao" />
-<span class="vw-cover-cap"><b>Proverbs · Ca Dao</b><em class="is-tet">🎋 Summer 2027</em></span>
-</a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
 </div>
@@ -125,8 +117,8 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </article>
 <article class="atlas-arch" style="border-top-width: 3px;">
 <span class="book-badge">🗺️ Atlas Interactifs par Chapitre</span>
-<h3>Stratégie, Cuisine &amp; Métrique Poétique</h3>
-<p>Explorez cartes tactiques vectorielles, simulateurs culinaires et schémas de rimes <em>lục bát</em> directement dans votre compagnon web.</p>
+<h3>Cartes Stratégiques, Mythes &amp; Tons</h3>
+<p>Explorez des cartes tactiques vectorielles (Cổ Loa, Bạch Đằng), simulateurs de mythes créateurs, ateliers tonaux et planches encadrées d'or dans chaque chapitre.</p>
 </article>
 <article class="atlas-sov" style="border-top-width: 3px;">
 <span class="book-badge">🎮 Mini-Jeux Culturels</span>
@@ -160,10 +152,15 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-fr" id="editions-francaises">
+<details class="books-drawer">
+<summary class="books-drawer-summary">
+<div class="books-drawer-heading">
 <h2><span aria-hidden="true">🇫🇷</span> Éditions Françaises Amazon.fr (Français &amp; Vietnamien)</h2>
-<p class="books-intro">
-Quatre éditions conçues spécifiquement pour les lecteurs francophones — Volumes 1, 2 &amp; Méthode prêts pour Noël 2026, couronnés par le Volume 3 historique prévu pour le Nouvel An Lunaire 2027 (Tết).
-</p>
+<p class="books-drawer-sub">Cinq éditions conçues pour les lecteurs francophones — Volumes 1, 2 &amp; Méthode prêts pour Noël 2026, couronnés par le Volume 3 et l'Intégrale 2027.</p>
+</div>
+<span class="books-drawer-pill"><span class="is-closed-label">5 Éditions · Ouvrir ▾</span><span class="is-open-label">Réduire ▴</span></span>
+</summary>
+<div class="books-drawer-body">
 <div class="books-featured-grid">
 <article class="book-card">
 <div class="book-cover-wrap">
@@ -279,13 +276,20 @@ L'édition familiale de référence réunissant nos deux premiers volumes dans u
 </div>
 </article>
 </div>
+</div>
+</details>
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-en" id="editions-anglaises">
+<details class="books-drawer">
+<summary class="books-drawer-summary">
+<div class="books-drawer-heading">
 <h2><span aria-hidden="true">🪷</span> Éditions Anglaises Collector (Anglais &amp; Vietnamien)</h2>
-<p class="books-intro">
-La série originale <strong>English &amp; Vietnamese</strong> — dont le Volume 1 couronné #1 Amazon Best-Seller et le Volume 2 paru pour Thanksgiving 2026, prolongés par le lecteur gradué de Noël et le Volume 3 historique prévu pour le Têt 2027.
-</p>
+<p class="books-drawer-sub">La collection originale English &amp; Vietnamese publiée mondialement sur Amazon (Vol. 1–2 parus #1 Amazon, Méthode Noël 2026, Vol. 3 &amp; Omnibus 2027).</p>
+</div>
+<span class="books-drawer-pill"><span class="is-closed-label">5 Éditions · Ouvrir ▾</span><span class="is-open-label">Réduire ▴</span></span>
+</summary>
+<div class="books-drawer-body">
 <div class="books-featured-grid">
 <article class="book-card">
 <div class="book-cover-wrap">
@@ -385,43 +389,9 @@ La série originale <strong>English &amp; Vietnamese</strong> — dont le Volume
 </div>
 </div>
 </article>
-
-<article class="book-card">
-<div class="book-cover-wrap">
-<img src="/images/books/vietnamese-kitchen-stories.jpg" alt="Couverture Vietnamese Kitchen Stories" class="book-cover" loading="lazy" />
-</div>
-<div class="book-details">
-<div class="book-badge-row">
-<span class="book-badge book-badge-tet">🍜 Printemps 2027 · 25 Atlas Culinaires</span>
-<span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
-</div>
-<h3>Vietnamese Kitchen Stories</h3>
-<p class="book-subtitle">25 Plats Emblématiques, Histoire Culinaire &amp; 50 Pistes Audio (101 Phrases)</p>
-<div class="book-links">
-<a href="/books/vietnamese-kitchen-stories/" class="book-cta-primary">📖 Fiche &amp; Extraits</a>
-<a href="/demo/kitchen-stories/">🎧 Essayer Phở Bò</a>
 </div>
 </div>
-</article>
-
-<article class="book-card">
-<div class="book-cover-wrap">
-<img src="/images/books/vietnamese-proverbs-cadao.jpg" alt="Couverture Vietnamese Proverbs Ca Dao" class="book-cover" loading="lazy" />
-</div>
-<div class="book-details">
-<div class="book-badge-row">
-<span class="book-badge book-badge-tet">🎋 Été 2027 · 30 Atlas Poétiques</span>
-<span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
-</div>
-<h3>Vietnamese Proverbs, Ca Dao &amp; Folk Songs</h3>
-<p class="book-subtitle">30 Chapitres de Sagesse Orale, Lục Bát &amp; Chants Populaires (60 Pistes Audio)</p>
-<div class="book-links">
-<a href="/books/vietnamese-proverbs-cadao/" class="book-cta-primary">📖 Fiche &amp; Extraits</a>
-<a href="/demo/proverbs-cadao/">🎧 Essayer Chapitre 01</a>
-</div>
-</div>
-</article>
-</div>
+</details>
 </section>
 
 <div id="books-fr-catalog-waitlist">
@@ -429,10 +399,15 @@ La série originale <strong>English &amp; Vietnamese</strong> — dont le Volume
 </div>
 
 <section class="books-section books-tp-reserve" data-shelf-group="tp" id="technocrat-press-fr">
+<details class="books-drawer">
+<summary class="books-drawer-summary">
+<div class="books-drawer-heading">
 <h2><span aria-hidden="true">🏛️</span> Technocrat Press — Monographies d'Ingénierie &amp; IA Souveraine (2027)</h2>
-<p class="books-intro">
-Ouvrages techniques avancés en préparation pour 2027 — plusieurs chapitres préparatoires sont déjà publiés en libre accès sur ce site.
-</p>
+<p class="books-drawer-sub">Ouvrages techniques avancés en préparation pour 2027 — plusieurs chapitres préparatoires sont déjà publiés en libre accès sur ce site.</p>
+</div>
+<span class="books-drawer-pill"><span class="is-closed-label">3 Titres · Ouvrir ▾</span><span class="is-open-label">Réduire ▴</span></span>
+</summary>
+<div class="books-drawer-body">
 <div class="about-grid">
 <article>
 <span class="book-badge">En préparation · 2027</span>
@@ -453,5 +428,7 @@ Ouvrages techniques avancés en préparation pour 2027 — plusieurs chapitres p
 <p class="book-inline-links"><a href="/posts/sovereignty-gov/">Explorer Sovereign Governance →</a></p>
 </article>
 </div>
+</div>
+</details>
 </section>
 </div>

@@ -21,15 +21,15 @@ images:
 Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (live #1 Amazon Best Sellers) and <strong>French &amp; Vietnamese</strong> (launching Christmas 2026 on Amazon.fr) — with a book QR code for synced audio and an interactive Atlas in every chapter.
 </p>
 <div class="about-actions" aria-label="Shelf Quick Links">
-<a href="/demo/" class="book-cta-primary">🎧 Try 34 Free Audio, Atlas &amp; Gamify Previews</a>
+<a href="/demo/" class="book-cta-primary">🎧 Try 32 Free Audio, Atlas &amp; Gamify Previews</a>
 <a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Amazon Author Central</a>
 <a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
 </div>
 </section>
 
 <div class="vw-shelf-tabs" role="group" aria-label="Filter Vietnamese Waves shelves">
-<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Both Shelves (12)</button>
-<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (7)</button>
+<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Both Shelves (10)</button>
+<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (5)</button>
 <button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Français &amp; Tiếng Việt (5)</button>
 </div>
 
@@ -38,7 +38,7 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (l
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇬🇧</span> Shelf I · English &amp; Tiếng Việt</strong>
-<span class="vw-shelf-count-pill">7 Collector Editions · Amazon.com &amp; 2027 Roadmap</span>
+<span class="vw-shelf-count-pill">5 Collector Editions · Amazon.com &amp; 2027</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-en">Full specs &amp; audio demos ↓</a>
 </div>
@@ -62,14 +62,6 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (l
 <a class="vw-cover-tile" href="/books/vietnamese-omnibus/">
 <img src="/images/books/vietnamese-folklore-omnibus.jpg" alt="Vietnamese Folklore and Mythology Treasury Omnibus" />
 <span class="vw-cover-cap"><b>Omnibus · 96 Tales</b><em class="is-tet">🎁 Early 2027</em></span>
-</a>
-<a class="vw-cover-tile" href="/books/vietnamese-kitchen-stories/">
-<img src="/images/books/vietnamese-kitchen-stories.jpg" alt="Vietnamese Kitchen Stories" />
-<span class="vw-cover-cap"><b>Kitchen · 25 Dishes</b><em class="is-tet">🍜 Spring 2027</em></span>
-</a>
-<a class="vw-cover-tile" href="/books/vietnamese-proverbs-cadao/">
-<img src="/images/books/vietnamese-proverbs-cadao.jpg" alt="Vietnamese Proverbs, Ca Dao and Folk Songs" />
-<span class="vw-cover-cap"><b>Proverbs · Ca Dao</b><em class="is-tet">🎋 Summer 2027</em></span>
 </a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
@@ -120,8 +112,8 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (l
 </article>
 <article class="atlas-arch" style="border-top-width: 3px;">
 <span class="book-badge">🗺️ Interactive Chapter Atlases</span>
-<h3>Strategy, Culinary Physics &amp; Heritage Maps</h3>
-<p>Explore custom vector tactical maps (Cổ Loa, Bạch Đằng), bare-simmer culinary temperature labs, six-eight poetry rhyme diagrams, and golden-framed cultural illustrations inside every chapter.</p>
+<h3>Strategy, Myth &amp; Tone Discovery Maps</h3>
+<p>Explore custom vector tactical battlefields (Cổ Loa, Bạch Đằng), origin-myth cosmos sliders, tone-contrast drills, and golden-framed storybook art inside every chapter.</p>
 </article>
 <article class="atlas-sov" style="border-top-width: 3px;">
 <span class="book-badge">🎮 Cultural &amp; Knowledge Gamify</span>
@@ -155,10 +147,15 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (l
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-en" id="vietnamese-waves-en">
+<details class="books-drawer">
+<summary class="books-drawer-summary">
+<div class="books-drawer-heading">
 <h2><span aria-hidden="true">🪷</span> Vietnamese Waves™ — English &amp; Vietnamese Collector Editions</h2>
-<p class="books-intro">
-Full-color 6 × 9" collector volumes pairing literary English, clean modern Vietnamese, original storybook plates, and private sentence-synced EN+VI audio QR libraries.
-</p>
+<p class="books-drawer-sub">Full-color 6 × 9" collector volumes pairing literary English, clean modern Vietnamese, original storybook plates, and private sentence-synced EN+VI audio QR libraries.</p>
+</div>
+<span class="books-drawer-pill"><span class="is-closed-label">5 Volumes · Expand ▾</span><span class="is-open-label">Collapse ▴</span></span>
+</summary>
+<div class="books-drawer-body">
 <div class="books-featured-grid">
 <article class="book-card">
 <div class="book-cover-wrap">
@@ -276,60 +273,21 @@ Maximum heirloom value in a single gift volume combining Volumes I and II alongs
 </div>
 </div>
 </article>
-
-<article class="book-card">
-<div class="book-cover-wrap">
-<img src="/images/books/vietnamese-kitchen-stories.jpg" alt="Front cover of Vietnamese Kitchen Stories" class="book-cover" loading="lazy" />
-</div>
-<div class="book-details">
-<div class="book-badge-row">
-<span class="book-badge book-badge-tet">🍜 Coming Spring 2027 · 25 Cooking Atlases</span>
-<span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
-</div>
-<h3>Vietnamese Kitchen Stories</h3>
-<p class="book-subtitle">25 Classic Dishes, Ancestral Folklore &amp; Authentic Family Recipes (North · Central · Mekong)</p>
-<p class="book-specs">25 Dishes · Metric &amp; US Weights · Western Substitutions · 50 Synced Audio Tracks (101 Phrases) · 25 Cooking Atlases</p>
-<p class="book-desc">
-Cook with honesty and flavor precision: 85% practical kitchen specs + 15% verified culinary history, bare-simmer Physics Atlases, and spoken market Vietnamese.
-</p>
-<div class="book-links">
-<a href="/books/vietnamese-kitchen-stories/" class="book-cta-primary">📖 Kitchen Book &amp; Previews</a>
-<a href="/demo/kitchen-stories/">🎧 Try Phở Bò Preview</a>
-<a href="#books-en-waitlist">🔔 Spring 2027 Alert</a>
 </div>
 </div>
-</article>
-
-<article class="book-card">
-<div class="book-cover-wrap">
-<img src="/images/books/vietnamese-proverbs-cadao.jpg" alt="Front cover of Vietnamese Proverbs, Ca Dao and Folk Songs" class="book-cover" loading="lazy" />
-</div>
-<div class="book-details">
-<div class="book-badge-row">
-<span class="book-badge book-badge-tet">🎋 Coming Summer 2027 · 30 Poetry Atlases</span>
-<span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
-</div>
-<h3>Vietnamese Proverbs, Ca Dao &amp; Folk Songs</h3>
-<p class="book-subtitle">30 Thematic Chapters of Living Poetic Wisdom, Lullabies &amp; Rural Ballads</p>
-<p class="book-specs">30 Oral Heritage Chapters · Pre-1931 Primary Archives · 60 Synced Recitations · Lục Bát Rhythm Atlases · Gamify</p>
-<p class="book-desc">
-Step inside Vietnam's portable oral library—parental wisdom, village humor, monsoon weather lore, and lullabies brought alive with six-eight prosody diagrams and audio sync.
-</p>
-<div class="book-links">
-<a href="/books/vietnamese-proverbs-cadao/" class="book-cta-primary">📖 Ca Dao Book &amp; Previews</a>
-<a href="/demo/proverbs-cadao/">🎧 Try Chapter 01 Preview</a>
-<a href="#books-en-waitlist">🔔 Summer 2027 Alert</a>
-</div>
-</div>
-</article>
-</div>
+</details>
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-fr" id="vietnamese-waves-fr">
+<details class="books-drawer">
+<summary class="books-drawer-summary">
+<div class="books-drawer-heading">
 <h2><span aria-hidden="true">🇫🇷</span> Vietnamese Waves™ — French Collector Editions (Amazon.fr)</h2>
-<p class="books-intro">
-Native literary &amp; pedagogical French-Vietnamese editions crafted specifically for French-speaking readers, families, and learners — complete with France-calibrated phonetics and private FR+VI audio QR companions.
-</p>
+<p class="books-drawer-sub">Native literary &amp; pedagogical French-Vietnamese editions crafted specifically for French-speaking readers, families, and learners — complete with France-calibrated phonetics and private FR+VI audio QR companions.</p>
+</div>
+<span class="books-drawer-pill"><span class="is-closed-label">5 Volumes · Expand ▾</span><span class="is-open-label">Collapse ▴</span></span>
+</summary>
+<div class="books-drawer-body">
 <div class="books-featured-grid">
 <article class="book-card">
 <div class="book-cover-wrap">
@@ -443,6 +401,8 @@ French-Vietnamese collector adaptation of Volume 3 scheduled for <strong>Lunar N
 </div>
 </article>
 </div>
+</div>
+</details>
 </section>
 
 <div id="books-en-waitlist">
@@ -450,10 +410,15 @@ French-Vietnamese collector adaptation of Volume 3 scheduled for <strong>Lunar N
 </div>
 
 <section class="books-section books-tp-reserve" data-shelf-group="tp" id="technocrat-press-en">
+<details class="books-drawer">
+<summary class="books-drawer-summary">
+<div class="books-drawer-heading">
 <h2><span aria-hidden="true">🏛️</span> Technocrat Press — Engineering &amp; Sovereign AI Reserve (2027)</h2>
-<p class="books-intro">
-Forthcoming Systems Architecture &amp; GEM DBA doctoral monographs scheduled for 2027. Foundational chapters are already published live across the technical tracks of this site.
-</p>
+<p class="books-drawer-sub">Forthcoming Systems Architecture &amp; GEM DBA doctoral monographs scheduled for 2027. Foundational chapters are already published live across the technical tracks of this site.</p>
+</div>
+<span class="books-drawer-pill"><span class="is-closed-label">3 Titles · Expand ▾</span><span class="is-open-label">Collapse ▴</span></span>
+</summary>
+<div class="books-drawer-body">
 <div class="about-grid">
 <article>
 <span class="book-badge">In Production · 2027</span>
@@ -474,6 +439,8 @@ Forthcoming Systems Architecture &amp; GEM DBA doctoral monographs scheduled for
 <p class="book-inline-links"><a href="/posts/sovereignty-gov/">Explore Sovereign Governance Articles →</a></p>
 </article>
 </div>
+</div>
+</details>
 </section>
 
 <section class="about-crosslink" aria-label="Advisory and Speaking">
@@ -493,7 +460,7 @@ for enterprise architecture advisory, GEM DBA collaboration, or media/review inq
 Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</strong> (Noël 2026 sur Amazon.fr) et <strong>Anglais &amp; Vietnamien</strong> (n° 1 des ventes Amazon) — chacune enrichie d'un compagnon audio QR.
 </p>
 <div class="about-actions" aria-label="Liens rapides">
-<a href="/demo/" class="book-cta-primary">🎧 34 extraits gratuits avec audio, atlas et jeux</a>
+<a href="/demo/" class="book-cta-primary">🎧 32 extraits gratuits avec audio, atlas et jeux</a>
 <a href="/fr/books/">🇫🇷 Hub Catalogue Français (/fr/books/)</a>
 <a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Page Auteur Amazon</a>
 <a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
@@ -501,9 +468,9 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </section>
 
 <div class="vw-shelf-tabs" role="group" aria-label="Filtrer par collection">
-<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Les Deux Étagères (12)</button>
+<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Les Deux Étagères (10)</button>
 <button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Français &amp; Tiếng Việt (5)</button>
-<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (7)</button>
+<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (5)</button>
 </div>
 
 <div class="vw-visual-shelf" aria-label="Aperçu visuel Vietnamese Waves">
@@ -544,7 +511,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇬🇧</span> Étagère II · English &amp; Tiếng Việt</strong>
-<span class="vw-shelf-count-pill">7 Éditions Internationales · Amazon.com</span>
+<span class="vw-shelf-count-pill">5 Éditions Internationales · Amazon.com</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-en-frpanel">Éditions anglaises ↓</a>
 </div>
@@ -569,14 +536,6 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <img src="/images/books/vietnamese-folklore-omnibus.jpg" alt="Omnibus Vol I & II" />
 <span class="vw-cover-cap"><b>Omnibus · 96 Récits</b><em class="is-tet">🎁 Début 2027</em></span>
 </a>
-<a class="vw-cover-tile" href="/books/vietnamese-kitchen-stories/">
-<img src="/images/books/vietnamese-kitchen-stories.jpg" alt="Vietnamese Kitchen Stories" />
-<span class="vw-cover-cap"><b>Cuisine · 25 Plats</b><em class="is-tet">🍜 Printemps 2027</em></span>
-</a>
-<a class="vw-cover-tile" href="/books/vietnamese-proverbs-cadao/">
-<img src="/images/books/vietnamese-proverbs-cadao.jpg" alt="Vietnamese Proverbs and Ca Dao" />
-<span class="vw-cover-cap"><b>Ca Dao · 30 Ch.</b><em class="is-tet">🎋 Été 2027</em></span>
-</a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
 </div>
@@ -593,8 +552,8 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </article>
 <article class="atlas-arch" style="border-top-width: 3px;">
 <span class="book-badge">🗺️ Atlas Culturels &amp; Stratégiques</span>
-<h3>Cartes, Physique Culinaire &amp; Prosodie</h3>
-<p>Explorez des cartes tactiques vectorielles (Cổ Loa, Bạch Đằng), laboratoires de bouillon phở à 85–90 °C, schémas de rimes <em>lục bát</em> et planches encadrées d'or dans chaque chapitre.</p>
+<h3>Cartes Stratégiques, Mythes &amp; Tons</h3>
+<p>Explorez des cartes tactiques vectorielles (Cổ Loa, Bạch Đằng), simulateurs de mythes créateurs, ateliers tonaux et planches encadrées d'or dans chaque chapitre.</p>
 </article>
 <article class="atlas-sov" style="border-top-width: 3px;">
 <span class="book-badge">🎮 Gamification Culturelle &amp; Mémoire</span>
@@ -628,10 +587,15 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-fr" id="vietnamese-waves-fr-panel">
+<details class="books-drawer">
+<summary class="books-drawer-summary">
+<div class="books-drawer-heading">
 <h2><span aria-hidden="true">🇫🇷</span> Vietnamese Waves™ — Éditions Françaises (Amazon.fr · Noël 2026)</h2>
-<p class="books-intro">
-Trois éditions conçues sur mesure pour les lecteurs francophones : prose française littéraire, texte vietnamien intégral, glossaires calibrés pour l'oreille francophone et compagnons audio FR+VI privés par QR code.
-</p>
+<p class="books-drawer-sub">Éditions conçues sur mesure pour les lecteurs francophones : prose française littéraire, texte vietnamien intégral, glossaires phonétiques et compagnons audio FR+VI privés par QR code.</p>
+</div>
+<span class="books-drawer-pill"><span class="is-closed-label">5 Éditions · Ouvrir ▾</span><span class="is-open-label">Réduire ▴</span></span>
+</summary>
+<div class="books-drawer-body">
 <div class="books-featured-grid">
 <article class="book-card">
 <div class="book-cover-wrap">
@@ -743,13 +707,20 @@ Adaptation franco-vietnamienne du Volume 3 prévue pour le <strong>Nouvel An Lun
 </div>
 </article>
 </div>
+</div>
+</details>
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-en" id="vietnamese-waves-en-frpanel">
+<details class="books-drawer">
+<summary class="books-drawer-summary">
+<div class="books-drawer-heading">
 <h2><span aria-hidden="true">🪷</span> Vietnamese Waves™ — Éditions Anglaises (Anglais &amp; Vietnamien)</h2>
-<p class="books-intro">
-La trilogie et méthode originale en anglais et vietnamien publiées mondialement sur Amazon.
-</p>
+<p class="books-drawer-sub">La série originale en anglais et vietnamien publiée mondialement sur Amazon.</p>
+</div>
+<span class="books-drawer-pill"><span class="is-closed-label">5 Éditions · Ouvrir ▾</span><span class="is-open-label">Réduire ▴</span></span>
+</summary>
+<div class="books-drawer-body">
 <div class="books-featured-grid">
 <article class="book-card">
 <div class="book-cover-wrap">
@@ -849,43 +820,9 @@ La trilogie et méthode originale en anglais et vietnamien publiées mondialemen
 </div>
 </div>
 </article>
-
-<article class="book-card">
-<div class="book-cover-wrap">
-<img src="/images/books/vietnamese-kitchen-stories.jpg" alt="Couverture Vietnamese Kitchen Stories" class="book-cover" loading="lazy" />
-</div>
-<div class="book-details">
-<div class="book-badge-row">
-<span class="book-badge book-badge-tet">🍜 Printemps 2027 · 25 Atlas Culinaires</span>
-<span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
-</div>
-<h3>Vietnamese Kitchen Stories</h3>
-<p class="book-subtitle">25 Plats Emblématiques, Histoire Culinaire &amp; 50 Pistes Audio (101 Phrases)</p>
-<div class="book-links">
-<a href="/books/vietnamese-kitchen-stories/" class="book-cta-primary">📖 Fiche &amp; Extraits</a>
-<a href="/demo/kitchen-stories/">🎧 Essayer Phở Bò</a>
 </div>
 </div>
-</article>
-
-<article class="book-card">
-<div class="book-cover-wrap">
-<img src="/images/books/vietnamese-proverbs-cadao.jpg" alt="Couverture Vietnamese Proverbs Ca Dao" class="book-cover" loading="lazy" />
-</div>
-<div class="book-details">
-<div class="book-badge-row">
-<span class="book-badge book-badge-tet">🎋 Été 2027 · 30 Atlas Poétiques</span>
-<span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
-</div>
-<h3>Vietnamese Proverbs, Ca Dao &amp; Folk Songs</h3>
-<p class="book-subtitle">30 Chapitres de Sagesse Orale, Lục Bát &amp; Chants Populaires (60 Pistes Audio)</p>
-<div class="book-links">
-<a href="/books/vietnamese-proverbs-cadao/" class="book-cta-primary">📖 Fiche &amp; Extraits</a>
-<a href="/demo/proverbs-cadao/">🎧 Essayer Chapitre 01</a>
-</div>
-</div>
-</article>
-</div>
+</details>
 </section>
 
 <div id="books-fr-waitlist">
@@ -893,10 +830,15 @@ La trilogie et méthode originale en anglais et vietnamien publiées mondialemen
 </div>
 
 <section class="books-section books-tp-reserve" data-shelf-group="tp" id="technocrat-press-fr-panel">
+<details class="books-drawer">
+<summary class="books-drawer-summary">
+<div class="books-drawer-heading">
 <h2><span aria-hidden="true">🏛️</span> Technocrat Press — Ingénierie &amp; IA Souveraine (Réserve 2027)</h2>
-<p class="books-intro">
-Ouvrages techniques prévus pour 2027 — plusieurs chapitres préparatoires sont publiés directement dans les trois rubriques de ce site.
-</p>
+<p class="books-drawer-sub">Ouvrages techniques prévus pour 2027 — plusieurs chapitres préparatoires sont publiés directement dans les trois rubriques de ce site.</p>
+</div>
+<span class="books-drawer-pill"><span class="is-closed-label">3 Titres · Ouvrir ▾</span><span class="is-open-label">Réduire ▴</span></span>
+</summary>
+<div class="books-drawer-body">
 <div class="about-grid">
 <article>
 <span class="book-badge">En préparation · 2027</span>
@@ -917,6 +859,8 @@ Ouvrages techniques prévus pour 2027 — plusieurs chapitres préparatoires son
 <p class="book-inline-links"><a href="/posts/sovereignty-gov/">Explorer Sovereign Governance →</a></p>
 </article>
 </div>
+</div>
+</details>
 </section>
 
 <section class="about-crosslink" aria-label="Conférences, Conseil et Presse">
@@ -936,15 +880,15 @@ pour toute sollicitation en architecture d'entreprise ou collaboration GEM DBA, 
 Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 Amazon Best Seller) và <strong>Pháp–Việt</strong> (ra mắt Giáng Sinh 2026 trên Amazon.fr) — đi kèm kho audio đồng bộ từng câu qua mã QR.
 </p>
 <div class="about-actions" aria-label="Liên kết nhanh">
-<a href="/demo/" class="book-cta-primary">🎧 Thử 34 chương có Audio Đồng Bộ, Atlas &amp; Gamify</a>
+<a href="/demo/" class="book-cta-primary">🎧 Thử 32 chương có Audio Đồng Bộ, Atlas &amp; Gamify</a>
 <a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Trang Tác Giả Amazon</a>
 <a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
 </div>
 </section>
 
 <div class="vw-shelf-tabs" role="group" aria-label="Lọc theo kệ sách">
-<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Cả Hai Kệ Sách (12)</button>
-<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 Bộ Anh–Việt (7)</button>
+<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Cả Hai Kệ Sách (10)</button>
+<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 Bộ Anh–Việt (5)</button>
 <button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Bộ Pháp–Việt (5)</button>
 </div>
 
@@ -953,7 +897,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇬🇧</span> Kệ I · Song Ngữ Anh–Việt (EN+VI)</strong>
-<span class="vw-shelf-count-pill">7 Ấn Bản Sưu Tầm · Amazon.com</span>
+<span class="vw-shelf-count-pill">5 Ấn Bản Sưu Tầm · Amazon.com &amp; 2027</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-vi-en">Xem mô tả &amp; nghe thử ↓</a>
 </div>
@@ -977,14 +921,6 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 <a class="vw-cover-tile" href="/books/vietnamese-omnibus/">
 <img src="/images/books/vietnamese-folklore-omnibus.jpg" alt="Tuyển Tập Cổ Tích & Thần Thoại Omnibus" />
 <span class="vw-cover-cap"><b>Omnibus · 96 Truyện</b><em class="is-tet">🎁 Đầu 2027</em></span>
-</a>
-<a class="vw-cover-tile" href="/books/vietnamese-kitchen-stories/">
-<img src="/images/books/vietnamese-kitchen-stories.jpg" alt="Chuyện Bếp Việt Nam 25 Món Kinh Điển" />
-<span class="vw-cover-cap"><b>Ẩm Thực · 25 Món</b><em class="is-tet">🍜 Xuân 2027</em></span>
-</a>
-<a class="vw-cover-tile" href="/books/vietnamese-proverbs-cadao/">
-<img src="/images/books/vietnamese-proverbs-cadao.jpg" alt="Tục Ngữ Ca Dao & Dân Ca Việt Nam" />
-<span class="vw-cover-cap"><b>Ca Dao · 30 Chương</b><em class="is-tet">🎋 Hè 2027</em></span>
 </a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
@@ -1035,8 +971,8 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 </article>
 <article class="atlas-arch" style="border-top-width: 3px;">
 <span class="book-badge">🗺️ Atlas Tương Tác Từng Chương</span>
-<h3>Sa Bàn Lịch Sử, Vật Lý Nấu Ăn &amp; Vần Lục Bát</h3>
-<p>Khám phá sa bàn Cổ Loa – Bạch Đằng, đồ thị nhiệt độ ninh xương phở 85–90 °C, sơ đồ gieo vần <em>lục bát</em> và tranh minh họa khung vàng Đông Sơn ngay bên trong từng chương.</p>
+<h3>Sa Bàn Lịch Sử, Thần Thoại &amp; Thanh Điệu</h3>
+<p>Khám phá sa bàn Cổ Loa – Bạch Đằng, trục thần thoại lập quốc, mô hình luyện 6 thanh điệu và tranh minh họa khung vàng Đông Sơn ngay bên trong từng chương.</p>
 </article>
 <article class="atlas-sov" style="border-top-width: 3px;">
 <span class="book-badge">🎮 Gamification Văn Hóa &amp; Kiến Thức</span>
@@ -1070,10 +1006,15 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-en" id="vietnamese-waves-vi-en">
+<details class="books-drawer">
+<summary class="books-drawer-summary">
+<div class="books-drawer-heading">
 <h2><span aria-hidden="true">🪷</span> Vietnamese Waves™ — Bộ Sách Di Sản Song Ngữ Anh–Việt</h2>
-<p class="books-intro">
-Dòng sách sưu tầm khổ 6 × 9 inch in màu chuẩn 300 DPI kết hợp văn phong tiếng Anh giàu hình ảnh, bản gốc tiếng Việt trang trọng và kho audio đồng bộ từng câu.
-</p>
+<p class="books-drawer-sub">Dòng sách sưu tầm khổ 6 × 9 inch in màu chuẩn 300 DPI kết hợp văn phong tiếng Anh giàu hình ảnh, bản gốc tiếng Việt trang trọng và kho audio đồng bộ từng câu.</p>
+</div>
+<span class="books-drawer-pill"><span class="is-closed-label">5 Đầu Sách · Mở chi tiết ▾</span><span class="is-open-label">Thu gọn ▴</span></span>
+</summary>
+<div class="books-drawer-body">
 <div class="books-featured-grid">
 <article class="book-card">
 <div class="book-cover-wrap">
@@ -1175,52 +1116,21 @@ Dòng sách sưu tầm khổ 6 × 9 inch in màu chuẩn 300 DPI kết hợp vă
 </div>
 </div>
 </article>
-
-<article class="book-card">
-<div class="book-cover-wrap">
-<img src="/images/books/vietnamese-kitchen-stories.jpg" alt="Bìa sách Vietnamese Kitchen Stories" class="book-cover" loading="lazy" />
-</div>
-<div class="book-details">
-<div class="book-badge-row">
-<span class="book-badge book-badge-tet">🍜 Dự Kiến Xuân 2027 · 25 Sa Bàn Ẩm Thực</span>
-<span class="book-lang-tag">🇬🇧 Anh &amp; Việt</span>
-</div>
-<h3>Vietnamese Kitchen Stories</h3>
-<p class="book-subtitle">25 Món Ngon Gia Đình Ba Miền, Sử Liệu Ẩm Thực &amp; 50 Track Audio Gian Bếp</p>
-<p class="book-specs">25 Món Bắc–Trung–Nam · Cân gam &amp; cup · 101 Câu Tiếng Việt · 25 Sa bàn Bếp · Gamify</p>
-<div class="book-links">
-<a href="/vi/books/vietnamese-kitchen-stories/" class="book-cta-primary">📖 Xem Trang Sách</a>
-<a href="/demo/kitchen-stories/?lang=vi">🎧 Thử Preview Phở Bò</a>
 </div>
 </div>
-</article>
-
-<article class="book-card">
-<div class="book-cover-wrap">
-<img src="/images/books/vietnamese-proverbs-cadao.jpg" alt="Bìa sách Vietnamese Proverbs, Ca Dao &amp; Folk Songs" class="book-cover" loading="lazy" />
-</div>
-<div class="book-details">
-<div class="book-badge-row">
-<span class="book-badge book-badge-tet">🎋 Dự Kiến Hè 2027 · 30 Sa Bàn Thơ Lục Bát</span>
-<span class="book-lang-tag">🇬🇧 Anh &amp; Việt</span>
-</div>
-<h3>Vietnamese Proverbs, Ca Dao &amp; Folk Songs</h3>
-<p class="book-subtitle">30 Chương Ca Dao, Tục Ngữ, Hát Ru &amp; Dân Ca Ba Miền Kèm 60 Track Audio Ngâm Song Ngữ</p>
-<p class="book-specs">30 Chương Di Sản · Tư Liệu Trước 1931 · 60 Track Audio · 30 Sa bàn Nhịp Lục Bát · Gamify</p>
-<div class="book-links">
-<a href="/vi/books/vietnamese-proverbs-cadao/" class="book-cta-primary">📖 Xem Trang Sách</a>
-<a href="/demo/proverbs-cadao/?lang=vi">🎧 Thử Preview Chương 01</a>
-</div>
-</div>
-</article>
-</div>
+</details>
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-fr" id="vietnamese-waves-vi-fr">
-<h2><span aria-hidden="true">🇫🇷</span> Vietnamese Waves™ — Bộ Ấn Bản Tiếng Pháp (Amazon.fr · Releasing Christmas 2026)</h2>
-<p class="books-intro">
-Ba ấn phẩm chuyển ngữ văn học &amp; sư phạm tiếng Pháp bản địa dành cho thị trường châu Âu — giữ nguyên nguyên tác tiếng Việt kèm bảng phiên âm theo âm điệu tiếng Pháp và kho 252 file audio FR+VI.
-</p>
+<details class="books-drawer">
+<summary class="books-drawer-summary">
+<div class="books-drawer-heading">
+<h2><span aria-hidden="true">🇫🇷</span> Vietnamese Waves™ — Bộ Ấn Bản Tiếng Pháp (Amazon.fr · Noël 2026 &amp; 2027)</h2>
+<p class="books-drawer-sub">Các ấn phẩm chuyển ngữ văn học &amp; sư phạm tiếng Pháp bản địa dành cho thị trường châu Âu — giữ nguyên nguyên tác tiếng Việt kèm bảng phiên âm theo âm điệu tiếng Pháp và kho audio FR+VI.</p>
+</div>
+<span class="books-drawer-pill"><span class="is-closed-label">5 Đầu Sách · Mở chi tiết ▾</span><span class="is-open-label">Thu gọn ▴</span></span>
+</summary>
+<div class="books-drawer-body">
 <div class="books-featured-grid">
 <article class="book-card">
 <div class="book-cover-wrap">
@@ -1316,6 +1226,8 @@ Ba ấn phẩm chuyển ngữ văn học &amp; sư phạm tiếng Pháp bản đ
 </div>
 </article>
 </div>
+</div>
+</details>
 </section>
 
 <div id="books-vi-waitlist">
@@ -1323,10 +1235,15 @@ Ba ấn phẩm chuyển ngữ văn học &amp; sư phạm tiếng Pháp bản đ
 </div>
 
 <section class="books-section books-tp-reserve" data-shelf-group="tp" id="technocrat-press-vi">
+<details class="books-drawer">
+<summary class="books-drawer-summary">
+<div class="books-drawer-heading">
 <h2><span aria-hidden="true">🏛️</span> Technocrat Press — Dự Trù Chuyên Khảo Kỹ Trị (2027)</h2>
-<p class="books-intro">
-Các đầu sách kỹ nghệ hệ thống phân tán và AI chủ quyền dự kiến hoàn thiện năm 2027. Các bài nền tảng hiện đã đăng mở trên blog.
-</p>
+<p class="books-drawer-sub">Các đầu sách kỹ nghệ hệ thống phân tán và AI chủ quyền dự kiến hoàn thiện năm 2027. Các bài nền tảng hiện đã đăng mở trên blog.</p>
+</div>
+<span class="books-drawer-pill"><span class="is-closed-label">3 Chuyên Khảo · Mở chi tiết ▾</span><span class="is-open-label">Thu gọn ▴</span></span>
+</summary>
+<div class="books-drawer-body">
 <div class="about-grid">
 <article>
 <span class="book-badge">Đang biên soạn · 2027</span>
@@ -1347,6 +1264,8 @@ Các đầu sách kỹ nghệ hệ thống phân tán và AI chủ quyền dự 
 <p class="book-inline-links"><a href="/posts/sovereignty-gov/">Khám phá Sovereign Governance →</a></p>
 </article>
 </div>
+</div>
+</details>
 </section>
 
 <section class="about-crosslink" aria-label="Diễn Giả, Cố Vấn &amp; Hợp Tác">

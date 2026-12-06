@@ -67,35 +67,3 @@ editions:
       invitation: "Khám phá các vòng thành trong Atlas lịch sử, rồi đối chiếu với cách truyền thuyết kể về lòng tin và sự cảnh giác."
       full: "Ấn bản đầy đủ có bản đọc đồng bộ và Atlas lịch sử cho cả 30 chương."
       action: "Thử Atlas lịch sử"
-  kitchen-stories:
-    en:
-      heading: "Simmer clear marrow stock, master every dish, and hear 101 kitchen phrases"
-      invitation: "Try Dish 01 (Phở Bò Hà Nội) free: slide the bone-broth clarity simulator, hear synced EN+VI narration, and play the Kitchen Lego puzzle."
-      full: "Every copy unlocks 25 Cooking Atlases, 50 synced audio tracks, and honest Western grocery substitutions."
-      action: "Try Phở Bò Preview"
-    fr:
-      heading: "Maîtrisez la clarté du bouillon phở et 101 phrases de cuisine"
-      invitation: "Essayez le plat n° 1 (Phở Bò de Hanoï) : testez le simulateur de mijotage, l'audio synchronisé et les jeux interactifs."
-      full: "L'édition complète débloque 25 atlas culinaires et 50 pistes audio synchronisées."
-      action: "Essayer l'extrait Phở Bò"
-    vi:
-      heading: "Canh lửa liu riu chuẩn vị Phở Hà Nội và nghe 101 câu giao tiếp gian bếp"
-      invitation: "Thử ngay Món 01 (Phở Bò Hà Nội): kéo thanh nhiệt độ nấu nước dùng trong vắt, nghe audio đồng bộ từng câu và xếp tranh Lego."
-      full: "Trọn bộ sách mở khóa 25 Sa bàn Ẩm thực, 50 track audio chuẩn Bắc–Anh và mẹo thay thế nguyên liệu tại nước ngoài."
-      action: "Thử Preview Phở Bò"
-  proverbs-cadao:
-    en:
-      heading: "Feel the 6–8 hammock rhythm of Vietnamese proverbs and folk songs"
-      invitation: "Explore Chapter 01 (Công Cha Nghĩa Mẹ): compare classical 6–6 rhyme with 1897 Saigon folk variants, hear synced recitation, and test your memory."
-      full: "The complete treasury unlocks 30 Poetry Atlases, 60 EN+VI audio tracks, and family puzzle challenges."
-      action: "Try Ca Dao Preview"
-    fr:
-      heading: "Ressentez la cadence 6–8 des proverbes et chants populaires du Vietnam"
-      invitation: "Découvrez le chapitre 1 (Công Cha Nghĩa Mẹ) avec diagramme prosodique interactif, récitation synchronisée et mini-jeux."
-      full: "Le recueil complet offre 30 atlas poétiques et 60 pistes audio bilingues."
-      action: "Essayer l'extrait Ca Dao"
-    vi:
-      heading: "Lắng nghe nhịp sáu-tám đưa võng của ca dao, tục ngữ nghìn đời"
-      invitation: "Thử ngay Chương 01 (Công Cha Nghĩa Mẹ): đối chiếu vần chuẩn 6–6 và dị bản Nam Bộ 1897, nghe ngâm song ngữ và xếp câu Lục Bát."
-      full: "Trọn bộ mở khóa 30 Atlas Ca Dao, 60 track audio và trò chơi ghép vần cho cả gia đình."
-      action: "Thử Preview Ca Dao"
