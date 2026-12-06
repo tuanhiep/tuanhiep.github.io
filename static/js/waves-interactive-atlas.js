@@ -138,12 +138,13 @@
     // REUSABLE PRIMITIVE 1: Slider + Presets + Dynamic Cross-Section SVG
     // Used by Vol III 01, Vol III 07, Vol II 01, Vol I 01
     // ------------------------------------------------------------------
-    function mountThresholdEngine(stageEl, hudEl, badgeEl, lang, cfg) {
-        var state = Object.assign({}, cfg.initialState, { animating: false, timer: null });
+    function mountThresholdEngine(stageEl, hudEl, badgeEl, lang, cfg, step1) {
+        var state = Object.assign({}, cfg.initialState, { animating: false, timer: null, showArt: Boolean(step1) });
         var controls = window.WavesAtlasComponents.rangeControl(hudEl, {
             id: "wia-thresh-range", min: cfg.min, max: cfg.max, step: cfg.step
         }, function (value) {
             stopAnim();
+            state.showArt = false;
             state.val = value;
             render();
         });
@@ -160,24 +161,37 @@
 
         function render() {
             var out = cfg.compute(state, lang);
-            badgeEl.textContent = out.badge;
-            stageEl.innerHTML = out.svg;
+            var onArt = Boolean(step1 && state.showArt);
+            badgeEl.textContent = onArt ? step1.badge : out.badge;
+            stageEl.innerHTML = onArt ? step1.svg : out.svg;
 
-            var btnsHtml = cfg.buttons
-                ? '<div class="wia-btn-row">' +
-                  cfg.buttons(state, lang).map(function (b) {
-                      return '<button type="button" class="wia-btn ' + (b.cls || "") + '" data-wia-act="' + esc(b.act) + '">' + esc(b.label) + "</button>";
-                  }).join("") +
-                  "</div>"
-                : '<div class="wia-btn-row"></div>';
+            var artBtn = step1
+                ? '<button type="button" class="wia-btn' + (onArt ? " is-active" : "") + '" data-wia-art="1">' + esc(step1.btnLabel) + "</button>"
+                : "";
+            var labBtns = cfg.buttons
+                ? cfg.buttons(state, lang).map(function (b) {
+                    var cls = onArt ? String(b.cls || "").replace(/\bis-active\b/g, "").trim() : (b.cls || "");
+                    return '<button type="button" class="wia-btn ' + cls + '" data-wia-act="' + esc(b.act) + '">' + esc(b.label) + "</button>";
+                }).join("")
+                : "";
+            var btnsHtml = (artBtn || labBtns) ? '<div class="wia-btn-row">' + artBtn + labBtns + "</div>" : '<div class="wia-btn-row"></div>';
 
             controls.update(state.val, out.sliderLabel, out.sliderPill);
             syncRangeCSS(controls.input);
             details.innerHTML = btnsHtml + renderMetricsHtml(out.m1, out.m2) +
-                '<p class="wia-brief">' + out.brief + "</p>";
+                '<p class="wia-brief">' + (onArt ? step1.brief : out.brief) + "</p>";
 
+            var backArt = details.querySelector("[data-wia-art]");
+            if (backArt) {
+                backArt.addEventListener("click", function () {
+                    stopAnim();
+                    state.showArt = true;
+                    render();
+                });
+            }
             details.querySelectorAll("[data-wia-act]").forEach(function (btn) {
                 btn.addEventListener("click", function () {
+                    state.showArt = false;
                     cfg.onAction(btn.getAttribute("data-wia-act"), state, render, stopAnim);
                 });
             });
@@ -190,11 +204,12 @@
     // REUSABLE PRIMITIVE 2: Multi-Stage Vector Atlas + Posture Toggle
     // Used by Vol III 14, Vol III 26, Vol II 02, Vol II 25
     // ------------------------------------------------------------------
-    function mountStageMapEngine(stageEl, hudEl, badgeEl, lang, cfg) {
-        var state = Object.assign({}, cfg.initialState);
+    function mountStageMapEngine(stageEl, hudEl, badgeEl, lang, cfg, step1) {
+        var state = Object.assign({}, cfg.initialState, { showArt: Boolean(step1) });
         var controls = cfg.useSlider ? window.WavesAtlasComponents.rangeControl(hudEl, {
             id: "wia-map-range", min: 1, max: cfg.maxStage, step: 1
         }, function (value) {
+            state.showArt = false;
             state.stage = value;
             render();
         }) : null;
@@ -203,19 +218,25 @@
 
         function render() {
             var out = cfg.compute(state, lang);
-            badgeEl.textContent = out.badge;
-            stageEl.innerHTML = out.svg;
+            var onArt = Boolean(step1 && state.showArt);
+            badgeEl.textContent = onArt ? step1.badge : out.badge;
+            stageEl.innerHTML = onArt ? step1.svg : out.svg;
 
             var topControlHtml = "";
             if (controls) {
                 controls.update(state.stage, out.stageLabel, out.stagePill);
                 syncRangeCSS(controls.input);
             } else {
+                var stageBtns = (step1 ? [{ id: "__art__", label: step1.btnLabel, active: onArt }] : [])
+                    .concat(out.stageButtons.map(function (b) { return { id: b.id, label: b.label, active: !onArt && b.active }; }));
+                var pillTxt = step1
+                    ? (onArt ? "1 / " + (out.stageButtons.length + 1) : (state.stage + 1) + " / " + (out.stageButtons.length + 1))
+                    : out.stagePill;
                 topControlHtml =
                     '<div class="wia-control-group">' +
-                    '<div class="wia-label-row"><label>' + esc(out.stageLabel) + '</label><span class="wia-val-pill">' + esc(out.stagePill) + "</span></div>" +
+                    '<div class="wia-label-row"><label>' + esc(out.stageLabel) + '</label><span class="wia-val-pill">' + esc(pillTxt) + "</span></div>" +
                     '<div class="wia-btn-row" style="min-height:auto;">' +
-                    out.stageButtons.map(function (b) {
+                    stageBtns.map(function (b) {
                         return '<button type="button" class="wia-btn' + (b.active ? " is-active" : "") + '" data-wia-stage="' + b.id + '">' + esc(b.label) + "</button>";
                     }).join("") +
                     "</div>" +
@@ -224,21 +245,36 @@
 
             var togglesHtml =
                 '<div class="wia-btn-row">' +
+                (controls && step1 ? '<button type="button" class="wia-btn' + (onArt ? " is-active" : "") + '" data-wia-art="1">' + esc(step1.btnLabel) + "</button>" : "") +
                 out.toggles.map(function (t) {
                     return '<button type="button" class="wia-btn ' + (t.cls || "") + '" data-wia-tog="' + esc(t.id) + '">' + esc(t.label) + "</button>";
                 }).join("") +
                 "</div>";
 
-            details.innerHTML = topControlHtml + togglesHtml + renderMetricsHtml(out.m1, out.m2) + '<p class="wia-brief">' + out.brief + "</p>";
+            details.innerHTML = topControlHtml + togglesHtml + renderMetricsHtml(out.m1, out.m2) + '<p class="wia-brief">' + (onArt ? step1.brief : out.brief) + "</p>";
 
+            var artBtn = details.querySelector("[data-wia-art]");
+            if (artBtn) {
+                artBtn.addEventListener("click", function () {
+                    state.showArt = true;
+                    render();
+                });
+            }
             details.querySelectorAll("[data-wia-stage]").forEach(function (b) {
                 b.addEventListener("click", function () {
-                    state.stage = parseInt(b.getAttribute("data-wia-stage"), 10);
+                    var raw = b.getAttribute("data-wia-stage");
+                    if (raw === "__art__") {
+                        state.showArt = true;
+                    } else {
+                        state.showArt = false;
+                        state.stage = parseInt(raw, 10);
+                    }
                     render();
                 });
             });
             details.querySelectorAll("[data-wia-tog]").forEach(function (b) {
                 b.addEventListener("click", function () {
+                    state.showArt = false;
                     cfg.onToggle(b.getAttribute("data-wia-tog"), state);
                     render();
                 });
@@ -252,30 +288,45 @@
     // REUSABLE PRIMITIVE 3: Choice / Offer / Craft Paradox Simulator
     // Used by Vol I 30 (Bờm), Vol I 39 (Rope), Vol I 41 (Ducks), Vol II 05 (Bánh Chưng)
     // ------------------------------------------------------------------
-    function mountTradeoffEngine(stageEl, hudEl, badgeEl, lang, cfg) {
-        var state = { idx: cfg.defaultIdx || 0, detailMode: false };
+    function mountTradeoffEngine(stageEl, hudEl, badgeEl, lang, cfg, step1) {
+        var state = { idx: cfg.defaultIdx || 0, detailMode: false, showArt: Boolean(step1) };
 
         function render() {
             var out = cfg.compute(state, lang);
-            badgeEl.textContent = out.badge;
-            stageEl.innerHTML = out.svg;
+            var onArt = Boolean(step1 && state.showArt);
+            badgeEl.textContent = onArt ? step1.badge : out.badge;
+            stageEl.innerHTML = onArt ? step1.svg : out.svg;
+            var totalSteps = out.choices.length + (step1 ? 1 : 0);
+            var pillTxt = step1
+                ? (onArt ? "1 / " + totalSteps : (state.idx + 2) + " / " + totalSteps)
+                : out.pill;
 
             hudEl.innerHTML =
                 '<div class="wia-control-group">' +
-                '<div class="wia-label-row"><label>' + esc(out.controlTitle) + '</label><span class="wia-val-pill">' + esc(out.pill) + "</span></div>" +
+                '<div class="wia-label-row"><label>' + esc(out.controlTitle) + '</label><span class="wia-val-pill">' + esc(pillTxt) + "</span></div>" +
                 "</div>" +
                 '<div class="wia-btn-row">' +
+                (step1 ? '<button type="button" class="wia-btn' + (onArt ? " is-active" : "") + '" data-wia-art="1">' + esc(step1.btnLabel) + "</button>" : "") +
                 out.choices.map(function (c, i) {
-                    return '<button type="button" class="wia-btn' + (state.idx === i ? (c.danger ? " is-action" : " is-active") : "") + '" data-wia-idx="' + i + '">' + esc(c.label) + "</button>";
+                    var activeCls = !onArt && state.idx === i ? (c.danger ? " is-action" : " is-active") : "";
+                    return '<button type="button" class="wia-btn' + activeCls + '" data-wia-idx="' + i + '">' + esc(c.label) + "</button>";
                 }).join("") +
-                (out.extraToggle ? '<button type="button" class="wia-btn' + (state.detailMode ? " is-active" : "") + '" data-wia-detail="1">' + esc(out.extraToggle) + "</button>" : "") +
+                (out.extraToggle ? '<button type="button" class="wia-btn' + (!onArt && state.detailMode ? " is-active" : "") + '" data-wia-detail="1">' + esc(out.extraToggle) + "</button>" : "") +
                 "</div>" +
                 (out.m1 && out.m2 ? renderMetricsHtml(out.m1, out.m2) : "") +
-                '<p class="wia-brief">' + out.brief + "</p>";
+                '<p class="wia-brief">' + (onArt ? step1.brief : out.brief) + "</p>";
 
+            var artBtn = hudEl.querySelector("[data-wia-art]");
+            if (artBtn) {
+                artBtn.addEventListener("click", function () {
+                    state.showArt = true;
+                    render();
+                });
+            }
             hudEl.querySelectorAll("[data-wia-idx]").forEach(function (b) {
                 b.addEventListener("click", function () {
                     var hadFocus = document.activeElement === b;
+                    state.showArt = false;
                     state.idx = parseInt(b.getAttribute("data-wia-idx"), 10);
                     render();
                     if (hadFocus) {
@@ -286,6 +337,7 @@
             var extraBtn = hudEl.querySelector("[data-wia-detail]");
             if (extraBtn) {
                 extraBtn.addEventListener("click", function () {
+                    state.showArt = false;
                     state.detailMode = !state.detailMode;
                     render();
                 });
@@ -1502,57 +1554,36 @@
         return "";
     }
 
-    function mountStoryIntro(stageHost, hudEl, badgeEl, ctx, meta, enterLab) {
+    function buildStep1ArtSpec(ctx, meta) {
         var artUrl = resolveStoryArtSrc(ctx);
         if (!artUrl || !window.WavesAtlasComponents || typeof window.WavesAtlasComponents.framedScene !== "function") {
-            enterLab(false);
-            return;
+            return null;
         }
         var h1 = ctx.shell && ctx.shell.querySelector(".va-hero h1");
         var sub = ctx.shell && ctx.shell.querySelector(".va-meta");
         var storyTitle = h1 ? h1.textContent.trim() : meta.title;
         var storyLead = sub ? sub.textContent.trim() : "";
-
-        badgeEl.textContent = tr(ctx.lang, "🖼️ Original Art · With Little Lạc", "🖼️ Illustration Originale · Little Lạc", "🖼️ Tranh Màu Gốc · Cùng Little Lạc");
-        stageHost.innerHTML = window.WavesAtlasComponents.framedScene({
-            label: storyTitle + " — Full Original Illustration",
-            topPill: storyTitle.slice(0, 48),
-            footerNote: tr(ctx.lang, "Original Full-Scene Illustration · Uncropped", "Illustration Originale Complète · Couleurs 300 DPI", "Tranh Màu Gốc Toàn Cảnh · Không Cắt Xén"),
-            frames: [
-                {
-                    shape: "rect",
-                    x: 98,
-                    y: 47,
-                    w: 444,
-                    h: 296,
-                    src: artUrl,
-                    fx: 50,
-                    fy: 50,
-                    zoom: 1.0,
-                    aspectRatio: 1.5,
-                    accent: "gold"
-                }
-            ]
-        });
-
-        var leadHtml = storyLead
-            ? "<strong>" + esc(storyTitle) + "</strong> — " + esc(storyLead) + tr(ctx.lang,
-                " Enjoy the full illustrated scene first with Little Lạc, then open the interactive lab to explore every turn of the tale.",
-                " Admirez d’abord la scène complète avec Little Lạc, puis ouvrez l’atelier interactif pour explorer chaque détail.",
-                " Cùng Little Lạc thưởng thức trọn bức tranh màu gốc trước, rồi bấm vào bản đồ tương tác khám phá từng chi tiết truyện.")
-            : "<strong>" + esc(storyTitle) + "</strong> — " + tr(ctx.lang,
-                "Take in the complete illustration with Little Lạc before stepping into the interactive exploration.",
-                "Découvrez la scène complète avec Little Lạc avant de passer à l’exploration interactive.",
-                "Xem trọn tranh gốc cùng Little Lạc trước khi khám phá các tình tiết tương tác.");
-
-        hudEl.innerHTML =
-            '<div class="wia-brief">' + leadHtml + "</div>" +
-            '<div class="wia-btn-row"><button type="button" class="wia-btn is-active" data-wia-enter>' +
-            tr(ctx.lang, "🗺️ Explore Interactive Lab →", "🗺️ Explorer l’Atlas Interactif →", "🗺️ Mở Tương Tác Truyện →") +
-            "</button></div>";
-        hudEl.querySelector("[data-wia-enter]").addEventListener("click", function () {
-            enterLab(true);
-        });
+        return {
+            badge: tr(ctx.lang, "🖼️ Step 1 · Original Art", "🖼️ Étape 1 · Illustration Originale", "🖼️ Bước 1 · Tranh Màu Gốc"),
+            btnLabel: tr(ctx.lang, "🖼️ Step 1 · Full Scene", "🖼️ Étape 1 · Scène complète", "🖼️ Bước 1 · Tranh gốc"),
+            svg: window.WavesAtlasComponents.framedScene({
+                label: storyTitle + " — Full Original Illustration",
+                topPill: storyTitle.slice(0, 48),
+                footerNote: tr(ctx.lang, "Original Full-Scene Illustration · Uncropped", "Illustration Originale Complète · Couleurs 300 DPI", "Tranh Màu Gốc Toàn Cảnh · Không Cắt Xén"),
+                frames: [
+                    { shape: "rect", x: 98, y: 47, w: 444, h: 296, src: artUrl, fx: 50, fy: 50, zoom: 1.0, aspectRatio: 1.5, accent: "gold" }
+                ]
+            }),
+            brief: storyLead
+                ? "<strong>" + esc(storyTitle) + "</strong> — " + esc(storyLead) + tr(ctx.lang,
+                    " Enjoy the full illustrated scene first with Little Lạc, then step through the interactive controls above.",
+                    " Admirez d’abord la scène complète avec Little Lạc, puis explorez les étapes suivantes ci-dessus.",
+                    " Cùng Little Lạc ngắm trọn bức tranh màu gốc trước, rồi chạm các bước phía trên để khám phá.")
+                : "<strong>" + esc(storyTitle) + "</strong> — " + tr(ctx.lang,
+                    "Take in the complete illustration with Little Lạc, then explore the next interactive steps above.",
+                    "Découvrez la scène complète avec Little Lạc puis parcourez les étapes suivantes ci-dessus.",
+                    "Ngắm trọn tranh gốc cùng Little Lạc trước khi khám phá các bước tương tác phía trên.")
+        };
     }
 
     function initAtlasStudio() {
@@ -1615,31 +1646,15 @@
             });
         });
 
-        // Dispatch reusable primitive engine with Step 0 Original Art + Little Lạc scene
+        // Unified single-frame flow: Step 1 = Full Original Art, Steps 2+ = Deep Interactive Lab
         var stageHost = card.querySelector(".wia-svg-host");
         var badgeEl = card.querySelector(".wia-stage-badge");
         var hudEl = card.querySelector(".wia-hud");
+        var step1 = buildStep1ArtSpec(ctx, meta);
 
-        function mountLab(withBackBtn) {
-            if (spec.type === "threshold") mountThresholdEngine(stageHost, hudEl, badgeEl, ctx.lang, spec);
-            else if (spec.type === "stage_map") mountStageMapEngine(stageHost, hudEl, badgeEl, ctx.lang, spec);
-            else if (spec.type === "tradeoff") mountTradeoffEngine(stageHost, hudEl, badgeEl, ctx.lang, spec);
-            if (withBackBtn && resolveStoryArtSrc(ctx)) {
-                var backRow = document.createElement("div");
-                backRow.className = "wia-intro-back";
-                var backBtn = document.createElement("button");
-                backBtn.type = "button";
-                backBtn.className = "wia-btn";
-                backBtn.textContent = tr(ctx.lang, "🖼️ Back to Full Illustration", "🖼️ Revoir l’Illustration Complète", "🖼️ Xem Lại Tranh Gốc");
-                backBtn.addEventListener("click", function () {
-                    mountStoryIntro(stageHost, hudEl, badgeEl, ctx, meta, mountLab);
-                });
-                backRow.appendChild(backBtn);
-                hudEl.appendChild(backRow);
-            }
-        }
-
-        mountStoryIntro(stageHost, hudEl, badgeEl, ctx, meta, mountLab);
+        if (spec.type === "threshold") mountThresholdEngine(stageHost, hudEl, badgeEl, ctx.lang, spec, step1);
+        else if (spec.type === "stage_map") mountStageMapEngine(stageHost, hudEl, badgeEl, ctx.lang, spec, step1);
+        else if (spec.type === "tradeoff") mountTradeoffEngine(stageHost, hudEl, badgeEl, ctx.lang, spec, step1);
 
         // Render Wisdom/Dilemma tab
         var qPrompt = card.querySelector(".wia-quiz-prompt");
