@@ -493,7 +493,10 @@
     function pickCelebrationLesson(key, lang, rng, ctxMeta) {
         var entry = STORY_ART_MAP[key];
         var l = (lang === "fr" || lang === "vi") ? lang : "en";
-        var mainMsg = (entry && entry.lesson && entry.lesson[l]) || "";
+        var richMap = (typeof window !== "undefined" && window.WAVES_GAMIFY_LESSONS) ? window.WAVES_GAMIFY_LESSONS : null;
+        var mainMsg = (entry && entry.lesson && entry.lesson[l]) ||
+            (richMap && richMap[key] && richMap[key][l]) ||
+            "";
         if (!mainMsg && key) {
             var vol = key.split(":")[0];
             var volLesson = (VAULT_BOOK_LESSONS[vol] && VAULT_BOOK_LESSONS[vol][l]) || VAULT_BOOK_LESSONS.vol1[l];
@@ -507,6 +510,16 @@
             storyLesson: mainMsg,
             encouragement: bonus
         };
+    }
+
+    function hasUnitGame(kind, unit) {
+        var k = String(kind || "").replace(/f$/, "").toLowerCase();
+        var num = parseInt(unit, 10) || 0;
+        if (k === "vt") return num >= 1 && num <= 60;
+        if (k === "vm") return num >= 1 && num <= 36;
+        if (k === "va") return num >= 1 && num <= 30;
+        if (k === "vh") return num >= 1 && num <= 24;
+        return false;
     }
 
     function triggerCompanionCheer(shell, lang, message) {
@@ -942,6 +955,7 @@
         isSolvedOrder: isSolvedOrder,
         extractPassage: extractPassage,
         pickCelebrationLesson: pickCelebrationLesson,
+        hasUnitGame: hasUnitGame,
         mount: mount
     });
 
