@@ -350,7 +350,7 @@
             artUrl = "/images/story-art/learn/" + lesson + ".jpg";
         } else if (/^\/vhf?\//.test(path)) {
             key = "vol3:" + lesson; vol = "vol3";
-            if (lessonNum >= 1 && lessonNum <= 15) {
+            if (lessonNum >= 1 && lessonNum <= 24) {
                 artUrl = "/images/story-art/vol3/" + lesson + ".jpg";
             } else {
                 artUrl = isFr ? "/images/books/vietnamese-heroes-epics-fr.jpg" : "/images/books/vietnamese-heroes-epics.jpg";
