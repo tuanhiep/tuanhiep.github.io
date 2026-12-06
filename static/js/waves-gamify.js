@@ -350,12 +350,7 @@
             artUrl = "/images/story-art/learn/" + lesson + ".jpg";
         } else if (/^\/vhf?\//.test(path)) {
             key = "vol3:" + lesson; vol = "vol3";
-            if (lessonNum >= 1 && lessonNum <= 24) {
-                artUrl = "/images/story-art/vol3/" + lesson + ".jpg";
-            } else {
-                artUrl = isFr ? "/images/books/vietnamese-heroes-epics-fr.jpg" : "/images/books/vietnamese-heroes-epics.jpg";
-                isAspectWide = false;
-            }
+            artUrl = "/images/story-art/vol3/" + lesson + ".jpg";
         } else if (/^\/vk\//.test(path)) {
             key = "kitchen:" + lesson; vol = "kitchen";
             artUrl = "/images/books/vietnamese-kitchen-stories.jpg";
@@ -518,7 +513,7 @@
         if (k === "vt") return num >= 1 && num <= 60;
         if (k === "vm") return num >= 1 && num <= 36;
         if (k === "va") return num >= 1 && num <= 30;
-        if (k === "vh") return num >= 1 && num <= 24;
+        if (k === "vh") return num >= 1 && num <= 30;
         return false;
     }
 
