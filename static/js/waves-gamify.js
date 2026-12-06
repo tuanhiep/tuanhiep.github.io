@@ -180,7 +180,7 @@
         en: {
             btnPlay: "🎮 Play",
             btnTitle: "Play story games (Picture Lego & Sentence Order)",
-            kicker: "🎮 Interactive Story Studio · Zero-Quota Puzzles",
+            kicker: "🎮 Interactive Story Studio · Learn Through Play",
             title: "Play & Remember the Story",
             tabLego: "🧩 Picture Lego",
             tabSeq: "📜 Order Sentences",
@@ -209,7 +209,7 @@
             tileLabel: function (pos, total, selected) {
                 return "Puzzle block " + (pos + 1) + " of " + total + (selected ? " (selected for swap)" : "");
             },
-            footLeft: "Vietnamese Waves™ Gamify · Pure Algorithmic Play",
+            footLeft: "Vietnamese Waves™ Gamify · Learn Through Play",
             footRight: "Complete either puzzle to unlock Little Lạc's Hoan Hô celebration!"
         },
         fr: {
@@ -244,7 +244,7 @@
             tileLabel: function (pos, total, selected) {
                 return "Bloc " + (pos + 1) + " sur " + total + (selected ? " (sélectionné)" : "");
             },
-            footLeft: "Vietnamese Waves™ Gamify · Jeux Algorithmiques",
+            footLeft: "Vietnamese Waves™ Gamify · Apprendre en Jouant",
             footRight: "Terminez un jeu pour fêter la victoire avec Little Lạc !"
         },
         vi: {
@@ -279,7 +279,7 @@
             tileLabel: function (pos, total, selected) {
                 return "Mảnh ghép " + (pos + 1) + "/" + total + (selected ? " (đang chọn)" : "");
             },
-            footLeft: "Vietnamese Waves™ Gamify · Thuật Toán Nhẹ Mượt",
+            footLeft: "Vietnamese Waves™ Gamify · Học Mà Chơi",
             footRight: "Hoàn thành trò chơi để cùng Bé Lạc tung hoa chúc mừng!"
         }
     };
