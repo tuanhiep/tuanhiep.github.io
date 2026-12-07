@@ -1571,6 +1571,12 @@
         return "";
     }
 
+    function formatScenePill(rawTitle) {
+        var clean = String(rawTitle || "").replace(/\s*\([^)]*\)\s*$/, "").replace(/\s+/g, " ").trim();
+        if (clean.length <= 48) return clean;
+        return clean.slice(0, 45).replace(/\s+\S*$/, "") + "…";
+    }
+
     function buildStep1ArtSpec(ctx, meta) {
         var artUrl = resolveStoryArtSrc(ctx);
         if (!artUrl || !window.WavesAtlasComponents || typeof window.WavesAtlasComponents.framedScene !== "function") {
@@ -1585,7 +1591,7 @@
             btnLabel: tr(ctx.lang, "🖼️ Step 1 · Full Scene", "🖼️ Étape 1 · Scène complète", "🖼️ Bước 1 · Tranh gốc"),
             svg: window.WavesAtlasComponents.framedScene({
                 label: storyTitle + " — Full Original Illustration",
-                topPill: storyTitle.slice(0, 48),
+                topPill: formatScenePill(storyTitle),
                 footerNote: "",
                 sceneHeight: 464,
                 frames: [
