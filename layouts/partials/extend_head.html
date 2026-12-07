@@ -2185,6 +2185,53 @@
         white-space: nowrap;
     }
 
+    .va-voice-cluster {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.38rem;
+        align-items: center;
+    }
+
+    .va-region-pills {
+        display: inline-flex;
+        align-items: center;
+        padding: 2px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: var(--code-bg);
+        gap: 2px;
+    }
+
+    .va-toolbar .va-region-pills .va-btn {
+        min-height: 38px;
+        border: 0;
+        background: transparent;
+        padding: 0.25rem 0.62rem;
+    }
+
+    .va-toolbar .va-region-pills .va-btn.is-active,
+    .va-toolbar .va-region-pills .va-btn[aria-pressed="true"] {
+        background: var(--primary);
+        color: var(--theme);
+    }
+
+    .va-vi-select {
+        appearance: auto;
+        max-width: 100%;
+        padding-inline: 0.68rem 0.45rem;
+        font-weight: 500;
+    }
+
+    .va-vi-select.is-active {
+        border-color: var(--primary);
+        background: var(--code-bg);
+        font-weight: 600;
+    }
+
+    .va-toolbar [hidden] {
+        display: none !important;
+    }
+
     .va-toolbar > .va-rate-controls {
         margin-inline-start: auto;
     }
@@ -2913,6 +2960,8 @@ document.addEventListener("DOMContentLoaded", function () {
         } catch (e) {}
     }
 
+    const regionBtns = Array.from(shell.querySelectorAll("[data-va-region-btn]"));
+    const viSelect = shell.querySelector("[data-va-vi-select]");
     const voiceBtns = Array.from(shell.querySelectorAll("[data-va-voice]"));
     const rateBtns = Array.from(shell.querySelectorAll("[data-va-rate]"));
     const followBtn = shell.querySelector("[data-va-follow]");
@@ -2926,7 +2975,7 @@ document.addEventListener("DOMContentLoaded", function () {
     );
 
     if (toolbar && cueNodes.length && !toolbar.querySelector("[data-va-loop]")) {
-        const voiceGroup = voiceBtns[0]?.closest(".va-group");
+        const voiceAnchor = voiceBtns[0]?.closest(".va-voice-cluster") || voiceBtns[0]?.closest(".va-group");
         const rateGroup = rateBtns[0]?.closest(".va-group");
         if (rateGroup) rateGroup.classList.add("va-rate-controls");
 
@@ -2941,7 +2990,7 @@ document.addEventListener("DOMContentLoaded", function () {
             '<button type="button" class="va-btn" data-va-hide="en" aria-pressed="false" title="Blur English text to test recall (tap blurred line to reveal)">👁️ Hide EN</button>' +
             '<button type="button" class="va-btn" data-va-hide="vi" aria-pressed="false" title="Blur Vietnamese text to test recall (tap blurred line to reveal)">👁️ Hide VI</button>'
         );
-        if (voiceGroup) voiceGroup.after(hideGroup);
+        if (voiceAnchor) voiceAnchor.after(hideGroup);
         else toolbar.prepend(hideGroup);
 
         const listeningControls = (followBtn || chainBtn)?.closest(".va-group") || document.createElement("div");
@@ -3188,6 +3237,65 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
+    const VOICE_PREF_KEY = "vw_preferred_vi_voice_v1";
+    const VI_VOICE_SET = new Set(["vi", "female", "male", "south_female", "south_male"]);
+
+    function isVietnameseVoice(v) {
+        return Boolean(v && (VI_VOICE_SET.has(v) || /^vi_/.test(v)));
+    }
+
+    function getVoiceTarget(vKey) {
+        const btn = voiceBtns.find(function (b) {
+            return b.getAttribute("data-va-voice") === vKey;
+        });
+        if (btn) {
+            return {
+                voiceKey: vKey,
+                src: btn.getAttribute("data-src"),
+                region: btn.getAttribute("data-va-region") || "",
+                gender: btn.getAttribute("data-va-gender") || "",
+                button: btn
+            };
+        }
+        if (viSelect) {
+            const opt = Array.from(viSelect.options).find(function (o) {
+                return o.value === vKey;
+            });
+            if (opt) {
+                return {
+                    voiceKey: vKey,
+                    src: opt.getAttribute("data-src"),
+                    region: opt.getAttribute("data-va-region") || "",
+                    gender: opt.getAttribute("data-va-gender") || "",
+                    option: opt
+                };
+            }
+        }
+        return null;
+    }
+
+    function getPreferredViVoice() {
+        try {
+            const saved = localStorage.getItem(VOICE_PREF_KEY);
+            if (saved && isVietnameseVoice(saved) && getVoiceTarget(saved)) return saved;
+        } catch (err) {}
+        return null;
+    }
+
+    function savePreferredViVoice(vKey) {
+        if (!isVietnameseVoice(vKey)) return;
+        try { localStorage.setItem(VOICE_PREF_KEY, vKey); } catch (err) {}
+    }
+
+    function resolveVoiceKey(requested) {
+        if (!requested) return activeVoice;
+        if (requested === "vi") {
+            if (isVietnameseVoice(activeVoice) && getVoiceTarget(activeVoice)) return activeVoice;
+            if (viSelect && viSelect.value && getVoiceTarget(viSelect.value)) return viSelect.value;
+        }
+        return requested;
+    }
+
     let activeVoice = (voiceBtns[0] && voiceBtns[0].getAttribute("data-va-voice")) || "female";
     let activeRate = 1.0;
     let autoFollow = true;
@@ -3203,7 +3311,8 @@ document.addEventListener("DOMContentLoaded", function () {
     const prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     function getCueRanges(voiceKey) {
-        return timings[voiceKey || activeVoice] || {};
+        const resolved = resolveVoiceKey(voiceKey);
+        return timings[resolved] || {};
     }
 
     function scrollCueSafely(el) {
@@ -3406,9 +3515,10 @@ document.addEventListener("DOMContentLoaded", function () {
     shell.addEventListener("va:atlas-listen", function (event) {
         const detail = typeof event.detail === "string" ? { cue: event.detail } : event.detail;
         if (!detail) return;
-        const range = getCueRanges(detail.voice)[detail.cue];
+        const targetVoice = resolveVoiceKey(detail.voice);
+        const range = getCueRanges(targetVoice)[detail.cue];
         if (!range) return;
-        if (detail.voice && detail.voice !== activeVoice) switchVoice(detail.voice, range[0], true, range[1]);
+        if (targetVoice && targetVoice !== activeVoice) switchVoice(targetVoice, range[0], true, range[1]);
         else seekToTime(range[0], true, range[1]);
     });
     shell.addEventListener("va:atlas-stop", stopAtlasClip);
@@ -3428,41 +3538,121 @@ document.addEventListener("DOMContentLoaded", function () {
         checkAtlasClip();
     });
 
-    function switchVoice(nextVoice, targetTime, autoPlay, clipEnd = null) {
-        const btn = voiceBtns.find(function (b) {
-            return b.getAttribute("data-va-voice") === nextVoice;
-        });
-        if (!btn) return false;
-        const nextSrc = btn.getAttribute("data-src");
-        if (!nextSrc) return false;
-
-        activeVoice = nextVoice;
-        if (loopLine) {
-            const nextRanges = getCueRanges(nextVoice);
-            if (loopCueId && nextRanges[loopCueId]) {
-                loopVoice = nextVoice;
-            } else {
-                loopCueId = null;
-                loopVoice = nextVoice;
-            }
+    function syncVoiceControlsUI() {
+        const activeTarget = getVoiceTarget(activeVoice);
+        const activeRegion = (activeTarget && activeTarget.region) || "north";
+        if (regionBtns.length) {
+            regionBtns.forEach(function (rb) {
+                const on = rb.getAttribute("data-va-region-btn") === activeRegion;
+                rb.classList.toggle("is-active", on);
+                rb.setAttribute("aria-pressed", on ? "true" : "false");
+            });
+            voiceBtns.forEach(function (b) {
+                const bReg = b.getAttribute("data-va-region");
+                if (bReg) b.hidden = bReg !== activeRegion;
+            });
         }
         voiceBtns.forEach(function (b) {
-            const on = b === btn;
+            const vAttr = b.getAttribute("data-va-voice");
+            const on = vAttr === "vi" ? isVietnameseVoice(activeVoice) : vAttr === activeVoice;
             b.classList.toggle("is-active", on);
             b.setAttribute("aria-pressed", on ? "true" : "false");
         });
+        if (viSelect) {
+            const viOn = isVietnameseVoice(activeVoice);
+            if (viOn && Array.from(viSelect.options).some(function (o) { return o.value === activeVoice; })) {
+                viSelect.value = activeVoice;
+            }
+            viSelect.classList.toggle("is-active", viOn);
+        }
+    }
 
-        audio.src = nextSrc;
+    function switchVoice(nextVoice, targetTime, autoPlay, clipEnd = null) {
+        const resolvedVoice = resolveVoiceKey(nextVoice);
+        const target = getVoiceTarget(resolvedVoice);
+        if (!target || !target.src) return false;
+
+        activeVoice = resolvedVoice;
+        savePreferredViVoice(resolvedVoice);
+        if (loopLine) {
+            const nextRanges = getCueRanges(resolvedVoice);
+            if (loopCueId && nextRanges[loopCueId]) {
+                loopVoice = resolvedVoice;
+            } else {
+                loopCueId = null;
+                loopVoice = resolvedVoice;
+            }
+        }
+        syncVoiceControlsUI();
+        audio.src = target.src;
         seekToTime(targetTime, autoPlay, clipEnd);
         updateLittleLacState();
         return true;
     }
 
+    const savedPrefVoice = getPreferredViVoice();
+    if (savedPrefVoice) {
+        if (viSelect && Array.from(viSelect.options).some(function (o) { return o.value === savedPrefVoice; })) {
+            viSelect.value = savedPrefVoice;
+            if (isVietnameseVoice(activeVoice)) {
+                const prefTarget = getVoiceTarget(savedPrefVoice);
+                if (prefTarget && prefTarget.src) {
+                    activeVoice = savedPrefVoice;
+                    audio.src = prefTarget.src;
+                }
+            }
+        } else if (!viSelect && voiceBtns.some(function (b) { return b.getAttribute("data-va-voice") === savedPrefVoice; })) {
+            const prefTarget = getVoiceTarget(savedPrefVoice);
+            if (prefTarget && prefTarget.src) {
+                activeVoice = savedPrefVoice;
+                audio.src = prefTarget.src;
+            }
+        }
+    }
+    syncVoiceControlsUI();
+
+    regionBtns.forEach(function (rb) {
+        rb.addEventListener("click", function () {
+            const wantedRegion = rb.getAttribute("data-va-region-btn");
+            if (!wantedRegion) return;
+            const curTarget = getVoiceTarget(activeVoice);
+            if (curTarget && curTarget.region === wantedRegion) return;
+            const curGender = (curTarget && curTarget.gender) || "female";
+            const candidate = voiceBtns.find(function (b) {
+                return b.getAttribute("data-va-region") === wantedRegion && b.getAttribute("data-va-gender") === curGender;
+            }) || voiceBtns.find(function (b) {
+                return b.getAttribute("data-va-region") === wantedRegion;
+            });
+            if (!candidate) return;
+            const nextVoice = candidate.getAttribute("data-va-voice");
+            const wasPlaying = atlasClipEnd === null && (pendingSeek ? pendingSeek.autoPlay : !audio.paused && !audio.ended);
+            const cueToRestore = currentCue || findCueAtTime(audio.currentTime || 0);
+            const nextRanges = getCueRanges(nextVoice);
+            const targetTime = (cueToRestore && nextRanges[cueToRestore]) ? nextRanges[cueToRestore][0] : 0;
+            switchVoice(nextVoice, targetTime, wasPlaying);
+        });
+    });
+
+    if (viSelect) {
+        viSelect.addEventListener("change", function () {
+            const nextVoice = viSelect.value;
+            if (!nextVoice || nextVoice === activeVoice) return;
+            const prevIsVi = isVietnameseVoice(activeVoice);
+            const wasPlaying = atlasClipEnd === null && (pendingSeek ? pendingSeek.autoPlay : !audio.paused && !audio.ended);
+            const cueToRestore = prevIsVi ? (currentCue || findCueAtTime(audio.currentTime || 0)) : null;
+            const nextRanges = getCueRanges(nextVoice);
+            const targetTime = (cueToRestore && nextRanges[cueToRestore]) ? nextRanges[cueToRestore][0] : 0;
+            savePreferredViVoice(nextVoice);
+            switchVoice(nextVoice, targetTime, prevIsVi ? wasPlaying : true);
+        });
+    }
+
     voiceBtns.forEach(function (btn) {
         btn.addEventListener("click", function () {
-            const nextVoice = btn.getAttribute("data-va-voice");
-            const nextSrc = btn.getAttribute("data-src");
-            if (!nextVoice || !nextSrc || nextVoice === activeVoice) return;
+            const rawVoice = btn.getAttribute("data-va-voice");
+            const nextVoice = rawVoice === "vi" && viSelect ? viSelect.value : rawVoice;
+            if (!nextVoice || nextVoice === activeVoice) return;
+            if (rawVoice === "vi" && isVietnameseVoice(activeVoice)) return;
 
             const wasPlaying = atlasClipEnd === null &&
                 (pendingSeek ? pendingSeek.autoPlay : !audio.paused && !audio.ended);
@@ -3474,7 +3664,7 @@ document.addEventListener("DOMContentLoaded", function () {
             let targetTime = 0;
             if (cueToRestore && nextRanges[cueToRestore]) {
                 targetTime = nextRanges[cueToRestore][0];
-            } else if (prevDuration > 0 && audio.src && (activeVoice === "female" || activeVoice === "male") && (nextVoice === "female" || nextVoice === "male")) {
+            } else if (prevDuration > 0 && audio.src && isVietnameseVoice(activeVoice) && isVietnameseVoice(nextVoice)) {
                 targetTime = prevTime;
             }
             switchVoice(nextVoice, targetTime, wasPlaying);
@@ -3560,7 +3750,8 @@ document.addEventListener("DOMContentLoaded", function () {
     function activateCueNode(el) {
         stopAtlasClip();
         const id = el.getAttribute("data-va-cue");
-        const trackVoice = el.getAttribute("data-va-track");
+        const rawTrackVoice = el.getAttribute("data-va-track");
+        const trackVoice = rawTrackVoice ? resolveVoiceKey(rawTrackVoice) : null;
         if (!id) return;
         revealMaskedElement(el);
         if (trackVoice && trackVoice !== activeVoice) {
@@ -3631,12 +3822,10 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         }
         if (autoChain && (activeVoice === "en" || activeVoice === "fr")) {
-            const hasVi = voiceBtns.some(function (b) {
-                return b.getAttribute("data-va-voice") === "vi";
-            });
-            if (hasVi) {
+            const viTargetVoice = resolveVoiceKey("vi");
+            if (getVoiceTarget(viTargetVoice)) {
                 setActiveCue(null);
-                switchVoice("vi", 0, true);
+                switchVoice(viTargetVoice, 0, true);
                 return;
             }
         }
