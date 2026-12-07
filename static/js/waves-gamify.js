@@ -186,6 +186,21 @@
             title: "Play & Remember the Story",
             tabLego: "🧩 Picture Lego",
             tabSeq: "📜 Order Sentences",
+            tabWord: "🔎 Word Hunt",
+            wsLead: "Trace words hidden in the grid — tap the first and last letter, or drag straight across!",
+            wsGuided: "👁️ Show Word List",
+            wsClueOnly: "🧠 Clues Only",
+            wsForward: "🧭 Gentle (Forward)",
+            wsReverse: "⚡ Newspaper (+Reverse)",
+            wsHint: "💡 Hint",
+            wsNewGrid: "🔀 New Grid",
+            wsFound: "Found",
+            wsFromStory: "Story insight",
+            wsVocabHint: "Meaning",
+            wsDiscover: function (disp, clue) { return "✨ Found " + disp + (clue ? " — " + clue : "!"); },
+            wsMiss: "Keep looking — pick two letters in a straight line (across, down, or diagonal) matching a word.",
+            wsWinHeadline: "Hoan Hô! All Cultural Words Uncovered!",
+            wsCompleteNote: "You spotted every hidden word in this story!",
             legoLead: "Slide or click any two picture blocks to swap them back into the original story illustration.",
             grid3: "3×3 Gentle",
             grid4: "4×3 Challenge",
@@ -223,6 +238,21 @@
             title: "Jouer & Retenir l’Histoire",
             tabLego: "🧩 Lego d’Image",
             tabSeq: "📜 Ordre des Phrases",
+            tabWord: "🔎 Mots Cachés",
+            wsLead: "Repérez les mots du récit dans la grille : touchez la 1re puis la dernière lettre, ou glissez d’un trait !",
+            wsGuided: "👁️ Liste des mots",
+            wsClueOnly: "🧠 Mode Indices",
+            wsForward: "🧭 Doux (Direct)",
+            wsReverse: "⚡ Journal (+Inversé)",
+            wsHint: "💡 Indice",
+            wsNewGrid: "🔀 Nouvelle Grille",
+            wsFound: "Trouvés",
+            wsFromStory: "Dans le récit",
+            wsVocabHint: "Sens",
+            wsDiscover: function (disp, clue) { return "✨ Trouvé : " + disp + (clue ? " — " + clue : " !"); },
+            wsMiss: "Continuez — reliez deux lettres en ligne droite (horizontale, verticale ou diagonale).",
+            wsWinHeadline: "Hoan Hô ! Tous les Mots Culturels Trouvés !",
+            wsCompleteNote: "Vous avez déniché chaque mot caché de cette histoire !",
             legoLead: "Cliquez sur deux blocs ou glissez-les pour reconstituer l’illustration originale en couleurs.",
             grid3: "3×3 Doux",
             grid4: "4×3 Défi",
@@ -260,6 +290,21 @@
             title: "Ghép Tranh & Xếp Mạch Truyện",
             tabLego: "🧩 Ghép Tranh Lego",
             tabSeq: "📜 Xếp Thứ Tự Câu",
+            tabWord: "🔎 Dò Chữ",
+            wsLead: "Tìm các từ khóa văn hóa ẩn trong bảng chữ cái: chạm chữ đầu rồi chữ cuối, hoặc kéo thẳng một đường!",
+            wsGuided: "👁️ Hiện danh sách từ",
+            wsClueOnly: "🧠 Đọc gợi ý đoán từ",
+            wsForward: "🧭 Dịu mắt (Chiều thuận)",
+            wsReverse: "⚡ Thử thách (+Ngược)",
+            wsHint: "💡 Gợi ý",
+            wsNewGrid: "🔀 Bảng mới",
+            wsFound: "Đã tìm",
+            wsFromStory: "Ngữ cảnh truyện",
+            wsVocabHint: "Nghĩa từ",
+            wsDiscover: function (disp, clue) { return "✨ Tìm thấy " + disp + (clue ? " — " + clue : "!"); },
+            wsMiss: "Chưa đúng từ rồi — hãy nối hai ô thẳng hàng ngang, dọc hoặc chéo nhau.",
+            wsWinHeadline: "Hoan Hô! Đã Giải Mã Trọn Vẹn Chữ Ngọc!",
+            wsCompleteNote: "Bạn đã tìm đủ mọi từ khóa tinh hoa của câu chuyện!",
             legoLead: "Chạm chọn hai mảnh ghép bất kỳ (hoặc kéo thả) để đưa bức tranh màu gốc trở về nguyên vẹn.",
             grid3: "3×3 Nhẹ nhàng",
             grid4: "4×3 Thử thách",
@@ -513,6 +558,259 @@
         };
     }
 
+    // -------------------- WORD HUNT HELPERS (100% ALGO, 0 TOKENS) --------------------
+    var WS_STOPWORDS = new Set([
+        "ABOUT", "ABOVE", "AFTER", "AGAIN", "ALONG", "ALSO", "AMONG", "ANOTHER", "AROUND", "BECAUSE",
+        "BEFORE", "BEING", "BELOW", "BETWEEN", "BOTH", "COULD", "DOES", "DOING", "DOWN", "DURING",
+        "EACH", "EITHER", "ENOUGH", "EVEN", "EVERY", "FROM", "FURTHER", "HAVE", "HAVING", "HERE",
+        "HERS", "HERSELF", "HIMSELF", "INTO", "ITSELF", "JUST", "KEEP", "KNOW", "LIKE", "LITTLE",
+        "LONG", "LOOK", "MADE", "MAKE", "MANY", "MORE", "MOST", "MUCH", "MUST", "NEVER", "NEXT",
+        "ONLY", "OTHER", "OURSELVES", "OVER", "PART", "SAID", "SAME", "SHOULD", "SINCE", "SOME",
+        "STILL", "SUCH", "THAN", "THAT", "THEIR", "THEM", "THEN", "THERE", "THESE", "THEY", "THIS",
+        "THOSE", "THROUGH", "UNDER", "UNTIL", "VERY", "WANT", "WELL", "WERE", "WHAT", "WHEN",
+        "WHERE", "WHICH", "WHILE", "WHOSE", "WITH", "WOULD", "YOUR", "YOURSELF",
+        "ALORS", "APRES", "ASSEZ", "AUSSI", "AUTRE", "AVANT", "AVEC", "BEAUCOUP", "BIEN", "CECI",
+        "CELA", "CELLE", "CELUI", "CETTE", "CEUX", "CHAQUE", "CHEZ", "COMME", "COMMENT", "DANS",
+        "DEPUIS", "DEUX", "DEVANT", "DONC", "DONT", "ELLE", "ELLES", "ENCORE", "ENFIN", "ENTRE",
+        "ETAIT", "ETRE", "FAIRE", "FAIT", "FALLAIT", "FOIS", "JAMAIS", "JUSQUE", "LEUR", "LEURS",
+        "LORS", "MAIS", "MEME", "MOINS", "NOTRE", "NOUS", "PARCE", "PARFOIS", "PENDANT", "PEUT",
+        "PLUS", "POUR", "POURQUOI", "QUAND", "QUEL", "QUELLE", "QUELQUE", "RIEN", "SANS", "SELON",
+        "SOUS", "SOUVENT", "SUIS", "SURTOUT", "TANDIS", "TOUJOURS", "TOUS", "TOUT", "TOUTE",
+        "TRES", "TROP", "VERS", "VOILA", "VOUS", "VRAIMENT",
+        "BONG", "CHAC", "CHIEU", "CHINH", "CHUA", "CHUNG", "CUNG", "CUNG", "DANG", "DUNG",
+        "DUOC", "GIUA", "HANG", "HOAC", "KHAC", "KHONG", "KHIEN", "LAI", "LUON", "MINH", "MOI",
+        "MOT", "NAY", "NEU", "NGAY", "NHIEU", "NHUNG", "NHU", "NOI", "PHAI", "QUA", "RANG",
+        "ROI", "SAU", "SE", "THEM", "THEO", "THOI", "TREN", "TRONG", "TRUOC", "TUNG", "VAO",
+        "VOI", "VUA", "XONG"
+    ]);
+
+    var WS_FALLBACK = {
+        en: [
+            { word: "WISDOM", display: "Wisdom", clue: "Timeless lesson of Vietnamese heritage" },
+            { word: "LOTUS", display: "Lotus", clue: "Pure flower rising above quiet ponds" },
+            { word: "BAMBOO", display: "Bamboo", clue: "Flexible yet unbroken village spirit" },
+            { word: "DRUM", display: "Drum", clue: "Bronze Dong Son heartbeat of community" },
+            { word: "RIVER", display: "River", clue: "Living water nourishing deltas & stories" },
+            { word: "DRAGON", display: "Dragon", clue: "Sacred symbol of Vietnamese ancestry" }
+        ],
+        fr: [
+            { word: "SAGESSE", display: "Sagesse", clue: "Leçon intemporelle du patrimoine vietnamien" },
+            { word: "LOTUS", display: "Lotus", clue: "Fleur pure éclose au-dessus des étangs" },
+            { word: "BAMBOU", display: "Bambou", clue: "Souplesse et droiture de l’esprit du village" },
+            { word: "TAMBOUR", display: "Tambour", clue: "Écho sacré du bronze Đông Sơn" },
+            { word: "FLEUVE", display: "Fleuve", clue: "Eau vive nourrissant plaines et récits" },
+            { word: "DRAGON", display: "Dragon", clue: "Emblème ancestral du peuple vietnamien" }
+        ],
+        vi: [
+            { word: "TRITUE", display: "Trí tuệ", clue: "Tinh hoa ứng xử qua ngàn đời dân gian" },
+            { word: "HOASEN", display: "Hoa sen", clue: "Biểu tượng thanh cao giữa đầm quê Việt" },
+            { word: "TRENGALA", display: "Tre ngà", clue: "Dẻo dai mà kiên trung trước mọi giông gió" },
+            { word: "TRONGDONG", display: "Trống đồng", clue: "Âm vang cội nguồn văn hiến Đông Sơn" },
+            { word: "SONGHONG", display: "Sông Hồng", clue: "Dòng phù sa bồi đắp nghìn năm văn hóa" },
+            { word: "DONGBAO", display: "Đồng bào", clue: "Nghĩa tình gắn kết chung một bọc trăm trứng" }
+        ]
+    };
+
+    function toGridLetters(raw) {
+        return String(raw || "")
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "")
+            .replace(/[đĐ]/g, "D")
+            .toUpperCase()
+            .replace(/[^A-Z]/g, "");
+    }
+
+    function extractWordHuntWords(shell, ctx, lang, lessonMsg) {
+        var l = (lang === "fr" || lang === "vi") ? lang : "en";
+        var candidates = [];
+        var seen = new Set();
+
+        function addCandidate(gridWord, display, clue, score) {
+            var clean = toGridLetters(gridWord);
+            if (clean.length < 3 || clean.length > 8 || seen.has(clean)) return;
+            if (WS_STOPWORDS.has(clean)) return;
+            seen.add(clean);
+            candidates.push({ word: clean, display: display, clue: clue, score: score || 1 });
+        }
+
+        // 1) Rich Bilingual Vocabulary Cards (Learn Vietnamese / Audio Lessons)
+        if (shell) {
+            Array.from(shell.querySelectorAll(".va-vocab-card")).forEach(function (cardEl, idx) {
+                var viEl = cardEl.querySelector(".va-vocab-vi");
+                var enEl = cardEl.querySelector(".va-vocab-en");
+                var viTxt = viEl ? viEl.textContent.replace(/\s+/g, " ").trim() : "";
+                var enTxt = enEl ? enEl.textContent.replace(/\s+/g, " ").trim() : "";
+                var ascii = toGridLetters(viTxt);
+                if (ascii.length >= 3 && ascii.length <= 8) {
+                    addCandidate(ascii, viTxt, enTxt, 40 - idx);
+                } else if (viTxt.indexOf(" ") !== -1) {
+                    viTxt.split(/\s+/).forEach(function (tok) {
+                        var sub = toGridLetters(tok);
+                        if (sub.length >= 3 && sub.length <= 8) addCandidate(sub, tok, enTxt + " (" + viTxt + ")", 28 - idx);
+                    });
+                }
+            });
+        }
+
+        // 2) Story Narrative + Title + Moral Keywords in reader's active language
+        if (candidates.length < 10 && shell) {
+            var scoreMap = new Map();
+            var snippetMap = new Map();
+            var rawDisplayMap = new Map();
+
+            function scanText(txt, weight, snippetSrc) {
+                if (!txt) return;
+                var tokens = txt.split(/[^A-Za-zÀ-ỹà-ỹđĐ]+/);
+                tokens.forEach(function (tok) {
+                    var clean = toGridLetters(tok);
+                    if (clean.length < 4 || clean.length > 8) return;
+                    if (WS_STOPWORDS.has(clean)) return;
+                    scoreMap.set(clean, (scoreMap.get(clean) || 0) + weight);
+                    if (!rawDisplayMap.has(clean)) rawDisplayMap.set(clean, tok.toLowerCase());
+                    if (!snippetMap.has(clean) && snippetSrc) {
+                        var clipped = snippetSrc.replace(/\s+/g, " ").trim();
+                        if (clipped.length > 96) clipped = clipped.slice(0, 93).replace(/\s+\S*$/, "") + "…";
+                        snippetMap.set(clean, clipped);
+                    }
+                });
+            }
+
+            if (ctx && ctx.chapterTitle) scanText(ctx.chapterTitle, 6, ctx.chapterTitle);
+            if (lessonMsg) scanText(lessonMsg, 4, lessonMsg);
+
+            var panes = Array.from(shell.querySelectorAll(".va-story-pane"));
+            var wantedTrack = l;
+            var targetPane = panes.find(function (pane) {
+                return pane.querySelector('[data-va-track="' + wantedTrack + '"]');
+            }) || panes[0];
+
+            if (targetPane) {
+                Array.from(targetPane.querySelectorAll(".va-sent, .va-para, p")).forEach(function (node) {
+                    var t = node.textContent.replace(/\s+/g, " ").trim();
+                    if (t) scanText(t, 1, t);
+                });
+            }
+
+            Array.from(scoreMap.entries())
+                .sort(function (a, b) { return b[1] - a[1] || b[0].length - a[0].length; })
+                .slice(0, 14)
+                .forEach(function (entry) {
+                    var key = entry[0];
+                    var dispRaw = rawDisplayMap.get(key) || key;
+                    var disp = dispRaw.charAt(0).toUpperCase() + dispRaw.slice(1);
+                    addCandidate(key, disp, snippetMap.get(key) || "", entry[1]);
+                });
+        }
+
+        // 3) Guaranteed cultural fallback if needed
+        (WS_FALLBACK[l] || WS_FALLBACK.en).forEach(function (fb) {
+            if (candidates.length < 8) addCandidate(fb.word, fb.display, fb.clue, 0);
+        });
+
+        return candidates;
+    }
+
+    function buildWordSearchGrid(targets, size, allowReverse, rng) {
+        var r = rng || Math.random;
+        var n = size || 9;
+        var grid = new Array(n * n).fill("");
+        var baseDirs = [[0, 1], [1, 0], [1, 1], [-1, 1]];
+        var dirs = allowReverse ? baseDirs.concat([[0, -1], [-1, 0], [-1, -1], [1, -1]]) : baseDirs;
+        var sorted = targets.slice(0, 6).sort(function (a, b) { return b.word.length - a.word.length; });
+        var placements = [];
+
+        function shuffleCopy(arr) {
+            var a = arr.slice();
+            for (var i = a.length - 1; i > 0; i--) {
+                var j = Math.floor(r() * (i + 1));
+                var t = a[i]; a[i] = a[j]; a[j] = t;
+            }
+            return a;
+        }
+
+        sorted.forEach(function (item, idx) {
+            var w = item.word;
+            if (w.length > n) return;
+            var best = null;
+            var bestScore = -1;
+            var dirPool = shuffleCopy(dirs);
+
+            for (var d = 0; d < dirPool.length; d++) {
+                var dr = dirPool[d][0], dc = dirPool[d][1];
+                for (var row = 0; row < n; row++) {
+                    for (var col = 0; col < n; col++) {
+                        var endR = row + (w.length - 1) * dr;
+                        var endC = col + (w.length - 1) * dc;
+                        if (endR < 0 || endR >= n || endC < 0 || endC >= n) continue;
+                        var ok = true;
+                        var crossings = 0;
+                        var cells = [];
+                        for (var k = 0; k < w.length; k++) {
+                            var cr = row + k * dr, cc = col + k * dc;
+                            var pos = cr * n + cc;
+                            var existing = grid[pos];
+                            if (existing && existing !== w[k]) { ok = false; break; }
+                            if (existing === w[k]) crossings++;
+                            cells.push(pos);
+                        }
+                        if (!ok) continue;
+                        var sc = crossings * 12 + r();
+                        if (sc > bestScore) { bestScore = sc; best = cells; }
+                    }
+                }
+            }
+
+            if (best) {
+                for (var k = 0; k < best.length; k++) grid[best[k]] = w[k];
+                placements.push({
+                    word: w,
+                    display: item.display,
+                    clue: item.clue,
+                    cells: best,
+                    colorIdx: idx % 6
+                });
+            }
+        });
+
+        var alphabet = "EEEEAAARRRIIIOOOTTTNNNSSSLCCUDPMHGBVKFYWZXQJ";
+        for (var i = 0; i < grid.length; i++) {
+            if (!grid[i]) grid[i] = alphabet[Math.floor(r() * alphabet.length)];
+        }
+        return { size: n, cells: grid, placements: placements };
+    }
+
+    function getCompassLine(startIdx, endIdx, size, snapToAxis) {
+        if (startIdx == null || endIdx == null || startIdx < 0 || endIdx < 0) return [];
+        var r1 = Math.floor(startIdx / size), c1 = startIdx % size;
+        var r2 = Math.floor(endIdx / size), c2 = endIdx % size;
+        var dr = r2 - r1, dc = c2 - c1;
+        if (dr === 0 && dc === 0) return [startIdx];
+
+        var stepR, stepC, steps;
+        if (snapToAxis) {
+            var angle = Math.atan2(dr, dc);
+            var octant = Math.round(angle / (Math.PI / 4));
+            var norm = ((octant % 8) + 8) % 8;
+            var vectors = [[0, 1], [1, 1], [1, 0], [1, -1], [0, -1], [-1, -1], [-1, 0], [-1, 1]];
+            stepR = vectors[norm][0];
+            stepC = vectors[norm][1];
+            steps = Math.max(Math.abs(dr), Math.abs(dc));
+        } else {
+            if (dr !== 0 && dc !== 0 && Math.abs(dr) !== Math.abs(dc)) return [];
+            stepR = dr === 0 ? 0 : (dr > 0 ? 1 : -1);
+            stepC = dc === 0 ? 0 : (dc > 0 ? 1 : -1);
+            steps = Math.max(Math.abs(dr), Math.abs(dc));
+        }
+
+        var path = [];
+        for (var k = 0; k <= steps; k++) {
+            var cr = r1 + k * stepR, cc = c1 + k * stepC;
+            if (cr < 0 || cr >= size || cc < 0 || cc >= size) break;
+            path.push(cr * size + cc);
+        }
+        return path;
+    }
+
     function pickCelebrationLesson(key, lang, rng, ctxMeta) {
         var entry = STORY_ART_MAP[key];
         var l = (lang === "fr" || lang === "vi") ? lang : "en";
@@ -619,10 +917,12 @@
             '<div class="wia-body wgm-body">' +
             '<div class="wia-panel" data-wgm-panel="lego"></div>' +
             '<div class="wia-panel" data-wgm-panel="seq" hidden></div>' +
+            '<div class="wia-panel" data-wgm-panel="word" hidden></div>' +
             "</div>" +
             '<div class="wia-tabs" role="tablist" aria-label="' + esc(ui.title) + '">' +
             '<button type="button" class="wia-tab is-active" role="tab" aria-selected="true" data-wgm-tab="lego">' + esc(ui.tabLego) + "</button>" +
             '<button type="button" class="wia-tab" role="tab" aria-selected="false" data-wgm-tab="seq">' + esc(ui.tabSeq) + "</button>" +
+            '<button type="button" class="wia-tab" role="tab" aria-selected="false" data-wgm-tab="word">' + esc(ui.tabWord) + "</button>" +
             "</div>" +
             '<div class="wia-foot"><span><strong>' + esc(ui.footLeft) + "</strong></span><span>" + esc(ui.footRight) + "</span></div>";
 
@@ -631,6 +931,7 @@
         var activeTab = "lego";
         var legoPanel = card.querySelector('[data-wgm-panel="lego"]');
         var seqPanel = card.querySelector('[data-wgm-panel="seq"]');
+        var wordPanel = card.querySelector('[data-wgm-panel="word"]');
         var tabs = Array.from(card.querySelectorAll("[data-wgm-tab]"));
 
         function switchTab(next) {
@@ -642,6 +943,7 @@
             });
             legoPanel.hidden = activeTab !== "lego";
             seqPanel.hidden = activeTab !== "seq";
+            wordPanel.hidden = activeTab !== "word";
         }
         tabs.forEach(function (t) {
             t.addEventListener("click", function () { switchTab(t.getAttribute("data-wgm-tab")); });
@@ -971,8 +1273,245 @@
             });
         }
 
+        // -------------------- GAME 3: CULTURAL WORD HUNT (ZERO-TOKEN ALGO) --------------------
+        var wsLessonPreview = pickCelebrationLesson(ctx.key, lang, null, ctx);
+        var wsPool = extractWordHuntWords(shell, ctx, lang, wsLessonPreview.storyLesson);
+        var wsState = {
+            round: 0,
+            allowReverse: false,
+            clueOnly: false,
+            grid: null,
+            foundWords: new Set(),
+            tapAnchor: null,
+            hintCells: new Set(),
+            hintTimer: null,
+            toast: "",
+            solved: false,
+            winMsg: null
+        };
+
+        function resetWordHunt(bumpRound) {
+            if (bumpRound) wsState.round += 1;
+            if (wsState.hintTimer) { clearTimeout(wsState.hintTimer); wsState.hintTimer = null; }
+            var slice = [];
+            if (wsPool.length <= 6) {
+                slice = wsPool.slice();
+            } else {
+                var start = (wsState.round * 3) % wsPool.length;
+                for (var i = 0; i < 6; i++) slice.push(wsPool[(start + i) % wsPool.length]);
+            }
+            wsState.grid = buildWordSearchGrid(slice, 9, wsState.allowReverse);
+            wsState.foundWords = new Set();
+            wsState.tapAnchor = null;
+            wsState.hintCells = new Set();
+            wsState.toast = "";
+            wsState.solved = false;
+            wsState.winMsg = null;
+            renderWordHunt();
+        }
+
+        function matchWordPath(path) {
+            if (!path || path.length < 2 || !wsState.grid) return false;
+            var fwd = path.map(function (idx) { return wsState.grid.cells[idx]; }).join("");
+            var rev = fwd.split("").reverse().join("");
+            var hit = wsState.grid.placements.find(function (p) {
+                return !wsState.foundWords.has(p.word) && (p.word === fwd || p.word === rev);
+            });
+            if (!hit) return false;
+
+            wsState.foundWords.add(hit.word);
+            wsState.tapAnchor = null;
+            wsState.hintCells.clear();
+            wsState.toast = ui.wsDiscover(hit.display, hit.clue);
+
+            if (wsState.foundWords.size >= wsState.grid.placements.length) {
+                wsState.solved = true;
+                wsState.winMsg = pickCelebrationLesson(ctx.key, lang, null, ctx);
+                triggerCompanionCheer(shell, lang, wsState.winMsg.storyLesson);
+            }
+            renderWordHunt();
+            return true;
+        }
+
+        function renderWordHunt() {
+            var g = wsState.grid;
+            if (!g) return;
+            var foundMap = new Map();
+            g.placements.forEach(function (p) {
+                if (wsState.foundWords.has(p.word)) {
+                    p.cells.forEach(function (ci) {
+                        if (!foundMap.has(ci)) foundMap.set(ci, p.colorIdx);
+                    });
+                }
+            });
+
+            var cellsHtml = g.cells.map(function (ch, idx) {
+                var colorCls = foundMap.has(idx) ? " is-found is-c" + foundMap.get(idx) : "";
+                var anchorCls = wsState.tapAnchor === idx ? " is-anchor" : "";
+                var hintCls = wsState.hintCells.has(idx) ? " is-hint" : "";
+                return '<button type="button" class="wgm-ws-cell' + colorCls + anchorCls + hintCls +
+                    '" data-ws-idx="' + idx + '" aria-label="Row ' + (Math.floor(idx / g.size) + 1) +
+                    ", Column " + ((idx % g.size) + 1) + ", " + ch + '">' + ch + "</button>";
+            }).join("");
+
+            var chipsHtml = g.placements.map(function (p) {
+                var isFound = wsState.foundWords.has(p.word);
+                var hideLetters = wsState.clueOnly && !isFound;
+                var titleLabel = isFound
+                    ? (p.display && p.display !== p.word ? p.display : p.word)
+                    : (hideLetters ? (Array(p.word.length + 1).join("•") + " (" + p.word.length + ")") : p.word);
+                var subTxt = p.clue || "";
+                if (hideLetters && subTxt && p.display) {
+                    var safeRe = new RegExp("\\b" + p.display.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "gi");
+                    subTxt = subTxt.replace(safeRe, "____");
+                }
+                return '<li class="wgm-ws-chip' + (isFound ? " is-found is-c" + p.colorIdx : "") + '">' +
+                    '<div class="wgm-ws-chip-top"><strong>' + (isFound ? "✓ " : "") + esc(titleLabel) + "</strong>" +
+                    '<span class="wgm-ws-len">' + p.word.length + "</span></div>" +
+                    (subTxt ? '<small class="wgm-ws-chip-clue">' + esc(subTxt) + "</small>" : "") +
+                    "</li>";
+            }).join("");
+
+            var cheerHtml = wsState.solved && wsState.winMsg
+                ? '<div class="wgm-cheer-box" role="status" aria-live="polite">' +
+                  '<img class="wgm-cheer-lac" src="/images/mascot/20_plain_cheering_jump.svg" alt="Little Lạc cheering">' +
+                  '<div class="wgm-cheer-copy">' +
+                  '<p class="wgm-cheer-title">🎉 ' + esc(ui.wsWinHeadline) + "</p>" +
+                  '<p class="wgm-cheer-lesson">' + esc(wsState.winMsg.storyLesson) + "</p>" +
+                  '<p class="wgm-cheer-spark">✨ ' + esc(wsState.winMsg.encouragement) + "</p>" +
+                  '<div class="wia-btn-row">' +
+                  '<button type="button" class="wia-btn is-active" data-ws-act="new">' + esc(ui.playAgain) + "</button>" +
+                  "</div></div></div>"
+                : "";
+
+            wordPanel.innerHTML =
+                '<div class="wgm-bar">' +
+                '<p class="wgm-lead">' + esc(ui.wsLead) + "</p>" +
+                '<div class="wgm-controls">' +
+                '<button type="button" class="wia-btn' + (wsState.clueOnly ? " is-action" : "") + '" data-ws-act="clue" aria-pressed="' + (wsState.clueOnly ? "true" : "false") + '">' + esc(wsState.clueOnly ? ui.wsClueOnly : ui.wsGuided) + "</button>" +
+                '<button type="button" class="wia-btn' + (wsState.allowReverse ? " is-action" : "") + '" data-ws-act="dir" aria-pressed="' + (wsState.allowReverse ? "true" : "false") + '">' + esc(wsState.allowReverse ? ui.wsReverse : ui.wsForward) + "</button>" +
+                '<button type="button" class="wia-btn" data-ws-act="hint">' + esc(ui.wsHint) + "</button>" +
+                '<button type="button" class="wia-btn" data-ws-act="new">' + esc(ui.wsNewGrid) + "</button>" +
+                "</div></div>" +
+                '<div class="wgm-stats">' +
+                '<span class="wia-pill">' + esc(ui.wsFound) + ": <strong>" + wsState.foundWords.size + " / " + g.placements.length + "</strong></span>" +
+                "</div>" +
+                '<div class="wgm-ws-layout">' +
+                '<div class="wgm-ws-grid" style="--ws-size:' + g.size + ';" role="grid" aria-label="' + esc(ui.tabWord) + '">' + cellsHtml + "</div>" +
+                '<div class="wgm-ws-bank"><ul class="wgm-ws-chips">' + chipsHtml + "</ul></div>" +
+                "</div>" +
+                (wsState.toast ? '<p class="wgm-ws-toast" role="status" aria-live="polite">' + esc(wsState.toast) + "</p>" : "") +
+                cheerHtml;
+
+            wordPanel.querySelectorAll("[data-ws-act]").forEach(function (actBtn) {
+                actBtn.addEventListener("click", function () {
+                    var act = actBtn.getAttribute("data-ws-act");
+                    if (act === "clue") {
+                        wsState.clueOnly = !wsState.clueOnly;
+                        renderWordHunt();
+                    } else if (act === "dir") {
+                        wsState.allowReverse = !wsState.allowReverse;
+                        resetWordHunt(false);
+                    } else if (act === "new") {
+                        resetWordHunt(true);
+                    } else if (act === "hint" && !wsState.solved) {
+                        var unfound = g.placements.find(function (p) { return !wsState.foundWords.has(p.word); });
+                        if (unfound) {
+                            wsState.hintCells = new Set([unfound.cells[0], unfound.cells[1]]);
+                            wsState.toast = "💡 " + (unfound.clue ? unfound.clue + " (" + unfound.word.length + ")" : unfound.word.slice(0, 2) + "…");
+                            renderWordHunt();
+                        }
+                    }
+                });
+            });
+
+            var gridEl = wordPanel.querySelector(".wgm-ws-grid");
+            var cellEls = Array.from(wordPanel.querySelectorAll(".wgm-ws-cell"));
+            var pointerDown = false;
+            var dragStartIdx = null;
+            var dragMoved = false;
+            var previewPath = [];
+
+            function paintPreview(path) {
+                var set = new Set(path);
+                cellEls.forEach(function (el, idx) {
+                    el.classList.toggle("is-preview", set.has(idx));
+                });
+            }
+
+            if (gridEl) {
+                gridEl.addEventListener("pointerdown", function (e) {
+                    if (wsState.solved) return;
+                    var cell = e.target.closest("[data-ws-idx]");
+                    if (!cell) return;
+                    e.preventDefault();
+                    pointerDown = true;
+                    dragMoved = false;
+                    dragStartIdx = Number(cell.getAttribute("data-ws-idx"));
+                    previewPath = [dragStartIdx];
+                    if (typeof gridEl.setPointerCapture === "function") {
+                        try { gridEl.setPointerCapture(e.pointerId); } catch (_) {}
+                    }
+                    paintPreview(previewPath);
+                });
+
+                gridEl.addEventListener("pointermove", function (e) {
+                    if (!pointerDown || wsState.solved) return;
+                    var hitEl = document.elementFromPoint(e.clientX, e.clientY);
+                    var cell = hitEl && hitEl.closest && hitEl.closest("[data-ws-idx]");
+                    if (!cell) return;
+                    var curIdx = Number(cell.getAttribute("data-ws-idx"));
+                    if (curIdx !== dragStartIdx) dragMoved = true;
+                    previewPath = getCompassLine(dragStartIdx, curIdx, g.size, true);
+                    paintPreview(previewPath);
+                });
+
+                function finishPointer() {
+                    if (!pointerDown) return;
+                    pointerDown = false;
+                    var path = previewPath.slice();
+                    paintPreview([]);
+                    if (dragMoved && path.length >= 2) {
+                        if (!matchWordPath(path)) {
+                            wsState.toast = ui.wsMiss;
+                            wsState.tapAnchor = null;
+                            renderWordHunt();
+                        }
+                        return;
+                    }
+                    // Clean tap/click -> intuitive 2-tap mode
+                    var tapped = dragStartIdx;
+                    if (tapped == null) return;
+                    if (wsState.tapAnchor === null) {
+                        wsState.tapAnchor = tapped;
+                        renderWordHunt();
+                    } else if (wsState.tapAnchor === tapped) {
+                        wsState.tapAnchor = null;
+                        renderWordHunt();
+                    } else {
+                        var line = getCompassLine(wsState.tapAnchor, tapped, g.size, false);
+                        if (!line.length) {
+                            wsState.tapAnchor = tapped;
+                            renderWordHunt();
+                        } else if (!matchWordPath(line)) {
+                            wsState.toast = ui.wsMiss;
+                            wsState.tapAnchor = null;
+                            renderWordHunt();
+                        }
+                    }
+                }
+
+                gridEl.addEventListener("pointerup", finishPointer);
+                gridEl.addEventListener("pointercancel", function () {
+                    pointerDown = false;
+                    paintPreview([]);
+                });
+            }
+        }
+
         renderLego();
         loadSeqSlice(0);
+        resetWordHunt(false);
         return card;
     }
 
@@ -984,6 +1523,10 @@
         shuffleNonSolved: shuffleNonSolved,
         isSolvedOrder: isSolvedOrder,
         extractPassage: extractPassage,
+        toGridLetters: toGridLetters,
+        extractWordHuntWords: extractWordHuntWords,
+        buildWordSearchGrid: buildWordSearchGrid,
+        getCompassLine: getCompassLine,
         pickCelebrationLesson: pickCelebrationLesson,
         hasUnitGame: hasUnitGame,
         mount: mount
