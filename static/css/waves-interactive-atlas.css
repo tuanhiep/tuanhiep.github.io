@@ -79,7 +79,9 @@ body.va-bedtime .wia-card {
 
 .wia-head {
     display: grid;
-    gap: 0.55rem;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.55rem 0.75rem;
+    align-items: start;
     justify-items: start;
     padding: 0.95rem 1.2rem;
     border-bottom: 1px solid var(--wia-line);
@@ -89,6 +91,38 @@ body.va-bedtime .wia-card {
 .wia-head-copy {
     min-width: 0;
     inline-size: 100%;
+}
+
+.wia-head-close {
+    appearance: none;
+    font-family: inherit;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    justify-self: end;
+    padding: 0.34rem 0.72rem;
+    min-height: 36px;
+    border-radius: 999px;
+    border: 1px solid var(--wia-border);
+    background: var(--wia-btn-bg);
+    color: var(--wia-muted);
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+}
+
+.wia-head-close:hover {
+    border-color: var(--wia-accent);
+    color: var(--wia-text);
+    background: var(--wia-tile-bg);
+}
+
+.wia-head-close:focus-visible {
+    outline: 2px solid var(--wia-accent);
+    outline-offset: 2px;
 }
 
 .wia-kicker {
@@ -118,6 +152,7 @@ body.va-bedtime .wia-card {
 }
 
 .wia-head > .wia-tabs {
+    grid-column: 1 / -1;
     justify-self: center;
 }
 
@@ -574,7 +609,8 @@ body.va-bedtime .wia-card {
 }
 
 .wia-learning .wia-head {
-    flex-wrap: nowrap;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
 }
 
 .wia-learning-emblem {

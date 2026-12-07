@@ -1471,14 +1471,31 @@
             ? (ctx.lang === "fr" ? "Atlas d’apprentissage" : "Learning Atlas") : atlasName(ctx.lang);
         toggle.setAttribute("aria-controls", card.id);
         toggle.setAttribute("aria-expanded", "true");
+        function setOpen(open, shouldScroll) {
+            card.hidden = !open;
+            toggle.classList.toggle("is-active", open);
+            toggle.setAttribute("aria-expanded", String(open));
+            if (open && shouldScroll) card.scrollIntoView({ block: "start" });
+            if (!open) ctx.shell.dispatchEvent(new Event("va:atlas-stop"));
+        }
         toggle.addEventListener("click", function () {
-            card.hidden = !card.hidden;
-            toggle.classList.toggle("is-active", !card.hidden);
-            toggle.setAttribute("aria-expanded", String(!card.hidden));
-            if (!card.hidden) card.scrollIntoView({ block: "start" });
-            else ctx.shell.dispatchEvent(new Event("va:atlas-stop"));
+            setOpen(card.hidden, true);
         });
         controls.append(toggle);
+        var head = card.querySelector(".wia-head");
+        if (head && !head.querySelector(".wia-head-close")) {
+            var closeBtn = document.createElement("button");
+            closeBtn.type = "button";
+            closeBtn.className = "wia-head-close";
+            closeBtn.textContent = ctx.lang === "vi" ? "✕ Thu gọn" : ctx.lang === "fr" ? "✕ Masquer" : "✕ Hide";
+            closeBtn.setAttribute("aria-label", ctx.lang === "vi" ? "Thu gọn Atlas" : ctx.lang === "fr" ? "Masquer l’atlas" : "Hide Atlas");
+            closeBtn.title = closeBtn.getAttribute("aria-label");
+            closeBtn.setAttribute("aria-controls", card.id);
+            closeBtn.addEventListener("click", function () {
+                setOpen(false, false);
+            });
+            head.append(closeBtn);
+        }
         var caption = ctx.shell.querySelector(".va-lac-caption");
         if (caption) {
             var hasGamify = Boolean(controls.querySelector("[data-va-gamify]"));
@@ -1570,8 +1587,9 @@
                 label: storyTitle + " — Full Original Illustration",
                 topPill: storyTitle.slice(0, 48),
                 footerNote: tr(ctx.lang, "Original Full-Scene Illustration", "Illustration Originale Complète", "Tranh Màu Gốc Toàn Cảnh"),
+                sceneHeight: 478,
                 frames: [
-                    { shape: "rect", x: 98, y: 47, w: 444, h: 296, src: artUrl, fx: 50, fy: 50, zoom: 1.0, aspectRatio: 1.5, accent: "gold" }
+                    { shape: "rect", x: 36, y: 50, w: 568, h: 379, src: artUrl, fx: 50, fy: 50, zoom: 1.0, aspectRatio: 1.5, accent: "gold" }
                 ]
             }),
             brief: storyLead

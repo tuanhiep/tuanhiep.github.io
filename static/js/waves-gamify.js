@@ -180,6 +180,8 @@
         en: {
             btnPlay: "🎮 Play",
             btnTitle: "Play story games (Picture Lego & Sentence Order)",
+            hideBtn: "✕ Hide",
+            hideAria: "Hide Play",
             kicker: "🎮 Interactive Story Studio · Learn Through Play",
             title: "Play & Remember the Story",
             tabLego: "🧩 Picture Lego",
@@ -215,6 +217,8 @@
         fr: {
             btnPlay: "🎮 Jouer",
             btnTitle: "Mini-jeux du récit (Puzzle Lego & Ordre des phrases)",
+            hideBtn: "✕ Masquer",
+            hideAria: "Masquer les jeux",
             kicker: "🎮 Atelier Ludique · Jeux du Récit",
             title: "Jouer & Retenir l’Histoire",
             tabLego: "🧩 Lego d’Image",
@@ -250,6 +254,8 @@
         vi: {
             btnPlay: "🎮 Chơi Game",
             btnTitle: "Chơi trò chơi từ truyện (Ghép tranh Lego & Xếp câu)",
+            hideBtn: "✕ Thu gọn",
+            hideAria: "Thu gọn trò chơi",
             kicker: "🎮 Góc Vui Học · Trò Chơi Tương Tác",
             title: "Ghép Tranh & Xếp Mạch Truyện",
             tabLego: "🧩 Ghép Tranh Lego",
@@ -608,6 +614,7 @@
         card.innerHTML =
             '<div class="wia-head">' +
             '<div class="wia-head-copy"><p class="wia-kicker">' + esc(ui.kicker) + '</p><h2 class="wia-title">' + esc(ui.title) + "</h2></div>" +
+            '<button type="button" class="wia-head-close" data-wgm-close aria-controls="wia-gamify-room" aria-label="' + esc(ui.hideAria) + '" title="' + esc(ui.hideAria) + '">' + esc(ui.hideBtn) + "</button>" +
             "</div>" +
             '<div class="wia-body wgm-body">' +
             '<div class="wia-panel" data-wgm-panel="lego"></div>' +
@@ -640,17 +647,21 @@
             t.addEventListener("click", function () { switchTab(t.getAttribute("data-wgm-tab")); });
         });
 
-        function openGamify(shouldScroll) {
-            card.hidden = !card.hidden;
-            btn.classList.toggle("is-active", !card.hidden);
-            btn.setAttribute("aria-expanded", String(!card.hidden));
-            if (shouldScroll && !card.hidden && typeof card.scrollIntoView === "function") {
+        function setGamifyOpen(open, shouldScroll) {
+            card.hidden = !open;
+            btn.classList.toggle("is-active", open);
+            btn.setAttribute("aria-expanded", String(open));
+            if (shouldScroll && open && typeof card.scrollIntoView === "function") {
                 card.scrollIntoView({ behavior: "smooth", block: "nearest" });
             }
         }
-        btn.addEventListener("click", function () { openGamify(true); });
+        btn.addEventListener("click", function () { setGamifyOpen(card.hidden, true); });
+        var closeBtn = card.querySelector("[data-wgm-close]");
+        if (closeBtn) {
+            closeBtn.addEventListener("click", function () { setGamifyOpen(false, false); });
+        }
         if ((window.location.search || "").indexOf("gamify=1") !== -1 || window.location.hash === "#gamify") {
-            openGamify(false);
+            setGamifyOpen(true, false);
         }
 
         // -------------------- GAME 1: LEGO PICTURE MOSAIC --------------------

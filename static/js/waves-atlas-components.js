@@ -206,24 +206,26 @@
     }
 
     // Golden-framed original color illustration composer paired with symbols & explanatory text.
-    function framedScene({ label, topPill, footerNote, backdrop, frames, extraSvg }) {
+    function framedScene({ label, topPill, footerNote, backdrop, frames, extraSvg, sceneHeight }) {
         const gid = "wiaGoldGrad" + (++clipSeq);
+        const vh = Math.max(390, Number(sceneHeight) || 390);
+        const footY = vh - 44;
         const frameMarkup = (frames || []).map(f => renderGoldenFrame(f, gid)).join("");
         const topMarkup = topPill
             ? '<rect x="120" y="14" width="400" height="30" rx="15" fill="#134e4a" stroke="#f59e0b" stroke-width="1.5"/>' +
               '<text x="320" y="34" text-anchor="middle" fill="#fef3c7" font-size="12" font-weight="800">' + escapeText(topPill) + "</text>"
             : "";
         const footMarkup = footerNote
-            ? '<rect x="36" y="346" width="568" height="32" rx="16" fill="rgba(255,255,255,0.92)" stroke="#d97706" stroke-width="1.3"/>' +
-              '<text x="320" y="367" text-anchor="middle" fill="#0f5c52" font-size="12" font-weight="800">' + escapeText(footerNote) + "</text>"
+            ? '<rect x="36" y="' + footY + '" width="568" height="32" rx="16" fill="rgba(255,255,255,0.92)" stroke="#d97706" stroke-width="1.3"/>' +
+              '<text x="320" y="' + (footY + 21) + '" text-anchor="middle" fill="#0f5c52" font-size="12" font-weight="800">' + escapeText(footerNote) + "</text>"
             : "";
-        return '<svg class="wia-svg" viewBox="0 0 640 390" role="img" aria-label="' + escapeText(label) + '">' +
+        return '<svg class="wia-svg" viewBox="0 0 640 ' + vh + '" role="img" aria-label="' + escapeText(label) + '">' +
             '<defs>' +
             '<linearGradient id="' + gid + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f59e0b"/><stop offset="48%" stop-color="#fde68a"/><stop offset="100%" stop-color="#b45309"/></linearGradient>' +
             '<linearGradient id="' + gid + 'Bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="' + escapeText((backdrop || {}).top || "#f1f9f4") + '"/><stop offset="100%" stop-color="' + escapeText((backdrop || {}).bottom || "#fef9e7") + '"/></linearGradient>' +
             '</defs>' +
-            '<rect width="640" height="390" fill="url(#' + gid + 'Bg)"/>' +
-            '<circle cx="52" cy="48" r="24" fill="#fde68a" opacity="0.28"/><circle cx="592" cy="330" r="32" fill="#99f6e4" opacity="0.32"/>' +
+            '<rect width="640" height="' + vh + '" fill="url(#' + gid + 'Bg)"/>' +
+            '<circle cx="52" cy="48" r="24" fill="#fde68a" opacity="0.28"/><circle cx="592" cy="' + (vh - 60) + '" r="32" fill="#99f6e4" opacity="0.32"/>' +
             frameMarkup + (extraSvg || "") + topMarkup + footMarkup +
             "</svg>";
     }
