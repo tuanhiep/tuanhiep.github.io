@@ -122,8 +122,8 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </article>
 <article class="atlas-sov" style="border-top-width: 3px;">
 <span class="book-badge">🎮 Mini-Jeux Culturels</span>
-<h3>Lego d'Image &amp; Remise en Ordre</h3>
-<p>Reconstituez les tableaux originaux et recomposez les phrases avec Little Lạc — idéal pour transmettre la langue en famille sur plusieurs générations.</p>
+<h3>Lego d'Image, Ordre des Phrases &amp; Mots Cachés</h3>
+<p>Reconstituez les tableaux originaux, recomposez les phrases et dénichez les mots cachés du récit avec Little Lạc — idéal pour transmettre la langue en famille comme en voyage.</p>
 </article>
 </div>
 </section>
@@ -266,7 +266,7 @@ Couronne la trilogie collector franco-vietnamienne pour le <strong>Nouvel An Lun
 <h3>Trésor des Contes &amp; Mythes du Vietnam (Intégrale)</h3>
 <p class="book-subtitle">Volumes I &amp; II réunis (60 Contes + 36 Mythes · 192 Pistes Audio FR+VI · 96 Chapitres Gamify)</p>
 <p class="book-desc">
-L'édition familiale de référence réunissant nos deux premiers volumes dans un coffret broché et Kindle unique avec double hub QR, atlas interactifs et jeux Picture Lego.
+L'édition familiale de référence réunissant nos deux premiers volumes dans un coffret broché et Kindle unique avec double hub QR, atlas interactifs et 3 jeux culturels (Lego d'Image, Ordre des Phrases &amp; Mots Cachés).
 </p>
 <div class="book-links">
 <a href="/fr/books/vietnamese-omnibus/" class="book-cta-primary">📖 Fiche Intégrale</a>

@@ -57,8 +57,8 @@ sameAsUrls:
 </article>
 <article class="atlas-sov" style="border-top-width: 3px;">
 <span class="book-badge">🎮 All 96 Chapters Gamified</span>
-<h3>Picture Lego + Order Sentences</h3>
-<p>Every single one of the 96 chapters unlocks algorithmic Lego mosaics and sentence-order drills directly from original collector artwork.</p>
+<h3>Picture Lego, Order Sentences &amp; Word Hunt</h3>
+<p>Every single one of the 96 chapters unlocks zero-subscription Lego mosaics, sentence-order challenges, and cultural Word Hunt grids built directly from the story.</p>
 </article>
 </div>
 </section>

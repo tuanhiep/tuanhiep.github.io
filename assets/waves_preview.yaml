@@ -7,63 +7,63 @@ editions:
     en:
       heading: "A second look brings out the joke"
       invitation: "Start with the wedding pig and the new shirt. Listen to the tale, then open the Story Atlas to see how two men turn a simple question into a contest in showing off."
-      full: "The book’s QR code opens synced narration and an Atlas for each of the 60 tales."
+      full: "The book’s QR code opens synced narration, a Story Atlas, and 3 mini-games (Picture Lego, Order Sentences & Word Hunt) for all 60 tales."
       action: "Try the Story Atlas"
     fr:
       heading: "Le détail qui fait rire"
       invitation: "Commencez par le cochon de noces et l’habit neuf. Écoutez le conte, puis ouvrez l’atlas pour voir comment une simple question devient un concours de vantardise."
-      full: "Le QR code du livre donne accès à la narration synchronisée et à un atlas pour chacun des 60 contes."
+      full: "Le QR code du livre donne accès à la narration synchronisée, à un atlas et à 3 mini-jeux (Lego d’Image, Ordre des Phrases, Mots Cachés) pour chacun des 60 contes."
       action: "Essayer l’atlas des récits"
     vi:
       heading: "Đọc lại một chi tiết, thấy thêm một cái duyên"
       invitation: "Bắt đầu với Lợn cưới áo mới. Nghe hai anh chàng đối đáp, rồi mở Atlas để xem một câu hỏi tìm lợn đã hóa thành màn khoe của ra sao."
-      full: "Mã QR trong sách mở bản đọc đồng bộ và Atlas cho cả 60 truyện."
+      full: "Mã QR trong sách mở bản đọc đồng bộ, Atlas và 3 trò chơi (Ghép tranh, Xếp câu, Dò chữ) cho cả 60 truyện."
       action: "Thử Atlas truyện dân gian"
   myths:
     en:
       heading: "See what the sky-pillar leaves behind"
       invitation: "Hear how the giant raises the sky. Then use the Story Atlas to follow what becomes of the pillar and see how one image ties the creation story together."
-      full: "The book’s QR code opens synced narration and an Atlas for each of the 36 legends."
+      full: "The book’s QR code opens synced narration, a Story Atlas, and 3 cultural mini-games for all 36 legends."
       action: "Try the Story Atlas"
     fr:
       heading: "Que reste-t-il du pilier du ciel ?"
       invitation: "Écoutez le géant soulever le ciel, puis suivez le destin du pilier dans l’atlas. Une seule image permet de retrouver le fil du récit de création."
-      full: "Le QR code du livre donne accès à la narration synchronisée et à un atlas pour chacune des 36 légendes."
+      full: "Le QR code du livre donne accès à la narration synchronisée, à un atlas et à 3 mini-jeux culturels pour chacune des 36 légendes."
       action: "Essayer l’atlas des légendes"
     vi:
       heading: "Khi cột chống trời biến mất"
       invitation: "Nghe chuyện Thần Trụ Trời, rồi mở Atlas để lần theo số phận của cây cột và xem hình ảnh ấy nối các đoạn của truyện sáng thế thế nào."
-      full: "Mã QR trong sách mở bản đọc đồng bộ và Atlas cho cả 36 truyện."
+      full: "Mã QR trong sách mở bản đọc đồng bộ, Atlas và 3 trò chơi văn hóa cho cả 36 truyện."
       action: "Thử Atlas truyền thuyết"
   learning:
     en:
       heading: "Hear a phrase. Make it yours."
       invitation: "In the first free lesson, listen to khoe của, choose its meaning, then say a short Vietnamese line aloud at your own pace."
-      full: "The book’s QR code opens synced narration and a Learning Atlas for all 30 lessons."
+      full: "The book’s QR code opens synced narration, a Learning Atlas, and 3 vocabulary games (Picture Lego, Sentence Order & Word Hunt) for all 30 lessons."
       action: "Try the Learning Atlas"
     fr:
       heading: "Écoutez une expression, puis dites-la"
       invitation: "Dans la première leçon offerte, écoutez khoe của, choisissez le sens de l’expression, puis prononcez une phrase courte en vietnamien à votre rythme."
-      full: "Le QR code du livre donne accès à la narration synchronisée et à un atlas d’apprentissage pour les 30 leçons."
+      full: "Le QR code du livre donne accès à la narration synchronisée, à un atlas d’apprentissage et à 3 jeux (Lego d’Image, Ordre des Phrases, Mots Cachés) pour les 30 leçons."
       action: "Essayer l’atlas d’apprentissage"
     vi:
       heading: "Nghe một cụm từ, tự nói một câu"
       invitation: "Ở bài học thử đầu tiên, nghe cụm từ khoe của, chọn nghĩa rồi nói thành tiếng một câu ngắn. Có thể nghe lại cho đến khi quen tai."
-      full: "Mã QR trong sách mở bản đọc đồng bộ và Atlas luyện nghe, luyện nói cho cả 30 bài."
+      full: "Mã QR trong sách mở bản đọc đồng bộ, Atlas học nói và 3 trò chơi từ vựng (Ghép tranh, Xếp câu, Dò chữ) cho cả 30 bài."
       action: "Thử Atlas học tiếng Việt"
   heroes:
     en:
       heading: "Read the story with the terrain in view"
       invitation: "Begin at Cổ Loa. Explore the spiral ramparts in the History Atlas and consider what the legend asks about trust and vigilance."
-      full: "The complete edition pairs all 30 chapters with synced narration and a History Atlas."
+      full: "The complete edition pairs all 30 chapters with synced narration, a History Atlas, and 3 interactive story games."
       action: "Try the History Atlas"
     fr:
       heading: "Lire le récit en gardant le terrain à l’esprit"
       invitation: "Commencez à Cổ Loa. Explorez les remparts en spirale dans l’atlas historique et voyez ce que la légende suggère sur la confiance et la vigilance."
-      full: "L’édition complète accompagne ses 30 chapitres d’une narration synchronisée et d’un atlas historique."
+      full: "L’édition complète accompagne ses 30 chapitres d’une narration synchronisée, d’un atlas historique et de 3 mini-jeux culturels."
       action: "Essayer l’atlas historique"
     vi:
       heading: "Đọc chuyện Cổ Loa từ vòng thành"
       invitation: "Khám phá các vòng thành trong Atlas lịch sử, rồi đối chiếu với cách truyền thuyết kể về lòng tin và sự cảnh giác."
-      full: "Ấn bản đầy đủ có bản đọc đồng bộ và Atlas lịch sử cho cả 30 chương."
+      full: "Ấn bản đầy đủ có bản đọc đồng bộ, Atlas lịch sử và 3 trò chơi tương tác cho cả 30 chương."
       action: "Thử Atlas lịch sử"

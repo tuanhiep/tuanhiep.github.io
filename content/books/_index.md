@@ -117,8 +117,8 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (l
 </article>
 <article class="atlas-sov" style="border-top-width: 3px;">
 <span class="book-badge">🎮 Cultural &amp; Knowledge Gamify</span>
-<h3>Picture Lego &amp; Sentence Order Challenges</h3>
-<p>Children and global culture lovers rebuild original chapter paintings tile by tile and sequence story lines with Little Lạc cheering—keeping heritage language alive across generations.</p>
+<h3>Picture Lego, Sentence Order &amp; Word Hunt</h3>
+<p>Children and commuters alike rebuild chapter art tile by tile, sequence story lines, and uncover hidden cultural words in newspaper-style puzzles with Little Lạc cheering—keeping heritage language alive everywhere.</p>
 </article>
 </div>
 </section>
@@ -264,7 +264,7 @@ Crowns the Collector Trilogy for <strong>Lunar New Year 2027 (Tết Đinh Mùi)<
 <p class="book-subtitle">All 60 Folk Tales &amp; 36 Sacred Myths United in One Keepsake Volume (Volumes I &amp; II)</p>
 <p class="book-specs">96 Bilingual Stories · 100+ Color Plates · 192 Synced Audio Tracks · 96 Gamify Chapters · Dual Mid-Book QR Hubs</p>
 <p class="book-desc">
-Maximum heirloom value in a single gift volume combining Volumes I and II alongside 192 synced EN+VI tracks, interactive Story Atlases, and Picture Lego puzzles.
+Maximum heirloom value in a single gift volume combining Volumes I and II alongside 192 synced EN+VI tracks, interactive Story Atlases, and 3 Gamify games (Picture Lego, Sentence Order &amp; Word Hunt).
 </p>
 <div class="book-links">
 <a href="/books/vietnamese-omnibus/" class="book-cta-primary">📖 Omnibus Showcase</a>
@@ -392,7 +392,7 @@ French-Vietnamese collector adaptation of Volume 3 scheduled for <strong>Lunar N
 </div>
 <h3>Trésor des Contes &amp; Mythes du Vietnam (Intégrale)</h3>
 <p class="book-subtitle">Volumes I &amp; II Combined in One French–Vietnamese Collector Volume (60 Tales + 36 Myths)</p>
-<p class="book-specs">96 Stories · 192 Synced FR+VI Audio Tracks · Interactive Story Atlases · Picture Lego Gamification · Dual Mid-Book QR Hubs</p>
+<p class="book-specs">96 Stories · 192 Synced FR+VI Audio Tracks · Interactive Story Atlases · 3 Cultural Mini-Games · Dual Mid-Book QR Hubs</p>
 <div class="book-links">
 <a href="/fr/books/vietnamese-omnibus/" class="book-cta-primary">📖 French Omnibus Page</a>
 <a href="/demo/contes-vietnamiens/">🎧 Sample FR+VI</a>
@@ -557,8 +557,8 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </article>
 <article class="atlas-sov" style="border-top-width: 3px;">
 <span class="book-badge">🎮 Gamification Culturelle &amp; Mémoire</span>
-<h3>Picture Lego &amp; Ordre des Phrases</h3>
-<p>Enfants et passionnés de culture reconstituent les peintures originales pièce par pièce et ordonnent les phrases clés sous les applaudissements de Little Lạc — un lien intergénérationnel durable.</p>
+<h3>Lego d'Image, Ordre des Phrases &amp; Mots Cachés</h3>
+<p>Enfants et passionnés reconstituent les planches originales, ordonnent les phrases clés et relèvent des défis de mots cachés culturels avec Little Lạc — idéal en famille comme dans les transports.</p>
 </article>
 </div>
 </section>
@@ -976,8 +976,8 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 </article>
 <article class="atlas-sov" style="border-top-width: 3px;">
 <span class="book-badge">🎮 Gamification Văn Hóa &amp; Kiến Thức</span>
-<h3>Ghép Tranh Picture Lego &amp; Sắp Xếp Câu</h3>
-<p>Trẻ nhỏ và bạn đọc toàn cầu tự tay ghép lại tranh gốc từng mảnh và xếp thứ tự mạch truyện cùng linh vật Little Lạc cổ vũ — giữ tiếng Việt và gốc rễ văn hóa sống mãi qua nhiều thế hệ.</p>
+<h3>Ghép Tranh Picture Lego, Xếp Câu &amp; Dò Chữ Văn Hóa</h3>
+<p>Trẻ nhỏ và bạn đọc toàn cầu tự tay ghép tranh gốc, xếp mạch truyện và săn từ khóa văn hóa kiểu ô chữ trên mọi thiết bị cùng linh vật Little Lạc — giữ tiếng Việt sống động ở bất cứ đâu.</p>
 </article>
 </div>
 </section>
