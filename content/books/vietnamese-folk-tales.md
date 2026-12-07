@@ -2,8 +2,8 @@
 title: "The Complete Vietnamese Folk Tales & Witty Parables (Volume 1)"
 url: "/books/vietnamese-folk-tales/"
 date: 2026-11-24
-summary: "Sixty classic illustrated Vietnamese folktales and moral parables presented side-by-side in expressive English and modern Vietnamese, with 120 synced native audio tracks."
-description: "Discover 60 illustrated bilingual Vietnamese folktales and witty parables in English and Vietnamese, with 120 synced native audio tracks for readers and learners."
+summary: "Sixty classic illustrated Vietnamese folktales and moral parables presented side-by-side in expressive English and modern Vietnamese, with 300 synced audio tracks (4 North & South voices), Cultural Atlas & 3 mini-games."
+description: "Discover 60 illustrated bilingual Vietnamese folktales and witty parables in English and Vietnamese, with 300 synced audio tracks across 4 Northern & Southern Vietnamese voices, Cultural Atlas, and 3 family mini-games."
 keywords:
   - "Vietnamese folktales book"
   - "bilingual Vietnamese English stories"
@@ -35,8 +35,8 @@ faqItems:
     a: "Not at all. Every story is written first in vivid, complete literary English, followed immediately by a Moral of the Story callout and the original Vietnamese text alongside cultural glossary notes."
   - q: "Who is this edition written for?"
     a: "It serves lovers of world folklore alongside Aesop and the Brothers Grimm, travelers and expats curious about Vietnamese humor and village ethics, bilingual families sharing bedtime stories, and language learners training ear and tone."
-  - q: "How does the 120-track interactive audio companion work?"
-    a: "Inside the closing pages, a private QR code and bookmark link unlock all 60 stories narrated in expressive English and Northern Vietnamese with clickable sentence sync, 0.75x/1.0x/1.15x speeds, loop-line drills, and active-recall hide toggles. Four stories are open free right now."
+  - q: "How does the 300-track 4-voice interactive audio, Atlas & mini-game companion work?"
+    a: "Inside the closing pages, a private QR code and bookmark link unlock all 60 stories narrated in expressive English plus all 4 native Vietnamese voices—Northern (Hanoi: Hoài My, Nam Minh) and Southern (Saigon: Thục Đoan, Thái Sơn)—alongside clickable sentence sync (0.75x/1.0x/1.15x), Cultural Story Atlas notes, and 3 family mini-games (Picture Lego, Order Sentences, Word Hunt) with zero subscriptions. Four stories are open free right now."
   - q: "What formats are available on Amazon?"
     a: "Available globally in full-color 6 x 9 inch Paperback (B0HSLZ9F2L) and Kindle eBook (B0HMSF6P9V), featuring 60 bilingual stories and 64 color illustrations."
 ---
@@ -49,7 +49,7 @@ faqItems:
 <div>
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Volume 1</p>
 <h1>The Complete Vietnamese Folk Tales &amp; Witty Parables</h1>
-<p class="about-lede">Sixty timeless village parables, trickster tales, and moral fables told side by side in expressive English and clean Vietnamese — paired with 64 color plates and a 120-track sentence-synced audio companion.</p>
+<p class="about-lede">Sixty timeless village parables, trickster tales, and moral fables told side by side in expressive English and clean Vietnamese — paired with 64 color plates, a Cultural Story Atlas, 3 family mini-games, and a <strong>300-track sentence-synced audio companion across all 4 Northern &amp; Southern Vietnamese voices</strong> (zero subscriptions).</p>
 <p class="book-specs" style="margin-top: 0.75rem;">#1 Amazon Best Seller in Children's Asian Folk Tales · Rated 5.0 Stars · 6 × 9" Collector Paperback &amp; Kindle</p>
 <div class="about-actions" aria-label="Book Actions">
 <a href="/demo/folk-tales/" class="book-cta-primary">🎧 Try 4 Stories Free Live</a>
@@ -69,11 +69,11 @@ faqItems:
 <div>
 <p class="vw-mascot-kicker">🪷 Your Book Host · Little Lạc in Nón Lá</p>
 <h3 class="vw-mascot-title">“Pull Up a Bamboo Stool — Let Me Walk You Into 60 Witty Village Tales!”</h3>
-<p class="vw-mascot-desc">Welcome aboard Volume 1! Under my palm-leaf <strong>Nón Lá</strong>, I'll guide your family past rice paddies where clever peasants outsmart pompous magistrates with a single proverb — complete with 64 color illustrations and 120 live EN+VI audio tracks.</p>
+<p class="vw-mascot-desc">Welcome aboard Volume 1! Under my palm-leaf <strong>Nón Lá</strong>, I'll guide your family past rice paddies where clever peasants outsmart pompous magistrates with a single proverb — complete with 64 color illustrations, <strong>300 live audio tracks (English + 4 North &amp; South Vietnamese voices)</strong>, Cultural Atlas notes, and 3 family mini-games.</p>
 <div class="vw-mascot-strip" role="group" aria-label="Little Lạc host highlights for Volume 1">
-<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/14_culture_non_la.svg" data-pose-note="Welcome aboard Volume 1! Under my palm-leaf <strong>Nón Lá</strong>, I'll guide your family past rice paddies where clever peasants outsmart pompous magistrates with a single proverb — complete with 64 color illustrations and 120 live EN+VI audio tracks.">👒 Host Welcome</button>
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/14_culture_non_la.svg" data-pose-note="Welcome aboard Volume 1! Under my palm-leaf <strong>Nón Lá</strong>, I'll guide your family past rice paddies where clever peasants outsmart pompous magistrates with a single proverb — complete with 64 color illustrations, <strong>300 live audio tracks (English + 4 North &amp; South Vietnamese voices)</strong>, Cultural Atlas notes, and 3 family mini-games.">👒 Host Welcome</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/22_plain_laughing_bright.svg" data-pose-note="<strong>My favorite laugh:</strong> Wait until you hear Story 30 (<em>The Brand-New Shirt &amp; The Lost Pig</em>) and humble <em>Bờm</em> trading a hand-fan for warm sticky rice instead of ox or gold!">😄 Village Humor</button>
-<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Tap any story in the interactive player to switch smoothly between literary English and Northern Vietnamese at 0.75×, 1.0×, or 1.15× speed.">🎉 120 Audio Tracks</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Switch anytime between English and all 4 Vietnamese voices—Northern Hanoi (Hoài My &amp; Nam Minh) and Southern Saigon (Thục Đoan &amp; Thái Sơn)—at 0.75×, 1.0×, or 1.15× speed.">🎉 300 Audio Tracks</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/16_culture_lotus_reading.svg" data-pose-note="Read smoothly side-by-side at bedtime: vivid English prose first, a crisp Moral takeaway box, and the faithful Vietnamese original beneath.">📖 Dual-Text Layout</button>
 <a href="/demo/folk-tales/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Tour 4 Stories With Me →</a>
 </div>
@@ -93,7 +93,7 @@ faqItems:
 </article>
 <article class="atlas-sov" style="border-top-width: 3px;">
 <h3>Families, Educators &amp; Language Learners</h3>
-<p>Read aloud at bedtime in English, compare idioms directly below in modern Vietnamese, and click any sentence online to hear both English and Northern Vietnamese spoken at 0.75× Learner, 1.0× Natural, or 1.15× Fluent speed.</p>
+<p>Read aloud at bedtime in English, compare idioms directly below in modern Vietnamese, and click any sentence online to hear literary English plus all 4 Northern &amp; Southern Vietnamese voices (Female &amp; Male) at 0.75× Learner, 1.0× Natural, or 1.15× Fluent speed—alongside Cultural Atlas notes and 3 zero-subscription games.</p>
 </article>
 </div>
 </section>
@@ -174,8 +174,8 @@ faqItems:
 <p>No. Every tale reads completely in crisp, natural English with a clear moral reflection and cultural glossary explaining customs, proverbs, and foods referenced in the stories.</p>
 </details>
 <details class="book-faq-item">
-<summary>How do print and Kindle readers unlock all 60 audio stories (120 tracks)?</summary>
-<p>The closing pages of both the Paperback and Kindle editions include a private scannable QR code and direct bookmark link opening the full 60-chapter audio library with variable speeds and line-by-line tracking.</p>
+<summary>How do print and Kindle readers unlock all 60 audio stories (300 tracks · 4 North &amp; South voices)?</summary>
+<p>The closing pages of both the Paperback and Kindle editions include a private scannable QR code and direct bookmark link opening the full 60-chapter audio library—complete with English narration, 4 native Vietnamese voices (Northern Hanoi &amp; Southern Saigon · Female &amp; Male), variable speeds, Cultural Atlas, and 3 family mini-games at zero extra cost.</p>
 </details>
 <details class="book-faq-item">
 <summary>What are the print specifications?</summary>

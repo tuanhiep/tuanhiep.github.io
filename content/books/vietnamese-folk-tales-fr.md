@@ -6,8 +6,8 @@ aliases:
   - "/books/contes-vietnamiens-fr/"
   - "/fr/books/contes-vietnamiens/"
 date: 2026-11-26
-summary: "Soixante contes populaires et paraboles malicieuses du Vietnam présentés en parallèle en français littéraire naturel et en vietnamien authentique, illustrés de 64 planches couleur avec 120 pistes audio FR+VI. Sortie Noël 2026 sur Amazon.fr."
-description: "Découvrez 60 contes populaires vietnamiens illustrés (édition bilingue français-vietnamien) avec 64 planches couleur, glossaire phonétique francophone et 120 pistes audio. Sortie Noël 2026."
+summary: "Soixante contes populaires et paraboles malicieuses du Vietnam présentés en parallèle en français littéraire naturel et en vietnamien authentique, illustrés de 64 planches couleur avec 300 pistes audio FR+VI (4 voix Nord & Sud), Atlas Culturel et 3 mini-jeux."
+description: "Découvrez 60 contes populaires vietnamiens illustrés (édition bilingue français-vietnamien) avec 64 planches couleur, glossaire phonétique francophone, Atlas Culturel, 3 mini-jeux et 300 pistes audio 4 voix Nord & Sud."
 keywords:
   - "contes vietnamiens livre français"
   - "Trésor des Contes Populaires du Vietnam"
@@ -38,8 +38,8 @@ faqItems:
     a: "La parution officielle est prévue pour Noël 2026 (Releasing Christmas 2026) sur Amazon.fr et Amazon Europe en Kindle eBook (4,99 €), Broché Couleur 6 × 9 po (14,99 €) et Relié Collector Fêtes (22,99 €). L'édition originale anglo-vietnamienne (#1 Best-Seller Amazon) est déjà disponible dès aujourd'hui."
   - q: "Faut-il déjà comprendre le vietnamien pour savourer l'ouvrage ?"
     a: "Pas du tout. Chaque récit s'ouvre par une prose française littéraire fluide, suivie d'une morale explicite, puis du texte vietnamien intégral (Bản Nguyên Tác) et d'un glossaire avec prononciation calibrée pour les lecteurs francophones."
-  - q: "Comment fonctionne le compagnon audio bilingue de 120 pistes ?"
-    a: "Les pages finales du livre contiennent un QR code privé débloquant les 60 récits lus en français (voix Vivienne) et en vietnamien du Nord (voix Hoài My), avec surlignage phrase par phrase, vitesses 0,75× / 1,0× / 1,15×, boucle de répétition et masquage de texte."
+  - q: "Comment fonctionne le compagnon audio bilingue de 300 pistes à 4 voix Nord & Sud ?"
+    a: "Les pages finales du livre contiennent un QR code privé débloquant les 60 récits lus en français littéraire et dans 4 voix vietnamiennes natives — Nord (Hanoï : Hoài My & Nam Minh) et Sud (Saïgon : Thục Đoan & Thái Sơn) — avec surlignage phrase par phrase, vitesses 0,75× / 1,0× / 1,15×, Atlas Culturel et 3 mini-jeux familiaux sans abonnement. Quatre contes sont ouverts gratuitement dès aujourd'hui."
   - q: "Puis-je écouter des extraits complets dès maintenant ?"
     a: "Oui : quatre contes complets avec audio français-vietnamien synchronisé sont ouverts gratuitement sur ce site dès aujourd'hui."
 ---
@@ -55,8 +55,8 @@ faqItems:
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h1>Trésor des Contes Populaires du Vietnam</h1>
-<p class="about-lede">Soixante éclats de rire paysans, paraboles malicieuses et leçons de vie du Vietnam réunis en <strong>français littéraire naturel</strong> et en <strong>vietnamien authentique</strong> — accompagnés de 64 planches couleur 300 DPI et d'un compagnon audio de 120 pistes FR+VI.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">60 Contes en 3 Actes · 64 Planches Couleur · 120 Pistes Audio FR+VI · Glossaire Francophone · Kindle 4,99 € · Broché 14,99 € · Relié 22,99 €</p>
+<p class="about-lede">Soixante éclats de rire paysans, paraboles malicieuses et leçons de vie du Vietnam réunis en <strong>français littéraire naturel</strong> et en <strong>vietnamien authentique</strong> — accompagnés de 64 planches couleur 300 DPI, d'un <strong>compagnon audio de 300 pistes à 4 voix (Nord Hanoï &amp; Sud Saïgon · Femme &amp; Homme)</strong>, d'un Atlas Culturel et de 3 mini-jeux sans abonnement.</p>
+<p class="book-specs" style="margin-top: 0.75rem;">60 Contes en 3 Actes · 64 Planches Couleur · 300 Pistes Audio (4 Voix Nord/Sud) · Atlas + 3 Jeux · Kindle 4,99 € · Broché 14,99 € · Relié 22,99 €</p>
 <div class="about-actions" aria-label="Liens du livre">
 <a href="/demo/contes-vietnamiens/" class="book-cta-primary">🎧 Écouter 4 Contes FR+VI Gratuits</a>
 <a href="#book-vtf-waitlist">🔔 Alerte Sortie Noël 2026</a>
@@ -75,11 +75,11 @@ faqItems:
 <div>
 <p class="vw-mascot-kicker">🪷 Votre Hôte · Little Lạc au Nón Lá</p>
 <h3 class="vw-mascot-title">« Asseyez-vous à l'ombre du bambou : je vous ouvre nos 60 contes malicieux ! »</h3>
-<p class="vw-mascot-desc">Bonjour les curieux ! Sous mon chapeau conique <strong>Nón Lá</strong>, je vous emmène au cœur des villages du delta où l'esprit vif du peuple bat les notables vaniteux — avec 64 planches couleur et 120 pistes audio FR+VI synchronisées.</p>
+<p class="vw-mascot-desc">Bonjour les curieux ! Sous mon chapeau conique <strong>Nón Lá</strong>, je vous emmène au cœur des villages du delta où l'esprit vif du peuple bat les notables vaniteux — avec 64 planches couleur, <strong>300 pistes audio FR + 4 voix vietnamiennes (Nord &amp; Sud)</strong>, un Atlas Culturel et 3 mini-jeux familiaux.</p>
 <div class="vw-mascot-strip" role="group" aria-label="Présentation animée par Little Lạc">
-<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/14_culture_non_la.svg" data-pose-note="Bonjour les curieux ! Sous mon chapeau conique <strong>Nón Lá</strong>, je vous emmène au cœur des villages du delta où l'esprit vif du peuple bat les notables vaniteux — avec 64 planches couleur et 120 pistes audio FR+VI synchronisées.">👒 Bienvenue</button>
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/14_culture_non_la.svg" data-pose-note="Bonjour les curieux ! Sous mon chapeau conique <strong>Nón Lá</strong>, je vous emmène au cœur des villages du delta où l'esprit vif du peuple bat les notables vaniteux — avec 64 planches couleur, <strong>300 pistes audio FR + 4 voix vietnamiennes (Nord &amp; Sud)</strong>, un Atlas Culturel et 3 mini-jeux familiaux.">👒 Bienvenue</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/22_plain_laughing_bright.svg" data-pose-note="<strong>Mon éclat de rire favori :</strong> ne manquez surtout pas l'homme si fier de sa tunique neuve qu'il en oublie le cochon perdu du voisin, ni le petit <em>Bờm</em> et son bol de riz gluant !">😄 Humour Rural</button>
-<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô !</strong> Dans notre lecteur audio interactif, je chante et j'enchaîne chaque phrase en français littéraire et en vietnamien du Nord (vitesse 0,75× à 1,15×).">🎉 120 Pistes Audio</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô !</strong> Basculez librement entre le français littéraire et nos <strong>4 voix vietnamiennes : Nord Hanoï (Hoài My &amp; Nam Minh) et Sud Saïgon (Thục Đoan &amp; Thái Sơn)</strong> à vitesse 0,75×, 1,0× ou 1,15×.">🎉 300 Pistes Audio</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/16_culture_lotus_reading.svg" data-pose-note="Chaque fable réunit français élégant, encadré <em>Morale du récit</em>, texte vietnamien authentique et glossaire culturel pour toute la famille.">📖 Double Lecture</button>
 <a href="/demo/contes-vietnamiens/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Découvrir 4 Contes →</a>
 </div>
@@ -99,7 +99,7 @@ faqItems:
 </article>
 <article class="atlas-sov" style="border-top-width: 3px;">
 <h3>Voyageurs &amp; Apprenants Curieux</h3>
-<p>Cliquez sur chaque phrase en ligne pour entendre le récit en français puis en vietnamien du Nord à vitesse 0,75×, 1,0× ou 1,15× avec répétition en boucle.</p>
+<p>Cliquez sur chaque phrase en ligne pour entendre le récit en français puis choisir librement entre nos 4 voix vietnamiennes (Hanoï &amp; Saïgon · Femme &amp; Homme) à vitesse 0,75×, 1,0× ou 1,15×, prolongé par un Atlas Culturel et 3 mini-jeux sans abonnement.</p>
 </article>
 </div>
 </section>
@@ -174,7 +174,7 @@ faqItems:
 <div class="book-faq-list">
 <details class="book-faq-item" open>
 <summary>Comment fonctionne la sortie Noël 2026 sur Amazon.fr ?</summary>
-<p>Le manuscrit complet, la couverture gaufrée or et les 120 pistes audio FR+VI sont finalisés pour une mise en ligne Amazon.fr spéciale fêtes de Noël 2026 en Kindle (4,99 €), Broché Couleur 6 × 9 po (14,99 €) et Relié Collector (22,99 €).</p>
+<p>Le manuscrit complet, la couverture gaufrée or et les <strong>300 pistes audio à 4 voix Nord &amp; Sud</strong> (+ Atlas Culturel &amp; 3 mini-jeux) sont finalisés pour une mise en ligne Amazon.fr en Kindle (4,99 €), Broché Couleur 6 × 9 po (14,99 €) et Relié Collector (22,99 €).</p>
 </details>
 <details class="book-faq-item">
 <summary>Quelle est la différence avec l'édition anglaise déjà #1 Best-Seller ?</summary>

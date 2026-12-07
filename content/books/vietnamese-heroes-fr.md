@@ -5,8 +5,8 @@ aliases:
   - "/books/heros-vietnamiens-fr/"
   - "/fr/books/heros-du-vietnam/"
 date: 2026-11-26
-summary: "Trente épopées historiques vraies du Vietnam — reines guerrières, amiraux stratèges et dynasties millénaires — en édition bilingue français et vietnamien. Sortie prévue pour le Nouvel An Lunaire 2027 (Tết) sur Amazon.fr."
-description: "Découvrez Héros & Épopées Historiques du Vietnam (Volume 3, édition française bilingue FR+VI) : Sœurs Trưng, Ngô Quyền à Bạch Đằng, Trần Hưng Đạo, Quang Trung. Sortie Têt 2027."
+summary: "Trente épopées historiques vraies du Vietnam — reines guerrières, amiraux stratèges et dynasties millénaires — en édition bilingue français et vietnamien avec Atlas Historique et 150 pistes audio 4 voix Nord & Sud. Sortie Têt 2027 sur Amazon.fr."
+description: "Découvrez Héros & Épopées Historiques du Vietnam (Volume 3, édition française bilingue FR+VI) : Sœurs Trưng, Ngô Quyền à Bạch Đằng, Trần Hưng Đạo, Quang Trung avec Atlas et 150 pistes audio (4 voix Nord & Sud)."
 keywords:
   - "histoire du Vietnam livre français"
   - "Héros et Épopées Historiques du Vietnam"
@@ -35,9 +35,9 @@ faqItems:
   - q: "Quels grands personnages historiques figurent dans ce Volume 3 ?"
     a: "Trente tournants historiques vérifiés couvrant plus de 2 200 ans en trois actes : Livre I (Cổ Loa, Sœurs Trưng, Dame Triệu, Khúc Hạo, Ngô Quyền à Bạch Đằng, Lý Thường Kiệt) ; Livre II (Impératrice Ỷ Lan, Tô Hiến Thành, Trần Hưng Đạo à Diên Hồng, Trần Nhân Tông, Chu Văn An, Hồ Quý Ly) ; Livre III (Lê Lợi & Lê Lai, Nguyễn Trãi, Lê Thánh Tông, Quang Trung 1789, l'amirale Bùi Thị Xuân, Phan Bội Châu & Phan Châu Trinh)."
   - q: "Quand paraîtra l'édition française Héros & Épopées Historiques du Vietnam sur Amazon.fr ?"
-    a: "Le manuscrit complet (142 pages, 34 planches couleur 300 DPI) et les 60 pistes audio natives FR+VI sont désormais achevés. La parution mondiale est programmée pour le Nouvel An Lunaire 2027 (Tết Nguyên Đán · 6 février 2027), avec ouverture des commandes mi-janvier (Kindle 5,49 €, Broché 15,99 €, Relié Collector 22,99 €)."
-  - q: "Les pistes audio en français et vietnamien sont-elles déjà écoutables ?"
-    a: "Oui. Les 60 pistes audio bilingues (français littéraire Vivienne + vietnamien du Nord Hoài My) sont finalisées et quatre chroniques complètes sont ouvertes gratuitement dès aujourd'hui en écoute interactive synchronisée."
+    a: "Le manuscrit complet (34 planches couleur 300 DPI) est achevé. La parution mondiale est programmée pour le Nouvel An Lunaire 2027 (Tết Nguyên Đán · 6 février 2027), avec ouverture des commandes mi-janvier (Kindle 5,49 €, Broché 15,99 €, Relié Collector 22,99 €)."
+  - q: "Les pistes audio à 4 voix Nord & Sud sont-elles déjà écoutables ?"
+    a: "Oui : quatre chroniques historiques complètes sont déjà ouvertes gratuitement sur ce site en français et dans nos 4 voix vietnamiennes natives (Nord Hanoï : Hoài My & Nam Minh · Sud Saïgon : Thục Đoan & Thái Sơn), avec Atlas Tactique interactif ; les 150 pistes complètes accompagneront la sortie Têt 2027."
 ---
 
 <section class="book-showcase-hero">
@@ -47,12 +47,12 @@ faqItems:
 <div>
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Volume 3 (Édition Française · Amazon.fr)</p>
 <div class="book-badge-row">
-<span class="book-badge book-badge-tet">🧧 Sortie Têt 2027 · 60 Pistes Audio FR+VI Prêtes</span>
+<span class="book-badge book-badge-tet">🧧 Sortie Têt 2027 · 4 Voix Nord/Sud + Atlas</span>
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h1>Héros &amp; Épopées Historiques du Vietnam</h1>
-<p class="about-lede">Trente chroniques humaines vibrantes de reines guerrières, d'amiraux lisant les marées, de maîtres intègres et de penseurs visionnaires — adaptées en <strong>français littéraire</strong> et accompagnées du texte vietnamien original (<em>Bản Kể Song Ngữ</em>), de notes stratégiques, d'une chronologie dynastique et de <strong>60 pistes audio bilingues FR+VI</strong>.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">30 Épopées Historiques · 34 Planches Couleur · 60 Pistes Audio FR+VI QR · Amazon.fr Têt 2027 (Kindle 5,49 € · Broché 15,99 € · Relié 22,99 €)</p>
+<p class="about-lede">Trente chroniques humaines vibrantes de reines guerrières, d'amiraux lisant les marées, de maîtres intègres et de penseurs visionnaires — adaptées en <strong>français littéraire</strong> et accompagnées du texte vietnamien original (<em>Bản Kể Song Ngữ</em>), d'un <strong>Atlas Historique interactif</strong> et de <strong>150 pistes audio 4 voix Nord &amp; Sud</strong>.</p>
+<p class="book-specs" style="margin-top: 0.75rem;">30 Épopées Historiques · 34 Planches Couleur · 150 Pistes Audio (4 Voix Nord/Sud) + Atlas · Amazon.fr Têt 2027</p>
 <div class="about-actions" aria-label="Liens du livre">
 <a href="/demo/heros-vietnamiens/" class="book-cta-primary">🎧 Écouter 4 Épopées FR+VI Gratuits</a>
 <a href="#book-vol3-fr-waitlist">🔔 Rejoindre la Liste d'Attente Têt 2027</a>
@@ -71,9 +71,9 @@ faqItems:
 <div>
 <p class="vw-mascot-kicker">🪷 Votre Hôte Historique · Little Lạc Capitaine de l'Épopée</p>
 <h3 class="vw-mascot-title">« En avant sur deux millénaires de reines guerrières et d'amiraux stratèges ! »</h3>
-<p class="vw-mascot-desc">Prêts pour le grand frisson ? Je vous présente 30 fresques véritables — des éléphants des <strong>Sœurs Trưng</strong> aux pieux du fleuve <strong>Bạch Đằng (938)</strong> jusqu'à la marche éclair de <strong>Quang Trung</strong> — avec 60 pistes audio FR+VI.</p>
+<p class="vw-mascot-desc">Prêts pour le grand frisson ? Je vous présente 30 fresques véritables — des éléphants des <strong>Sœurs Trưng</strong> aux pieux du fleuve <strong>Bạch Đằng (938)</strong> jusqu'à la marche éclair de <strong>Quang Trung</strong> — avec Atlas Tactique et <strong>150 pistes audio FR + 4 voix vietnamiennes Nord &amp; Sud</strong>.</p>
 <div class="vw-mascot-strip" role="group" aria-label="Visite guidée du Volume 3">
-<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/23_plain_pointing_go.svg" data-pose-note="Prêts pour le grand frisson ? Je vous présente 30 fresques véritables — des éléphants des <strong>Sœurs Trưng</strong> aux pieux du fleuve <strong>Bạch Đằng (938)</strong> jusqu'à la marche éclair de <strong>Quang Trung</strong> — avec 60 pistes audio FR+VI.">👉 En Avant !</button>
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/23_plain_pointing_go.svg" data-pose-note="Prêts pour le grand frisson ? Je vous présente 30 fresques véritables — des éléphants des <strong>Sœurs Trưng</strong> aux pieux du fleuve <strong>Bạch Đằng (938)</strong> jusqu'à la marche éclair de <strong>Quang Trung</strong> — avec Atlas Tactique et <strong>150 pistes audio FR + 4 voix vietnamiennes Nord &amp; Sud</strong>.">👉 En Avant !</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/04_emblem_temple_lantern.svg" data-pose-note="<strong>Sous la lanterne du Temple de la Littérature :</strong> nos encadrés stratégiques décodent le génie asymétrique de <em>Trần Hưng Đạo</em> et la plume de <em>Nguyễn Trãi</em>.">🏮 Génie Stratégique</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Salut aux bâtisseurs :</strong> une frise chronologique claire des dynasties relie chaque figure historique pour une lecture limpide en famille.">👏 Frise Historique</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô !</strong> Quatre chapitres épiques complets sont déjà ouverts à l'écoute gratuite en français et en vietnamien avant le Têt 2027.">🎉 4 Épopées Live</button>

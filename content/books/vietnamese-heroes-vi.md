@@ -2,8 +2,8 @@
 title: "Vietnamese Heroes & Historical Epics — 30 Anh Hùng & Vĩ Nhân Lịch Sử (Tập 3)"
 url: "/vi/books/vietnamese-heroes/"
 date: 2026-11-24
-summary: "Ba mươi thiên sử thi minh họa màu về các nữ anh hùng, danh tướng và danh sĩ Việt Nam bản song ngữ Anh–Việt, kèm bình giải chiến lược và 60 track audio đồng bộ."
-description: "Khám phá 30 anh hùng & vĩ nhân lịch sử Việt Nam (Hai Bà Trưng, Trần Hưng Đạo, Quang Trung) bản song ngữ Anh-Việt kèm 60 track audio và bình giải chiến lược."
+summary: "Ba mươi thiên sử thi minh họa màu về các nữ anh hùng, danh tướng và danh sĩ Việt Nam bản song ngữ Anh–Việt, kèm bản đồ chiến thuật, Atlas lịch sử và 150 track audio 4 giọng Bắc – Nam."
+description: "Khám phá 30 anh hùng & vĩ nhân lịch sử Việt Nam (Hai Bà Trưng, Trần Hưng Đạo, Quang Trung) bản song ngữ Anh-Việt kèm Atlas lịch sử và 150 track audio đủ 4 giọng Bắc – Nam (Nữ & Nam)."
 keywords:
   - "sách lịch sử Việt Nam song ngữ Anh Việt"
   - "anh hùng dân tộc Việt Nam tiếng Anh"
@@ -29,8 +29,8 @@ sameAsUrls:
 faqItems:
   - q: "Tập 3 bao gồm những anh hùng và vĩ nhân lịch sử nào?"
     a: "Ba mươi cột mốc lịch sử chọn lọc từ chính sử qua 3 quyển nhỏ: Quyển I (An Dương Vương Thành Cổ Loa, Hai Bà Trưng, Bà Triệu, Lý Nam Đế & Triệu Quang Phục, Khúc Hạo, Ngô Quyền Bạch Đằng, Lý Thường Kiệt); Quyển II (Nguyên Phi Ỷ Lan, Tô Hiến Thành, Trần Thủ Độ, Trần Hưng Đạo & Diên Hồng, Phật Hoàng Trần Nhân Tông, Chu Văn An, Hồ Quý Ly); Quyển III (Lê Lợi & Lê Lai, Nguyễn Trãi, Lê Thánh Tông, Quang Trung, Nữ đô đốc Bùi Thị Xuân, Nguyễn Trung Trực, Phan Bội Châu & Phan Châu Trinh)."
-  - q: "Sách có kho Audio đọc song ngữ Anh–Việt giống Tập 1 và Tập 2 không?"
-    a: "Có. Toàn bộ 30 thiên sử thi đều có kho Audio Song Ngữ EN + VI đồng bộ từng câu (60 tracks · 0.75×–1.15×) truy cập qua mã QR cuối sách, và 4 chương tiêu biểu đã mở nghe thử miễn phí ngay trên trang này."
+  - q: "Sách có kho Audio đọc 4 giọng Bắc – Nam giống Tập 1 và Tập 2 không?"
+    a: "Có. Bộ 30 thiên sử thi được thiết kế với kho Audio Song Ngữ 150 tracks (tiếng Anh cùng đủ 4 giọng Việt Bắc Hà Nội & Nam Sài Gòn · Nữ & Nam, tốc độ 0.75×–1.15×), Atlas Lịch Sử và 3 trò chơi không phí thuê bao; hiện 4 chương tiêu biểu đã mở nghe thử miễn phí ngay trên trang này."
   - q: "Khi nào Tập 3 phát hành chính thức trên Amazon?"
     a: "Sách dự kiến mở bán từ giữa tháng 01/2027 để kịp quà tặng & lì xì văn hóa dịp Tết Nguyên Đán Đinh Mùi (06/02/2027), nối tiếp sóng Lễ Tạ Ơn (Tập 2) và Giáng Sinh 2026 (Learn Vietnamese). Đăng ký danh sách chờ bên dưới để nhận thông báo ngày mở bán."
 ---
@@ -42,8 +42,8 @@ faqItems:
 <div>
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Tập 3 · Phát Hành Dịp Tết Nguyên Đán 2027</p>
 <h1>Vietnamese Heroes &amp; Historical Epics (Song Ngữ Anh–Việt)</h1>
-<p class="about-lede">Ba mươi thiên sử thi sống động về những bậc nữ kiệt, danh tướng đọc thủy triều, danh sĩ giữ khí tiết và nhà cải cách mở đường — kết hợp văn chương tiếng Anh giàu nhạc điệu, bản kể tiếng Việt trang trọng cùng 60 track audio đồng bộ.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">30 Anh Hùng Lịch Sử · Khung Bình Giải Chiến Lược · 60 Track Audio EN+VI · Niên Biểu Triều Đại · Khổ 6 × 9"</p>
+<p class="about-lede">Ba mươi thiên sử thi sống động về những bậc nữ kiệt, danh tướng đọc thủy triều, danh sĩ giữ khí tiết và nhà cải cách mở đường — kết hợp văn chương tiếng Anh giàu nhạc điệu, bản kể tiếng Việt trang trọng, <strong>Atlas Lịch Sử &amp; Bản Đồ Tác Chiến</strong> cùng kho <strong>150 track audio đủ 4 giọng Bắc – Nam (Nữ &amp; Nam)</strong>.</p>
+<p class="book-specs" style="margin-top: 0.75rem;">30 Anh Hùng Lịch Sử · Khung Bình Giải Chiến Lược · 150 Track Audio (4 Giọng Bắc–Nam) · Niên Biểu Triều Đại · Khổ 6 × 9"</p>
 <div class="about-actions" aria-label="Thao tác sách">
 <a href="/demo/heroes/?lang=vi" class="book-cta-primary">🎧 Nghe Thử 4 Chương Sử Miễn Phí</a>
 <a href="#book-vol3-waitlist">🔔 Đăng Ký Chờ Mua Dịp Tết</a>
@@ -62,9 +62,9 @@ faqItems:
 <div>
 <p class="vw-mascot-kicker">🪷 Người Dẫn Sử · Little Lạc Khí Thế Bạch Đằng</p>
 <h3 class="vw-mascot-title">“Cùng tớ tiến bước qua hơn hai nghìn năm hào khí Bạch Đằng – Lam Sơn!”</h3>
-<p class="vw-mascot-desc">Bạn sẵn sàng sống lại từng trang vàng chưa? Tớ giới thiệu 30 thiên sử thi hào hùng — từ voi chiến <strong>Hai Bà Trưng</strong>, cọc ngầm <strong>Ngô Quyền (938)</strong> đến vó ngựa <strong>Quang Trung</strong> — kèm 60 track audio Anh–Việt.</p>
+<p class="vw-mascot-desc">Bạn sẵn sàng sống lại từng trang vàng chưa? Tớ giới thiệu 30 thiên sử thi hào hùng — từ voi chiến <strong>Hai Bà Trưng</strong>, cọc ngầm <strong>Ngô Quyền (938)</strong> đến vó ngựa <strong>Quang Trung</strong> — kèm Atlas Lịch Sử &amp; <strong>150 track audio đủ 4 giọng Bắc – Nam</strong>.</p>
 <div class="vw-mascot-strip" role="group" aria-label="Giới thiệu Tập 3 cùng Little Lạc">
-<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/23_plain_pointing_go.svg" data-pose-note="Bạn sẵn sàng sống lại từng trang vàng chưa? Tớ giới thiệu 30 thiên sử thi hào hùng — từ voi chiến <strong>Hai Bà Trưng</strong>, cọc ngầm <strong>Ngô Quyền (938)</strong> đến vó ngựa <strong>Quang Trung</strong> — kèm 60 track audio Anh–Việt.">👉 Tiến Bước!</button>
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/23_plain_pointing_go.svg" data-pose-note="Bạn sẵn sàng sống lại từng trang vàng chưa? Tớ giới thiệu 30 thiên sử thi hào hùng — từ voi chiến <strong>Hai Bà Trưng</strong>, cọc ngầm <strong>Ngô Quyền (938)</strong> đến vó ngựa <strong>Quang Trung</strong> — kèm Atlas Lịch Sử &amp; <strong>150 track audio đủ 4 giọng Bắc – Nam</strong>.">👉 Tiến Bước!</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/04_emblem_temple_lantern.svg" data-pose-note="<strong>Dưới ánh đèn Khuê Văn Các:</strong> mỗi chương có khung Bình Giải Chiến Lược giải mã nghệ thuật thủy chiến, hội nghị <em>Diên Hồng</em> và <em>Bình Ngô Đại Cáo</em>.">🏮 Bình Giải Sử</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Vỗ tay tri ân tiền nhân:</strong> trình bày song ngữ Anh–Việt trang trọng cùng Niên Biểu Triều Đại mạch lạc giúp thế hệ trẻ dễ nhớ, tự hào cội nguồn.">👏 Niên Biểu Rõ Nét</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Bốn thiên anh hùng ca tiêu biểu đã mở sẵn bản audio đồng bộ miễn phí cho bạn nghe thử trước Tết Đinh Mùi 2027.">🎉 Nghe 4 Chương Sử</button>

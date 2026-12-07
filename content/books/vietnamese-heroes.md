@@ -2,8 +2,8 @@
 title: "Vietnamese Heroes & Historical Epics (Volume 3)"
 url: "/books/vietnamese-heroes/"
 date: 2026-11-24
-summary: "Thirty illustrated true historical epics of Vietnamese warrior queens, tide-reading admirals, and principled scholars in bilingual English and Vietnamese, with 60 synced audio chronicles."
-description: "Explore 30 true Vietnamese historical epics (Trưng Sisters, Trần Hưng Đạo, Quang Trung) in English & Vietnamese with strategy notes and 60 synced audio tracks."
+summary: "Thirty illustrated true historical epics of Vietnamese warrior queens, tide-reading admirals, and principled scholars in bilingual English and Vietnamese, with 150 synced audio chronicles (4 North & South voices), History Atlas & 3 games."
+description: "Explore 30 true Vietnamese historical epics (Trưng Sisters, Trần Hưng Đạo, Quang Trung) in English & Vietnamese with strategy notes, History Atlas, and 150 synced audio tracks (4 North & South voices)."
 keywords:
   - "Vietnamese history book bilingual"
   - "Trung Sisters Tran Hung Dao book"
@@ -32,8 +32,8 @@ faqItems:
     a: "Thirty verified turning points spanning 2,200 years across three acts: Book I (An Dương Vương's Cổ Loa, Trưng Queens, Lady Triệu, Khúc Hạo, Ngô Quyền at Bạch Đằng, Lý Thường Kiệt); Book II (Empress Dowager Ỷ Lan, Tô Hiến Thành, Trần Hưng Đạo at Diên Hồng, Trần Nhân Tông, Chu Văn An, Hồ Quý Ly); and Book III (Lê Lợi & Lê Lai, Nguyễn Trãi, Lê Thánh Tông, Quang Trung, Bùi Thị Xuân, Nguyễn Trung Trực, Phan Bội Châu & Phan Châu Trinh)."
   - q: "How is this different from a dry history textbook?"
     a: "Every chronicle is written as vivid, human narrative grounded in classical Vietnamese annals—paired side-by-side with dignified modern Vietnamese, a Strategic Genius & Living Heritage box, and a Dynasty Timeline with Read-Aloud Sound Key."
-  - q: "Does Volume 3 include interactive English and Vietnamese audio?"
-    a: "Yes. Every chapter pairs with sentence-synced English and Northern Vietnamese narration inside the private reader audio vault, plus 4 complete historical chronicles available to test free right here."
+  - q: "Does Volume 3 include interactive English and 4-voice Vietnamese audio?"
+    a: "Yes. The edition architecture pairs every chapter with sentence-synced English plus all 4 native Vietnamese voices—Northern Hanoi (Hoài My & Nam Minh) and Southern Saigon (Thục Đoan & Thái Sơn)—alongside an Interactive History Atlas and 3 mini-games, with 4 complete historical chronicles already open free to test right here."
   - q: "When will Volume 3 launch on Amazon?"
     a: "Releasing for Lunar New Year 2027 (Tết Đinh Mùi · Feb 6, 2027), with Amazon print and Kindle editions opening mid-January 2027 in time for Tết family gifting. Join the Vietnamese Waves™ Reader Circle below for launch-day notification and early audio previews."
 ---
@@ -46,8 +46,8 @@ faqItems:
 <div>
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Volume 3 · Releasing Lunar New Year 2027 (Tết)</p>
 <h1>Vietnamese Heroes &amp; Historical Epics</h1>
-<p class="about-lede">Thirty vivid human chronicles of warrior queens, tide-reading admirals, incorruptible teachers, and scholar-reformers — uniting literary English, authentic Vietnamese (<em>Bản Kể Song Ngữ</em>), and 60 synced audio tracks.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">30 Historical Epics · Strategic Genius Notes · 60-Track EN+VI Synced Audio QR · Dynasty Timeline · 6 × 9" Collector Edition</p>
+<p class="about-lede">Thirty vivid human chronicles of warrior queens, tide-reading admirals, incorruptible teachers, and scholar-reformers — uniting literary English, authentic Vietnamese (<em>Bản Kể Song Ngữ</em>), <strong>History Atlas battle maps</strong>, 3 family games, and <strong>150 synced audio tracks across 4 Northern &amp; Southern Vietnamese voices</strong>.</p>
+<p class="book-specs" style="margin-top: 0.75rem;">30 Historical Epics · Strategic Genius &amp; History Atlas · 150-Track 4-Voice Audio QR · Dynasty Timeline · 6 × 9" Collector Edition</p>
 <div class="about-actions" aria-label="Book Actions">
 <a href="/demo/heroes/" class="book-cta-primary">🎧 Try 4 Epics Free Live</a>
 <a href="#book-vol3-waitlist">🔔 Join Tết 2027 Waitlist</a>
@@ -66,9 +66,9 @@ faqItems:
 <div>
 <p class="vw-mascot-kicker">🪷 Your Chronicle Host · Little Lạc Leading the Charge</p>
 <h3 class="vw-mascot-title">“Forward Into 2,000 Years of Tide-Reading Admirals &amp; Warrior Queens!”</h3>
-<p class="vw-mascot-desc">Ready for goosebumps? I'm pointing straight to 30 true human chronicles — from the <strong>Trưng Sisters'</strong> war elephants and <strong>Ngô Quyền's</strong> Bạch Đằng iron stakes (938) to <strong>Quang Trung's</strong> lightning Tet march — with 60 synced audio tracks.</p>
+<p class="vw-mascot-desc">Ready for goosebumps? I'm pointing straight to 30 true human chronicles — from the <strong>Trưng Sisters'</strong> war elephants and <strong>Ngô Quyền's</strong> Bạch Đằng iron stakes (938) to <strong>Quang Trung's</strong> lightning Tet march — with History Atlas maps and <strong>150 audio tracks across 4 North &amp; South voices</strong>.</p>
 <div class="vw-mascot-strip" role="group" aria-label="Little Lạc host highlights for Volume 3">
-<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/23_plain_pointing_go.svg" data-pose-note="Ready for goosebumps? I'm pointing straight to 30 true human chronicles — from the <strong>Trưng Sisters'</strong> war elephants and <strong>Ngô Quyền's</strong> Bạch Đằng iron stakes (938) to <strong>Quang Trung's</strong> lightning Tet march — with 60 synced audio tracks.">👉 Let's March!</button>
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/23_plain_pointing_go.svg" data-pose-note="Ready for goosebumps? I'm pointing straight to 30 true human chronicles — from the <strong>Trưng Sisters'</strong> war elephants and <strong>Ngô Quyền's</strong> Bạch Đằng iron stakes (938) to <strong>Quang Trung's</strong> lightning Tet march — with History Atlas maps and <strong>150 audio tracks across 4 North &amp; South voices</strong>.">👉 Let's March!</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/04_emblem_temple_lantern.svg" data-pose-note="<strong>Beneath the Khuê Văn Các lantern:</strong> explore strategic genius boxes explaining asymmetric river defense, <em>Diên Hồng</em> consensus, and <em>Bình Ngô Đại Cáo</em>.">🏮 Strategy &amp; Scholars</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Salute the timeless legends:</strong> clean dual-language EN+VI prose plus a complete Dynasty Timeline connecting every era without losing track.">👏 Dynasty Timeline</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Test 4 complete historical chronicles live in audio right now ahead of the Tết 2027 print launch!">🎉 4 Epics Live</button>

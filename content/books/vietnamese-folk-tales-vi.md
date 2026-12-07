@@ -2,8 +2,8 @@
 title: "60 Truyện Cổ Tích & Tiếu Lâm Việt Nam Song Ngữ Anh–Việt (Tập 1)"
 url: "/vi/books/vietnamese-folk-tales/"
 date: 2026-11-24
-summary: "Sáu mươi truyện dân gian và tiếu lâm kinh điển Việt Nam trình bày song ngữ Anh–Việt kèm 64 tranh màu minh họa và kho 120 track audio đồng bộ từng câu."
-description: "Đọc và nghe 60 truyện dân gian & tiếu lâm Việt Nam song ngữ Anh-Việt kèm 64 tranh màu và 120 track audio đồng bộ luyện nghe tiếng Anh & tiếng Việt."
+summary: "Sáu mươi truyện dân gian và tiếu lâm kinh điển Việt Nam trình bày song ngữ Anh–Việt kèm 64 tranh màu minh họa, 300 track audio đủ 4 giọng Bắc – Nam (Nữ & Nam), Atlas văn hóa và 3 trò chơi giáo dục."
+description: "Đọc và nghe 60 truyện dân gian & tiếu lâm Việt Nam song ngữ Anh-Việt kèm 64 tranh màu, 300 track audio đủ 4 giọng Bắc – Nam (Nữ & Nam), Atlas văn hóa và 3 mini-game luyện tiếng Anh & tiếng Việt."
 keywords:
   - "sách truyện cổ tích song ngữ Anh Việt"
   - "truyện dân gian Việt Nam tiếng Anh"
@@ -34,8 +34,8 @@ faqItems:
     a: "Vì cốt truyện dân gian đã quen thuộc từ nhỏ, người học không phải đoán bối cảnh mà tập trung thẳng vào cách diễn đạt tự nhiên bằng tiếng Anh, đối chiếu bản gốc tiếng Việt ngay bên dưới và dùng nút 🔁 Loop Line cùng 👁️ Hide EN / Hide VI trên web audio miễn phí để tự kiểm tra trí nhớ."
   - q: "Người nước ngoài hoặc bạn bè quốc tế chưa biết gì về Việt Nam có đọc được không?"
     a: "Hoàn toàn được. Mỗi truyện có bản văn tiếng Anh mượt mà ngang tầm ngụ ngôn Aesop và Grimm, kèm phần rút ra bài học đạo lý và từ điển chú giải văn hóa Việt cuối sách."
-  - q: "Làm sao mở toàn bộ 60 truyện audio (120 tracks Anh–Việt) khi mua sách?"
-    a: "Các trang cuối của cả bản sách giấy Paperback và Kindle đều in mã QR riêng dẫn vào thư viện 120 track giọng đọc chuẩn với 3 tốc độ (0.75x / 1.0x / 1.15x). Bốn truyện tiêu biểu đang mở nghe thử miễn phí ngay trên web."
+  - q: "Làm sao mở toàn bộ 60 truyện audio (300 tracks đủ 4 giọng Bắc – Nam) khi mua sách?"
+    a: "Các trang cuối của cả bản sách giấy Paperback và Kindle đều in mã QR riêng dẫn vào thư viện 300 track gồm tiếng Anh chuẩn cùng cả 4 giọng Việt Bắc (Hà Nội: Hoài My & Nam Minh) và Nam (Sài Gòn: Thục Đoan & Thái Sơn) với 3 tốc độ (0.75x / 1.0x / 1.15x), kèm Atlas văn hóa và 3 trò chơi luyện trí nhớ hoàn toàn miễn phí cho cả gia đình. Bốn truyện tiêu biểu đang mở nghe thử miễn phí ngay trên web."
   - q: "Sách có những bản in nào trên Amazon?"
     a: "Phát hành toàn cầu dưới dạng sách giấy in màu khổ 6 x 9 inch (ASIN: B0HSLZ9F2L) và Kindle eBook (ASIN: B0HMSF6P9V), đạt hạng #1 Best Seller mục Children's Asian Folk Tales."
 ---
@@ -47,7 +47,7 @@ faqItems:
 <div>
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Tập 1 · #1 Amazon Best Seller</p>
 <h1>60 Truyện Dân Gian &amp; Tiếu Lâm Kinh Điển (Song Ngữ Anh–Việt)</h1>
-<p class="about-lede">Sáu mươi tích cổ giàu tiếng cười và minh triết làng quê Việt Nam trình bày song ngữ Anh–Việt đối chiếu, đi kèm 64 tranh màu minh họa và kho 120 track audio đồng bộ từng câu.</p>
+<p class="about-lede">Sáu mươi tích cổ giàu tiếng cười và minh triết làng quê Việt Nam trình bày song ngữ Anh–Việt đối chiếu, đi kèm 64 tranh màu minh họa, <strong>Atlas văn hóa &amp; 3 trò chơi tương tác</strong> cùng kho <strong>300 track audio đủ 4 giọng Bắc – Nam (Nữ &amp; Nam)</strong> đồng bộ từng câu — trọn đời không thu phí ứng dụng.</p>
 <p class="book-specs" style="margin-top: 0.75rem;">#1 Amazon Best Seller mục Children's Asian Folk Tales · Đánh giá 5.0 ⭐ · Khổ 6 × 9" In Màu &amp; Kindle</p>
 <div class="about-actions" aria-label="Thao tác sách">
 <a href="/demo/folk-tales/?lang=vi" class="book-cta-primary">🎧 Nghe Thử 4 Truyện Miễn Phí</a>
@@ -67,11 +67,11 @@ faqItems:
 <div>
 <p class="vw-mascot-kicker">🪷 Người Dẫn Chuyện · Little Lạc Đội Nón Lá</p>
 <h3 class="vw-mascot-title">“Mời cả nhà ngồi dưới lũy tre làng — nghe tớ kể 60 tích cười thâm thúy!”</h3>
-<p class="vw-mascot-desc">Xin chào bạn đọc! Đội chiếc <strong>Nón Lá</strong> mộc mạc, tớ sẽ dẫn dắt bạn và con trẻ qua 60 truyện ngụ ngôn – trào lộng sắc sảo nhất châu thổ Việt Nam, minh họa 64 tranh màu cùng 120 track audio song ngữ Anh–Việt.</p>
+<p class="vw-mascot-desc">Xin chào bạn đọc! Đội chiếc <strong>Nón Lá</strong> mộc mạc, tớ sẽ dẫn dắt bạn và con trẻ qua 60 truyện ngụ ngôn – trào lộng sắc sảo nhất châu thổ Việt Nam, minh họa 64 tranh màu cùng <strong>300 track audio (tiếng Anh + đủ 4 giọng Bắc – Nam · Nữ &amp; Nam)</strong>, Atlas văn hóa và 3 trò chơi Gamify.</p>
 <div class="vw-mascot-strip" role="group" aria-label="Giới thiệu sách cùng Little Lạc">
-<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/14_culture_non_la.svg" data-pose-note="Xin chào bạn đọc! Đội chiếc <strong>Nón Lá</strong> mộc mạc, tớ sẽ dẫn dắt bạn và con trẻ qua 60 truyện ngụ ngôn – trào lộng sắc sảo nhất châu thổ Việt Nam, minh họa 64 tranh màu cùng 120 track audio song ngữ Anh–Việt.">👒 Chào Đón</button>
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/14_culture_non_la.svg" data-pose-note="Xin chào bạn đọc! Đội chiếc <strong>Nón Lá</strong> mộc mạc, tớ sẽ dẫn dắt bạn và con trẻ qua 60 truyện ngụ ngôn – trào lộng sắc sảo nhất châu thổ Việt Nam, minh họa 64 tranh màu cùng <strong>300 track audio (tiếng Anh + đủ 4 giọng Bắc – Nam · Nữ &amp; Nam)</strong>, Atlas văn hóa và 3 trò chơi Gamify.">👒 Chào Đón</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/22_plain_laughing_bright.svg" data-pose-note="<strong>Tích tớ cười nghiêng ngả nhất:</strong> Anh chàng khoe áo mới quên mất câu hỏi lợn cưới, hay <em>Thằng Bờm</em> nhất mực chê trâu bò vàng bạc chỉ đổi lấy nắm xôi!">😄 Trào Lộng Dân Gian</button>
-<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Nhấn nghe trực tiếp 4 truyện mẫu miễn phí để trải nghiệm giọng Anh chuẩn văn học &amp; giọng Bắc Hà Nội (0.75×–1.15×).">🎉 120 Track Audio</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Nhấn nghe trực tiếp để chuyển mượt giữa tiếng Anh chuẩn văn học và đủ <strong>4 giọng Bắc (Hà Nội: Hoài My &amp; Nam Minh) – Nam (Sài Gòn: Thục Đoan &amp; Thái Sơn)</strong> ở tốc độ 0.75×–1.15×.">🎉 300 Track 4 Giọng</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/16_culture_lotus_reading.svg" data-pose-note="Mỗi trang đều trình bày văn xuôi tiếng Anh truyền cảm, hộp rút ra Bài Học Đạo Lý và nguyên tác tiếng Việt chuẩn mực ngay bên dưới.">📖 Đọc Song Ngữ</button>
 <a href="/demo/folk-tales/?lang=vi" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Nghe Thử Cùng Tớ →</a>
 </div>
@@ -91,7 +91,7 @@ faqItems:
 </article>
 <article class="atlas-sov" style="border-top-width: 3px;">
 <h3>Cầu Nối Gia Đình Đa Văn Hóa</h3>
-<p>Cha mẹ Việt tại hải ngoại hay các gia đình đa quốc tịch cùng con đọc bản tiếng Anh mạch lạc trước giờ ngủ, rồi bấm nghe ngay bản gốc tiếng Việt giọng chuẩn Hà Nội để giữ nếp tiếng mẹ đẻ sống động mỗi ngày.</p>
+<p>Cha mẹ Việt tại hải ngoại hay các gia đình đa quốc tịch cùng con đọc bản tiếng Anh mạch lạc trước giờ ngủ, rồi chọn nghe bản tiếng Việt ở cả <strong>giọng Bắc Hà Nội và giọng Nam Sài Gòn (đủ Nữ &amp; Nam)</strong> để giữ âm sắc cội nguồn sống động mỗi ngày.</p>
 </article>
 </div>
 </section>
@@ -172,8 +172,8 @@ faqItems:
 <p>Có. Kho 4 truyện mẫu công khai (và loạt video miễn phí trên kênh @VietnameseWaves) mở sẵn hoàn toàn miễn phí để phụ huynh, học sinh Việt Nam tập nghe tiếng Anh chuẩn, lặp câu khó bằng Loop Line và luyện dịch xuôi ngược bằng nút Hide EN / Hide VI.</p>
 </details>
 <details class="book-faq-item">
-<summary>Người mua sách giấy và Kindle mở trọn bộ 120 track audio bằng cách nào?</summary>
-<p>Ở phần trang cuối sách in sẵn mã QR riêng và đường dẫn đánh dấu trình duyệt mở trọn thư viện 60 truyện với hai giọng Anh – Việt đồng bộ từng câu.</p>
+<summary>Người mua sách giấy và Kindle mở trọn bộ 300 track audio (4 giọng Bắc – Nam) bằng cách nào?</summary>
+<p>Ở phần trang cuối sách in sẵn mã QR riêng và đường dẫn đánh dấu trình duyệt mở trọn thư viện 60 truyện với tiếng Anh cùng đủ 4 giọng Bắc – Nam đồng bộ từng câu, kèm Atlas văn hóa và 3 trò chơi luyện trí nhớ không tốn phí duy trì.</p>
 </details>
 <details class="book-faq-item">
 <summary>Thông số ấn phẩm Amazon là gì?</summary>

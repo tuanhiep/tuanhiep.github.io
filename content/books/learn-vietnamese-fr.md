@@ -5,8 +5,8 @@ aliases:
   - "/books/apprendre-le-vietnamien-fr/"
   - "/fr/books/apprendre-le-vietnamien/"
 date: 2026-11-26
-summary: "Maîtrisez les 6 tons du vietnamien grâce à 30 contes bilingues gradués (A1–B1+), 300 mots clés, une phonétique calibrée pour les francophones et 60 pistes audio double voix du Nord. Sortie Noël 2026 sur Amazon.fr."
-description: "Apprenez le vietnamien par les contes (édition français-vietnamien A1-B1+) : 300 mots clés, phonétique francophone, grammaire contrastive, exercices corrigés et 60 pistes audio. Sortie Noël 2026."
+summary: "Maîtrisez les 6 tons du vietnamien grâce à 30 contes bilingues gradués (A1–B1+), 300 mots clés, une phonétique calibrée pour les francophones, 30 Atlas d'Apprentissage et 120 pistes audio 4 voix Nord & Sud."
+description: "Apprenez le vietnamien par les contes (édition français-vietnamien A1-B1+) : 300 mots clés, phonétique francophone, grammaire contrastive, Atlas Audio, 3 mini-jeux et 120 pistes audio 4 voix Nord & Sud."
 keywords:
   - "apprendre le vietnamien livre français"
   - "Apprendre le Vietnamien par les Contes"
@@ -23,7 +23,7 @@ seoAlternates:
   fr: "/fr/books/learn-vietnamese/"
   vi: "/vi/books/learn-vietnamese/"
   xdefault: "/books/learn-vietnamese/"
-bookSubtitle: "30 Leçons Bilingues Graduées (A1–B1+), Vocabulaire, Grammaire Contrastive & Audio Natif Double Voix"
+bookSubtitle: "30 Leçons Bilingues Graduées (A1–B1+), Vocabulaire, Atlas d'Apprentissage & Audio Natif 4 Voix Nord & Sud"
 demoPreviewUrl: "/demo/apprendre-le-vietnamien/"
 videoEmbedId: "qmi7-19kDfA"
 images:
@@ -35,8 +35,8 @@ sameAsUrls:
 faqItems:
   - q: "En quoi cette édition française est-elle supérieure à un manuel traduit de l'anglais ?"
     a: "La méthode entière a été repensée pour les oreilles francophones : chaque table phonétique s'appuie sur les sons français (nh ≈ gn de montagne, ng ≈ parking, ơ ≈ euh, u = ou), sans aucune approximation anglo-saxonne déroutante."
-  - q: "Comment fonctionnent les 60 pistes audio studio et les QR codes ?"
-    a: "Chaque leçon possède son QR code personnel lançant le texte français-vietnamien numéroté et deux voix natives d'Hanoï — Hoài My (femme) et Nam Minh (homme) — avec vitesse d'apprentissage 0,75×, 1,0× et 1,15×."
+  - q: "Comment fonctionnent les 120 pistes audio (4 voix Nord & Sud) et les QR codes ?"
+    a: "Chaque leçon possède son QR code personnel lançant le texte français-vietnamien numéroté et nos 4 voix natives — Nord Hanoï (Hoài My & Nam Minh) et Sud Saïgon (Thục Đoan & Thái Sơn) — à vitesse 0,75×, 1,0× et 1,15×, avec Atlas d'Apprentissage et 3 mini-jeux sans abonnement."
   - q: "Quand paraît Apprendre le Vietnamien par les Contes et à quel prix ?"
     a: "Parution fixée à Noël 2026 (Releasing Christmas 2026) sur Amazon.fr en Kindle eBook (6,99 €), Broché Couleur 6 × 9 po (16,99 €) et Relié Collector (24,99 €). Quatre leçons complètes sont ouvertes gratuitement dès maintenant."
 ---
@@ -52,8 +52,8 @@ faqItems:
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h1>Apprendre le Vietnamien par les Contes</h1>
-<p class="about-lede">Oubliez les listes de mots stériles : maîtrisez les 6 tons du vietnamien grâce à trente contes illustrés gradués de A1 à B1+, une <strong>phonétique calibrée pour le français</strong>, une grammaire contrastive limpide et 60 pistes studio double voix.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">30 Leçons Graduées · 300 Mots Clés · 34 Planches Couleur · Voix Hoài My &amp; Nam Minh (0,75×–1,15×) · Corrigés Complets · Kindle 6,99 € · Broché 16,99 € · Relié 24,99 €</p>
+<p class="about-lede">Oubliez les listes de mots stériles : maîtrisez les 6 tons du vietnamien (accents du <strong>Nord Hanoï &amp; du Sud Saïgon</strong>) grâce à trente contes illustrés gradués de A1 à B1+, une phonétique francophone limpide, <strong>30 Atlas d'Apprentissage Audio</strong>, 3 mini-jeux et <strong>120 pistes studio 4 voix</strong>.</p>
+<p class="book-specs" style="margin-top: 0.75rem;">30 Leçons Graduées · 300 Mots Clés · 30 Atlas Audio · 4 Voix Nord &amp; Sud (0,75×–1,15×) · Kindle 6,99 € · Broché 16,99 € · Relié 24,99 €</p>
 <div class="about-actions" aria-label="Liens du livre">
 <a href="/demo/apprendre-le-vietnamien/" class="book-cta-primary">🎧 Tester 4 Leçons FR+VI Gratuites</a>
 <a href="#book-vaf-waitlist">🔔 Alerte Sortie Noël 2026</a>
@@ -72,12 +72,12 @@ faqItems:
 <div>
 <p class="vw-mascot-kicker">🪷 Votre Coach des 6 Tons · Little Lạc en Chanson</p>
 <h3 class="vw-mascot-title">« Adieu listes arides — apprivoisez les 6 tons en chantant nos 30 contes ! »</h3>
-<p class="vw-mascot-desc">Salut l'explorateur ! Je vous accompagne pas à pas du niveau <strong>A1 au B1+</strong> avec une phonétique pensée pour les francophones, 300 mots essentiels et <strong>60 pistes studio double voix</strong> (0,75× à 1,15×)!</p>
+<p class="vw-mascot-desc">Salut l'explorateur ! Je vous accompagne pas à pas du niveau <strong>A1 au B1+</strong> avec une phonétique francophone, 300 mots essentiels, <strong>30 Atlas d'Apprentissage</strong> et <strong>120 pistes à 4 voix Nord &amp; Sud (Femme &amp; Homme)</strong> à vitesse 0,75×–1,15× !</p>
 <div class="vw-mascot-strip" role="group" aria-label="Visite guidée Apprendre le Vietnamien">
-<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/07_plain_singing.svg" data-pose-note="Salut l'explorateur ! Je vous accompagne pas à pas du niveau <strong>A1 au B1+</strong> avec une phonétique pensée pour les francophones, 300 mots essentiels et <strong>60 pistes studio double voix</strong> (0,75× à 1,15×)!">🎶 Chant des 6 Tons</button>
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/07_plain_singing.svg" data-pose-note="Salut l'explorateur ! Je vous accompagne pas à pas du niveau <strong>A1 au B1+</strong> avec une phonétique francophone, 300 mots essentiels, <strong>30 Atlas d'Apprentissage</strong> et <strong>120 pistes à 4 voix Nord &amp; Sud (Femme &amp; Homme)</strong> à vitesse 0,75×–1,15× !">🎶 Chant des 6 Tons</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/15_culture_pho_bowl.svg" data-pose-note="<strong>Parler vrai dès le premier jour :</strong> apprivoisez enfin les pronoms familiaux (<em>anh, chị, em</em>) et expressions du quotidien autour d'un bon Phở fumant.">🍜 Vie Quotidienne</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Je vous applaudis à chaque progrès !</strong> Floutez le français ou le vietnamien en un clic pour tester votre mémoire et boucler les passages difficiles.">👏 Rappel Actif</button>
-<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô !</strong> Quatre leçons complètes avec les voix studio Hoài My &amp; Nam Minh sont déjà gratuites avant Noël 2026.">🎉 4 Leçons Gratuites</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô !</strong> Quatre leçons complètes avec nos <strong>4 voix Nord Hanoï &amp; Sud Saïgon</strong> + Atlas Audio sont ouvertes gratuitement !">🎉 4 Leçons Gratuites</button>
 <a href="/demo/apprendre-le-vietnamien/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Tester la Leçon 14 →</a>
 </div>
 </div>
@@ -107,7 +107,7 @@ faqItems:
 <section class="about-section">
 <h2><span aria-hidden="true">🧠</span> Une Phonétique Francophone Sans Intermédiaire Anglais</h2>
 <p class="about-sublede">Les méthodes classiques obligent les francophones à passer par des transcriptions anglaises trompeuses. Ici, chaque fiche de vocabulaire utilise directement les sons familiers du français : <em>nh ≈ gn</em> (montagne), <em>ng ≈ parking</em>, <em>ơ ≈ euh</em>, <em>u = ou</em>, et distingue nettement <em>d/gi</em> de <em>đ</em>.</p>
-<p class="about-sublede">Associée aux 60 pistes audio double voix d'Hanoï (0,75× / 1,0× / 1,15×), à la boucle <strong>🔁 Loop Line</strong> et au masquage <strong>👁️ Hide FR / Hide VI</strong>, chaque séance de 15 minutes fixe durablement les tons.</p>
+<p class="about-sublede">Associée aux 120 pistes audio 4 voix Nord &amp; Sud (0,75× / 1,0× / 1,15×), à la boucle <strong>🔁 Loop Line</strong>, à l'<strong>Atlas d'Apprentissage</strong> et au masquage <strong>👁️ Hide FR / Hide VI</strong>, chaque séance de 15 minutes fixe durablement les tons.</p>
 </section>
 
 <section class="about-section">
@@ -131,27 +131,27 @@ faqItems:
 
 <section class="about-section">
 <h2><span aria-hidden="true">🎧</span> Essayez 4 Leçons Complètes Gratuitement</h2>
-<p class="books-intro">Basculez librement entre voix féminine (<em>Hoài My</em>) et masculine (<em>Nam Minh</em>) sur le lecteur en ligne à vitesse d'apprentissage 0,75×.</p>
+<p class="books-intro">Basculez librement entre nos <strong>4 voix Nord (Hanoï : Hoài My &amp; Nam Minh) et Sud (Saïgon : Thục Đoan &amp; Thái Sơn)</strong> à vitesse d'apprentissage 0,75×, avec Atlas et 3 mini-jeux.</p>
 <div class="book-demo-grid">
 <a class="book-demo-card" href="/demo/apprendre-le-vietnamien/">
 <span class="book-demo-tag">▶ LEÇON GRATUITE 01 · A1 DÉBUTANT</span>
 <span class="book-demo-title">Le Cochon de Noce et l'Habit neuf</span>
-<span class="book-demo-vi">Lợn Cưới Áo Mới · 10 Mots Clés + Audio Double Voix</span>
+<span class="book-demo-vi">Lợn Cưới Áo Mới · Audio 4 Voix Nord/Sud + Atlas</span>
 </a>
 <a class="book-demo-card" href="/demo/apprendre-le-vietnamien-14/">
 <span class="book-demo-tag">▶ LEÇON GRATUITE 14 · A2 IDIOMES</span>
 <span class="book-demo-title">Bờm et le Riche Notable</span>
-<span class="book-demo-vi">Thằng Bờm Và Phú Ông · 10 Mots Clés + Audio Double Voix</span>
+<span class="book-demo-vi">Thằng Bờm Và Phú Ông · Audio 4 Voix Nord/Sud + Atlas</span>
 </a>
 <a class="book-demo-card" href="/demo/apprendre-le-vietnamien-23/">
 <span class="book-demo-tag">▶ LEÇON GRATUITE 23 · B1 TRADITIONS</span>
 <span class="book-demo-title">Le Gâteau de la Terre et du Ciel</span>
-<span class="book-demo-vi">Sự Tích Bánh Chưng Bánh Dày · 10 Mots Clés + Audio Double Voix</span>
+<span class="book-demo-vi">Sự Tích Bánh Chưng Bánh Dày · Audio 4 Voix Nord/Sud + Atlas</span>
 </a>
 <a class="book-demo-card" href="/demo/apprendre-le-vietnamien-25/">
 <span class="book-demo-tag">▶ LEÇON GRATUITE 25 · B1+ ÉPOPÉE</span>
 <span class="book-demo-title">Le Héros de Fer de Phù Đổng</span>
-<span class="book-demo-vi">Thánh Gióng · 10 Mots Clés + Audio Double Voix</span>
+<span class="book-demo-vi">Thánh Gióng · Audio 4 Voix Nord/Sud + Atlas</span>
 </a>
 </div>
 </section>

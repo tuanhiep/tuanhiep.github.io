@@ -108,7 +108,7 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (l
 <article class="atlas-sd" style="border-top-width: 3px;">
 <span class="book-badge">🎧 Sentence-Synced Audio</span>
 <h3>Listen Line by Line (0.75× · 1.0× · 1.15×)</h3>
-<p>Tap any sentence in English, French, or Northern Vietnamese to hear crisp studio narration in sync—with <strong>Auto-Follow</strong>, <strong>Loop Line</strong>, <strong>Hide EN/VI</strong> active recall, and <strong>Bedtime 15m</strong> fade-out for diaspora families and learners.</p>
+<p>Tap any sentence in English, French, or all <strong>4 native Vietnamese voices (Northern Hanoi &amp; Southern Saigon · Female &amp; Male)</strong> to hear crisp narration in sync—with <strong>Auto-Follow</strong>, <strong>Loop Line</strong>, <strong>Hide EN/VI</strong> active recall, and <strong>Bedtime 15m</strong> fade-out for diaspora families and learners.</p>
 </article>
 <article class="atlas-arch" style="border-top-width: 3px;">
 <span class="book-badge">🗺️ Interactive Chapter Atlases</span>
@@ -168,9 +168,9 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (l
 </div>
 <h3>The Complete Vietnamese Folk Tales &amp; Witty Parables</h3>
 <p class="book-subtitle">60 Classic Illustrated Stories — Bilingual English &amp; Vietnamese Treasury (Volume 1)</p>
-<p class="book-specs">60 Bilingual Stories · 64 Color Plates · 120-Track EN+VI Synced Audio QR · 6 × 9" Paperback &amp; Kindle · Rated <strong>5.0 ⭐</strong></p>
+<p class="book-specs">60 Bilingual Stories · 64 Color Plates · 300-Track Audio (4 North &amp; South Voices) · 6 × 9" Paperback &amp; Kindle · Rated <strong>5.0 ⭐</strong></p>
 <p class="book-desc">
-Sixty timeless village parables and folktales presented side by side — crowned <strong>#1 Best Seller</strong> in <em>Children's Asian Folk Tales</em> on Amazon, backed by a 120-track interactive EN+VI audio companion (0.75× / 1.0× / 1.15×).
+Sixty timeless village parables and folktales presented side by side — crowned <strong>#1 Best Seller</strong> in <em>Children's Asian Folk Tales</em> on Amazon, backed by a 300-track interactive audio companion across all 4 Northern &amp; Southern Vietnamese voices (0.75× / 1.0× / 1.15×), Cultural Atlas &amp; 3 mini-games.
 </p>
 <div class="book-links">
 <a href="/books/vietnamese-folk-tales/" class="book-cta-primary">📖 Book Page &amp; Previews</a>
@@ -192,9 +192,9 @@ Sixty timeless village parables and folktales presented side by side — crowned
 </div>
 <h3>Vietnamese Myths &amp; Sacred Legends</h3>
 <p class="book-subtitle">36 Timeless Illustrated Stories of Creation, Heroes &amp; Magic — Bilingual Treasury (Volume 2)</p>
-<p class="book-specs">36 Bilingual Myths · 41 Color Plates · 72-Track EN+VI Synced Audio QR · #1 Asian Folk Tales · #10 Folk &amp; Myth Collections</p>
+<p class="book-specs">36 Bilingual Myths · 41 Color Plates · 180-Track Audio (4 North &amp; South Voices) · #1 Asian Folk Tales · #10 Folk &amp; Myth Collections</p>
 <p class="book-desc">
-Crowned <strong>#1 Amazon Best Seller</strong> in <em>Children's Asian Folk Tales</em> (#10 in <em>Folk Tales &amp; Myth Collections</em>), spanning Lạc Long Quân &amp; Âu Cơ, Sơn Tinh &amp; Thủy Tinh, Thánh Gióng, Hoàn Kiếm Lake, Tấm Cám, and Tết traditions with a 72-track synced audio companion.
+Crowned <strong>#1 Amazon Best Seller</strong> in <em>Children's Asian Folk Tales</em> (#10 in <em>Folk Tales &amp; Myth Collections</em>), spanning Lạc Long Quân &amp; Âu Cơ, Sơn Tinh &amp; Thủy Tinh, Thánh Gióng, Hoàn Kiếm Lake, Tấm Cám, and Tết traditions with a 180-track 4-voice synced audio companion, Cultural Atlas &amp; 3 mini-games.
 </p>
 <div class="book-links">
 <a href="/books/vietnamese-myths/" class="book-cta-primary">📖 Book Page &amp; Previews</a>
@@ -211,12 +211,12 @@ Crowned <strong>#1 Amazon Best Seller</strong> in <em>Children's Asian Folk Tale
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-xmas">🎄 Releasing Christmas 2026 · Dual-Voice Audio</span>
+<span class="book-badge book-badge-xmas">🎄 Releasing Christmas 2026 · 4-Voice North/South</span>
 <span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
 </div>
 <h3>Learn Vietnamese Through Timeless Stories</h3>
-<p class="book-subtitle">30 Graded Bilingual Cultural Folktales with Core Vocabulary, Grammar Notes &amp; Native Audio</p>
-<p class="book-specs">30 Graded Lessons (A1–B1+) · 300 Core Words · 34 Color Plates · 60 Dual-Voice MP3s (Nữ &amp; Nam · 0.75×–1.15×)</p>
+<p class="book-subtitle">30 Graded Bilingual Cultural Folktales with Core Vocabulary, Learning Atlas &amp; 4-Voice Audio</p>
+<p class="book-specs">30 Graded Lessons (A1–B1+) · 300 Core Words · 30 Learning Atlases · 120 MP3s (4 Voices North/South · 0.75×–1.15×)</p>
 <p class="book-desc">
 Master real Vietnamese tones through thirty memorable stories pairing numbered dialogue, 10 vocabulary cards, focused grammar lenses, exercises with Answer Key, and per-lesson QR codes.
 </p>
@@ -234,14 +234,14 @@ Master real Vietnamese tones through thirty memorable stories pairing numbered d
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-tet">🧧 Releasing Lunar New Year 2027 (Tết) · 60 Audio Tracks Live</span>
+<span class="book-badge book-badge-tet">🧧 Releasing Lunar New Year 2027 (Tết) · History Atlas</span>
 <span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
 </div>
 <h3>Vietnamese Heroes &amp; Historical Epics</h3>
 <p class="book-subtitle">30 Illustrated Stories of Warrior Queens, Strategists &amp; Timeless Dynasties — Bilingual Treasury (Volume 3)</p>
-<p class="book-specs">30 True Historical Epics · Strategic Genius Notes · 60-Track EN+VI Audio QR · Dynasty Timeline · 6 × 9" Collector Edition</p>
+<p class="book-specs">30 True Historical Epics · History Atlas &amp; Strategy Notes · 150-Track 4-Voice Audio QR · 6 × 9" Collector Edition</p>
 <p class="book-desc">
-Crowns the Collector Trilogy for <strong>Lunar New Year 2027 (Tết Đinh Mùi)</strong> gifting — from Cổ Loa, the Trưng Queens, and Ngô Quyền at Bạch Đằng to Trần Hưng Đạo, Nguyễn Trãi, and Emperor Quang Trung, with a 60-track live audio companion.
+Crowns the Collector Trilogy for <strong>Lunar New Year 2027 (Tết Đinh Mùi)</strong> gifting — from Cổ Loa, the Trưng Queens, and Ngô Quyền at Bạch Đằng to Trần Hưng Đạo, Nguyễn Trãi, and Emperor Quang Trung, with a 150-track 4-voice audio &amp; History Atlas companion.
 </p>
 <div class="book-links">
 <a href="/books/vietnamese-heroes/" class="book-cta-primary">📖 Book Page &amp; Previews</a>
@@ -262,9 +262,9 @@ Crowns the Collector Trilogy for <strong>Lunar New Year 2027 (Tết Đinh Mùi)<
 </div>
 <h3>Vietnamese Folklore &amp; Mythology Treasury (Omnibus)</h3>
 <p class="book-subtitle">All 60 Folk Tales &amp; 36 Sacred Myths United in One Keepsake Volume (Volumes I &amp; II)</p>
-<p class="book-specs">96 Bilingual Stories · 100+ Color Plates · 192 Synced Audio Tracks · 96 Gamify Chapters · Dual Mid-Book QR Hubs</p>
+<p class="book-specs">96 Bilingual Stories · 100+ Color Plates · 480 Synced Audio Tracks (4 Voices) · 96 Gamify Chapters · Dual QR Hubs</p>
 <p class="book-desc">
-Maximum heirloom value in a single gift volume combining Volumes I and II alongside 192 synced EN+VI tracks, interactive Story Atlases, and 3 Gamify games (Picture Lego, Sentence Order &amp; Word Hunt).
+Maximum heirloom value in a single gift volume combining Volumes I and II alongside 480 synced tracks (EN + 4 North &amp; South Vietnamese voices), interactive Story Atlases, and 3 Gamify games (Picture Lego, Sentence Order &amp; Word Hunt).
 </p>
 <div class="book-links">
 <a href="/books/vietnamese-omnibus/" class="book-cta-primary">📖 Omnibus Showcase</a>
@@ -300,9 +300,9 @@ Maximum heirloom value in a single gift volume combining Volumes I and II alongs
 </div>
 <h3>Trésor des Contes Populaires du Vietnam</h3>
 <p class="book-subtitle">60 Histoires Classiques Illustrées de Sagesse &amp; d'Humour — Édition Bilingue Français &amp; Vietnamien (Volume 1)</p>
-<p class="book-specs">60 Bilingual FR+VI Stories · 64 Color Plates · 120-Track FR+VI Synced Audio · Kindle €4.99 · Paperback €14.99 · Hardcover €22.99</p>
+<p class="book-specs">60 Bilingual FR+VI Stories · 64 Color Plates · 300-Track Audio (4 North &amp; South Voices) · Kindle €4.99 · Paperback €14.99 · Hardcover €22.99</p>
 <p class="book-desc">
-Les soixante contes villageois de la série en français littéraire naturel et vietnamien intégral, enrichis d'un glossaire phonétique pour francophones et de 120 pistes audio FR+VI.
+Les soixante contes villageois de la série en français littéraire naturel et vietnamien intégral, enrichis d'un Atlas Culturel, 3 mini-jeux et 300 pistes audio FR + 4 voix vietnamiennes (Nord &amp; Sud).
 </p>
 <div class="book-links">
 <a href="/fr/books/vietnamese-folk-tales/" class="book-cta-primary">📖 Page Française &amp; Extraits</a>
@@ -323,7 +323,7 @@ Les soixante contes villageois de la série en français littéraire naturel et 
 </div>
 <h3>Mythes &amp; Légendes Sacrées du Vietnam</h3>
 <p class="book-subtitle">36 Récits Illustrés de Création, Héros &amp; Magie — Édition Bilingue Français &amp; Vietnamien (Volume 2)</p>
-<p class="book-specs">36 Bilingual FR+VI Myths · 41 Color Plates · 72-Track FR+VI Audio · Kindle €5.49 · Paperback €15.99 · Hardcover €22.99</p>
+<p class="book-specs">36 Bilingual FR+VI Myths · 41 Color Plates · 180-Track Audio (4 North &amp; South Voices) · Kindle €5.49 · Paperback €15.99 · Hardcover €22.99</p>
 <p class="book-desc">
 Les grands mythes fondateurs du Vietnam en français poétique et vietnamien authentique, avec encadrés culturels « Patrimoine &amp; Âme Mythique » et compagnon audio interactif.
 </p>
@@ -345,10 +345,10 @@ Les grands mythes fondateurs du Vietnam en français poétique et vietnamien aut
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h3>Apprendre le Vietnamien par les Contes</h3>
-<p class="book-subtitle">30 Leçons Bilingues Graduées (A1–B1+), Vocabulaire, Grammaire &amp; Audio Natif Double Voix</p>
-<p class="book-specs">30 Graded Lessons · 300 Keywords · France-Calibrated Phonetics · 60 Dual-Voice MP3s · Kindle €6.99 · Paperback €16.99 · Hardcover €24.99</p>
+<p class="book-subtitle">30 Leçons Bilingues Graduées (A1–B1+), Vocabulaire, Atlas Audio &amp; 4 Voix Nord/Sud</p>
+<p class="book-specs">30 Graded Lessons · 300 Keywords · 30 Learning Atlases · 120 Audio MP3s (4 Voices) · Kindle €6.99 · Paperback €16.99 · Hardcover €24.99</p>
 <p class="book-desc">
-Méthode complète pensée pour les francophones (phonétique <em>nh ≈ gn, ng ≈ parking, u = ou</em>), grammaire contrastive, 3 exercices corrigés par leçon et double voix native d'Hanoï.
+Méthode complète pensée pour les francophones (phonétique <em>nh ≈ gn, ng ≈ parking, u = ou</em>), grammaire contrastive, 3 exercices corrigés, Atlas Audio et 4 voix natives (Hanoï &amp; Saïgon).
 </p>
 <div class="book-links">
 <a href="/fr/books/learn-vietnamese/" class="book-cta-primary">📖 Page Française &amp; Extraits</a>
@@ -392,7 +392,7 @@ French-Vietnamese collector adaptation of Volume 3 scheduled for <strong>Lunar N
 </div>
 <h3>Trésor des Contes &amp; Mythes du Vietnam (Intégrale)</h3>
 <p class="book-subtitle">Volumes I &amp; II Combined in One French–Vietnamese Collector Volume (60 Tales + 36 Myths)</p>
-<p class="book-specs">96 Stories · 192 Synced FR+VI Audio Tracks · Interactive Story Atlases · 3 Cultural Mini-Games · Dual Mid-Book QR Hubs</p>
+<p class="book-specs">96 Stories · 480 Synced Audio Tracks (FR + 4 North &amp; South Voices) · Interactive Story Atlases · 3 Cultural Mini-Games</p>
 <div class="book-links">
 <a href="/fr/books/vietnamese-omnibus/" class="book-cta-primary">📖 French Omnibus Page</a>
 <a href="/demo/contes-vietnamiens/">🎧 Sample FR+VI</a>
@@ -548,7 +548,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <article class="atlas-sd" style="border-top-width: 3px;">
 <span class="book-badge">🎧 Audio Synchronisé Phrase par Phrase</span>
 <h3>Écoute Guidée (0,75× · 1,0× · 1,15×)</h3>
-<p>Touchez n'importe quelle phrase en français, anglais ou vietnamien pour entendre la narration studio synchronisée — avec <strong>Suivi Auto</strong>, <strong>Boucle</strong>, <strong>Masquer FR/VI</strong> et <strong>Mode Nuit 15 min</strong>.</p>
+<p>Touchez n'importe quelle phrase en français, anglais ou parmi nos <strong>4 voix vietnamiennes (Nord Hanoï &amp; Sud Saïgon · Femme &amp; Homme)</strong> pour entendre la narration synchronisée — avec <strong>Suivi Auto</strong>, <strong>Boucle</strong>, <strong>Masquer FR/VI</strong> et <strong>Mode Nuit 15 min</strong>.</p>
 </article>
 <article class="atlas-arch" style="border-top-width: 3px;">
 <span class="book-badge">🗺️ Atlas Culturels &amp; Stratégiques</span>
@@ -608,9 +608,9 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </div>
 <h3>Trésor des Contes Populaires du Vietnam</h3>
 <p class="book-subtitle">60 Histoires Classiques Illustrées — Édition Bilingue Français &amp; Vietnamien (Volume 1)</p>
-<p class="book-specs">60 Contes · 64 Planches Couleur · 120 Pistes Audio FR+VI · Kindle 4,99 € · Broché 14,99 € · Relié 22,99 €</p>
+<p class="book-specs">60 Contes · 64 Planches Couleur · 300 Pistes Audio (4 Voix Nord/Sud) · Kindle 4,99 € · Broché 14,99 € · Relié 22,99 €</p>
 <p class="book-desc">
-Soixante fables villageoises et paraboles morales en français littéraire naturel et vietnamien authentique, accompagnées d'un glossaire francophone et d'un lecteur audio synchronisé.
+Soixante fables villageoises et paraboles morales en français littéraire naturel et vietnamien authentique, accompagnées d'un Atlas Culturel, 3 mini-jeux et 300 pistes audio à 4 voix Nord &amp; Sud.
 </p>
 <div class="book-links">
 <a href="/fr/books/vietnamese-folk-tales/" class="book-cta-primary">📖 Fiche &amp; Extraits</a>
@@ -631,9 +631,9 @@ Soixante fables villageoises et paraboles morales en français littéraire natur
 </div>
 <h3>Mythes &amp; Légendes Sacrées du Vietnam</h3>
 <p class="book-subtitle">36 Récits Illustrés de Création, Héros &amp; Magie — Édition Bilingue Français &amp; Vietnamien (Volume 2)</p>
-<p class="book-specs">36 Mythes · 41 Planches Couleur · 72 Pistes Audio FR+VI · Kindle 5,49 € · Broché 15,99 € · Relié 22,99 €</p>
+<p class="book-specs">36 Mythes · 41 Planches Couleur · 180 Pistes Audio (4 Voix Nord/Sud) · Kindle 5,49 € · Broché 15,99 € · Relié 22,99 €</p>
 <p class="book-desc">
-Les grands mythes fondateurs racontés en français poétique et vietnamien moderne, enrichis de clés culturelles et de 72 pistes audio FR+VI synchronisées.
+Les grands mythes fondateurs racontés en français poétique et vietnamien moderne, enrichis d'un Atlas Culturel, de 3 mini-jeux et de 180 pistes audio 4 voix Nord (Hanoï) &amp; Sud (Saïgon).
 </p>
 <div class="book-links">
 <a href="/fr/books/vietnamese-myths/" class="book-cta-primary">📖 Fiche &amp; Extraits</a>
@@ -653,8 +653,8 @@ Les grands mythes fondateurs racontés en français poétique et vietnamien mode
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h3>Apprendre le Vietnamien par les Contes</h3>
-<p class="book-subtitle">30 Leçons Bilingues Graduées (A1–B1+), Vocabulaire &amp; Audio Natif Double Voix</p>
-<p class="book-specs">30 Leçons · 300 Mots Clés · Phonétique Francophone · 60 Pistes Double Voix · Kindle 6,99 € · Broché 16,99 € · Relié 24,99 €</p>
+<p class="book-subtitle">30 Leçons Bilingues Graduées (A1–B1+), Atlas d'Apprentissage &amp; Audio 4 Voix Nord/Sud</p>
+<p class="book-specs">30 Leçons · 300 Mots Clés · 30 Atlas Audio · 120 Pistes 4 Voix · Kindle 6,99 € · Broché 16,99 € · Relié 24,99 €</p>
 <p class="book-desc">
 Apprenez les 6 tons du vietnamien par l'histoire avec phonétique calibrée pour le français (<em>nh ≈ gn, ng ≈ parking, u = ou</em>), grammaire contrastive et corrigés.
 </p>
@@ -699,7 +699,7 @@ Adaptation franco-vietnamienne du Volume 3 prévue pour le <strong>Nouvel An Lun
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h3>Trésor des Contes &amp; Mythes du Vietnam (Intégrale)</h3>
-<p class="book-subtitle">Volumes I &amp; II réunis (60 Contes + 36 Mythes · 192 Pistes Audio FR+VI · 96 Chapitres Gamify)</p>
+<p class="book-subtitle">Volumes I &amp; II réunis (60 Contes + 36 Mythes · 480 Pistes Audio 4 Voix · 96 Chapitres Gamify)</p>
 <div class="book-links">
 <a href="/fr/books/vietnamese-omnibus/" class="book-cta-primary">📖 Fiche Intégrale</a>
 <a href="/demo/contes-vietnamiens/">🎧 Extraits FR+VI</a>
@@ -733,7 +733,7 @@ Adaptation franco-vietnamienne du Volume 3 prévue pour le <strong>Nouvel An Lun
 </div>
 <h3>The Complete Vietnamese Folk Tales &amp; Witty Parables</h3>
 <p class="book-subtitle">60 Contes Classiques Illustrés — Trésor Bilingue Anglais &amp; Vietnamien (Volume 1)</p>
-<p class="book-specs">60 Histoires · 64 Planches Couleur · 120 Pistes Audio EN+VI · Format 6 × 9" · Noté 5,0 ⭐</p>
+<p class="book-specs">60 Histoires · 64 Planches Couleur · 300 Pistes Audio (4 Voix Nord/Sud) · Format 6 × 9" · Noté 5,0 ⭐</p>
 <div class="book-links">
 <a href="/books/vietnamese-folk-tales/" class="book-cta-primary">📖 Fiche Complète</a>
 <a href="/demo/folk-tales/">🎧 4 Contes Gratuits</a>
@@ -754,7 +754,7 @@ Adaptation franco-vietnamienne du Volume 3 prévue pour le <strong>Nouvel An Lun
 </div>
 <h3>Vietnamese Myths &amp; Sacred Legends</h3>
 <p class="book-subtitle">36 Mythes &amp; Légendes Sacrées Illustrés — Trésor Bilingue (Volume 2)</p>
-<p class="book-specs">36 Mythes · 41 Planches Couleur · 72 Pistes Audio EN+VI · N°1 Contes d'Asie · Top 10 Recueils Mythologiques</p>
+<p class="book-specs">36 Mythes · 41 Planches Couleur · 180 Pistes Audio (4 Voix Nord/Sud) · N°1 Contes d'Asie · Top 10 Recueils Mythologiques</p>
 <div class="book-links">
 <a href="/books/vietnamese-myths/" class="book-cta-primary">📖 Fiche Complète</a>
 <a href="/demo/myths/">🎧 4 Mythes Gratuits</a>
@@ -775,7 +775,7 @@ Adaptation franco-vietnamienne du Volume 3 prévue pour le <strong>Nouvel An Lun
 </div>
 <h3>Learn Vietnamese Through Timeless Stories</h3>
 <p class="book-subtitle">30 Contes Bilingues Gradués, Vocabulaire, Grammaire &amp; Audio Natif Synchronisé</p>
-<p class="book-specs">30 Leçons (A1–B1+) · 300 Mots Clés · 34 Planches Couleur · 60 Pistes Double Voix</p>
+<p class="book-specs">30 Leçons (A1–B1+) · 300 Mots Clés · 30 Atlas Audio · 120 Pistes 4 Voix Nord/Sud</p>
 <div class="book-links">
 <a href="/books/learn-vietnamese/" class="book-cta-primary">📖 Fiche Complète</a>
 <a href="/demo/learn-vietnamese/">🎧 4 Leçons Gratuites</a>
@@ -790,12 +790,12 @@ Adaptation franco-vietnamienne du Volume 3 prévue pour le <strong>Nouvel An Lun
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-tet">🧧 Sortie Nouvel An Lunaire 2027 (Tết) · 60 Pistes Live</span>
+<span class="book-badge book-badge-tet">🧧 Sortie Nouvel An Lunaire 2027 (Tết) · Atlas Historique</span>
 <span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
 </div>
 <h3>Vietnamese Heroes &amp; Historical Epics</h3>
 <p class="book-subtitle">30 Épopées de Reines Guerrières, Stratèges &amp; Dynasties Millénaires — Trésor Bilingue (Volume 3)</p>
-<p class="book-specs">30 Chroniques Historiques · Notes Stratégiques · 60 Pistes Audio EN+VI Live · Format 6 × 9"</p>
+<p class="book-specs">30 Chroniques Historiques · Atlas Tactique · 150 Pistes Audio (4 Voix) · Format 6 × 9"</p>
 <div class="book-links">
 <a href="/books/vietnamese-heroes/" class="book-cta-primary">📖 Fiche &amp; Extraits</a>
 <a href="/demo/heroes/">🎧 4 Épopées Gratuites</a>
@@ -814,7 +814,7 @@ Adaptation franco-vietnamienne du Volume 3 prévue pour le <strong>Nouvel An Lun
 <span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
 </div>
 <h3>Vietnamese Folklore &amp; Mythology Treasury (Omnibus)</h3>
-<p class="book-subtitle">Volumes I &amp; II réunis (60 Contes + 36 Mythes · 192 Pistes Audio)</p>
+<p class="book-subtitle">Volumes I &amp; II réunis (60 Contes + 36 Mythes · 480 Pistes Audio 4 Voix)</p>
 <div class="book-links">
 <a href="/books/vietnamese-omnibus/" class="book-cta-primary">📖 Fiche Omnibus</a>
 </div>
@@ -967,7 +967,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 <article class="atlas-sd" style="border-top-width: 3px;">
 <span class="book-badge">🎧 Audio Đồng Bộ Từng Câu</span>
 <h3>Nghe Từng Câu Chuẩn Thanh Điệu (0.75× · 1.0× · 1.15×)</h3>
-<p>Chạm vào bất kỳ câu tiếng Anh, Pháp hay tiếng Việt để nghe giọng đọc chuẩn phòng thu chạy theo từng dòng — có <strong>Tự Cuộn</strong>, <strong>Lặp 1 Câu</strong>, <strong>Ẩn Anh/Việt</strong> và <strong>Ru Ngủ 15p</strong>.</p>
+<p>Chạm vào bất kỳ câu tiếng Anh, Pháp hay chọn nghe <strong>4 giọng tiếng Việt (Bắc Hà Nội &amp; Nam Sài Gòn · Nữ &amp; Nam)</strong> chạy đồng bộ từng dòng — có <strong>Tự Cuộn</strong>, <strong>Lặp 1 Câu</strong>, <strong>Ẩn Anh/Việt</strong> và <strong>Ru Ngủ 15p</strong>.</p>
 </article>
 <article class="atlas-arch" style="border-top-width: 3px;">
 <span class="book-badge">🗺️ Atlas Tương Tác Từng Chương</span>
@@ -1027,7 +1027,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 </div>
 <h3>The Complete Vietnamese Folk Tales &amp; Witty Parables</h3>
 <p class="book-subtitle">60 Truyện Dân Gian &amp; Tiếu Lâm Kinh Điển — Hợp Tuyển Song Ngữ Anh &amp; Việt (Tập 1)</p>
-<p class="book-specs">60 Truyện Song Ngữ · 64 Tranh Màu · 120 Track Audio EN+VI · Khổ 6 × 9" &amp; Kindle · Đạt <strong>5.0 ⭐</strong></p>
+<p class="book-specs">60 Truyện Song Ngữ · 64 Tranh Màu · 300 Track Audio (4 Giọng Bắc–Nam) · Khổ 6 × 9" &amp; Kindle · Đạt <strong>5.0 ⭐</strong></p>
 <div class="book-links">
 <a href="/vi/books/vietnamese-folk-tales/" class="book-cta-primary">📖 Xem Trang Sách</a>
 <a href="/demo/folk-tales/">🎧 Nghe Thử 4 Truyện</a>
@@ -1048,7 +1048,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 </div>
 <h3>Vietnamese Myths &amp; Sacred Legends</h3>
 <p class="book-subtitle">36 Huyền Tích Lập Quốc, Anh Hùng &amp; Phép Màu — Hợp Tuyển Song Ngữ (Tập 2)</p>
-<p class="book-specs">36 Thần Thoại · 41 Tranh Màu · 72 Track Audio EN+VI · #1 Asian Folk Tales · Top 10 Collections</p>
+<p class="book-specs">36 Thần Thoại · 41 Tranh Màu · 180 Track Audio (4 Giọng Bắc–Nam) · #1 Asian Folk Tales · Top 10 Collections</p>
 <div class="book-links">
 <a href="/vi/books/vietnamese-myths/" class="book-cta-primary">📖 Xem Trang Sách</a>
 <a href="/demo/myths/">🎧 Nghe Thử 4 Thần Thoại</a>
@@ -1068,8 +1068,8 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 <span class="book-lang-tag">🇬🇧 Anh &amp; Việt</span>
 </div>
 <h3>Learn Vietnamese Through Timeless Stories</h3>
-<p class="book-subtitle">Giáo Trình Học Tiếng Việt Qua 30 Tích Cổ Song Ngữ Kèm Audio Hai Giọng</p>
-<p class="book-specs">30 Bài Học (A1–B1+) · 300 Từ Vựng Cốt Lõi · 34 Tranh Màu · 60 Track Audio Nữ &amp; Nam</p>
+<p class="book-subtitle">Giáo Trình Học Tiếng Việt Qua 30 Tích Cổ Song Ngữ Kèm Atlas &amp; Audio 4 Giọng</p>
+<p class="book-specs">30 Bài Học (A1–B1+) · 300 Từ Vựng Cốt Lõi · 30 Atlas Học Nói · 120 Track Audio 4 Giọng Bắc–Nam</p>
 <div class="book-links">
 <a href="/vi/books/learn-vietnamese/" class="book-cta-primary">📖 Xem Trang Sách</a>
 <a href="/demo/learn-vietnamese/">🎧 Nghe Thử 4 Bài Học</a>
@@ -1084,12 +1084,12 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-tet">🧧 Phát Hành Tết Nguyên Đán 2027 · 60 Track Audio Live</span>
+<span class="book-badge book-badge-tet">🧧 Phát Hành Tết Nguyên Đán 2027 · Atlas Lịch Sử</span>
 <span class="book-lang-tag">🇬🇧 Anh &amp; Việt</span>
 </div>
 <h3>Vietnamese Heroes &amp; Historical Epics</h3>
 <p class="book-subtitle">30 Anh Hùng Dân Tộc, Danh Tướng &amp; Triều Đại Bất Diệt — Hợp Tuyển Song Ngữ (Tập 3)</p>
-<p class="book-specs">30 Thiên Sử Thi · Khung Chiến Lược · 60 Track Audio EN+VI · Niên Biểu Triều Đại</p>
+<p class="book-specs">30 Thiên Sử Thi · Bản Đồ Tác Chiến · 150 Track Audio (4 Giọng) · Niên Biểu Triều Đại</p>
 <div class="book-links">
 <a href="/vi/books/vietnamese-heroes/" class="book-cta-primary">📖 Xem Trang Sách</a>
 <a href="/demo/heroes/">🎧 Nghe Thử 4 Chương Sử</a>
@@ -1109,7 +1109,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 </div>
 <h3>Vietnamese Folklore &amp; Mythology Treasury (Omnibus)</h3>
 <p class="book-subtitle">Trọn Bộ 60 Truyện Dân Gian (Tập 1) + 36 Thần Thoại (Tập 2) Trong Một Ấn Phẩm Sưu Tầm</p>
-<p class="book-specs">96 Truyện Song Ngữ · 100+ Tranh Màu · 192 Track Audio Đồng Bộ · Trọn Bộ 96 Chương Gamify</p>
+<p class="book-specs">96 Truyện Song Ngữ · 100+ Tranh Màu · 480 Track Audio 4 Giọng · Trọn Bộ 96 Chương Gamify</p>
 <div class="book-links">
 <a href="/books/vietnamese-omnibus/" class="book-cta-primary">📖 Xem Trang Omnibus</a>
 <a href="/demo/folk-tales/?lang=vi">🎧 Nghe Thử Mẫu</a>
@@ -1143,7 +1143,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 </div>
 <h3>Trésor des Contes Populaires du Vietnam</h3>
 <p class="book-subtitle">60 Truyện Dân Gian Việt Nam — Ấn Bản Song Ngữ Pháp &amp; Việt (Tập 1)</p>
-<p class="book-specs">60 Truyện · 64 Tranh Màu · 120 Track Audio FR+VI · Kindle 4,99 € · Sách Giấy 14,99 € · Bìa Cứng 22,99 €</p>
+<p class="book-specs">60 Truyện · 64 Tranh Màu · 300 Track Audio (4 Giọng Bắc–Nam) · Kindle 4,99 € · Sách Giấy 14,99 € · Bìa Cứng 22,99 €</p>
 <div class="book-links">
 <a href="/fr/books/vietnamese-folk-tales/" class="book-cta-primary">📖 Trang Giới Thiệu (FR)</a>
 <a href="/demo/contes-vietnamiens/">🎧 4 Truyện Audio Pháp–Việt</a>
@@ -1162,7 +1162,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 </div>
 <h3>Mythes &amp; Légendes Sacrées du Vietnam</h3>
 <p class="book-subtitle">36 Thần Thoại &amp; Huyền Tích Việt Nam — Ấn Bản Song Ngữ Pháp &amp; Việt (Tập 2)</p>
-<p class="book-specs">36 Thần Thoại · 41 Tranh Màu · 72 Track Audio FR+VI · Kindle 5,49 € · Sách Giấy 15,99 € · Bìa Cứng 22,99 €</p>
+<p class="book-specs">36 Thần Thoại · 41 Tranh Màu · 180 Track Audio (4 Giọng Bắc–Nam) · Kindle 5,49 € · Sách Giấy 15,99 € · Bìa Cứng 22,99 €</p>
 <div class="book-links">
 <a href="/fr/books/vietnamese-myths/" class="book-cta-primary">📖 Trang Giới Thiệu (FR)</a>
 <a href="/demo/mythes-vietnamiens/">🎧 4 Thần Thoại Audio Pháp–Việt</a>
@@ -1181,7 +1181,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 </div>
 <h3>Apprendre le Vietnamien par les Contes</h3>
 <p class="book-subtitle">Học Tiếng Việt Qua 30 Tích Cổ — Giáo Trình Pháp–Việt (A1–B1+)</p>
-<p class="book-specs">30 Bài Học · 300 Từ Vựng · Phiên Âm Theo Tiếng Pháp · 60 Track Audio · Kindle 6,99 € · Sách Giấy 16,99 €</p>
+<p class="book-specs">30 Bài Học · 300 Từ Vựng · 30 Atlas Học Nói · 120 Track Audio 4 Giọng · Kindle 6,99 € · Sách Giấy 16,99 €</p>
 <div class="book-links">
 <a href="/fr/books/learn-vietnamese/" class="book-cta-primary">📖 Trang Giới Thiệu (FR)</a>
 <a href="/demo/apprendre-le-vietnamien/">🎧 4 Bài Học Audio Pháp–Việt</a>
@@ -1218,7 +1218,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (#1 
 <span class="book-lang-tag">🇫🇷 Pháp &amp; Việt</span>
 </div>
 <h3>Trésor des Contes &amp; Mythes du Vietnam (Intégrale)</h3>
-<p class="book-subtitle">Hợp Tuyển Tập 1 &amp; 2 Pháp–Việt (60 Dân Gian + 36 Thần Thoại · 192 Track Audio)</p>
+<p class="book-subtitle">Hợp Tuyển Tập 1 &amp; 2 Pháp–Việt (60 Dân Gian + 36 Thần Thoại · 480 Track Audio 4 Giọng)</p>
 <div class="book-links">
 <a href="/fr/books/vietnamese-omnibus/" class="book-cta-primary">📖 Trang Omnibus (FR)</a>
 <a href="/demo/contes-vietnamiens/">🎧 Nghe Thử Pháp–Việt</a>

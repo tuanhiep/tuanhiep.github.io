@@ -2,8 +2,8 @@
 title: "Vietnamese Myths & Sacred Legends (Volume 2)"
 url: "/books/vietnamese-myths/"
 date: 2026-11-24
-summary: "Thirty-six illustrated creation myths, ancestral hero legends, and spiritual parables in bilingual English and Vietnamese, with 72 synced audio tracks."
-description: "Explore 36 illustrated Vietnamese creation myths, dragon legends, and fairy epics in English & Vietnamese with 72 synced audio tracks and cultural notes."
+summary: "Thirty-six illustrated creation myths, ancestral hero legends, and spiritual parables in bilingual English and Vietnamese, with 180 synced audio tracks (4 North & South voices), Cultural Atlas, and 3 family mini-games."
+description: "Explore 36 illustrated Vietnamese creation myths, dragon legends, and fairy epics in English & Vietnamese with 180 synced audio tracks across 4 Northern & Southern Vietnamese voices, Cultural Atlas, and 3 mini-games."
 keywords:
   - "Vietnamese mythology book"
   - "Vietnamese legends in English"
@@ -37,8 +37,8 @@ faqItems:
     a: "Yes. It is crafted specifically for world mythology readers, teachers, travelers visiting Hanoi or Vietnam's heritage landmarks, and parents seeking enduring literary tales alongside clear pronunciation keys and cultural context."
   - q: "When is the Thanksgiving Kindle Free Promotion?"
     a: "Kindle edition (B0HSCX2G1J) is scheduled free ($0.00) from November 26 to November 29, 2026 during the Thanksgiving global launch window."
-  - q: "Does the book include audio narration and pronunciation support?"
-    a: "Yes. It includes a written pronunciation guide plus a private QR code unlocking 72 sentence-synced audio tracks in expressive English and Northern Vietnamese. Four complete myths can be tested free online right now."
+  - q: "Does the book include audio narration across dialects and Interactive Atlas support?"
+    a: "Yes. It includes a written pronunciation guide plus a private QR code unlocking 180 sentence-synced audio tracks—expressive English plus all 4 native Vietnamese voices (Northern Hanoi: Hoài My & Nam Minh · Southern Saigon: Thục Đoan & Thái Sơn)—alongside Cultural Story Atlas notes and 3 zero-subscription mini-games (Picture Lego, Order Sentences, Word Hunt). Four complete myths can be tested free online right now."
 ---
 
 <div class="lang-panel" data-lang-panel="en" lang="en">
@@ -49,8 +49,8 @@ faqItems:
 <div>
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Volume 2 · #1 Amazon Best Seller</p>
 <h1>Vietnamese Myths &amp; Sacred Legends</h1>
-<p class="about-lede">Thirty-six illustrated tales of creation, mountain gods, golden turtles, moon lanterns, and quiet compassion — told in literary English and lyrical Vietnamese with 72 synced audio tracks.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">#1 Best Seller in Children's Asian Folk Tales · #10 Folk Tales &amp; Myth Collections · 41 Color Plates · 72 Audio Tracks</p>
+<p class="about-lede">Thirty-six illustrated tales of creation, mountain gods, golden turtles, moon lanterns, and quiet compassion — told in literary English and lyrical Vietnamese with 41 color plates, a Cultural Story Atlas, 3 family mini-games, and <strong>180 synced audio tracks across all 4 Northern &amp; Southern Vietnamese voices</strong> (zero subscriptions).</p>
+<p class="book-specs" style="margin-top: 0.75rem;">#1 Best Seller in Children's Asian Folk Tales · #10 Folk Tales &amp; Myth Collections · 41 Color Plates · 180 Tracks (4 Voices)</p>
 <div class="about-actions" aria-label="Book Actions">
 <a href="/demo/myths/" class="book-cta-primary">🎧 Try 4 Myths Free Live</a>
 <a href="https://www.amazon.com/dp/B0HSGS48CS" rel="noopener noreferrer" target="_blank">📖 Paperback on Amazon</a>
@@ -69,12 +69,12 @@ faqItems:
 <div>
 <p class="vw-mascot-kicker">🪷 Your Mythic Host · Little Lạc on the Bronze Drum</p>
 <h3 class="vw-mascot-title">“Step Into Three Thousand Years of Dragons, Mountain Gods &amp; Starlight!”</h3>
-<p class="vw-mascot-desc">I'm perched right on the glowing <strong>Đông Sơn bronze drum</strong>! Let me introduce 36 epic creation myths and sacred legends — from <em>Lạc Long Quân &amp; Âu Cơ</em> to the golden tortoise of Hoàn Kiếm Lake — paired with 41 color plates and 72 audio tracks.</p>
+<p class="vw-mascot-desc">I'm perched right on the glowing <strong>Đông Sơn bronze drum</strong>! Let me introduce 36 epic creation myths and sacred legends — from <em>Lạc Long Quân &amp; Âu Cơ</em> to the golden tortoise of Hoàn Kiếm Lake — paired with 41 color plates, <strong>180 live audio tracks (English + 4 North &amp; South Vietnamese voices)</strong>, Cultural Atlas notes, and 3 family mini-games.</p>
 <div class="vw-mascot-strip" role="group" aria-label="Little Lạc host highlights for Volume 2">
-<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/19_plain_radiant_halo.svg" data-pose-note="I'm perched right on the glowing <strong>Đông Sơn bronze drum</strong>! Let me introduce 36 epic creation myths and sacred legends — from <em>Lạc Long Quân &amp; Âu Cơ</em> to the golden tortoise of Hoàn Kiếm Lake — paired with 41 color plates and 72 audio tracks.">☀️ Mythic Halo</button>
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/19_plain_radiant_halo.svg" data-pose-note="I'm perched right on the glowing <strong>Đông Sơn bronze drum</strong>! Let me introduce 36 epic creation myths and sacred legends — from <em>Lạc Long Quân &amp; Âu Cơ</em> to the golden tortoise of Hoàn Kiếm Lake — paired with 41 color plates, <strong>180 live audio tracks (English + 4 North &amp; South Vietnamese voices)</strong>, Cultural Atlas notes, and 3 family mini-games.">☀️ Mythic Halo</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/02_emblem_halong_lotus.svg" data-pose-note="<strong>Look across Hạ Long Bay:</strong> Every tide, limestone peak, and red watermelon in Book I &amp; II hides an unforgettable origin story still told during <em>Tết</em> today.">🏔️ Sacred Landscape</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Standing Ovation for Book III!</strong> Hear <em>Tấm Cám</em>, the magical lute of <em>Thạch Sanh</em>, the Golden Starfruit Tree, and <em>Quan Âm Thị Kính</em> come vividly alive.">👏 Epics &amp; Karma</button>
-<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Unlock 4 complete illustrated myths with dual EN+VI studio audio right now — zero signup required.">🎉 Try 4 Myths Free</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Unlock 4 complete illustrated myths right now with English + all 4 Northern (Hanoi) &amp; Southern (Saigon) Vietnamese voices—zero signup required.">🎉 180 Audio Tracks</button>
 <a href="/demo/myths/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Enter Myth Vault →</a>
 </div>
 </div>

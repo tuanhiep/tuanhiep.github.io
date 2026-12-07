@@ -2,8 +2,8 @@
 title: "Vietnamese Myths & Sacred Legends — 36 Thần Thoại & Huyền Tích Việt Nam (Tập 2)"
 url: "/vi/books/vietnamese-myths/"
 date: 2026-11-24
-summary: "Ba mươi sáu thần thoại lập quốc, anh hùng dân tộc và truyện cổ tích nhiệm màu Việt Nam bản song ngữ Anh–Việt, kèm 41 tranh màu và 72 track audio đồng bộ."
-description: "Khám phá 36 thần thoại & truyền thuyết Việt Nam song ngữ Anh-Việt (Lạc Long Quân, Bánh Chưng, Tấm Cám) với 41 tranh màu và 72 track audio đồng bộ."
+summary: "Ba mươi sáu thần thoại lập quốc, anh hùng dân tộc và truyện cổ tích nhiệm màu Việt Nam bản song ngữ Anh–Việt, kèm 41 tranh màu, 180 track audio đủ 4 giọng Bắc – Nam (Nữ & Nam), Atlas văn hóa và 3 trò chơi."
+description: "Khám phá 36 thần thoại & truyền thuyết Việt Nam song ngữ Anh-Việt (Lạc Long Quân, Bánh Chưng, Tấm Cám) với 41 tranh màu, 180 track audio 4 giọng Bắc – Nam, Atlas văn hóa và 3 mini-game."
 keywords:
   - "sách thần thoại Việt Nam song ngữ Anh Việt"
   - "truyền thuyết Lạc Long Quân Âu Cơ tiếng Anh"
@@ -36,8 +36,8 @@ faqItems:
     a: "Bản Kindle eBook (ASIN B0HSCX2G1J) được đặt lịch khuyến mãi tải miễn phí $0.00 trong 4 ngày vàng từ 26/11 đến 29/11/2026 trên Amazon."
   - q: "Người nước ngoài hoặc trẻ em học tiếng Anh đọc có dễ hiểu không?"
     a: "Mỗi chương đều viết mới văn phong văn học tiếng Anh trau chuốt, kèm hộp chú giải văn hóa (Heritage & Mythic Soul) giải thích nguồn gốc lễ Tết, địa danh Hồ Gươm hay món ăn truyền thống và bảng hướng dẫn đọc âm tên riêng Việt Nam."
-  - q: "Tập 2 có kho nghe Audio đồng bộ giống Tập 1 không?"
-    a: "Có. Sách kèm mã QR mở toàn bộ 36 thần thoại với 72 track audio giọng Anh – Việt đồng bộ từng câu (0.75x / 1.0x / 1.15x). Hiện 4 thần thoại tiêu biểu đã mở miễn phí trực tiếp trên trang web."
+  - q: "Tập 2 có kho nghe Audio 4 giọng Bắc – Nam đồng bộ giống Tập 1 không?"
+    a: "Có. Sách kèm mã QR mở toàn bộ 36 thần thoại với 180 track audio gồm tiếng Anh chuẩn cùng đủ 4 giọng Việt Bắc (Hà Nội: Hoài My & Nam Minh) và Nam (Sài Gòn: Thục Đoan & Thái Sơn) ở tốc độ 0.75x / 1.0x / 1.15x, kèm Atlas văn hóa và 3 trò chơi không thu phí thuê bao. Hiện 4 thần thoại tiêu biểu đã mở miễn phí trực tiếp trên trang web."
 ---
 
 <section class="book-showcase-hero">
@@ -47,8 +47,8 @@ faqItems:
 <div>
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Tập 2 · #1 Amazon Best Seller</p>
 <h1>Vietnamese Myths &amp; Sacred Legends (Song Ngữ Anh–Việt)</h1>
-<p class="about-lede">Ba mươi sáu thiên thần thoại dựng trời lập đất, anh hùng giữ nước, sự tích ngày Tết và cổ tích nhiệm màu — kể lại bằng tiếng Anh văn chương và tiếng Việt truyền cảm cùng 41 tranh màu và 72 track audio.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">#1 Best Seller mục Children's Asian Folk Tales · #10 Folk &amp; Myth Collections · 41 Tranh Màu · 72 Audio Tracks</p>
+<p class="about-lede">Ba mươi sáu thiên thần thoại dựng trời lập đất, anh hùng giữ nước, sự tích ngày Tết và cổ tích nhiệm màu — kể lại bằng tiếng Anh văn chương và tiếng Việt truyền cảm cùng 41 tranh màu, <strong>Atlas văn hóa &amp; 3 trò chơi</strong> và kho <strong>180 track audio đủ 4 giọng Bắc – Nam (Nữ &amp; Nam)</strong> miễn phí trọn đời cho cả gia đình.</p>
+<p class="book-specs" style="margin-top: 0.75rem;">#1 Best Seller mục Children's Asian Folk Tales · #10 Folk &amp; Myth Collections · 41 Tranh Màu · 180 Track Audio 4 Giọng</p>
 <div class="about-actions" aria-label="Thao tác sách">
 <a href="/demo/myths/?lang=vi" class="book-cta-primary">🎧 Nghe Thử 4 Thần Thoại Miễn Phí</a>
 <a href="https://www.amazon.com/dp/B0HSGS48CS" rel="noopener noreferrer" target="_blank">📖 Bản Sách Giấy Amazon</a>
@@ -67,9 +67,9 @@ faqItems:
 <div>
 <p class="vw-mascot-kicker">🪷 Sứ Giả Thần Thoại · Little Lạc Trống Đồng</p>
 <h3 class="vw-mascot-title">“Cùng tớ bay về thuở Hồng Bàng — đánh thức 36 truyền thuyết rạng ngời!”</h3>
-<p class="vw-mascot-desc">Từ vòng hào quang <strong>Trống Đồng Đông Sơn</strong>, tớ mời bạn bước qua ba quyển sử thi huyền diệu: từ <em>Lạc Long Quân &amp; Âu Cơ</em>, <em>Thánh Gióng</em> đến <em>Tấm Cám</em> và hồ Gươm, kèm 41 tranh màu &amp; 72 track audio Anh–Việt.</p>
+<p class="vw-mascot-desc">Từ vòng hào quang <strong>Trống Đồng Đông Sơn</strong>, tớ mời bạn bước qua ba quyển sử thi huyền diệu: từ <em>Lạc Long Quân &amp; Âu Cơ</em>, <em>Thánh Gióng</em> đến <em>Tấm Cám</em> và hồ Gươm, kèm 41 tranh màu, <strong>180 track audio (tiếng Anh + 4 giọng Bắc – Nam · Nữ &amp; Nam)</strong>, Atlas văn hóa và 3 trò chơi Gamify.</p>
 <div class="vw-mascot-strip" role="group" aria-label="Giới thiệu Tập 2 cùng Little Lạc">
-<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/19_plain_radiant_halo.svg" data-pose-note="Từ vòng hào quang <strong>Trống Đồng Đông Sơn</strong>, tớ mời bạn bước qua ba quyển sử thi huyền diệu: từ <em>Lạc Long Quân &amp; Âu Cơ</em>, <em>Thánh Gióng</em> đến <em>Tấm Cám</em> và hồ Gươm, kèm 41 tranh màu &amp; 72 track audio Anh–Việt.">☀️ Hào Quang Sử</button>
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/19_plain_radiant_halo.svg" data-pose-note="Từ vòng hào quang <strong>Trống Đồng Đông Sơn</strong>, tớ mời bạn bước qua ba quyển sử thi huyền diệu: từ <em>Lạc Long Quân &amp; Âu Cơ</em>, <em>Thánh Gióng</em> đến <em>Tấm Cám</em> và hồ Gươm, kèm 41 tranh màu, <strong>180 track audio (tiếng Anh + 4 giọng Bắc – Nam · Nữ &amp; Nam)</strong>, Atlas văn hóa và 3 trò chơi Gamify.">☀️ Hào Quang Sử</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/02_emblem_halong_lotus.svg" data-pose-note="<strong>Non nước nhiệm màu:</strong> giải mã nguồn gốc chiếc <em>Bánh Chưng</em> vuông vức, sự tích Dưa Hấu Đỏ của Mai An Tiêm và cây Nêu ngày Tết.">🏔️ Đất Việt Thiêng</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Vỗ tay tán thưởng Quyển III:</strong> gặp lại tiếng đàn thần của <em>Thạch Sanh</em>, Chim Phượng Hoàng Cây Khế Vàng và lòng từ bi <em>Quan Âm Thị Kính</em>.">👏 Tích Cổ Nhân Ái</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô!</strong> Bạn có thể mở nghe thử miễn phí ngay 4 truyền thuyết trọn vẹn cả tiếng Anh lẫn tiếng Việt bên dưới!">🎉 Nghe Thử Ngay</button>
@@ -175,7 +175,7 @@ faqItems:
 </details>
 <details class="book-faq-item">
 <summary>Bản sách giấy tặng đối tác hay gia đình có kích thước nào?</summary>
-<p>Bản Paperback khổ 6 × 9 inch in màu chất lượng cao (ASIN: B0HSGS48CS) kèm đầy đủ 41 tranh màu và mã QR mở 72 track audio độc quyền.</p>
+<p>Bản Paperback khổ 6 × 9 inch in màu chất lượng cao (ASIN: B0HSGS48CS) kèm đầy đủ 41 tranh màu và mã QR mở 180 track audio (tiếng Anh + 4 giọng Bắc – Nam), Atlas văn hóa và 3 trò chơi không phí thuê bao.</p>
 </details>
 </div>
 </section>

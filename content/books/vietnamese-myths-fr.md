@@ -5,8 +5,8 @@ aliases:
   - "/books/mythes-vietnamiens-fr/"
   - "/fr/books/mythes-vietnamiens/"
 date: 2026-11-26
-summary: "Trente-six mythes fondateurs, épopées héroïques et contes sacrés du Vietnam en édition bilingue français-vietnamien illustrée (41 planches couleur), avec 72 pistes audio FR+VI. Sortie Noël 2026 sur Amazon.fr."
-description: "Explorez 36 mythes fondateurs et légendes sacrées du Vietnam illustrés (français & vietnamien) avec notes culturelles et 72 pistes audio synchronisées. Sortie Noël 2026."
+summary: "Trente-six mythes fondateurs, épopées héroïques et contes sacrés du Vietnam en édition bilingue français-vietnamien illustrée (41 planches couleur), avec 180 pistes audio FR+VI (4 voix Nord & Sud), Atlas Culturel et 3 mini-jeux."
+description: "Explorez 36 mythes fondateurs et légendes sacrées du Vietnam illustrés (français & vietnamien) avec notes culturelles, Atlas, 3 mini-jeux et 180 pistes audio synchronisées (4 voix Nord & Sud)."
 keywords:
   - "mythologie vietnamienne livre français"
   - "Mythes et Légendes Sacrées du Vietnam"
@@ -37,8 +37,8 @@ faqItems:
     a: "Parution programmée pour Noël 2026 (Releasing Christmas 2026) sur Amazon.fr en Kindle eBook (5,49 €), Broché Couleur 6 × 9 po (15,99 €) et Relié Collector (22,99 €). La version originale anglo-vietnamienne est déjà parue pour Thanksgiving 2026."
   - q: "Quels grands récits mythologiques figurent dans ce Volume 2 ?"
     a: "Trente-six récits majeurs répartis en trois cycles : Livre I (Thần Trụ Trời, Lạc Long Quân & Âu Cơ, Sơn Tinh & Thủy Tinh, Thánh Gióng, gâteaux de riz Bánh Chưng, Lac Hoàn Kiếm), Livre II (Pastèque rouge, Bétel et Noix d'arec, bambou du Têt Cây Nêu, Zodiaque) et Livre III (Tấm Cám, Thạch Sanh, Le Carambolier d'Or, L'Âme de Trương Ba, Quan Âm Thị Kính)."
-  - q: "L'audio et les repères de prononciation sont-ils adaptés aux francophones ?"
-    a: "Oui : glossaire du panthéon avec prononciation calibrée pour le français et QR code privé ouvrant 72 pistes audio en français littéraire et vietnamien du Nord. Quatre mythes complets sont ouverts gratuitement ici."
+  - q: "L'audio à 4 voix Nord & Sud et les repères de prononciation sont-ils adaptés aux francophones ?"
+    a: "Oui : glossaire du panthéon avec prononciation calibrée pour le français et QR code privé ouvrant 180 pistes audio en français littéraire et dans 4 voix vietnamiennes natives (Nord Hanoï : Hoài My & Nam Minh · Sud Saïgon : Thục Đoan & Thái Sơn), complétées par un Atlas Culturel et 3 mini-jeux sans abonnement. Quatre mythes complets sont ouverts gratuitement ici."
 ---
 
 <section class="book-showcase-hero">
@@ -52,8 +52,8 @@ faqItems:
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h1>Mythes &amp; Légendes Sacrées du Vietnam</h1>
-<p class="about-lede">Éveillez le Dragon, la Fée et trois mille ans de mémoire vivante — trente-six grands mythes du Vietnam racontés en <strong>français poétique</strong> et en <strong>vietnamien authentique</strong>, avec 41 planches couleur et 72 pistes audio FR+VI synchronisées.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">36 Mythes Bilingues FR+VI · 41 Planches Couleur · 72 Pistes Audio · Encadrés Patrimoine · Kindle 5,49 € · Broché 15,99 € · Relié 22,99 €</p>
+<p class="about-lede">Éveillez le Dragon, la Fée et trois mille ans de mémoire vivante — trente-six grands mythes du Vietnam racontés en <strong>français poétique</strong> et en <strong>vietnamien authentique</strong>, avec 41 planches couleur, <strong>180 pistes audio à 4 voix (Nord Hanoï &amp; Sud Saïgon · Femme &amp; Homme)</strong>, un Atlas Culturel et 3 mini-jeux sans abonnement.</p>
+<p class="book-specs" style="margin-top: 0.75rem;">36 Mythes Bilingues FR+VI · 41 Planches Couleur · 180 Pistes Audio (4 Voix Nord/Sud) · Atlas + 3 Jeux · Kindle 5,49 € · Broché 15,99 € · Relié 22,99 €</p>
 <div class="about-actions" aria-label="Liens du livre">
 <a href="/demo/mythes-vietnamiens/" class="book-cta-primary">🎧 Écouter 4 Mythes FR+VI Gratuits</a>
 <a href="#book-vmf-waitlist">🔔 Alerte Sortie Noël 2026</a>
@@ -72,12 +72,12 @@ faqItems:
 <div>
 <p class="vw-mascot-kicker">🪷 Votre Guide Mythique · Little Lạc du Tambour Đông Sơn</p>
 <h3 class="vw-mascot-title">« Réveillez le Dragon, la Fée et trois mille ans d'épopées sacrées ! »</h3>
-<p class="vw-mascot-desc">Sur mon halo doré <strong>Đông Sơn</strong>, je vous ouvre les trois cycles du Volume 2 : 36 récits fondateurs de <em>Lạc Long Quân &amp; Âu Cơ</em> au lac de l'Épée Restituée, illustrés de 41 planches couleur et 72 pistes audio FR+VI.</p>
+<p class="vw-mascot-desc">Sur mon halo doré <strong>Đông Sơn</strong>, je vous ouvre les trois cycles du Volume 2 : 36 récits fondateurs de <em>Lạc Long Quân &amp; Âu Cơ</em> au lac de l'Épée Restituée, illustrés de 41 planches couleur avec <strong>180 pistes audio (FR + 4 voix vietnamiennes Nord &amp; Sud)</strong>, Atlas Culturel et 3 mini-jeux.</p>
 <div class="vw-mascot-strip" role="group" aria-label="Visite guidée du Volume 2">
-<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/19_plain_radiant_halo.svg" data-pose-note="Sur mon halo doré <strong>Đông Sơn</strong>, je vous ouvre les trois cycles du Volume 2 : 36 récits fondateurs de <em>Lạc Long Quân &amp; Âu Cơ</em> au lac de l'Épée Restituée, illustrés de 41 planches couleur et 72 pistes audio FR+VI.">☀️ Aura Đông Sơn</button>
+<button type="button" class="vw-mascot-pose-btn is-active" aria-pressed="true" data-pose-src="/images/mascot/19_plain_radiant_halo.svg" data-pose-note="Sur mon halo doré <strong>Đông Sơn</strong>, je vous ouvre les trois cycles du Volume 2 : 36 récits fondateurs de <em>Lạc Long Quân &amp; Âu Cơ</em> au lac de l'Épée Restituée, illustrés de 41 planches couleur avec <strong>180 pistes audio (FR + 4 voix vietnamiennes Nord &amp; Sud)</strong>, Atlas Culturel et 3 mini-jeux.">☀️ Aura Đông Sơn</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/02_emblem_halong_lotus.svg" data-pose-note="<strong>Des montagnes à la mer :</strong> découvrez l'origine du gâteau carré <em>Bánh Chưng</em>, de la pastèque rouge sur l'île déserte et du bambou sacré du Têt.">🏔️ Paysages Sacrés</button>
 <button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/21_plain_applauding_joy.svg" data-pose-note="<strong>Bravo pour ces grands classiques :</strong> frissonnez devant <em>Tấm Cám</em>, la cithare magique de <em>Thạch Sanh</em> et le Phénix du Carambolier d'Or !">👏 Grands Mythes</button>
-<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô !</strong> Écoutez gratuitement 4 grands mythes complets en français littéraire et vietnamien du Nord avant la sortie Noël 2026.">🎉 4 Mythes Gratuits</button>
+<button type="button" class="vw-mascot-pose-btn" aria-pressed="false" data-pose-src="/images/mascot/20_plain_cheering_jump.svg" data-pose-note="<strong>Hoan Hô !</strong> Basculez librement entre le français littéraire et nos <strong>4 voix vietnamiennes Nord (Hoài My &amp; Nam Minh) et Sud (Thục Đoan &amp; Thái Sơn)</strong> sur 4 mythes gratuits.">🎉 180 Pistes Audio</button>
 <a href="/demo/mythes-vietnamiens/" class="book-cta-primary" style="margin-left:auto;text-decoration:none;font-size:0.78rem;padding:0.28rem 0.75rem;">🎧 Écouter Avec Moi →</a>
 </div>
 </div>
