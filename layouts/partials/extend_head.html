@@ -2997,6 +2997,7 @@ document.addEventListener("DOMContentLoaded", function () {
         listeningControls.classList.add("va-group", "va-listening-controls");
         listeningControls.setAttribute("role", "group");
         listeningControls.setAttribute("aria-label", isFr ? "Options de lecture et d’étude" : "Listening and study controls");
+        if (followBtn && !listeningControls.contains(followBtn)) listeningControls.prepend(followBtn);
         listeningControls.insertAdjacentHTML("beforeend", isFr ? (
             '<button type="button" class="va-btn" data-va-loop aria-pressed="false" title="Répéter la phrase active en boucle">🔁 Boucle</button>' +
             '<button type="button" class="va-btn" data-va-bedtime aria-pressed="false" title="Mode lecture nocturne ambré + minuterie douce 15 min">🌙 Nuit 15m</button>'
