@@ -707,12 +707,12 @@ body.va-bedtime .wia-card {
 }
 
 .wia-learning-art-wrap {
-    margin: 0 0 0.35rem;
+    margin: 0;
+    width: 100%;
     border-radius: 12px;
     overflow: hidden;
     border: 1px solid rgba(201, 168, 76, 0.36);
     background: #14221d;
-    max-width: 560px;
 }
 
 .wia-learning-art {

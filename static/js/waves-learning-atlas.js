@@ -63,6 +63,11 @@
         const viCopy = vietnamese[shell.dataset.vaLesson];
         if (lang === "vi") words.forEach((word, i) => { word.gloss = viCopy[0][i]; });
         const ui = labels[lang];
+        const artUrl = `/images/books/previews/vol3-lesson-${String(shell.dataset.vaLesson).padStart(2, "0")}.jpg`;
+        const rawTitle = shell.querySelector(".va-hero h1")?.textContent.replace(/\s+/g, " ").trim() || ui.title;
+        const heroTitle = rawTitle.replace(/\s*\([^)]*\)\s*$/, "").trim();
+        const pillTitle = heroTitle.length > 48 ? heroTitle.slice(0, 45).replace(/\s+\S*$/, "") + "…" : heroTitle;
+        const stageBadge = lang === "vi" ? "🖼️ Tranh Minh Họa · Nghe & Ghép Nghĩa" : lang === "fr" ? "🖼️ Scène du Récit · Écouter & Associer" : "🖼️ Story Scene · Listen & Match";
         let index = 0;
 
         const card = document.createElement("section");
@@ -78,9 +83,10 @@
                 </div>
             </header>
             <div class="wia-body wia-learning-body">
-                <figure class="wia-learning-art-wrap">
-                    <img class="wia-learning-art" src="/images/books/previews/vol3-lesson-${String(shell.dataset.vaLesson).padStart(2, "0")}.jpg" alt="">
-                </figure>
+                <div class="wia-stage">
+                    <span class="wia-stage-badge">${stageBadge}</span>
+                    <div class="wia-svg-host"></div>
+                </div>
                 <p class="wia-kicker" data-step tabindex="-1"></p>
                 <p data-prompt></p>
                 <div class="wia-learning-actions">
@@ -96,6 +102,20 @@
                 <button type="button" class="wia-btn" data-next hidden></button>
             </div>`;
         const find = (selector) => card.querySelector(selector);
+        const svgHost = find(".wia-svg-host");
+        if (window.WavesAtlasComponents && typeof window.WavesAtlasComponents.framedScene === "function") {
+            svgHost.innerHTML = window.WavesAtlasComponents.framedScene({
+                label: heroTitle,
+                topPill: pillTitle,
+                footerNote: "",
+                sceneHeight: 464,
+                frames: [
+                    { shape: "rect", x: 20, y: 50, w: 600, h: 400, src: artUrl, fx: 50, fy: 50, zoom: 1.0, aspectRatio: 1.5, accent: "gold" }
+                ]
+            });
+        } else {
+            svgHost.innerHTML = `<figure class="wia-learning-art-wrap"><img class="wia-learning-art" src="${artUrl}" alt=""></figure>`;
+        }
         find(".wia-head .wia-kicker").textContent = ui.kicker;
         find(".wia-title").textContent = ui.title;
         const step = find("[data-step]");
