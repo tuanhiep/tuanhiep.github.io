@@ -156,9 +156,9 @@ faqItems:
 <section class="about-section">
 <h2><span aria-hidden="true">📚</span> Collection Francophone Vietnamese Waves™</h2>
 <div class="about-actions">
-<a href="/fr/books/vietnamese-folk-tales/">🌾 Volume 1 : Trésor des Contes Populaires (Noël 2026) →</a>
-<a href="/fr/books/vietnamese-myths/">🐉 Volume 2 : Mythes &amp; Légendes Sacrées (Noël 2026) →</a>
-<a href="/fr/books/learn-vietnamese/">🎓 Apprendre le Vietnamien par les Contes (Noël 2026) →</a>
+<a href="/fr/books/vietnamese-folk-tales/">🌾 Tome 1 : Trésor des Contes Populaires (Live Amazon.fr) →</a>
+<a href="/fr/books/vietnamese-myths/">🐉 Tome 2 : Mythes &amp; Légendes Sacrées (Ce week-end) →</a>
+<a href="/fr/books/learn-vietnamese/">🎓 Apprendre le Vietnamien par les Contes (Ce week-end) →</a>
 <a href="/fr/books/">🪷 Catalogue Français Complet</a>
 </div>
 </section>

@@ -167,7 +167,7 @@ faqItems:
 <div class="about-actions">
 <a href="/books/vietnamese-folk-tales/">🌾 Volume 1: 60 Folk Tales (Live) →</a>
 <a href="/books/vietnamese-myths/">🐉 Volume 2: 36 Sacred Myths (Live) →</a>
-<a href="/books/learn-vietnamese/">🎓 Learn Vietnamese Through Stories →</a>
+<a href="/books/learn-vietnamese/">🎓 Learn Vietnamese Through Stories (Live!) →</a>
 <a href="/books/">🪷 All Books</a>
 </div>
 </section>

@@ -149,7 +149,7 @@ faqItems:
 <div class="about-actions">
 <a href="/vi/books/vietnamese-folk-tales/">🌾 Tập 1: 60 Truyện Dân Gian (Amazon Live) →</a>
 <a href="/vi/books/vietnamese-myths/">🐉 Tập 2: 36 Thần Thoại Việt (Amazon Live) →</a>
-<a href="/vi/books/learn-vietnamese/">🎓 Học Tiếng Việt Qua Tích Cổ →</a>
+<a href="/vi/books/learn-vietnamese/">🎓 Học Tiếng Việt Qua Tích Cổ (Đã Phát Hành) →</a>
 <a href="/books/">🪷 Toàn Bộ Tủ Sách</a>
 </div>
 </section>

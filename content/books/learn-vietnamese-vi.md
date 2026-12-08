@@ -26,6 +26,8 @@ videoEmbedId: "qmi7-19kDfA"
 images:
   - "/images/books/learn-vietnamese-stories.jpg"
 sameAsUrls:
+  - "https://www.amazon.com/dp/B0HV54VC7Q"
+  - "https://www.amazon.com/dp/B0HTKD3MQK"
   - "https://www.amazon.com/author/tuanhieptran"
   - "https://www.youtube.com/playlist?list=PLOR1tbt6SRuI"
 faqItems:
@@ -36,7 +38,7 @@ faqItems:
   - q: "Trình phát trên web hỗ trợ luyện tập chủ động như thế nào?"
     a: "Ngoài 3 tốc độ 0.75x / 1.0x / 1.15x và bấm chạm trực tiếp vào từng từ vựng, trình phát tích hợp sẵn 🔁 Loop Line để lặp đi lặp lại đúng một câu khó, cùng nút 👁️ Hide EN / Hide VI để che chữ kiểm tra trí nhớ. Bốn bài học đầy đủ đang mở thử miễn phí."
   - q: "Khi nào sách chính thức phát hành?"
-    a: "Sách dự kiến ra mắt dịp Giáng Sinh 2026 trên Amazon (bản in màu 6 x 9 inch & Kindle); phụ huynh và bạn đọc tại Việt Nam có thể thử ngay 4 bài học audio miễn phí bên dưới."
+    a: "Sách đã chính thức phát hành toàn cầu trên Amazon với bản Sách Giấy in màu 6 × 9 inch ($16.99 · ASIN: B0HV54VC7Q) và Kindle eBook ($6.99 · ASIN: B0HTKD3MQK); phụ huynh và bạn đọc tại Việt Nam có thể học thử ngay 4 bài audio miễn phí bên dưới."
 ---
 
 <section class="book-showcase-hero">
@@ -44,14 +46,15 @@ faqItems:
 <img src="/images/books/learn-vietnamese-stories.jpg" alt="Bìa sách Learn Vietnamese Through Timeless Stories" class="book-showcase-cover" />
 </div>
 <div>
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Giáo Trình Thực Hành · Giáng Sinh 2026</p>
+<p class="about-kicker"><span aria-hidden="true">🟢</span> Vietnamese Waves™ · Tập 3 · Đã Phát Hành Trên Amazon</p>
 <h1>Learn Vietnamese Through Timeless Stories (A1–B1+)</h1>
 <p class="about-lede">Thay vì học vẹt danh sách từ vựng rời rạc, người nước ngoài và thế hệ trẻ toàn cầu nắm bắt 6 thanh điệu tiếng Việt (cả <strong>giọng Bắc Hà Nội &amp; giọng Nam Sài Gòn</strong>) qua 30 tích cổ — kèm 300 thẻ từ cốt lõi, <strong>30 Atlas Học Nói</strong>, 3 mini-game và <strong>120 file audio 4 giọng</strong> không thu phí ứng dụng.</p>
 <p class="book-specs" style="margin-top: 0.75rem;">30 Bài Học Phân Cấp (A1–B1+) · 300 Từ Vựng Cốt Lõi · 30 Atlas Tương Tác · 4 Giọng Bắc – Nam (0.75×–1.15×)</p>
 <div class="about-actions" aria-label="Thao tác sách">
 <a href="/demo/learn-vietnamese/?lang=vi" class="book-cta-primary">🎧 Học Thử 4 Bài Audio Miễn Phí</a>
+<a href="https://www.amazon.com/dp/B0HV54VC7Q" rel="noopener noreferrer" target="_blank">📖 Bản Sách Giấy Amazon</a>
+<a href="https://www.amazon.com/dp/B0HTKD3MQK" rel="noopener noreferrer" target="_blank">📱 Bản Kindle ($6.99)</a>
 <a href="https://www.youtube.com/playlist?list=PLOR1tbt6SRuI" rel="noopener noreferrer" target="_blank">📺 Xem Playlist YouTube</a>
-<a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">🔔 Theo Dõi Amazon (Nhận Tin Noel)</a>
 </div>
 </div>
 </section>
@@ -164,8 +167,8 @@ faqItems:
 <p>Rất hiệu quả — từng câu tiếng Việt được đánh số 1-1 đối xứng câu tiếng Anh bên trên, kèm bản ghi âm từ vựng cốt lõi và nút ẩn chữ tiếng Việt/tiếng Anh để tự luyện phản xạ hai chiều.</p>
 </details>
 <details class="book-faq-item">
-<summary>Bao giờ bản in sách giấy và Kindle phát hành chính thức?</summary>
-<p>Dự kiến ra mắt vào dịp Giáng Sinh 2026 trên Amazon. Bạn có thể đăng ký nhận tin ngay phía dưới để nhận link phát hành sớm nhất.</p>
+<summary>Đặt mua bản sách giấy và Kindle ở đâu — và các bản nâng cấp audio có mất thêm phí không?</summary>
+<p>Cả bản Sách Giấy in màu 6 × 9 inch (<code>B0HV54VC7Q</code> · $16.99) và Kindle (<code>B0HTKD3MQK</code> · $6.99) đều đã mở bán chính thức trên Amazon. Mua sách một lần được cập nhật miễn phí trọn đời kho audio 4 giọng Bắc–Nam, Atlas học nói và 3 mini-game (gồm Tìm Từ Word Hunt) cùng linh vật Little Lạc.</p>
 </details>
 </div>
 </section>
@@ -179,4 +182,4 @@ faqItems:
 </div>
 </section>
 
-{{< newsletter uid="book-vol3-vi" tag="vietnamese-waves" variant="vw" kicker="🪷 Gia Đình Độc Giả Vietnamese Waves™" title="Nhận Tin Ra Mắt Giáng Sinh 2026 & Bài Học Audio Miễn Phí" desc="Đăng ký để được báo ngay khi sách mở bán dịp Noel và nhận thêm bài học song ngữ miễn phí." emailLabel="Email của bạn" placeholder="ten@example.com" button="Nhận Tin Ra Mắt" note="Không spam · Hủy đăng ký bất kỳ lúc nào." >}}
+{{< newsletter uid="book-vol3-vi" tag="vietnamese-waves" variant="vw" kicker="🪷 Gia Đình Độc Giả Vietnamese Waves™" title="Nhận Bài Học Audio Miễn Phí & Tin Ra Mắt Tập Sách Mới" desc="Đăng ký để nhận thêm bài học song ngữ, cập nhật tính năng tương tác mới và lịch phát hành các tập tiếp theo." emailLabel="Email của bạn" placeholder="ten@example.com" button="Đăng Ký Miễn Phí" note="Không spam · Hủy đăng ký bất kỳ lúc nào." >}}

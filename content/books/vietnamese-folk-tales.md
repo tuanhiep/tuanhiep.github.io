@@ -188,7 +188,7 @@ faqItems:
 <h2><span aria-hidden="true">📚</span> Continue Exploring Vietnamese Waves™</h2>
 <div class="about-actions">
 <a href="/books/vietnamese-myths/">🐉 Volume 2: Vietnamese Myths &amp; Sacred Legends →</a>
-<a href="/books/learn-vietnamese/">🎓 Volume 3: Learn Vietnamese Through Stories →</a>
+<a href="/books/learn-vietnamese/">🎓 Book 3: Learn Vietnamese Through Stories (Live!) →</a>
 <a href="/books/">🪷 All Technocrat Press Books</a>
 </div>
 </section>

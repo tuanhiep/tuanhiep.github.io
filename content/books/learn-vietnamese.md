@@ -26,6 +26,8 @@ videoEmbedId: "qmi7-19kDfA"
 images:
   - "/images/books/learn-vietnamese-stories.jpg"
 sameAsUrls:
+  - "https://www.amazon.com/dp/B0HV54VC7Q"
+  - "https://www.amazon.com/dp/B0HTKD3MQK"
   - "https://www.amazon.com/author/tuanhieptran"
   - "https://www.youtube.com/playlist?list=PLOR1tbt6SRuI"
 faqItems:
@@ -36,7 +38,7 @@ faqItems:
   - q: "How do the interactive study drills on the companion player help retention?"
     a: "Beyond 0.75x / 1.0x / 1.15x speeds, the companion web player includes Loop Line to repeat one tough phrase seamlessly, plus Hide EN and Hide VI toggles for active-recall testing."
   - q: "When does Learn Vietnamese Through Timeless Stories release?"
-    a: "Scheduled for Christmas 2026 release in 6 x 9 inch Print and Kindle editions; four complete interactive audio lessons are open free to try today."
+    a: "Now live globally on Amazon in full-color 6 × 9 inch Collector Paperback ($16.99 · ASIN: B0HV54VC7Q) and Kindle eBook ($6.99 · ASIN: B0HTKD3MQK) as Book 3 in the Vietnamese Waves™ Bilingual Collector's Treasury; four complete interactive audio lessons are also open free to try today."
 ---
 
 <div class="lang-panel" data-lang-panel="en" lang="en">
@@ -45,14 +47,15 @@ faqItems:
 <img src="/images/books/learn-vietnamese-stories.jpg" alt="Cover of Learn Vietnamese Through Timeless Stories" class="book-showcase-cover" />
 </div>
 <div>
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Graded Reader · Christmas 2026</p>
+<p class="about-kicker"><span aria-hidden="true">🟢</span> Vietnamese Waves™ · Book 3 · Now Live on Amazon</p>
 <h1>Learn Vietnamese Through Timeless Stories</h1>
-<p class="about-lede">Skip lifeless flashcards and master Vietnamese tones naturally across both <strong>Northern (Hanoi) &amp; Southern (Saigon)</strong> accents through thirty memorable folktales and myths — graded A1 to B1+ with 300 core words, <strong>30 Audio Learning Atlases</strong>, 3 vocabulary mini-games, and <strong>120 4-voice studio tracks</strong> (zero subscriptions).</p>
-<p class="book-specs" style="margin-top: 0.75rem;">30 Graded Lessons (A1–B1+) · 300 Core Vocabulary Cards · 30 Learning Atlases · 4 Voices North &amp; South (0.75×–1.15×)</p>
+<p class="about-lede">Skip lifeless flashcards and master Vietnamese tones naturally across both <strong>Northern (Hanoi) &amp; Southern (Saigon)</strong> accents through thirty memorable folktales and myths — graded A1 to B1+ with 300 core words, <strong>30 Audio Learning Atlases</strong>, 3 vocabulary mini-games (Picture Lego, Order Sentences &amp; Word Hunt), and <strong>120 4-voice studio tracks</strong> (zero subscriptions, free lifetime upgrades).</p>
+<p class="book-specs" style="margin-top: 0.75rem;">30 Graded Lessons (A1–B1+) · 300 Core Vocabulary Cards · 30 Learning Atlases · 4 Voices North &amp; South (0.75×–1.15×) · Paperback $16.99 · Kindle $6.99</p>
 <div class="about-actions" aria-label="Book Actions">
 <a href="/demo/learn-vietnamese/" class="book-cta-primary">🎧 Try 4 Audio Lessons Free</a>
+<a href="https://www.amazon.com/dp/B0HV54VC7Q" rel="noopener noreferrer" target="_blank">📖 Paperback on Amazon</a>
+<a href="https://www.amazon.com/dp/B0HTKD3MQK" rel="noopener noreferrer" target="_blank">📱 Kindle Edition</a>
 <a href="https://www.youtube.com/playlist?list=PLOR1tbt6SRuI" rel="noopener noreferrer" target="_blank">📺 Watch YouTube Playlist</a>
-<a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">🔔 Follow Author for Christmas Release</a>
 </div>
 </div>
 </section>
@@ -165,8 +168,8 @@ faqItems:
 <p>Yes. Each chapter combines the numbered bilingual story, 10 Core Vocabulary cards (tap-to-hear online), one concise grammar/cultural lens, 3 comprehension &amp; recall prompts, and a full Answer Key at the back of the book.</p>
 </details>
 <details class="book-faq-item">
-<summary>How will I know when the Print and Kindle editions launch for Christmas 2026?</summary>
-<p>Enter your email in the Reader Circle below or follow Tuan-Hiep TRAN on Amazon Author Central for immediate release notification.</p>
+<summary>Where can I get the Print and Kindle editions — and do interactive upgrades cost extra?</summary>
+<p>Both full-color 6 × 9" Collector Paperback (<code>B0HV54VC7Q</code>, $16.99) and Kindle eBook (<code>B0HTKD3MQK</code>, $6.99) are live now on Amazon. Your book QR code unlocks the entire 120-track 4-voice companion, Learning Atlases, and 3 family games with <strong>zero subscriptions and $0 lifetime upgrades</strong>.</p>
 </details>
 </div>
 </section>
@@ -180,6 +183,6 @@ faqItems:
 </div>
 </section>
 
-{{< newsletter uid="book-vol3-en" tag="vietnamese-waves" variant="vw" kicker="🪷 Vietnamese Waves™ Reader Circle" title="Get Christmas 2026 Release Alert & Free Lesson Tracks" desc="Be first notified when Learn Vietnamese Through Timeless Stories launches on Amazon, plus receive free new audio lessons." emailLabel="Your email address" placeholder="learner@example.com" button="Notify Me on Launch" note="Zero spam · Unsubscribe anytime." >}}
+{{< newsletter uid="book-vol3-en" tag="vietnamese-waves" variant="vw" kicker="🪷 Vietnamese Waves™ Reader Circle" title="Get Free Bilingual Audio Lessons & New Companion Upgrades" desc="Join learners worldwide for free sample audio packs, Word Hunt & Atlas feature updates, and early launch alerts for forthcoming volumes." emailLabel="Your email address" placeholder="learner@example.com" button="Join Free Circle" note="Zero spam · Unsubscribe anytime." >}}
 
 </div>

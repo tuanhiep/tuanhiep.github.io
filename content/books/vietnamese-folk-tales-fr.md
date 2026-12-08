@@ -30,12 +30,12 @@ videoEmbedId: "QpkdWH_TGgk"
 images:
   - "/images/books/vietnamese-folk-tales-treasury-fr.jpg"
 sameAsUrls:
-  - "https://www.amazon.fr/s?k=Tuan-Hiep+TRAN"
+  - "https://www.amazon.fr/s?k=Tr%C3%A9sor+des+Contes+Populaires+du+Vietnam+Tuan-Hiep+TRAN"
   - "https://www.amazon.com/dp/B0HSLZ9F2L"
   - "https://www.youtube.com/playlist?list=PLbiJMqQoSja0"
 faqItems:
-  - q: "Quand paraît cette édition française sur Amazon.fr et à quels tarifs ?"
-    a: "La parution officielle est prévue pour Noël 2026 (Releasing Christmas 2026) sur Amazon.fr et Amazon Europe en Kindle eBook (4,99 €), Broché Couleur 6 × 9 po (14,99 €) et Relié Collector Fêtes (22,99 €). L'édition originale anglo-vietnamienne (#1 Best-Seller Amazon) est déjà disponible dès aujourd'hui."
+  - q: "Où commander cette édition française sur Amazon.fr et à quels tarifs ?"
+    a: "Trésor des Contes Populaires du Vietnam (Tome 1) est désormais disponible sur Amazon.fr et Amazon Europe en Broché Couleur 6 × 9 po (14,99 €) et Kindle eBook (4,99 €) avec compagnon audio interactif inclus à vie (sans abonnement). L'édition originale anglo-vietnamienne est déjà #1 Best-Seller sur Amazon.com."
   - q: "Faut-il déjà comprendre le vietnamien pour savourer l'ouvrage ?"
     a: "Pas du tout. Chaque récit s'ouvre par une prose française littéraire fluide, suivie d'une morale explicite, puis du texte vietnamien intégral (Bản Nguyên Tác) et d'un glossaire avec prononciation calibrée pour les lecteurs francophones."
   - q: "Comment fonctionne le compagnon audio bilingue de 300 pistes à 4 voix Nord & Sud ?"
@@ -49,9 +49,9 @@ faqItems:
 <img src="/images/books/vietnamese-folk-tales-treasury-fr.jpg" alt="Couverture de Trésor des Contes Populaires du Vietnam (Édition Bilingue Français &amp; Vietnamien)" class="book-showcase-cover" />
 </div>
 <div>
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Volume 1 (Édition Française · Amazon.fr)</p>
+<p class="about-kicker"><span aria-hidden="true">🟢</span> Vietnamese Waves™ · Tome 1 · Disponible sur Amazon.fr</p>
 <div class="book-badge-row">
-<span class="book-badge book-badge-xmas">🎄 Releasing Christmas 2026 · Sortie Noël 2026</span>
+<span class="book-badge book-badge-live">🟢 Disponible · Amazon.fr (Broché &amp; Kindle)</span>
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h1>Trésor des Contes Populaires du Vietnam</h1>
@@ -59,7 +59,7 @@ faqItems:
 <p class="book-specs" style="margin-top: 0.75rem;">60 Contes en 3 Actes · 64 Planches Couleur · 300 Pistes Audio (4 Voix Nord/Sud) · Atlas + 3 Jeux · Kindle 4,99 € · Broché 14,99 € · Relié 22,99 €</p>
 <div class="about-actions" aria-label="Liens du livre">
 <a href="/demo/contes-vietnamiens/" class="book-cta-primary">🎧 Écouter 4 Contes FR+VI Gratuits</a>
-<a href="#book-vtf-waitlist">🔔 Alerte Sortie Noël 2026</a>
+<a href="https://www.amazon.fr/s?k=Tr%C3%A9sor+des+Contes+Populaires+du+Vietnam+Tuan-Hiep+TRAN" rel="noopener noreferrer" target="_blank">🛒 Commander sur Amazon.fr</a>
 <a href="/books/vietnamese-folk-tales/">🇬🇧 Édition Anglaise (#1 Best-Seller Live) →</a>
 <a href="https://www.youtube.com/playlist?list=PLbiJMqQoSja0" rel="noopener noreferrer" target="_blank">📺 Playlist YouTube</a>
 </div>
@@ -131,7 +131,7 @@ faqItems:
 
 <section class="about-section">
 <h2><span aria-hidden="true">🏆</span> L'Édition Originale EN déjà N°1 Best Seller sur Amazon.com (Oct. 2026)</h2>
-<p class="books-intro">Classée <strong>N°1 Children's Asian Folk Tales</strong> devant des best-sellers internationaux, <strong>N°2 Jokes &amp; Riddles</strong> et entrée dans le Top 100 général <strong>N°94 Children's Literature</strong> (ASIN : <code>B0HMSF6P9V</code> · Broché : <code>B0HSLZ9F2L</code>) — l'édition française intégrale arrive pour Noël 2026.</p>
+<p class="books-intro">Classée <strong>N°1 Children's Asian Folk Tales</strong> devant des best-sellers internationaux, <strong>N°2 Jokes &amp; Riddles</strong> et entrée dans le Top 100 général <strong>N°94 Children's Literature</strong> (ASIN : <code>B0HMSF6P9V</code> · Broché : <code>B0HSLZ9F2L</code>) — désormais rejointe par cette édition française complète sur <strong>Amazon.fr</strong>.</p>
 <figure class="book-gallery-card" style="max-width: 720px; margin-bottom: 1rem;">
 <img src="/images/books/previews/vol1-amazon-rank-1-board.webp" alt="Classement officiel Amazon Best Sellers montrant le Volume 1 N°1 en Children's Asian Folk Tales devant Rick Riordan Presents (#3)" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
 <figcaption><strong>Classement Officiel Amazon Best Sellers · N°1 Children's Asian Folk Tales (18 oct. 2026)</strong>En tête de la catégorie devant Rick Riordan Presents (N°3).</figcaption>
@@ -173,8 +173,8 @@ faqItems:
 <h2><span aria-hidden="true">❓</span> Questions Fréquentes &amp; Tarifs Amazon.fr</h2>
 <div class="book-faq-list">
 <details class="book-faq-item" open>
-<summary>Comment fonctionne la sortie Noël 2026 sur Amazon.fr ?</summary>
-<p>Le manuscrit complet, la couverture gaufrée or et les <strong>300 pistes audio à 4 voix Nord &amp; Sud</strong> (+ Atlas Culturel &amp; 3 mini-jeux) sont finalisés pour une mise en ligne Amazon.fr en Kindle (4,99 €), Broché Couleur 6 × 9 po (14,99 €) et Relié Collector (22,99 €).</p>
+<summary>Que comprend le compagnon audio inclus avec le livre Amazon.fr ?</summary>
+<p>Le livre inclut sans abonnement les <strong>300 pistes audio à 4 voix Nord &amp; Sud</strong> (0,75×, 1,0×, 1,15×), l'Atlas Culturel interactif et 3 mini-jeux familiaux dont Mots Cachés (<em>Word Hunt</em>) et notre mascotte Little Lạc — avec mises à jour gratuites à vie.</p>
 </details>
 <details class="book-faq-item">
 <summary>Quelle est la différence avec l'édition anglaise déjà #1 Best-Seller ?</summary>
@@ -184,15 +184,15 @@ faqItems:
 </section>
 
 <section class="about-section">
-<h2><span aria-hidden="true">📚</span> Poursuivre la Collection Francophone (Noël 2026)</h2>
+<h2><span aria-hidden="true">📚</span> Poursuivre la Collection Francophone (Tomes 2 &amp; Méthode ce Week-end)</h2>
 <div class="about-actions">
-<a href="/fr/books/vietnamese-myths/">🐉 Volume 2 : Mythes &amp; Légendes Sacrées du Vietnam →</a>
-<a href="/fr/books/learn-vietnamese/">🎓 Méthode : Apprendre le Vietnamien par les Contes →</a>
+<a href="/fr/books/vietnamese-myths/">🐉 Tome 2 : Mythes &amp; Légendes Sacrées (Ce week-end) →</a>
+<a href="/fr/books/learn-vietnamese/">🎓 Méthode : Apprendre le Vietnamien (Ce week-end) →</a>
 <a href="/fr/books/">🪷 Catalogue Français Complet</a>
 <a href="/books/">🌍 Toutes les Éditions (EN / FR / VI)</a>
 </div>
 </section>
 
 <div id="book-vtf-waitlist">
-{{< newsletter uid="book-vtf-fr" tag="vietnamese-waves" variant="vw" kicker="🎄 Sortie Noël 2026 · Amazon.fr" title="Soyez Prévenu dès la Sortie de Noël du Volume 1 Français" desc="Recevez le lien direct Amazon.fr dès l'ouverture des ventes de Noël ainsi que nos prochains contes audio gratuits." emailLabel="Votre adresse e-mail" placeholder="lecteur@exemple.com" button="M'alerter à Noël 2026" note="Sans spam · Désinscription en 1 clic." >}}
+{{< newsletter uid="book-vtf-fr" tag="vietnamese-waves" variant="vw" kicker="🪷 Cercle des Lecteurs Vietnamese Waves™" title="Recevez nos Contes Audio Gratuits & Alertes Tomes 2–3" desc="Recevez le lien direct dès l'ouverture des Tomes 2 & Méthode ce week-end sur Amazon.fr ainsi que nos prochains extraits audio gratuits." emailLabel="Votre adresse e-mail" placeholder="lecteur@exemple.com" button="Rejoindre le Cercle" note="Sans spam · Désinscription en 1 clic." >}}
 </div>

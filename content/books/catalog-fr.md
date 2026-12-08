@@ -24,7 +24,7 @@ images:
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Éditions Bilingues &amp; Audio QR</p>
 <h1>Toute la Collection Vietnamese Waves™</h1>
 <p class="about-lede">
-Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</strong> (Sortie Noël 2026 sur Amazon.fr) et <strong>Anglais &amp; Vietnamien</strong> (n° 1 Amazon) — avec 32 extraits gratuits à lire, écouter, explorer dans leurs atlas et jouer en famille.
+Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</strong> (Tome 1 déjà disponible sur Amazon.fr · Tomes 2 &amp; Méthode ce week-end) et <strong>Anglais &amp; Vietnamien</strong> (3 titres disponibles, n° 1 Amazon) — avec 32 extraits gratuits à lire, écouter, explorer dans leurs atlas et jouer en famille.
 </p>
 <div class="about-actions" aria-label="Liens rapides catalogue">
 <a href="/demo/" class="book-cta-primary">🎧 Écouter 32 extraits gratuits avec audio, atlas &amp; jeux</a>
@@ -51,15 +51,15 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-cover-ribbon">
 <a class="vw-cover-tile" href="/fr/books/vietnamese-folk-tales/">
 <img src="/images/books/vietnamese-folk-tales-treasury-fr.jpg" alt="Trésor des Contes Populaires du Vietnam" />
-<span class="vw-cover-cap"><b>Vol. 1 · Contes FR+VI</b><em class="is-xmas">🎄 Noël 2026</em></span>
+<span class="vw-cover-cap"><b>Vol. 1 · Contes FR+VI</b><em class="is-live">🟢 Amazon.fr</em></span>
 </a>
 <a class="vw-cover-tile" href="/fr/books/vietnamese-myths/">
 <img src="/images/books/vietnamese-myths-and-legends-fr.jpg" alt="Mythes et Légendes Sacrées du Vietnam" />
-<span class="vw-cover-cap"><b>Vol. 2 · Mythes FR+VI</b><em class="is-xmas">🎄 Noël 2026</em></span>
+<span class="vw-cover-cap"><b>Vol. 2 · Mythes FR+VI</b><em class="is-xmas">🎄 Ce Week-end</em></span>
 </a>
 <a class="vw-cover-tile" href="/fr/books/learn-vietnamese/">
 <img src="/images/books/learn-vietnamese-stories-fr.jpg" alt="Apprendre le Vietnamien par les Contes" />
-<span class="vw-cover-cap"><b>Méthode · FR+VI</b><em class="is-xmas">🎄 Noël 2026</em></span>
+<span class="vw-cover-cap"><b>Méthode · FR+VI</b><em class="is-xmas">🎄 Ce Week-end</em></span>
 </a>
 <a class="vw-cover-tile" href="/fr/books/vietnamese-heroes/">
 <img src="/images/books/vietnamese-heroes-epics-fr.jpg" alt="Héros et Épopées Historiques du Vietnam" />
@@ -92,7 +92,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </a>
 <a class="vw-cover-tile" href="/books/learn-vietnamese/">
 <img src="/images/books/learn-vietnamese-stories.jpg" alt="Learn Vietnamese Stories EN" />
-<span class="vw-cover-cap"><b>Learn VI · Reader</b><em class="is-xmas">🎄 Noël 2026</em></span>
+<span class="vw-cover-cap"><b>Learn VI · Reader</b><em class="is-live">🟢 Paru · Amazon</em></span>
 </a>
 <a class="vw-cover-tile" href="/books/vietnamese-heroes/">
 <img src="/images/books/vietnamese-heroes-epics.jpg" alt="Vietnamese Heroes Vol. 3 EN" />
@@ -156,7 +156,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🇫🇷</span> Éditions Françaises Amazon.fr (Français &amp; Vietnamien)</h2>
-<p class="books-drawer-sub">Cinq éditions conçues pour les lecteurs francophones — Volumes 1, 2 &amp; Méthode prêts pour Noël 2026, couronnés par le Volume 3 et l'Intégrale 2027.</p>
+<p class="books-drawer-sub">Cinq éditions conçues pour les lecteurs francophones — Tome 1 déjà disponible sur Amazon.fr, Tome 2 &amp; Méthode ce week-end pour Noël 2026, couronnés par le Tome 3 et l'Intégrale 2027.</p>
 </div>
 <span class="books-drawer-pill"><span class="is-closed-label">5 Éditions · Ouvrir ▾</span><span class="is-open-label">Réduire ▴</span></span>
 </summary>
@@ -168,19 +168,19 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-xmas">🎄 Releasing Christmas 2026 · Sortie Noël 2026</span>
+<span class="book-badge book-badge-live">🟢 Disponible · Amazon.fr (Broché &amp; Kindle)</span>
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h3>Trésor des Contes Populaires du Vietnam</h3>
 <p class="book-subtitle">60 Contes Classiques Illustrés — Édition Bilingue Français &amp; Vietnamien (Volume 1)</p>
-<p class="book-specs">60 Contes · 64 Planches Couleur · 300 Pistes Audio (4 Voix Nord/Sud) · Atlas &amp; 3 Jeux · Kindle 4,99 € · Broché 14,99 € · Relié 22,99 €</p>
+<p class="book-specs">60 Contes · 64 Planches Couleur · 300 Pistes Audio (4 Voix Nord/Sud) · Atlas &amp; 3 Jeux · Kindle 4,99 € · Broché 14,99 €</p>
 <p class="book-desc">
-Soixante fables villageoises, paraboles malicieuses et satires paysannes en français littéraire et vietnamien authentique, avec Atlas Culturel, 3 mini-jeux familiaux et 300 pistes audio à 4 voix Nord (Hanoï) &amp; Sud (Saïgon).
+Soixante fables villageoises, paraboles malicieuses et satires paysannes en français littéraire et vietnamien authentique, avec Atlas Culturel, 3 mini-jeux familiaux (Mots Cachés) et 300 pistes audio à 4 voix Nord (Hanoï) &amp; Sud (Saïgon).
 </p>
 <div class="book-links">
 <a href="/fr/books/vietnamese-folk-tales/" class="book-cta-primary">📖 Page &amp; Extraits</a>
 <a href="/demo/contes-vietnamiens/">🎧 4 Contes FR+VI Gratuits</a>
-<a href="#books-fr-catalog-waitlist">🔔 Alerte Noël 2026</a>
+<a href="https://www.amazon.fr/s?k=Tr%C3%A9sor+des+Contes+Populaires+du+Vietnam+Tuan-Hiep+TRAN" rel="noopener noreferrer" target="_blank">🛒 Commander sur Amazon.fr</a>
 </div>
 </div>
 </article>
@@ -191,7 +191,7 @@ Soixante fables villageoises, paraboles malicieuses et satires paysannes en fran
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-xmas">🎄 Releasing Christmas 2026 · Sortie Noël 2026</span>
+<span class="book-badge book-badge-xmas">🎄 Sortie Ce Week-end · Noël 2026 (Amazon.fr)</span>
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h3>Mythes &amp; Légendes Sacrées du Vietnam</h3>
@@ -214,7 +214,7 @@ De Lạc Long Quân &amp; Âu Cơ, Sơn Tinh &amp; Thủy Tinh et Thánh Gióng 
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-xmas">🎄 Releasing Christmas 2026 · Sortie Noël 2026</span>
+<span class="book-badge book-badge-xmas">🎄 Sortie Ce Week-end · Noël 2026 (Amazon.fr)</span>
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h3>Apprendre le Vietnamien par les Contes</h3>
@@ -285,7 +285,7 @@ L'édition familiale de référence réunissant nos deux premiers volumes dans u
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🇬🇧</span> Éditions Anglaises Collector (Anglais &amp; Vietnamien)</h2>
-<p class="books-drawer-sub">La collection originale English &amp; Vietnamese publiée mondialement sur Amazon (Vol. 1–2 parus #1 Amazon, Méthode Noël 2026, Vol. 3 &amp; Omnibus 2027).</p>
+<p class="books-drawer-sub">La collection originale English &amp; Vietnamese publiée mondialement sur Amazon (Vol. 1–2 #1 Amazon + Livre 3 Learn Vietnamese parus, Vol. 3 Héros &amp; Omnibus 2027).</p>
 </div>
 <span class="books-drawer-pill"><span class="is-closed-label">5 Éditions · Ouvrir ▾</span><span class="is-open-label">Réduire ▴</span></span>
 </summary>
@@ -339,16 +339,17 @@ L'édition familiale de référence réunissant nos deux premiers volumes dans u
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-xmas">🎄 Releasing Christmas 2026</span>
+<span class="book-badge book-badge-live">🟢 Paru · Amazon.com</span>
 <span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
 </div>
 <h3>Learn Vietnamese Through Timeless Stories</h3>
-<p class="book-subtitle">30 Contes Bilingues Gradués (A1–B1+) — Édition EN+VI</p>
-<p class="book-specs">30 Leçons · 300 Mots Clés · 30 Atlas Audio · 120 Pistes Audio 4 Voix Nord/Sud · Format 6 × 9"</p>
+<p class="book-subtitle">30 Contes Bilingues Gradués (A1–B1+), Atlas Audio &amp; 4 Voix Nord/Sud — Livre 3</p>
+<p class="book-specs">30 Leçons (A1–B1+) · 300 Mots Clés · 30 Atlas Audio · 120 Pistes 4 Voix · Broché 16,99 $ · Kindle 6,99 $</p>
 <div class="book-links">
 <a href="/books/learn-vietnamese/" class="book-cta-primary">📖 Fiche Complète</a>
 <a href="/demo/learn-vietnamese/">🎧 4 Leçons EN+VI Gratuites</a>
-<a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">🔔 Suivre sur Amazon</a>
+<a href="https://www.amazon.com/dp/B0HV54VC7Q" rel="noopener noreferrer" target="_blank">Broché Amazon</a>
+<a href="https://www.amazon.com/dp/B0HTKD3MQK" rel="noopener noreferrer" target="_blank">Kindle</a>
 </div>
 </div>
 </article>
@@ -395,7 +396,7 @@ L'édition familiale de référence réunissant nos deux premiers volumes dans u
 </section>
 
 <div id="books-fr-catalog-waitlist">
-{{< newsletter uid="books-fr-catalog" tag="vietnamese-waves" variant="vw" kicker="🪷 Cercle des Lecteurs Vietnamese Waves™" title="Alertes Sorties Noël 2026 (Amazon.fr) &amp; Tết 2027" desc="Recevez les liens d'ouverture Amazon.fr à Noël pour les 3 éditions françaises, l'alerte Tết du Volume 3 Héros et nos nouveaux contes audio gratuits." emailLabel="Votre adresse e-mail" placeholder="lecteur@exemple.com" button="Rejoindre le Cercle" note="Sans spam · Désinscription en 1 clic." >}}
+{{< newsletter uid="books-fr-catalog" tag="vietnamese-waves" variant="vw" kicker="🪷 Cercle des Lecteurs Vietnamese Waves™" title="Alertes Tomes 2 &amp; Méthode (Amazon.fr) &amp; Tết 2027" desc="Recevez les liens directs dès l'ouverture des Tomes 2 & Méthode ce week-end sur Amazon.fr, l'alerte Tết du Tome 3 Héros et nos nouveaux contes audio gratuits." emailLabel="Votre adresse e-mail" placeholder="lecteur@exemple.com" button="Rejoindre le Cercle" note="Sans spam · Désinscription en 1 clic." >}}
 </div>
 
 <section class="books-section books-tp-reserve" data-shelf-group="tp" id="technocrat-press-fr">

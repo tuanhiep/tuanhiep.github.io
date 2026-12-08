@@ -48,7 +48,7 @@ faqItems:
 <div>
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Volume 2 (Édition Française · Amazon.fr)</p>
 <div class="book-badge-row">
-<span class="book-badge book-badge-xmas">🎄 Releasing Christmas 2026 · Sortie Noël 2026</span>
+<span class="book-badge book-badge-xmas">🎄 Sortie Ce Week-end · Noël 2026 (Amazon.fr)</span>
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h1>Mythes &amp; Légendes Sacrées du Vietnam</h1>
@@ -167,8 +167,8 @@ faqItems:
 <section class="about-section">
 <h2><span aria-hidden="true">📚</span> Poursuivre la Collection Francophone (Noël 2026)</h2>
 <div class="about-actions">
-<a href="/fr/books/vietnamese-folk-tales/">🌾 Volume 1 : Trésor des Contes Populaires →</a>
-<a href="/fr/books/learn-vietnamese/">🎓 Méthode : Apprendre le Vietnamien par les Contes →</a>
+<a href="/fr/books/vietnamese-folk-tales/">🌾 Tome 1 : Trésor des Contes Populaires (Live Amazon.fr) →</a>
+<a href="/fr/books/learn-vietnamese/">🎓 Méthode : Apprendre le Vietnamien (Ce week-end) →</a>
 <a href="/fr/books/">🪷 Catalogue Français Complet</a>
 <a href="/books/">🌍 Toutes les Éditions (EN / FR / VI)</a>
 </div>

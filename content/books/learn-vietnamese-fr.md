@@ -38,7 +38,7 @@ faqItems:
   - q: "Comment fonctionnent les 120 pistes audio (4 voix Nord & Sud) et les QR codes ?"
     a: "Chaque leçon possède son QR code personnel lançant le texte français-vietnamien numéroté et nos 4 voix natives — Nord Hanoï (Hoài My & Nam Minh) et Sud Saïgon (Thục Đoan & Thái Sơn) — à vitesse 0,75×, 1,0× et 1,15×, avec Atlas d'Apprentissage et 3 mini-jeux sans abonnement."
   - q: "Quand paraît Apprendre le Vietnamien par les Contes et à quel prix ?"
-    a: "Parution fixée à Noël 2026 (Releasing Christmas 2026) sur Amazon.fr en Kindle eBook (6,99 €), Broché Couleur 6 × 9 po (16,99 €) et Relié Collector (24,99 €). Quatre leçons complètes sont ouvertes gratuitement dès maintenant."
+    a: "L'édition anglaise originale (Learn Vietnamese Through Timeless Stories) vient de paraître sur Amazon dès aujourd'hui. L'édition française intégrale arrive sur Amazon.fr dès ce week-end pour Noël 2026 en Kindle eBook (6,99 €), Broché Couleur 6 × 9 po (16,99 €) et Relié Collector (24,99 €). Quatre leçons complètes sont ouvertes gratuitement ici."
 ---
 
 <section class="book-showcase-hero">
@@ -48,7 +48,7 @@ faqItems:
 <div>
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Méthode A1–B1+ (Édition Française · Amazon.fr)</p>
 <div class="book-badge-row">
-<span class="book-badge book-badge-xmas">🎄 Releasing Christmas 2026 · Sortie Noël 2026</span>
+<span class="book-badge book-badge-xmas">🎄 Sortie Ce Week-end · Noël 2026 (Amazon.fr)</span>
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h1>Apprendre le Vietnamien par les Contes</h1>
@@ -57,7 +57,7 @@ faqItems:
 <div class="about-actions" aria-label="Liens du livre">
 <a href="/demo/apprendre-le-vietnamien/" class="book-cta-primary">🎧 Tester 4 Leçons FR+VI Gratuites</a>
 <a href="#book-vaf-waitlist">🔔 Alerte Sortie Noël 2026</a>
-<a href="/books/learn-vietnamese/">🇬🇧 Édition Anglaise (Christmas 2026) →</a>
+<a href="/books/learn-vietnamese/">🇬🇧 Édition Anglaise (Live sur Amazon) →</a>
 <a href="https://www.youtube.com/playlist?list=PLOR1tbt6SRuI" rel="noopener noreferrer" target="_blank">📺 Playlist YouTube</a>
 </div>
 </div>
@@ -159,8 +159,8 @@ faqItems:
 <section class="about-section">
 <h2><span aria-hidden="true">📚</span> Compléter Votre Bibliothèque Francophone</h2>
 <div class="about-actions">
-<a href="/fr/books/vietnamese-folk-tales/">🌾 Volume 1 : Trésor des Contes Populaires →</a>
-<a href="/fr/books/vietnamese-myths/">🐉 Volume 2 : Mythes &amp; Légendes Sacrées →</a>
+<a href="/fr/books/vietnamese-folk-tales/">🌾 Volume 1 : Trésor des Contes Populaires (Live Amazon.fr) →</a>
+<a href="/fr/books/vietnamese-myths/">🐉 Volume 2 : Mythes &amp; Légendes Sacrées (Ce week-end) →</a>
 <a href="/fr/books/">🪷 Catalogue Français Complet</a>
 <a href="/books/">🌍 Toutes les Éditions (EN / FR / VI)</a>
 </div>
