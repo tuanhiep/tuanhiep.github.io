@@ -30,12 +30,13 @@ videoEmbedId: "QpkdWH_TGgk"
 images:
   - "/images/books/vietnamese-folk-tales-treasury-fr.jpg"
 sameAsUrls:
-  - "https://www.amazon.fr/s?k=Tr%C3%A9sor+des+Contes+Populaires+du+Vietnam+Tuan-Hiep+TRAN"
+  - "https://www.amazon.fr/dp/B0HV5H6YQX"
+  - "https://www.amazon.fr/dp/B0HV5JQ7ZZ"
   - "https://www.amazon.com/dp/B0HSLZ9F2L"
   - "https://www.youtube.com/playlist?list=PLbiJMqQoSja0"
 faqItems:
   - q: "Où commander cette édition française sur Amazon.fr et à quels tarifs ?"
-    a: "Trésor des Contes Populaires du Vietnam (Tome 1) est désormais disponible sur Amazon.fr et Amazon Europe en Broché Couleur 6 × 9 po (14,99 €) et Kindle eBook (4,99 €) avec compagnon audio interactif inclus à vie (sans abonnement). L'édition originale anglo-vietnamienne est déjà #1 Best-Seller sur Amazon.com."
+    a: "Trésor des Contes Populaires du Vietnam (Tome 1) est disponible sur Amazon.fr et Amazon Europe en Broché Couleur 6 × 9 po (15,99 € · ASIN : B0HV5JQ7ZZ) et Kindle eBook (5,99 € · ASIN : B0HV5H6YQX) avec compagnon audio interactif inclus à vie (sans abonnement). L'édition originale anglo-vietnamienne est déjà #1 Best-Seller sur Amazon.com."
   - q: "Faut-il déjà comprendre le vietnamien pour savourer l'ouvrage ?"
     a: "Pas du tout. Chaque récit s'ouvre par une prose française littéraire fluide, suivie d'une morale explicite, puis du texte vietnamien intégral (Bản Nguyên Tác) et d'un glossaire avec prononciation calibrée pour les lecteurs francophones."
   - q: "Comment fonctionne le compagnon audio bilingue de 300 pistes à 4 voix Nord & Sud ?"
@@ -56,10 +57,11 @@ faqItems:
 </div>
 <h1>Trésor des Contes Populaires du Vietnam</h1>
 <p class="about-lede">Soixante éclats de rire paysans, paraboles malicieuses et leçons de vie du Vietnam réunis en <strong>français littéraire naturel</strong> et en <strong>vietnamien authentique</strong> — accompagnés de 64 planches couleur 300 DPI, d'un <strong>compagnon audio de 300 pistes à 4 voix (Nord Hanoï &amp; Sud Saïgon · Femme &amp; Homme)</strong>, d'un Atlas Culturel et de 3 mini-jeux sans abonnement.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">60 Contes en 3 Actes · 64 Planches Couleur · 300 Pistes Audio (4 Voix Nord/Sud) · Atlas + 3 Jeux · Kindle 4,99 € · Broché 14,99 € · Relié 22,99 €</p>
+<p class="book-specs" style="margin-top: 0.75rem;">60 Contes en 3 Actes · 64 Planches Couleur · 300 Pistes Audio (4 Voix Nord/Sud) · Atlas + 3 Jeux · Kindle 5,99 € · Broché 15,99 €</p>
 <div class="about-actions" aria-label="Liens du livre">
 <a href="/demo/contes-vietnamiens/" class="book-cta-primary">🎧 Écouter 4 Contes FR+VI Gratuits</a>
-<a href="https://www.amazon.fr/s?k=Tr%C3%A9sor+des+Contes+Populaires+du+Vietnam+Tuan-Hiep+TRAN" rel="noopener noreferrer" target="_blank">🛒 Commander sur Amazon.fr</a>
+<a href="https://www.amazon.fr/dp/B0HV5JQ7ZZ" rel="noopener noreferrer" target="_blank">📖 Broché Amazon.fr (15,99 €)</a>
+<a href="https://www.amazon.fr/dp/B0HV5H6YQX" rel="noopener noreferrer" target="_blank">📱 Kindle (5,99 €)</a>
 <a href="/books/vietnamese-folk-tales/">🇬🇧 Édition Anglaise (#1 Best-Seller Live) →</a>
 <a href="https://www.youtube.com/playlist?list=PLbiJMqQoSja0" rel="noopener noreferrer" target="_blank">📺 Playlist YouTube</a>
 </div>
@@ -184,15 +186,15 @@ faqItems:
 </section>
 
 <section class="about-section">
-<h2><span aria-hidden="true">📚</span> Poursuivre la Collection Francophone (Tomes 2 &amp; Méthode ce Week-end)</h2>
+<h2><span aria-hidden="true">📚</span> Poursuivre la Collection Francophone (3 Tomes Live sur Amazon.fr)</h2>
 <div class="about-actions">
-<a href="/fr/books/vietnamese-myths/">🐉 Tome 2 : Mythes &amp; Légendes Sacrées (Ce week-end) →</a>
-<a href="/fr/books/learn-vietnamese/">🎓 Méthode : Apprendre le Vietnamien (Ce week-end) →</a>
+<a href="/fr/books/vietnamese-myths/">🐉 Tome 2 : Mythes &amp; Légendes Sacrées (Live Amazon.fr) →</a>
+<a href="/fr/books/learn-vietnamese/">🎓 Tome 3 : Apprendre le Vietnamien (Live Amazon.fr) →</a>
 <a href="/fr/books/">🪷 Catalogue Français Complet</a>
 <a href="/books/">🌍 Toutes les Éditions (EN / FR / VI)</a>
 </div>
 </section>
 
 <div id="book-vtf-waitlist">
-{{< newsletter uid="book-vtf-fr" tag="vietnamese-waves" variant="vw" kicker="🪷 Cercle des Lecteurs Vietnamese Waves™" title="Recevez nos Contes Audio Gratuits & Alertes Tomes 2–3" desc="Recevez le lien direct dès l'ouverture des Tomes 2 & Méthode ce week-end sur Amazon.fr ainsi que nos prochains extraits audio gratuits." emailLabel="Votre adresse e-mail" placeholder="lecteur@exemple.com" button="Rejoindre le Cercle" note="Sans spam · Désinscription en 1 clic." >}}
+{{< newsletter uid="book-vtf-fr" tag="vietnamese-waves" variant="vw" kicker="🪷 Cercle des Lecteurs Vietnamese Waves™" title="Recevez nos Contes Audio Gratuits & Nouvelles Parutions" desc="Recevez nos nouveaux extraits audio FR+VI, mises à jour gratuites du compagnon interactif et l'alerte Tết 2027 pour Héros & Épopées Historiques." emailLabel="Votre adresse e-mail" placeholder="lecteur@exemple.com" button="Rejoindre le Cercle" note="Sans spam · Désinscription en 1 clic." >}}
 </div>

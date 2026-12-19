@@ -29,12 +29,13 @@ videoEmbedId: "AZU9LK8_wIM"
 images:
   - "/images/books/vietnamese-myths-and-legends-fr.jpg"
 sameAsUrls:
-  - "https://www.amazon.fr/s?k=Tuan-Hiep+TRAN"
+  - "https://www.amazon.fr/dp/B0HVGL8FPV"
+  - "https://www.amazon.fr/dp/B0HWF7TKXJ"
   - "https://www.amazon.com/dp/B0HSGS48CS"
   - "https://www.youtube.com/playlist?list=PLJhiyS5zNcm4"
 faqItems:
-  - q: "Quand paraît l'édition française sur Amazon.fr ?"
-    a: "Parution programmée pour Noël 2026 (Releasing Christmas 2026) sur Amazon.fr en Kindle eBook (5,49 €), Broché Couleur 6 × 9 po (15,99 €) et Relié Collector (22,99 €). La version originale anglo-vietnamienne est déjà parue pour Thanksgiving 2026."
+  - q: "Où commander l'édition française sur Amazon.fr et à quels tarifs ?"
+    a: "Mythes & Légendes Sacrées du Vietnam (Tome 2) est désormais disponible sur Amazon.fr et Amazon en Kindle eBook (5,49 € · ASIN : B0HVGL8FPV) et Broché Couleur 6 × 9 po (15,99 USD · ASIN : B0HWF7TKXJ), avec compagnon audio interactif inclus à vie (sans abonnement)."
   - q: "Quels grands récits mythologiques figurent dans ce Volume 2 ?"
     a: "Trente-six récits majeurs répartis en trois cycles : Livre I (Thần Trụ Trời, Lạc Long Quân & Âu Cơ, Sơn Tinh & Thủy Tinh, Thánh Gióng, gâteaux de riz Bánh Chưng, Lac Hoàn Kiếm), Livre II (Pastèque rouge, Bétel et Noix d'arec, bambou du Têt Cây Nêu, Zodiaque) et Livre III (Tấm Cám, Thạch Sanh, Le Carambolier d'Or, L'Âme de Trương Ba, Quan Âm Thị Kính)."
   - q: "L'audio à 4 voix Nord & Sud et les repères de prononciation sont-ils adaptés aux francophones ?"
@@ -46,18 +47,19 @@ faqItems:
 <img src="/images/books/vietnamese-myths-and-legends-fr.jpg" alt="Couverture de Mythes &amp; Légendes Sacrées du Vietnam (Édition Bilingue Français &amp; Vietnamien)" class="book-showcase-cover" />
 </div>
 <div>
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Volume 2 (Édition Française · Amazon.fr)</p>
+<p class="about-kicker"><span aria-hidden="true">🟢</span> Vietnamese Waves™ · Tome 2 · Disponible sur Amazon.fr</p>
 <div class="book-badge-row">
-<span class="book-badge book-badge-xmas">🎄 Sortie Ce Week-end · Noël 2026 (Amazon.fr)</span>
+<span class="book-badge book-badge-live">🟢 Disponible · Amazon.fr (Broché &amp; Kindle)</span>
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h1>Mythes &amp; Légendes Sacrées du Vietnam</h1>
 <p class="about-lede">Éveillez le Dragon, la Fée et trois mille ans de mémoire vivante — trente-six grands mythes du Vietnam racontés en <strong>français poétique</strong> et en <strong>vietnamien authentique</strong>, avec 41 planches couleur, <strong>180 pistes audio à 4 voix (Nord Hanoï &amp; Sud Saïgon · Femme &amp; Homme)</strong>, un Atlas Culturel et 3 mini-jeux sans abonnement.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">36 Mythes Bilingues FR+VI · 41 Planches Couleur · 180 Pistes Audio (4 Voix Nord/Sud) · Atlas + 3 Jeux · Kindle 5,49 € · Broché 15,99 € · Relié 22,99 €</p>
+<p class="book-specs" style="margin-top: 0.75rem;">36 Mythes Bilingues FR+VI · 41 Planches Couleur · 180 Pistes Audio (4 Voix Nord/Sud) · Atlas + 3 Jeux · Kindle 5,49 € · Broché 15,99 $</p>
 <div class="about-actions" aria-label="Liens du livre">
 <a href="/demo/mythes-vietnamiens/" class="book-cta-primary">🎧 Écouter 4 Mythes FR+VI Gratuits</a>
-<a href="#book-vmf-waitlist">🔔 Alerte Sortie Noël 2026</a>
-<a href="/books/vietnamese-myths/">🇬🇧 Édition Anglaise (Live Thanksgiving) →</a>
+<a href="https://www.amazon.fr/dp/B0HWF7TKXJ" rel="noopener noreferrer" target="_blank">📖 Broché Amazon.fr</a>
+<a href="https://www.amazon.fr/dp/B0HVGL8FPV" rel="noopener noreferrer" target="_blank">📱 Kindle (5,49 €)</a>
+<a href="/books/vietnamese-myths/">🇬🇧 Édition Anglaise (#1 Best-Seller) →</a>
 <a href="https://www.youtube.com/playlist?list=PLJhiyS5zNcm4" rel="noopener noreferrer" target="_blank">📺 Playlist YouTube</a>
 </div>
 </div>
@@ -130,7 +132,7 @@ faqItems:
 
 <section class="about-section">
 <h2><span aria-hidden="true">🏆</span> L'Édition Originale EN déjà N°1 Best Seller sur Amazon.com</h2>
-<p class="books-intro">Lancée pour Thanksgiving (26–29 nov. 2026), la version anglo-vietnamienne (<code>B0HSCX2G1J</code>) s'est hissée au <strong>N°1 Children's Asian Folk Tales</strong>, <strong>N°10 Folk Tales &amp; Myth Collections</strong> et <strong>N°53 Fairy Tales</strong> — préfigurant la sortie de cette édition française à Noël 2026.</p>
+<p class="books-intro">Lancée pour Thanksgiving (26–29 nov. 2026), la version anglo-vietnamienne (<code>B0HSCX2G1J</code>) s'est hissée au <strong>N°1 Children's Asian Folk Tales</strong>, <strong>N°10 Folk Tales &amp; Myth Collections</strong> et <strong>N°53 Fairy Tales</strong> — désormais rejointe par cette édition française complète sur <strong>Amazon.fr</strong> (Kindle : <code>B0HVGL8FPV</code> · Broché : <code>B0HWF7TKXJ</code>).</p>
 <figure class="book-gallery-card" style="max-width: 720px;">
 <img src="/images/books/previews/vol2-amazon-rank-1-proof.webp" alt="Preuve Amazon.com : édition EN B0HSCX2G1J classée N°1 Children's Asian Folk Tales et N°10 Folk Tales and Myth Collections" loading="lazy" style="aspect-ratio: auto; object-fit: contain; background: #fff;" />
 <figcaption><strong>Classement Vérifié Amazon.com · ASIN B0HSCX2G1J (30 nov. 2026)</strong>N°1 Children's Asian Folk Tales · N°10 Folk Tales &amp; Myth Collections · N°53 Fairy Tales</figcaption>
@@ -165,15 +167,15 @@ faqItems:
 </section>
 
 <section class="about-section">
-<h2><span aria-hidden="true">📚</span> Poursuivre la Collection Francophone (Noël 2026)</h2>
+<h2><span aria-hidden="true">📚</span> Poursuivre la Collection Francophone (3 Tomes Live sur Amazon.fr)</h2>
 <div class="about-actions">
 <a href="/fr/books/vietnamese-folk-tales/">🌾 Tome 1 : Trésor des Contes Populaires (Live Amazon.fr) →</a>
-<a href="/fr/books/learn-vietnamese/">🎓 Méthode : Apprendre le Vietnamien (Ce week-end) →</a>
+<a href="/fr/books/learn-vietnamese/">🎓 Tome 3 : Apprendre le Vietnamien (Live Amazon.fr) →</a>
 <a href="/fr/books/">🪷 Catalogue Français Complet</a>
 <a href="/books/">🌍 Toutes les Éditions (EN / FR / VI)</a>
 </div>
 </section>
 
 <div id="book-vmf-waitlist">
-{{< newsletter uid="book-vmf-fr" tag="vietnamese-waves" variant="vw" kicker="🎄 Sortie Noël 2026 · Amazon.fr" title="Soyez Prévenu dès la Sortie de Noël du Volume 2 Français" desc="Recevez le lien direct Amazon.fr à l'ouverture des ventes de Noël ainsi que nos prochains mythes audio." emailLabel="Votre adresse e-mail" placeholder="lecteur@exemple.com" button="M'alerter à Noël 2026" note="Sans spam · Désinscription en 1 clic." >}}
+{{< newsletter uid="book-vmf-fr" tag="vietnamese-waves" variant="vw" kicker="🪷 Cercle des Lecteurs Vietnamese Waves™" title="Recevez nos Mythes Audio Gratuits & Alertes Tết 2027" desc="Recevez nos nouveaux récits audio FR+VI, mises à jour gratuites du compagnon interactif et l'alerte Tết 2027 pour Héros & Épopées Historiques." emailLabel="Votre adresse e-mail" placeholder="lecteur@exemple.com" button="Rejoindre le Cercle" note="Sans spam · Désinscription en 1 clic." >}}
 </div>

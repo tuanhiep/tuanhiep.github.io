@@ -29,7 +29,8 @@ videoEmbedId: "qmi7-19kDfA"
 images:
   - "/images/books/learn-vietnamese-stories-fr.jpg"
 sameAsUrls:
-  - "https://www.amazon.fr/s?k=Tuan-Hiep+TRAN"
+  - "https://www.amazon.fr/dp/B0HVK3YYYS"
+  - "https://www.amazon.com/dp/B0HTKD3MQK"
   - "https://www.amazon.com/author/tuanhieptran"
   - "https://www.youtube.com/playlist?list=PLOR1tbt6SRuI"
 faqItems:
@@ -37,8 +38,8 @@ faqItems:
     a: "La méthode entière a été repensée pour les oreilles francophones : chaque table phonétique s'appuie sur les sons français (nh ≈ gn de montagne, ng ≈ parking, ơ ≈ euh, u = ou), sans aucune approximation anglo-saxonne déroutante."
   - q: "Comment fonctionnent les 120 pistes audio (4 voix Nord & Sud) et les QR codes ?"
     a: "Chaque leçon possède son QR code personnel lançant le texte français-vietnamien numéroté et nos 4 voix natives — Nord Hanoï (Hoài My & Nam Minh) et Sud Saïgon (Thục Đoan & Thái Sơn) — à vitesse 0,75×, 1,0× et 1,15×, avec Atlas d'Apprentissage et 3 mini-jeux sans abonnement."
-  - q: "Quand paraît Apprendre le Vietnamien par les Contes et à quel prix ?"
-    a: "L'édition anglaise originale (Learn Vietnamese Through Timeless Stories) vient de paraître sur Amazon dès aujourd'hui. L'édition française intégrale arrive sur Amazon.fr dès ce week-end pour Noël 2026 en Kindle eBook (6,99 €), Broché Couleur 6 × 9 po (16,99 €) et Relié Collector (24,99 €). Quatre leçons complètes sont ouvertes gratuitement ici."
+  - q: "Où commander Apprendre le Vietnamien par les Contes et à quel prix ?"
+    a: "L'édition française Kindle eBook (6,99 € · ASIN : B0HVK3YYYS) est désormais disponible sur Amazon.fr ; l'édition Broché Couleur 6 × 9 po (16,99 $) est en cours de finalisation finale sur KDP. L'édition anglaise originale (Learn Vietnamese Through Timeless Stories) est également en vente sur Amazon. Quatre leçons complètes sont ouvertes gratuitement ici."
 ---
 
 <section class="book-showcase-hero">
@@ -46,17 +47,17 @@ faqItems:
 <img src="/images/books/learn-vietnamese-stories-fr.jpg" alt="Couverture d'Apprendre le Vietnamien par les Contes (Édition Franco-Vietnamienne)" class="book-showcase-cover" />
 </div>
 <div>
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Méthode A1–B1+ (Édition Française · Amazon.fr)</p>
+<p class="about-kicker"><span aria-hidden="true">🟢</span> Vietnamese Waves™ · Tome 3 · Disponible sur Amazon.fr</p>
 <div class="book-badge-row">
-<span class="book-badge book-badge-xmas">🎄 Sortie Ce Week-end · Noël 2026 (Amazon.fr)</span>
+<span class="book-badge book-badge-live">🟢 Disponible · Amazon.fr (Kindle Live · Broché en finalisation)</span>
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h1>Apprendre le Vietnamien par les Contes</h1>
 <p class="about-lede">Oubliez les listes de mots stériles : maîtrisez les 6 tons du vietnamien (accents du <strong>Nord Hanoï &amp; du Sud Saïgon</strong>) grâce à trente contes illustrés gradués de A1 à B1+, une phonétique francophone limpide, <strong>30 Atlas d'Apprentissage Audio</strong>, 3 mini-jeux et <strong>120 pistes studio 4 voix</strong>.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">30 Leçons Graduées · 300 Mots Clés · 30 Atlas Audio · 4 Voix Nord &amp; Sud (0,75×–1,15×) · Kindle 6,99 € · Broché 16,99 € · Relié 24,99 €</p>
+<p class="book-specs" style="margin-top: 0.75rem;">30 Leçons Graduées · 300 Mots Clés · 30 Atlas Audio · 4 Voix Nord &amp; Sud (0,75×–1,15×) · Kindle 6,99 € (Live) · Broché 16,99 $ (en finalisation)</p>
 <div class="about-actions" aria-label="Liens du livre">
 <a href="/demo/apprendre-le-vietnamien/" class="book-cta-primary">🎧 Tester 4 Leçons FR+VI Gratuites</a>
-<a href="#book-vaf-waitlist">🔔 Alerte Sortie Noël 2026</a>
+<a href="https://www.amazon.fr/dp/B0HVK3YYYS" rel="noopener noreferrer" target="_blank">📱 Kindle Amazon.fr (6,99 €)</a>
 <a href="/books/learn-vietnamese/">🇬🇧 Édition Anglaise (Live sur Amazon) →</a>
 <a href="https://www.youtube.com/playlist?list=PLOR1tbt6SRuI" rel="noopener noreferrer" target="_blank">📺 Playlist YouTube</a>
 </div>
@@ -157,15 +158,15 @@ faqItems:
 </section>
 
 <section class="about-section">
-<h2><span aria-hidden="true">📚</span> Compléter Votre Bibliothèque Francophone</h2>
+<h2><span aria-hidden="true">📚</span> Compléter Votre Bibliothèque Francophone (3 Tomes Live)</h2>
 <div class="about-actions">
-<a href="/fr/books/vietnamese-folk-tales/">🌾 Volume 1 : Trésor des Contes Populaires (Live Amazon.fr) →</a>
-<a href="/fr/books/vietnamese-myths/">🐉 Volume 2 : Mythes &amp; Légendes Sacrées (Ce week-end) →</a>
+<a href="/fr/books/vietnamese-folk-tales/">🌾 Tome 1 : Trésor des Contes Populaires (Live Amazon.fr) →</a>
+<a href="/fr/books/vietnamese-myths/">🐉 Tome 2 : Mythes &amp; Légendes Sacrées (Live Amazon.fr) →</a>
 <a href="/fr/books/">🪷 Catalogue Français Complet</a>
 <a href="/books/">🌍 Toutes les Éditions (EN / FR / VI)</a>
 </div>
 </section>
 
 <div id="book-vaf-waitlist">
-{{< newsletter uid="book-vaf-fr" tag="vietnamese-waves" variant="vw" kicker="🎄 Sortie Noël 2026 · Amazon.fr" title="Soyez Prévenu dès la Sortie de Noël d'Apprendre le Vietnamien" desc="Recevez le lien direct Amazon.fr à l'ouverture des ventes de Noël et nos prochaines leçons audio gratuites." emailLabel="Votre adresse e-mail" placeholder="apprenant@exemple.com" button="M'alerter à Noël 2026" note="Sans spam · Désinscription en 1 clic." >}}
+{{< newsletter uid="book-vaf-fr" tag="vietnamese-waves" variant="vw" kicker="🪷 Cercle des Lecteurs Vietnamese Waves™" title="Recevez nos Leçons Audio Gratuites & Alerte Broché" desc="Recevez le lien direct dès la mise en ligne du Broché d'Apprendre le Vietnamien, nos nouvelles leçons audio gratuites et l'alerte Tết 2027." emailLabel="Votre adresse e-mail" placeholder="apprenant@exemple.com" button="Rejoindre le Cercle" note="Sans spam · Désinscription en 1 clic." >}}
 </div>
