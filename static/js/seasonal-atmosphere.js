@@ -56,14 +56,15 @@
         ".tp-season-sleigh{position:absolute;top:2px;left:0;width:390px;height:128px;will-change:transform,opacity;filter:drop-shadow(0 4px 10px rgba(15,23,42,0.22));opacity:0;}",
         ".tp-season-sleigh-img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none;}",
         ".tp-season-root[data-mode='calm'] .tp-season-flake,.tp-season-root[data-mode='calm'] .tp-season-sleigh{display:none;}",
-        ".tp-season-corner{position:absolute;right:86px;bottom:8px;width:82px;height:108px;opacity:0.9;filter:drop-shadow(0 3px 8px rgba(15,23,42,0.18));transform-origin:bottom center;}",
-        ".tp-season-corner.is-tet{width:96px;height:96px;top:6px;bottom:auto;right:10px;transform-origin:top center;animation:tp-sway-corner 6s ease-in-out infinite;}",
-        ".tp-season-corner.is-autumn{width:76px;height:92px;top:8px;bottom:auto;right:14px;transform-origin:top center;animation:tp-sway-corner 5.5s ease-in-out infinite;}",
+        ".tp-season-corner{position:absolute;left:16px;bottom:10px;width:82px;height:108px;opacity:0.92;filter:drop-shadow(0 3px 8px rgba(15,23,42,0.18));transform-origin:bottom center;}",
+        ".tp-season-corner.is-tet{width:96px;height:96px;top:6px;bottom:auto;left:12px;transform-origin:top center;animation:tp-sway-corner 6s ease-in-out infinite;}",
+        ".tp-season-corner.is-autumn{width:76px;height:92px;top:8px;bottom:auto;left:14px;transform-origin:top center;animation:tp-sway-corner 5.5s ease-in-out infinite;}",
         ".tp-season-light{transform-box:fill-box;transform-origin:center;animation:tp-twinkle 2.2s ease-in-out infinite;}",
-        ".tp-season-toggle{position:fixed;left:12px;bottom:12px;z-index:36;display:inline-flex;align-items:center;gap:4px;padding:4px 8px;border-radius:999px;border:1px solid rgba(148,163,184,0.38);background:rgba(255,255,255,0.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#1e293b;font-size:11px;font-weight:600;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(15,23,42,0.08);transition:opacity 0.18s ease,transform 0.18s ease;opacity:0.72;pointer-events:auto;}",
-        ".tp-season-toggle:hover{opacity:1;transform:translateY(-1px);}",
-        ".dark .tp-season-toggle,[data-theme='dark'] .tp-season-toggle{background:rgba(15,23,42,0.74);border-color:rgba(148,163,184,0.28);color:#e2e8f0;}",
-        "@media (max-width:760px){.tp-season-corner{width:58px;height:76px;right:10px;bottom:82px;opacity:0.78;}.tp-season-corner.is-tet,.tp-season-corner.is-autumn{top:4px;bottom:auto;width:62px;height:66px;right:6px;}.tp-season-toggle{left:8px;bottom:78px;padding:4px 7px;font-size:10.5px;}.tp-season-sleigh{width:236px;height:78px;}}",
+        ".tp-season-toggle{position:fixed;right:30px;bottom:12px;z-index:36;display:inline-flex;align-items:center;justify-content:center;gap:3px;min-width:38px;height:38px;padding:0 9px;border-radius:999px;border:1px solid rgba(148,163,184,0.42);background:rgba(255,255,255,0.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#1e293b;font-size:18px;font-weight:600;line-height:1;cursor:pointer;box-shadow:0 3px 10px rgba(15,23,42,0.12);transition:opacity 0.18s ease,transform 0.18s ease;opacity:0.9;pointer-events:auto;}",
+        ".tp-season-toggle[data-mode='calm'],.tp-season-toggle[data-mode='off']{font-size:13px;padding:0 10px;}",
+        ".tp-season-toggle:hover{opacity:1;transform:translateY(-2px);}",
+        ".dark .tp-season-toggle,[data-theme='dark'] .tp-season-toggle{background:rgba(15,23,42,0.82);border-color:rgba(148,163,184,0.32);color:#e2e8f0;}",
+        "@media (max-width:760px){.tp-season-corner{width:54px;height:70px;left:8px;bottom:78px;opacity:0.82;}.tp-season-corner.is-tet,.tp-season-corner.is-autumn{top:4px;bottom:auto;width:60px;height:64px;left:6px;}.tp-season-toggle{right:10px;bottom:78px;min-width:34px;height:34px;font-size:16px;padding:0 8px;}.tp-season-sleigh{width:236px;height:78px;}}",
         "@media (prefers-reduced-motion:reduce){.tp-season-flake,.tp-season-sleigh{display:none!important;}.tp-season-light,.tp-season-corner{animation:none!important;}}",
         "@media print{.tp-season-root,.tp-season-toggle{display:none!important;}}"
     ].join("\n");
@@ -287,6 +288,7 @@
         btn.id = TOGGLE_ID;
         btn.type = "button";
         btn.className = "tp-season-toggle";
+        btn.dataset.mode = effMode;
         var lbl = effMode === "full" ? "" : effMode === "calm" ? "Calm" : "Off";
         btn.textContent = (theme.icon || "✦") + (lbl ? " " + lbl : "");
         btn.title = (theme.label || theme.id) + " (" + effMode.toUpperCase() + " · " + state.profile + ") — click to cycle Full / Calm / Off";
