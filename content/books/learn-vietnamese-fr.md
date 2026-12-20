@@ -30,6 +30,7 @@ images:
   - "/images/books/learn-vietnamese-stories-fr.jpg"
 sameAsUrls:
   - "https://www.amazon.fr/dp/B0HVK3YYYS"
+  - "https://www.amazon.fr/dp/B0HX14VWBH"
   - "https://www.amazon.com/dp/B0HTKD3MQK"
   - "https://www.amazon.com/author/tuanhieptran"
   - "https://www.youtube.com/playlist?list=PLOR1tbt6SRuI"
@@ -39,7 +40,7 @@ faqItems:
   - q: "Comment fonctionnent les 120 pistes audio (4 voix Nord & Sud) et les QR codes ?"
     a: "Chaque leçon possède son QR code personnel lançant le texte français-vietnamien numéroté et nos 4 voix natives — Nord Hanoï (Hoài My & Nam Minh) et Sud Saïgon (Thục Đoan & Thái Sơn) — à vitesse 0,75×, 1,0× et 1,15×, avec Atlas d'Apprentissage et 3 mini-jeux sans abonnement."
   - q: "Où commander Apprendre le Vietnamien par les Contes et à quel prix ?"
-    a: "L'édition française Kindle eBook (6,99 € · ASIN : B0HVK3YYYS) est désormais disponible sur Amazon.fr ; l'édition Broché Couleur 6 × 9 po (16,99 $) est en cours de finalisation finale sur KDP. L'édition anglaise originale (Learn Vietnamese Through Timeless Stories) est également en vente sur Amazon. Quatre leçons complètes sont ouvertes gratuitement ici."
+    a: "Les deux éditions françaises sont désormais disponibles sur Amazon.fr : Kindle eBook (6,99 € · ASIN : B0HVK3YYYS) et Broché Couleur 6 × 9 po (16,99 € · ASIN : B0HX14VWBH). L'édition anglaise originale (Learn Vietnamese Through Timeless Stories) est également en vente sur Amazon. Quatre leçons complètes sont ouvertes gratuitement ici."
 ---
 
 <section class="book-showcase-hero">
@@ -49,17 +50,17 @@ faqItems:
 <div>
 <p class="about-kicker"><span aria-hidden="true">🟢</span> Vietnamese Waves™ · Tome 3 · Disponible sur Amazon.fr</p>
 <div class="book-badge-row">
-<span class="book-badge book-badge-live">🟢 Disponible · Amazon.fr (Kindle Live · Broché en finalisation)</span>
+<span class="book-badge book-badge-live">🟢 Disponible · Amazon.fr (Kindle &amp; Broché Live)</span>
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h1>Apprendre le Vietnamien par les Contes</h1>
 <p class="about-lede">Oubliez les listes de mots stériles : maîtrisez les 6 tons du vietnamien (accents du <strong>Nord Hanoï &amp; du Sud Saïgon</strong>) grâce à trente contes illustrés gradués de A1 à B1+, une phonétique francophone limpide, <strong>30 Atlas d'Apprentissage Audio</strong>, 3 mini-jeux et <strong>120 pistes studio 4 voix</strong>.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">30 Leçons Graduées · 300 Mots Clés · 30 Atlas Audio · 4 Voix Nord &amp; Sud (0,75×–1,15×) · Kindle 6,99 € (Live) · Broché 16,99 $ (en finalisation)</p>
+<p class="book-specs" style="margin-top: 0.75rem;">30 Leçons Graduées · 300 Mots Clés · 30 Atlas Audio · 4 Voix Nord &amp; Sud (0,75×–1,15×) · Kindle 6,99 € (B0HVK3YYYS) · Broché 16,99 € (B0HX14VWBH)</p>
 <div class="about-actions" aria-label="Liens du livre">
-<a href="/demo/apprendre-le-vietnamien/" class="book-cta-primary">🎧 Tester 4 Leçons FR+VI Gratuites</a>
-<a href="https://www.amazon.fr/dp/B0HVK3YYYS" rel="noopener noreferrer" target="_blank">📱 Kindle Amazon.fr (6,99 €)</a>
-<a href="/books/learn-vietnamese/">🇬🇧 Édition Anglaise (Live sur Amazon) →</a>
-<a href="https://www.youtube.com/playlist?list=PLOR1tbt6SRuI" rel="noopener noreferrer" target="_blank">📺 Playlist YouTube</a>
+<a href="https://www.amazon.fr/dp/B0HVK3YYYS" class="book-cta-primary" rel="noopener noreferrer" target="_blank">📱 Kindle Amazon.fr (6,99 €)</a>
+<a href="https://www.amazon.fr/dp/B0HX14VWBH" class="book-cta-primary" rel="noopener noreferrer" target="_blank" style="background:transparent;color:var(--primary);border:1.5px solid var(--primary);">📕 Broché Couleur (16,99 €)</a>
+<a href="/demo/apprendre-le-vietnamien/">🎧 Tester 4 Leçons Gratuites</a>
+<a href="/books/">← Catalogue Complet</a>
 </div>
 </div>
 </section>

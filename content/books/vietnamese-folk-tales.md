@@ -56,6 +56,7 @@ faqItems:
 <a href="https://www.amazon.com/dp/B0HSLZ9F2L" rel="noopener noreferrer" target="_blank">📖 Paperback on Amazon</a>
 <a href="https://www.amazon.com/dp/B0HMSF6P9V" rel="noopener noreferrer" target="_blank">📱 Kindle Edition</a>
 <a href="https://www.youtube.com/playlist?list=PLbiJMqQoSja0" rel="noopener noreferrer" target="_blank">📺 Watch YouTube Playlist</a>
+<a href="/books/">← Full Books Catalog</a>
 </div>
 </div>
 </section>

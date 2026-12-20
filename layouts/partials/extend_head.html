@@ -3318,9 +3318,9 @@ document.addEventListener("DOMContentLoaded", function () {
         try { localStorage.setItem(VOICE_PREF_KEY, vKey); } catch (err) {}
     }
 
-    function resolveVoiceKey(requested) {
+    function resolveVoiceKey(requested, explicit) {
         if (!requested) return activeVoice;
-        if (requested === "vi") {
+        if (requested === "vi" && !explicit) {
             if (isVietnameseVoice(activeVoice) && getVoiceTarget(activeVoice)) return activeVoice;
             if (viSelect && viSelect.value && getVoiceTarget(viSelect.value)) return viSelect.value;
         }
@@ -3341,8 +3341,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    function getCueRanges(voiceKey) {
-        const resolved = resolveVoiceKey(voiceKey);
+    function getCueRanges(voiceKey, explicit) {
+        const resolved = resolveVoiceKey(voiceKey, explicit);
         return timings[resolved] || {};
     }
 
@@ -3598,15 +3598,15 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     }
 
-    function switchVoice(nextVoice, targetTime, autoPlay, clipEnd = null) {
-        const resolvedVoice = resolveVoiceKey(nextVoice);
+    function switchVoice(nextVoice, targetTime, autoPlay, clipEnd = null, explicit = false) {
+        const resolvedVoice = resolveVoiceKey(nextVoice, explicit);
         const target = getVoiceTarget(resolvedVoice);
         if (!target || !target.src) return false;
 
         activeVoice = resolvedVoice;
         savePreferredViVoice(resolvedVoice);
         if (loopLine) {
-            const nextRanges = getCueRanges(resolvedVoice);
+            const nextRanges = getCueRanges(resolvedVoice, true);
             if (loopCueId && nextRanges[loopCueId]) {
                 loopVoice = resolvedVoice;
             } else {
@@ -3671,10 +3671,10 @@ document.addEventListener("DOMContentLoaded", function () {
             const prevIsVi = isVietnameseVoice(activeVoice);
             const wasPlaying = atlasClipEnd === null && (pendingSeek ? pendingSeek.autoPlay : !audio.paused && !audio.ended);
             const cueToRestore = prevIsVi ? (currentCue || findCueAtTime(audio.currentTime || 0)) : null;
-            const nextRanges = getCueRanges(nextVoice);
+            const nextRanges = getCueRanges(nextVoice, true);
             const targetTime = (cueToRestore && nextRanges[cueToRestore]) ? nextRanges[cueToRestore][0] : 0;
             savePreferredViVoice(nextVoice);
-            switchVoice(nextVoice, targetTime, prevIsVi ? wasPlaying : true);
+            switchVoice(nextVoice, targetTime, prevIsVi ? wasPlaying : true, null, true);
         });
     }
 

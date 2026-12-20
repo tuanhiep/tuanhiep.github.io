@@ -197,7 +197,7 @@ Soixante fables villageoises, paraboles malicieuses et satires paysannes en fran
 </div>
 <h3>Mythes &amp; Légendes Sacrées du Vietnam</h3>
 <p class="book-subtitle">36 Récits Illustrés de Création, Héros &amp; Magie — Édition Bilingue Français &amp; Vietnamien (Volume 2)</p>
-<p class="book-specs">36 Mythes · 41 Planches Couleur · 180 Pistes Audio (4 Voix Nord/Sud) · Atlas &amp; 3 Jeux · Kindle 5,49 € · Broché 15,99 $</p>
+<p class="book-specs">36 Mythes · 41 Planches Couleur · 180 Pistes Audio (4 Voix Nord/Sud) · Atlas &amp; 3 Jeux · Kindle 5,99 € · Broché 15,99 €</p>
 <p class="book-desc">
 De Lạc Long Quân &amp; Âu Cơ, Sơn Tinh &amp; Thủy Tinh et Thánh Gióng au lac Hoàn Kiếm et à Tấm Cám — enrichi d'encadrés « Patrimoine &amp; Âme Mythique », Atlas Culturel, 3 mini-jeux et 180 pistes audio 4 voix (0,75×–1,15×).
 </p>
@@ -244,7 +244,7 @@ Maîtrisez les 6 tons sans listes abstraites : chaque leçon réunit récit num�
 </div>
 <h3>Héros &amp; Épopées Historiques du Vietnam</h3>
 <p class="book-subtitle">30 Récits Illustrés de Reines Guerrières, Stratèges &amp; Dynasties — Édition Bilingue (Volume 3)</p>
-<p class="book-specs">30 Chroniques Historiques · Atlas Tactique · 150 Pistes Audio (4 Voix Nord/Sud) · Prévu Amazon.fr (5,49 € / 15,99 € / 22,99 €)</p>
+<p class="book-specs">30 Chroniques Historiques · Atlas Tactique · 150 Pistes Audio (4 Voix Nord/Sud) · Prévu Amazon.fr (5,99 € / 15,99 € / 22,99 €)</p>
 <p class="book-desc">
 Couronne la trilogie collector franco-vietnamienne pour le <strong>Nouvel An Lunaire 2027 (Tết)</strong> : de Cổ Loa et des Sœurs Trưng à Ngô Quyền à Bạch Đằng, Trần Hưng Đạo et Quang Trung.
 </p>

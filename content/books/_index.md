@@ -18,7 +18,7 @@ images:
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Interactive Audio-Visual Editions</p>
 <h1>Books Shelf</h1>
 <p class="about-lede">
-Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (3 collector editions live on Amazon, Vol. 1–2 #1 Best Sellers) and <strong>French &amp; Vietnamese</strong> (all 3 launch editions now live on Amazon.fr) — with a book QR code for synced audio and an interactive Atlas in every chapter.
+Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (<strong>all 5 editions live on Amazon.com</strong>, Vol. 1–2 #1 Best Sellers) and <strong>French &amp; Vietnamese</strong> (<strong>all 3 launch editions live in Kindle &amp; Paperback on Amazon.fr</strong>) — with private QR codes unlocking synced 4-voice audio, interactive Atlases, and 3 family games.
 </p>
 <div class="about-actions" aria-label="Shelf Quick Links">
 <a href="/demo/" class="book-cta-primary">🎧 Try 32 Free Audio, Atlas &amp; Gamify Previews</a>
@@ -38,7 +38,7 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (3
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇬🇧</span> Shelf English &amp; Tiếng Việt</strong>
-<span class="vw-shelf-count-pill">5 Live &amp; Launching · 5 Coming Soon</span>
+<span class="vw-shelf-count-pill">5 Live Now · 5 Coming Soon</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-en">Full specs &amp; audio demos ↓</a>
 </div>
@@ -57,11 +57,11 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (3
 </a>
 <a class="vw-cover-tile" href="/books/vietnamese-heroes/">
 <img src="/images/books/vietnamese-heroes-epics.jpg" alt="Vietnamese Heroes and Historical Epics" />
-<span class="vw-cover-cap"><b>Vol. 3 · Heroes &amp; Epics</b><em class="is-tet">🧧 Tết 2027</em></span>
+<span class="vw-cover-cap"><b>Vol. 3 · Heroes &amp; Epics</b><em class="is-live">🟢 Live Now</em></span>
 </a>
 <a class="vw-cover-tile" href="/books/vietnamese-omnibus/">
 <img src="/images/books/vietnamese-folklore-omnibus.jpg" alt="Vietnamese Folklore and Mythology Treasury Omnibus" />
-<span class="vw-cover-cap"><b>Omnibus · 96 Tales</b><em class="is-tet">🎁 Early 2027</em></span>
+<span class="vw-cover-cap"><b>Omnibus · 96 Tales</b><em class="is-live">🟢 Live Now</em></span>
 </a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
@@ -95,7 +95,7 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (3
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇫🇷</span> Shelf Français &amp; Tiếng Việt</strong>
-<span class="vw-shelf-count-pill">3 Live · 2 Launching · 5 Coming Soon</span>
+<span class="vw-shelf-count-pill">3 Live (Kindle &amp; PB) · 2 Soon · 5 2027</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-fr">Éditions françaises ↓</a>
 </div>
@@ -283,7 +283,7 @@ Master real Vietnamese tones through thirty memorable stories pairing numbered d
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-tet">🧧 Releasing Lunar New Year 2027 (Tết) · History Atlas</span>
+<span class="book-badge book-badge-live">🟢 Live on Amazon · History Atlas &amp; 150 Tracks</span>
 <span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
 </div>
 <h3>Vietnamese Heroes &amp; Historical Epics</h3>
@@ -294,8 +294,9 @@ Crowns the Collector Trilogy for <strong>Lunar New Year 2027 (Tết Đinh Mùi)<
 </p>
 <div class="book-links">
 <a href="/books/vietnamese-heroes/" class="book-cta-primary">📖 Book Page &amp; Previews</a>
-<a href="/demo/heroes/">🎧 Try 4 Epics Free</a>
-<a href="#books-en-waitlist">🔔 Tết 2027 Waitlist</a>
+<a href="https://www.amazon.com/dp/B0HX17RCFZ" rel="noopener noreferrer" target="_blank">Kindle ($5.99)</a>
+<a href="https://www.amazon.com/dp/B0HWZZ9VLF" rel="noopener noreferrer" target="_blank">Paperback ($15.99)</a>
+<a href="/demo/heroes/">🎧 4 Free Epics</a>
 </div>
 </div>
 </article>
@@ -306,7 +307,7 @@ Crowns the Collector Trilogy for <strong>Lunar New Year 2027 (Tết Đinh Mùi)<
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-tet">🎁 Coming Early 2027 · 96-Story Collector Omnibus</span>
+<span class="book-badge book-badge-live">🟢 Live on Amazon · 96-Story Imperial Jade Omnibus</span>
 <span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
 </div>
 <h3>Vietnamese Folklore &amp; Mythology Treasury (Omnibus)</h3>
@@ -317,8 +318,9 @@ Maximum heirloom value in a single gift volume combining Volumes I and II alongs
 </p>
 <div class="book-links">
 <a href="/books/vietnamese-omnibus/" class="book-cta-primary">📖 Omnibus Showcase</a>
+<a href="https://www.amazon.com/dp/B0HTP9T5PS" rel="noopener noreferrer" target="_blank">Kindle ($9.99)</a>
+<a href="https://www.amazon.com/dp/B0HX115NLV" rel="noopener noreferrer" target="_blank">Paperback ($24.99)</a>
 <a href="/demo/folk-tales/">🎧 Sample Stories</a>
-<a href="#books-en-waitlist">🔔 Release Alert</a>
 </div>
 </div>
 </article>
@@ -373,7 +375,7 @@ Les soixante contes villageois de la série en français littéraire naturel et 
 </div>
 <h3>Mythes &amp; Légendes Sacrées du Vietnam</h3>
 <p class="book-subtitle">36 Récits Illustrés de Création, Héros &amp; Magie — Édition Bilingue Français &amp; Vietnamien (Volume 2)</p>
-<p class="book-specs">36 Bilingual FR+VI Myths · 41 Color Plates · 180-Track Audio (4 North &amp; South Voices) · Kindle €5.49 · Paperback $15.99</p>
+<p class="book-specs">36 Bilingual FR+VI Myths · 41 Color Plates · 180-Track Audio (4 North &amp; South Voices) · Kindle €5.99 · Paperback $15.99</p>
 <p class="book-desc">
 Les grands mythes fondateurs du Vietnam en français poétique et vietnamien authentique, avec encadrés culturels « Patrimoine &amp; Âme Mythique » et compagnon audio interactif.
 </p>
@@ -392,19 +394,20 @@ Les grands mythes fondateurs du Vietnam en français poétique et vietnamien aut
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-live">🟢 Live on Amazon.fr · Kindle Live (Print in Draft)</span>
+<span class="book-badge book-badge-live">🟢 Live on Amazon.fr · Kindle &amp; Paperback Live</span>
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h3>Apprendre le Vietnamien par les Contes</h3>
 <p class="book-subtitle">30 Leçons Bilingues Graduées (A1–B1+), Vocabulaire, Atlas Audio &amp; 4 Voix Nord/Sud</p>
-<p class="book-specs">30 Graded Lessons · 300 Keywords · 30 Learning Atlases · 120 Audio MP3s (4 Voices) · Kindle €6.99 · Paperback $16.99 (finalizing)</p>
+<p class="book-specs">30 Graded Lessons · 300 Keywords · 30 Learning Atlases · 120 Audio MP3s (4 Voices) · Kindle €6.99 · Paperback €16.99 (Live)</p>
 <p class="book-desc">
 Méthode complète pensée pour les francophones (phonétique <em>nh ≈ gn, ng ≈ parking, u = ou</em>), grammaire contrastive, 3 exercices corrigés, Atlas Audio et 4 voix natives (Hanoï &amp; Saïgon).
 </p>
 <div class="book-links">
 <a href="/fr/books/learn-vietnamese/" class="book-cta-primary">📖 Page Française &amp; Extraits</a>
 <a href="/demo/apprendre-le-vietnamien/">🎧 4 Leçons FR+VI Gratuites</a>
-<a href="https://www.amazon.fr/dp/B0HVK3YYYS" rel="noopener noreferrer" target="_blank">Kindle</a>
+<a href="https://www.amazon.fr/dp/B0HVK3YYYS" rel="noopener noreferrer" target="_blank">Kindle (€6.99)</a>
+<a href="https://www.amazon.fr/dp/B0HX14VWBH" rel="noopener noreferrer" target="_blank">Paperback (€16.99)</a>
 </div>
 </div>
 </article>
@@ -420,7 +423,7 @@ Méthode complète pensée pour les francophones (phonétique <em>nh ≈ gn, ng 
 </div>
 <h3>Héros &amp; Épopées Historiques du Vietnam</h3>
 <p class="book-subtitle">30 Récits Illustrés de Reines Guerrières, Stratèges &amp; Dynasties — Édition Bilingue Français &amp; Vietnamien (Volume 3)</p>
-<p class="book-specs">30 Historical Epics · Strategic Genius Notes · Dynasty Timeline · Amazon.fr Tết 2027 (Kindle €5.49 / Print €15.99)</p>
+<p class="book-specs">30 Historical Epics · Strategic Genius Notes · Dynasty Timeline · Amazon.fr Tết 2027 (Kindle €5.99 / Print €15.99)</p>
 <p class="book-desc">
 French-Vietnamese collector adaptation of Volume 3 scheduled for <strong>Lunar New Year 2027 (Tết)</strong> — from Cổ Loa and the Trưng Queens to Ngô Quyền at Bạch Đằng, Trần Hưng Đạo, and Emperor Quang Trung.
 </p>
@@ -508,7 +511,7 @@ for enterprise architecture advisory, GEM DBA collaboration, or media/review inq
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Éditions Audio-Visuelles Interactives</p>
 <h1>Livres &amp; Éditions</h1>
 <p class="about-lede">
-Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</strong> (les 3 premiers tomes déjà disponibles sur Amazon.fr) et <strong>Anglais &amp; Vietnamien</strong> (3 titres parus, n° 1 des ventes Amazon) — chacune enrichie d'un compagnon audio QR.
+Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</strong> (<strong>les 3 premiers tomes en Kindle &amp; Broché sur Amazon.fr</strong>) et <strong>Anglais &amp; Vietnamien</strong> (<strong>les 5 éditions disponibles sur Amazon.com</strong>, n° 1 des ventes) — chacune enrichie d'audio sync 4 voix, d'Atlas interactifs et de 3 jeux.
 </p>
 <div class="about-actions" aria-label="Liens rapides">
 <a href="/demo/" class="book-cta-primary">🎧 32 extraits gratuits avec audio, atlas et jeux</a>
@@ -529,7 +532,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇫🇷</span> Étagère Français &amp; Tiếng Việt</strong>
-<span class="vw-shelf-count-pill">3 Live · 2 Bientôt · 5 À Paraître</span>
+<span class="vw-shelf-count-pill">3 Live (Kindle &amp; Broché) · 2 Bientôt · 5 2027</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-fr-panel">Fiches détaillées FR+VI ↓</a>
 </div>
@@ -586,7 +589,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇬🇧</span> Étagère English &amp; Tiếng Việt</strong>
-<span class="vw-shelf-count-pill">5 Actuelles · 5 À Paraître</span>
+<span class="vw-shelf-count-pill">5 Disponibles · 5 À Paraître</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-en-frpanel">Éditions anglaises ↓</a>
 </div>
@@ -605,11 +608,11 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </a>
 <a class="vw-cover-tile" href="/books/vietnamese-heroes/">
 <img src="/images/books/vietnamese-heroes-epics.jpg" alt="Vietnamese Heroes Vol. 3" />
-<span class="vw-cover-cap"><b>Vol. 3 · Heroes &amp; Epics</b><em class="is-tet">🧧 Tết 2027</em></span>
+<span class="vw-cover-cap"><b>Vol. 3 · Heroes &amp; Epics</b><em class="is-live">🟢 Live Now</em></span>
 </a>
 <a class="vw-cover-tile" href="/books/vietnamese-omnibus/">
 <img src="/images/books/vietnamese-folklore-omnibus.jpg" alt="Omnibus Vol I & II" />
-<span class="vw-cover-cap"><b>Omnibus · 96 Récits</b><em class="is-tet">🎁 Début 2027</em></span>
+<span class="vw-cover-cap"><b>Omnibus · 96 Récits</b><em class="is-live">🟢 Live Now</em></span>
 </a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
@@ -731,7 +734,7 @@ Soixante fables villageoises et paraboles morales en français littéraire natur
 </div>
 <h3>Mythes &amp; Légendes Sacrées du Vietnam</h3>
 <p class="book-subtitle">36 Récits Illustrés de Création, Héros &amp; Magie — Édition Bilingue Français &amp; Vietnamien (Volume 2)</p>
-<p class="book-specs">36 Mythes · 41 Planches Couleur · 180 Pistes Audio (4 Voix Nord/Sud) · Kindle 5,49 € · Broché 15,99 $</p>
+<p class="book-specs">36 Mythes · 41 Planches Couleur · 180 Pistes Audio (4 Voix Nord/Sud) · Kindle 5,99 € · Broché 15,99 $</p>
 <p class="book-desc">
 Les grands mythes fondateurs racontés en français poétique et vietnamien moderne, enrichis d'un Atlas Culturel, de 3 mini-jeux et de 180 pistes audio 4 voix Nord (Hanoï) &amp; Sud (Saïgon).
 </p>
@@ -762,7 +765,8 @@ Apprenez les 6 tons du vietnamien par l'histoire avec phonétique calibrée pour
 <div class="book-links">
 <a href="/fr/books/learn-vietnamese/" class="book-cta-primary">📖 Fiche &amp; Extraits</a>
 <a href="/demo/apprendre-le-vietnamien/">🎧 4 Leçons FR+VI Gratuites</a>
-<a href="https://www.amazon.fr/dp/B0HVK3YYYS" rel="noopener noreferrer" target="_blank">Kindle</a>
+<a href="https://www.amazon.fr/dp/B0HVK3YYYS" rel="noopener noreferrer" target="_blank">Kindle (€6.99)</a>
+<a href="https://www.amazon.fr/dp/B0HX14VWBH" rel="noopener noreferrer" target="_blank">Paperback (€16.99)</a>
 </div>
 </div>
 </article>
@@ -778,7 +782,7 @@ Apprenez les 6 tons du vietnamien par l'histoire avec phonétique calibrée pour
 </div>
 <h3>Héros &amp; Épopées Historiques du Vietnam</h3>
 <p class="book-subtitle">30 Récits Illustrés de Reines Guerrières, Stratèges &amp; Dynasties — Édition Bilingue (Volume 3)</p>
-<p class="book-specs">30 Chroniques Historiques · Notes Stratégiques · Chronologie Dynastique · Prévu Amazon.fr (5,49 € / 15,99 €)</p>
+<p class="book-specs">30 Chroniques Historiques · Notes Stratégiques · Chronologie Dynastique · Prévu Amazon.fr (5,99 € / 15,99 €)</p>
 <p class="book-desc">
 Adaptation franco-vietnamienne du Volume 3 prévue pour le <strong>Nouvel An Lunaire 2027 (Tết)</strong>, de Cổ Loa et des Sœurs Trưng à Ngô Quyền, Trần Hưng Đạo et l'empereur Quang Trung.
 </p>
@@ -979,7 +983,7 @@ pour toute sollicitation en architecture d'entreprise ou collaboration GEM DBA, 
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Thư Viện Di Sản Song Ngữ</p>
 <h1>Tủ Sách Xuất Bản</h1>
 <p class="about-lede">
-Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (3 đầu sách đã phát hành, Tập 1–2 #1 Amazon) và <strong>Pháp–Việt</strong> (cả 3 đầu sách mở màn đã lên kệ Amazon.fr) — đi kèm kho audio đồng bộ từng câu qua mã QR.
+Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (<strong>đủ 5/5 đầu sách đã phát hành trên Amazon.com</strong>, Tập 1–2 #1 Best Seller) và <strong>Pháp–Việt</strong> (<strong>đủ 3/3 đầu sách mở màn Kindle &amp; Sách giấy trên Amazon.fr</strong>) — kèm audio sync 4 giọng Bắc–Nam, Atlas tương tác và 3 trò chơi.
 </p>
 <div class="about-actions" aria-label="Liên kết nhanh">
 <a href="/demo/" class="book-cta-primary">🎧 Thử 32 chương có Audio Đồng Bộ, Atlas &amp; Gamify</a>
@@ -999,7 +1003,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (3 �
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇬🇧</span> Kệ Song Ngữ Anh–Việt (EN+VI)</strong>
-<span class="vw-shelf-count-pill">5 Hiện Hành · 5 Sắp Ra Mắt</span>
+<span class="vw-shelf-count-pill">5 Đã Lên Kệ · 5 Sắp Ra Mắt</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-vi-en">Xem mô tả &amp; nghe thử ↓</a>
 </div>
@@ -1018,11 +1022,11 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (3 �
 </a>
 <a class="vw-cover-tile" href="/vi/books/vietnamese-heroes/">
 <img src="/images/books/vietnamese-heroes-epics.jpg" alt="30 Anh Hùng Lịch Sử Việt Nam (Tập 3)" />
-<span class="vw-cover-cap"><b>Tập 3 · Anh Hùng</b><em class="is-tet">🧧 Tết 2027</em></span>
+<span class="vw-cover-cap"><b>Tập 3 · Anh Hùng</b><em class="is-live">🟢 Đã Lên Kệ</em></span>
 </a>
 <a class="vw-cover-tile" href="/books/vietnamese-omnibus/">
 <img src="/images/books/vietnamese-folklore-omnibus.jpg" alt="Tuyển Tập Cổ Tích & Thần Thoại Omnibus" />
-<span class="vw-cover-cap"><b>Omnibus · 96 Truyện</b><em class="is-tet">🎁 Đầu 2027</em></span>
+<span class="vw-cover-cap"><b>Omnibus · 96 Truyện</b><em class="is-live">🟢 Đã Lên Kệ</em></span>
 </a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
@@ -1056,7 +1060,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (3 �
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇫🇷</span> Kệ Song Ngữ Pháp–Việt (FR+VI)</strong>
-<span class="vw-shelf-count-pill">3 Live · 2 Phát Hành · 5 Sắp Ra Mắt</span>
+<span class="vw-shelf-count-pill">3 Đã Lên Kệ · 2 Sắp Lên · 5 Sắp Ra Mắt</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-vi-fr">Xem bộ Pháp–Việt ↓</a>
 </div>
@@ -1243,8 +1247,8 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (3 �
 <p class="book-specs">30 Thiên Sử Thi · Bản Đồ Tác Chiến · 150 Track Audio (4 Giọng) · Niên Biểu Triều Đại</p>
 <div class="book-links">
 <a href="/vi/books/vietnamese-heroes/" class="book-cta-primary">📖 Xem Trang Sách</a>
-<a href="/demo/heroes/">🎧 Nghe Thử 4 Chương Sử</a>
-<a href="#books-vi-waitlist">🔔 Chờ Mua Dịp Tết</a>
+<a href="https://www.amazon.com/dp/B0HX17RCFZ" rel="noopener noreferrer" target="_blank">Kindle ($5.99)</a>
+<a href="https://www.amazon.com/dp/B0HWZZ9VLF" rel="noopener noreferrer" target="_blank">Sách Giấy ($15.99)</a>
 </div>
 </div>
 </article>
@@ -1255,7 +1259,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (3 �
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-tet">🎁 Dự Kiến Đầu 2027 · Hợp Tuyển Quà Tặng 96 Truyện</span>
+<span class="book-badge book-badge-live">🟢 Đã Lên Kệ Amazon · Hợp Tuyển Ngọc Bích 96 Truyện</span>
 <span class="book-lang-tag">🇬🇧 Anh &amp; Việt</span>
 </div>
 <h3>Vietnamese Folklore &amp; Mythology Treasury (Omnibus)</h3>
@@ -1263,7 +1267,8 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (3 �
 <p class="book-specs">96 Truyện Song Ngữ · 100+ Tranh Màu · 480 Track Audio 4 Giọng · Trọn Bộ 96 Chương Gamify</p>
 <div class="book-links">
 <a href="/books/vietnamese-omnibus/" class="book-cta-primary">📖 Xem Trang Omnibus</a>
-<a href="/demo/folk-tales/?lang=vi">🎧 Nghe Thử Mẫu</a>
+<a href="https://www.amazon.com/dp/B0HTP9T5PS" rel="noopener noreferrer" target="_blank">Kindle ($9.99)</a>
+<a href="https://www.amazon.com/dp/B0HX115NLV" rel="noopener noreferrer" target="_blank">Sách Giấy ($24.99)</a>
 </div>
 </div>
 </article>
@@ -1315,7 +1320,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (3 �
 </div>
 <h3>Mythes &amp; Légendes Sacrées du Vietnam</h3>
 <p class="book-subtitle">36 Thần Thoại &amp; Huyền Tích Việt Nam — Ấn Bản Song Ngữ Pháp &amp; Việt (Tập 2)</p>
-<p class="book-specs">36 Thần Thoại · 41 Tranh Màu · 180 Track Audio (4 Giọng Bắc–Nam) · Kindle 5,49 € · Sách Giấy 15,99 $</p>
+<p class="book-specs">36 Thần Thoại · 41 Tranh Màu · 180 Track Audio (4 Giọng Bắc–Nam) · Kindle 5,99 € · Sách Giấy 15,99 $</p>
 <div class="book-links">
 <a href="/fr/books/vietnamese-myths/" class="book-cta-primary">📖 Trang Giới Thiệu (FR)</a>
 <a href="/demo/mythes-vietnamiens/">🎧 4 Thần Thoại Audio Pháp–Việt</a>
@@ -1340,7 +1345,8 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (3 �
 <div class="book-links">
 <a href="/fr/books/learn-vietnamese/" class="book-cta-primary">📖 Trang Giới Thiệu (FR)</a>
 <a href="/demo/apprendre-le-vietnamien/">🎧 4 Bài Học Audio Pháp–Việt</a>
-<a href="https://www.amazon.fr/dp/B0HVK3YYYS" rel="noopener noreferrer" target="_blank">Kindle</a>
+<a href="https://www.amazon.fr/dp/B0HVK3YYYS" rel="noopener noreferrer" target="_blank">Kindle (€6.99)</a>
+<a href="https://www.amazon.fr/dp/B0HX14VWBH" rel="noopener noreferrer" target="_blank">Paperback (€16.99)</a>
 </div>
 </div>
 </article>

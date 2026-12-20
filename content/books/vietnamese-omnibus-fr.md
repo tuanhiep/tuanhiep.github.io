@@ -33,6 +33,7 @@ images:
 <a href="/demo/contes-vietnamiens/" class="book-cta-primary">🎧 4 Contes FR+VI Gratuits</a>
 <a href="/demo/mythes-vietnamiens/" class="book-cta-primary" style="background:transparent;color:var(--primary);border:1px solid var(--border);">🌌 4 Mythes FR+VI Gratuits</a>
 <a href="#omnibus-fr-waitlist">🔔 Liste d'Attente Intégrale</a>
+<a href="/books/">← Catalogue Complet</a>
 </div>
 </div>
 </section>

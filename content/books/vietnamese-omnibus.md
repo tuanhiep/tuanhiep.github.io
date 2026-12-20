@@ -18,6 +18,8 @@ demoPreviewUrl: "/demo/folk-tales/"
 images:
   - "/images/books/vietnamese-folklore-omnibus.jpg"
 sameAsUrls:
+  - "https://www.amazon.com/dp/B0HTP9T5PS"
+  - "https://www.amazon.com/dp/B0HX115NLV"
   - "https://www.amazon.com/author/tuanhieptran"
   - "https://www.youtube.com/@VietnameseWaves"
 ---
@@ -28,14 +30,15 @@ sameAsUrls:
 <img src="/images/books/vietnamese-folklore-omnibus.jpg" alt="Cover of Vietnamese Folklore &amp; Mythology Treasury Collector Omnibus" class="book-showcase-cover" />
 </div>
 <div>
-<p class="about-kicker"><span aria-hidden="true">🎁</span> Vietnamese Waves™ · Heirloom Collector Omnibus (Vol. I + II) · Holiday / Early 2027</p>
+<p class="about-kicker"><span aria-hidden="true">🟢</span> Vietnamese Waves™ · Heirloom Collector Omnibus (Vol. I + II) · Now Live on Amazon</p>
 <h1>Vietnamese Folklore &amp; Mythology Treasury</h1>
 <p class="about-lede">Ninety-six illustrated stories in a single keepsake volume — uniting all 60 witty village folktales from Volume I and all 36 sacred creation myths from Volume II, backed by dual mid-book QR hubs unlocking <strong>480 synced audio tracks (English + 4 North &amp; South Vietnamese voices)</strong>, <strong>Interactive Atlases</strong>, and <strong>Gamify puzzles</strong> with zero subscriptions.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">96 Bilingual Stories · 100+ Color Plates · 480 Synced Audio Tracks (4 Voices) · 96 Gamify Chapters · Heirloom Gift Edition</p>
+<p class="book-specs" style="margin-top: 0.75rem;">96 Bilingual Stories · 105 Color Plates · 480 Synced Audio Tracks · Kindle $9.99 (B0HTP9T5PS) · Paperback $24.99 (B0HX115NLV)</p>
 <div class="about-actions" aria-label="Book Actions">
-<a href="/demo/folk-tales/" class="book-cta-primary">🎧 Sample Vol. I Stories Free</a>
-<a href="/demo/myths/" class="book-cta-primary" style="background:transparent;color:var(--primary);border:1px solid var(--border);">🌌 Sample Vol. II Myths Free</a>
-<a href="#omnibus-waitlist">🔔 Get Collector Gift Alert</a>
+<a href="https://www.amazon.com/dp/B0HTP9T5PS" class="book-cta-primary" rel="noopener noreferrer" target="_blank">📱 Buy Kindle eBook ($9.99)</a>
+<a href="https://www.amazon.com/dp/B0HX115NLV" class="book-cta-primary" rel="noopener noreferrer" target="_blank" style="background:transparent;color:var(--primary);border:1.5px solid var(--primary);">📕 Buy 306p Color Paperback ($24.99)</a>
+<a href="/demo/folk-tales/">🎧 Sample Stories Free</a>
+<a href="/books/">← Full Books Catalog</a>
 </div>
 </div>
 </section>

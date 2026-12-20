@@ -35,7 +35,7 @@ faqItems:
   - q: "Quels grands personnages historiques figurent dans ce Volume 3 ?"
     a: "Trente tournants historiques vérifiés couvrant plus de 2 200 ans en trois actes : Livre I (Cổ Loa, Sœurs Trưng, Dame Triệu, Khúc Hạo, Ngô Quyền à Bạch Đằng, Lý Thường Kiệt) ; Livre II (Impératrice Ỷ Lan, Tô Hiến Thành, Trần Hưng Đạo à Diên Hồng, Trần Nhân Tông, Chu Văn An, Hồ Quý Ly) ; Livre III (Lê Lợi & Lê Lai, Nguyễn Trãi, Lê Thánh Tông, Quang Trung 1789, l'amirale Bùi Thị Xuân, Phan Bội Châu & Phan Châu Trinh)."
   - q: "Quand paraîtra l'édition française Héros & Épopées Historiques du Vietnam sur Amazon.fr ?"
-    a: "Le manuscrit complet (34 planches couleur 300 DPI) est achevé. La parution mondiale est programmée pour le Nouvel An Lunaire 2027 (Tết Nguyên Đán · 6 février 2027), avec ouverture des commandes mi-janvier (Kindle 5,49 €, Broché 15,99 €, Relié Collector 22,99 €)."
+    a: "Le manuscrit complet (34 planches couleur 300 DPI) est achevé. La parution mondiale est programmée pour le Nouvel An Lunaire 2027 (Tết Nguyên Đán · 6 février 2027), avec ouverture des commandes mi-janvier (Kindle 5,99 €, Broché 15,99 €, Relié Collector 22,99 €)."
   - q: "Les pistes audio à 4 voix Nord & Sud sont-elles déjà écoutables ?"
     a: "Oui : quatre chroniques historiques complètes sont déjà ouvertes gratuitement sur ce site en français et dans nos 4 voix vietnamiennes natives (Nord Hanoï : Hoài My & Nam Minh · Sud Saïgon : Thục Đoan & Thái Sơn), avec Atlas Tactique interactif ; les 150 pistes complètes accompagneront la sortie Têt 2027."
 ---
@@ -58,6 +58,7 @@ faqItems:
 <a href="#book-vol3-fr-waitlist">🔔 Rejoindre la Liste d'Attente Têt 2027</a>
 <a href="/books/vietnamese-heroes/">🇬🇧 Édition Anglaise (EN+VI) →</a>
 <a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
+<a href="/books/">← Catalogue Complet</a>
 </div>
 </div>
 </section>

@@ -55,6 +55,7 @@ faqItems:
 <a href="https://www.amazon.com/dp/B0HV54VC7Q" rel="noopener noreferrer" target="_blank">📖 Bản Sách Giấy Amazon</a>
 <a href="https://www.amazon.com/dp/B0HTKD3MQK" rel="noopener noreferrer" target="_blank">📱 Bản Kindle ($6.99)</a>
 <a href="https://www.youtube.com/playlist?list=PLOR1tbt6SRuI" rel="noopener noreferrer" target="_blank">📺 Xem Playlist YouTube</a>
+<a href="/books/">← Toàn Bộ Kệ Sách</a>
 </div>
 </div>
 </section>

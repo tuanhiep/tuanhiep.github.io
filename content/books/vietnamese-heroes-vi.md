@@ -24,6 +24,8 @@ demoPreviewUrl: "/demo/heroes/"
 images:
   - "/images/books/vietnamese-heroes-epics.jpg"
 sameAsUrls:
+  - "https://www.amazon.com/dp/B0HX17RCFZ"
+  - "https://www.amazon.com/dp/B0HWZZ9VLF"
   - "https://www.amazon.com/author/tuanhieptran"
   - "https://www.youtube.com/@VietnameseWaves"
 faqItems:
@@ -32,7 +34,7 @@ faqItems:
   - q: "Sách có kho Audio đọc 4 giọng Bắc – Nam giống Tập 1 và Tập 2 không?"
     a: "Có. Bộ 30 thiên sử thi được thiết kế với kho Audio Song Ngữ 150 tracks (tiếng Anh cùng đủ 4 giọng Việt Bắc Hà Nội & Nam Sài Gòn · Nữ & Nam, tốc độ 0.75×–1.15×), Atlas Lịch Sử và 3 trò chơi không phí thuê bao; hiện 4 chương tiêu biểu đã mở nghe thử miễn phí ngay trên trang này."
   - q: "Khi nào Tập 3 phát hành chính thức trên Amazon?"
-    a: "Sách dự kiến mở bán từ giữa tháng 01/2027 để kịp quà tặng & lì xì văn hóa dịp Tết Nguyên Đán Đinh Mùi (06/02/2027), nối tiếp sóng Lễ Tạ Ơn (Tập 2) và Giáng Sinh 2026 (Learn Vietnamese). Đăng ký danh sách chờ bên dưới để nhận thông báo ngày mở bán."
+    a: "Sách đã chính thức phát hành trên Amazon.com! Đặt mua ngay bản Kindle eBook ($5.99 · ASIN: B0HX17RCFZ) hoặc bản Sách Giấy In Màu 6 × 9 in ($15.99 · ASIN: B0HWZZ9VLF). Bốn chương sử thi tiêu biểu đã mở nghe thử miễn phí ngay tại đây."
 ---
 
 <section class="book-showcase-hero">
@@ -40,15 +42,15 @@ faqItems:
 <img src="/images/books/vietnamese-heroes-epics.jpg" alt="Bìa sách Vietnamese Heroes and Historical Epics" class="book-showcase-cover" />
 </div>
 <div>
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Tập 3 · Phát Hành Dịp Tết Nguyên Đán 2027</p>
+<p class="about-kicker"><span aria-hidden="true">🟢</span> Vietnamese Waves™ · Tập 3 · Đã Phát Hành Trên Amazon</p>
 <h1>Vietnamese Heroes &amp; Historical Epics (Song Ngữ Anh–Việt)</h1>
 <p class="about-lede">Ba mươi thiên sử thi sống động về những bậc nữ kiệt, danh tướng đọc thủy triều, danh sĩ giữ khí tiết và nhà cải cách mở đường — kết hợp văn chương tiếng Anh giàu nhạc điệu, bản kể tiếng Việt trang trọng, <strong>Atlas Lịch Sử &amp; Bản Đồ Tác Chiến</strong> cùng kho <strong>150 track audio đủ 4 giọng Bắc – Nam (Nữ &amp; Nam)</strong>.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">30 Anh Hùng Lịch Sử · Khung Bình Giải Chiến Lược · 150 Track Audio (4 Giọng Bắc–Nam) · Niên Biểu Triều Đại · Khổ 6 × 9"</p>
+<p class="book-specs" style="margin-top: 0.75rem;">30 Anh Hùng Lịch Sử · 150 Track Audio (4 Giọng Bắc–Nam) · Kindle $5.99 (B0HX17RCFZ) · Sách Giấy $15.99 (B0HWZZ9VLF)</p>
 <div class="about-actions" aria-label="Thao tác sách">
-<a href="/demo/heroes/?lang=vi" class="book-cta-primary">🎧 Nghe Thử 4 Chương Sử Miễn Phí</a>
-<a href="#book-vol3-waitlist">🔔 Đăng Ký Chờ Mua Dịp Tết</a>
-<a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Theo Dõi Amazon</a>
-<a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 Kênh @VietnameseWaves</a>
+<a href="https://www.amazon.com/dp/B0HX17RCFZ" class="book-cta-primary" rel="noopener noreferrer" target="_blank">📱 Mua Kindle eBook ($5.99)</a>
+<a href="https://www.amazon.com/dp/B0HWZZ9VLF" class="book-cta-primary" rel="noopener noreferrer" target="_blank" style="background:transparent;color:var(--primary);border:1.5px solid var(--primary);">📕 Mua Sách Giấy Màu ($15.99)</a>
+<a href="/demo/heroes/?lang=vi">🎧 Nghe Thử 4 Chương Sử</a>
+<a href="/books/">← Toàn Bộ Kệ Sách</a>
 </div>
 </div>
 </section>

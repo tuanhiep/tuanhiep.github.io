@@ -35,7 +35,7 @@ sameAsUrls:
   - "https://www.youtube.com/playlist?list=PLJhiyS5zNcm4"
 faqItems:
   - q: "Où commander l'édition française sur Amazon.fr et à quels tarifs ?"
-    a: "Mythes & Légendes Sacrées du Vietnam (Tome 2) est désormais disponible sur Amazon.fr et Amazon en Kindle eBook (5,49 € · ASIN : B0HVGL8FPV) et Broché Couleur 6 × 9 po (15,99 USD · ASIN : B0HWF7TKXJ), avec compagnon audio interactif inclus à vie (sans abonnement)."
+    a: "Mythes & Légendes Sacrées du Vietnam (Tome 2) est désormais disponible sur Amazon.fr et Amazon en Kindle eBook (5,99 € · ASIN : B0HVGL8FPV) et Broché Couleur 6 × 9 po (15,99 USD · ASIN : B0HWF7TKXJ), avec compagnon audio interactif inclus à vie (sans abonnement)."
   - q: "Quels grands récits mythologiques figurent dans ce Volume 2 ?"
     a: "Trente-six récits majeurs répartis en trois cycles : Livre I (Thần Trụ Trời, Lạc Long Quân & Âu Cơ, Sơn Tinh & Thủy Tinh, Thánh Gióng, gâteaux de riz Bánh Chưng, Lac Hoàn Kiếm), Livre II (Pastèque rouge, Bétel et Noix d'arec, bambou du Têt Cây Nêu, Zodiaque) et Livre III (Tấm Cám, Thạch Sanh, Le Carambolier d'Or, L'Âme de Trương Ba, Quan Âm Thị Kính)."
   - q: "L'audio à 4 voix Nord & Sud et les repères de prononciation sont-ils adaptés aux francophones ?"
@@ -54,13 +54,14 @@ faqItems:
 </div>
 <h1>Mythes &amp; Légendes Sacrées du Vietnam</h1>
 <p class="about-lede">Éveillez le Dragon, la Fée et trois mille ans de mémoire vivante — trente-six grands mythes du Vietnam racontés en <strong>français poétique</strong> et en <strong>vietnamien authentique</strong>, avec 41 planches couleur, <strong>180 pistes audio à 4 voix (Nord Hanoï &amp; Sud Saïgon · Femme &amp; Homme)</strong>, un Atlas Culturel et 3 mini-jeux sans abonnement.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">36 Mythes Bilingues FR+VI · 41 Planches Couleur · 180 Pistes Audio (4 Voix Nord/Sud) · Atlas + 3 Jeux · Kindle 5,49 € · Broché 15,99 $</p>
+<p class="book-specs" style="margin-top: 0.75rem;">36 Mythes Bilingues FR+VI · 41 Planches Couleur · 180 Pistes Audio (4 Voix Nord/Sud) · Atlas + 3 Jeux · Kindle 5,99 € · Broché 15,99 $</p>
 <div class="about-actions" aria-label="Liens du livre">
 <a href="/demo/mythes-vietnamiens/" class="book-cta-primary">🎧 Écouter 4 Mythes FR+VI Gratuits</a>
 <a href="https://www.amazon.fr/dp/B0HWF7TKXJ" rel="noopener noreferrer" target="_blank">📖 Broché Amazon.fr</a>
-<a href="https://www.amazon.fr/dp/B0HVGL8FPV" rel="noopener noreferrer" target="_blank">📱 Kindle (5,49 €)</a>
+<a href="https://www.amazon.fr/dp/B0HVGL8FPV" rel="noopener noreferrer" target="_blank">📱 Kindle (5,99 €)</a>
 <a href="/books/vietnamese-myths/">🇬🇧 Édition Anglaise (#1 Best-Seller) →</a>
 <a href="https://www.youtube.com/playlist?list=PLJhiyS5zNcm4" rel="noopener noreferrer" target="_blank">📺 Playlist YouTube</a>
+<a href="/books/">← Catalogue Complet</a>
 </div>
 </div>
 </section>

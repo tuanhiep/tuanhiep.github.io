@@ -25,6 +25,8 @@ demoPreviewUrl: "/demo/heroes/"
 images:
   - "/images/books/vietnamese-heroes-epics.jpg"
 sameAsUrls:
+  - "https://www.amazon.com/dp/B0HX17RCFZ"
+  - "https://www.amazon.com/dp/B0HWZZ9VLF"
   - "https://www.amazon.com/author/tuanhieptran"
   - "https://www.youtube.com/@VietnameseWaves"
 faqItems:
@@ -35,7 +37,7 @@ faqItems:
   - q: "Does Volume 3 include interactive English and 4-voice Vietnamese audio?"
     a: "Yes. The edition architecture pairs every chapter with sentence-synced English plus all 4 native Vietnamese voices—Northern Hanoi (Hoài My & Nam Minh) and Southern Saigon (Thục Đoan & Thái Sơn)—alongside an Interactive History Atlas and 3 mini-games, with 4 complete historical chronicles already open free to test right here."
   - q: "When will Volume 3 launch on Amazon?"
-    a: "Releasing for Lunar New Year 2027 (Tết Đinh Mùi · Feb 6, 2027), with Amazon print and Kindle editions opening mid-January 2027 in time for Tết family gifting. Join the Vietnamese Waves™ Reader Circle below for launch-day notification and early audio previews."
+    a: "Now live globally on Amazon! Order the Kindle eBook ($5.99 · ASIN: B0HX17RCFZ) or the full-color 6 × 9 inch Collector Paperback ($15.99 · ASIN: B0HWZZ9VLF). Four complete historical chronicles are also open free to preview right here."
 ---
 
 <div class="lang-panel" data-lang-panel="en" lang="en">
@@ -44,14 +46,15 @@ faqItems:
 <img src="/images/books/vietnamese-heroes-epics.jpg" alt="Cover of Vietnamese Heroes and Historical Epics" class="book-showcase-cover" />
 </div>
 <div>
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Volume 3 · Releasing Lunar New Year 2027 (Tết)</p>
+<p class="about-kicker"><span aria-hidden="true">🟢</span> Vietnamese Waves™ · Volume 3 · Now Live on Amazon</p>
 <h1>Vietnamese Heroes &amp; Historical Epics</h1>
 <p class="about-lede">Thirty vivid human chronicles of warrior queens, tide-reading admirals, incorruptible teachers, and scholar-reformers — uniting literary English, authentic Vietnamese (<em>Bản Kể Song Ngữ</em>), <strong>History Atlas battle maps</strong>, 3 family games, and <strong>150 synced audio tracks across 4 Northern &amp; Southern Vietnamese voices</strong>.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">30 Historical Epics · Strategic Genius &amp; History Atlas · 150-Track 4-Voice Audio QR · Dynasty Timeline · 6 × 9" Collector Edition</p>
+<p class="book-specs" style="margin-top: 0.75rem;">30 Historical Epics · Strategic Genius &amp; History Atlas · 150-Track 4-Voice Audio QR · Kindle $5.99 (B0HX17RCFZ) · Paperback $15.99 (B0HWZZ9VLF)</p>
 <div class="about-actions" aria-label="Book Actions">
-<a href="/demo/heroes/" class="book-cta-primary">🎧 Try 4 Epics Free Live</a>
-<a href="#book-vol3-waitlist">🔔 Join Tết 2027 Waitlist</a>
-<a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Follow Author on Amazon</a>
+<a href="https://www.amazon.com/dp/B0HX17RCFZ" class="book-cta-primary" rel="noopener noreferrer" target="_blank">📱 Buy Kindle eBook ($5.99)</a>
+<a href="https://www.amazon.com/dp/B0HWZZ9VLF" class="book-cta-primary" rel="noopener noreferrer" target="_blank" style="background:transparent;color:var(--primary);border:1.5px solid var(--primary);">📕 Buy Color Paperback ($15.99)</a>
+<a href="/demo/heroes/">🎧 Try 4 Epics Free Live</a>
+<a href="/books/">← Full Books Catalog</a>
 <a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves YouTube</a>
 </div>
 </div>

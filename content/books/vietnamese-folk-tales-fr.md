@@ -64,6 +64,7 @@ faqItems:
 <a href="https://www.amazon.fr/dp/B0HV5H6YQX" rel="noopener noreferrer" target="_blank">📱 Kindle (5,99 €)</a>
 <a href="/books/vietnamese-folk-tales/">🇬🇧 Édition Anglaise (#1 Best-Seller Live) →</a>
 <a href="https://www.youtube.com/playlist?list=PLbiJMqQoSja0" rel="noopener noreferrer" target="_blank">📺 Playlist YouTube</a>
+<a href="/books/">← Catalogue Complet</a>
 </div>
 </div>
 </section>
