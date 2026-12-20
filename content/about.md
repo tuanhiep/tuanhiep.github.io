@@ -45,9 +45,9 @@ Over the past decade across France and the United States — at <strong>Walmart 
 </article>
 <article>
 <span class="book-badge">2010 – 2014 · Grenoble, France</span>
-<h3>Diplôme d'Ingénieur — Distributed Systems</h3>
+<h3>Diplôme d'Ingénieur (M.Eng. Equivalent) — Distributed Systems</h3>
 <p class="about-inst"><strong>Ensimag (Grenoble INP)</strong> — <em>Ranked #1 specialized Computer Science Grande École in France; UGA Top 150 globally in CS</em>.</p>
-<p>Specialized in distributed systems and software engineering; conducted cloud message-broker research at Grenoble Computer Science Laboratory (LIG).</p>
+<p>CTI-accredited French <em>Grande École</em> degree (<strong>Bac+5 · 300 ECTS</strong>) officially conferring the <strong>Grade de Master</strong> (equivalent to an M.Eng. / M.S., and traditionally France's most selective engineering qualification). Specialized in distributed systems and software engineering; conducted cloud message-broker research at Grenoble Computer Science Laboratory (LIG).</p>
 </article>
 <article>
 <span class="book-badge">2006 – 2010 · Hanoi, Vietnam</span>
@@ -152,9 +152,9 @@ Au fil de plus d'une décennie entre la France et les États-Unis — chez <stro
 </article>
 <article>
 <span class="book-badge">2010 – 2014 · Grenoble, France</span>
-<h3>Diplôme d'Ingénieur — Systèmes Distribués</h3>
+<h3>Diplôme d'Ingénieur (Grade de Master) — Systèmes Distribués</h3>
 <p class="about-inst"><strong>Ensimag (Grenoble INP)</strong> — <em>Grande École d'informatique n° 1 en France ; UGA Top 150 mondial en informatique</em>.</p>
-<p>Spécialisation en systèmes distribués et génie logiciel ; recherche sur les courtiers de messages cloud au Laboratoire d'Informatique de Grenoble (LIG).</p>
+<p>Titre d'ingénieur accrédité <strong>CTI</strong> (<strong>Bac+5 · 300 ECTS</strong>), conférant officiellement le <strong>Grade de Master</strong> (équivalent M.Eng. / M.S. à l'international, voie d'ingénierie la plus sélective en France). Spécialisation en systèmes distribués et génie logiciel ; recherche sur les courtiers de messages cloud au Laboratoire d'Informatique de Grenoble (LIG).</p>
 </article>
 <article>
 <span class="book-badge">2006 – 2010 · Hanoï, Vietnam</span>
@@ -259,9 +259,9 @@ Trong hơn một thập kỷ học tập và vận hành hệ thống sản xu�
 </article>
 <article>
 <span class="book-badge">2010 – 2014 · Grenoble, Pháp</span>
-<h3>Kỹ Sư Chuyên Ngành Hệ Thống Phân Tán</h3>
+<h3>Bằng Kỹ Sư Grande École (Tương Đương Thạc Sĩ) — Hệ Thống Phân Tán</h3>
 <p class="about-inst"><strong>Ensimag (Grenoble INP)</strong> — <em>Trường Grande École đứng số 1 tại Pháp về Khoa học Máy tính; thuộc UGA Top 150 thế giới ngành CS</em>.</p>
-<p>Chuyên sâu hệ thống phân tán và kỹ nghệ phần mềm; nghiên cứu kiến trúc truyền thông điệp đám mây tại Phòng Thí nghiệm Tin học Grenoble (LIG).</p>
+<p>Văn bằng Kỹ sư chuẩn <em>Grande École</em> được kiểm định bởi <strong>CTI</strong> (<strong>Bac+5 · 300 ECTS</strong>), chính thức mang bậc <strong>Grade de Master</strong> (tương đương Thạc sĩ Kỹ thuật M.Eng. / M.S. quốc tế, thuộc hệ đào tạo kỹ sư tuyển chọn khắt khe nhất tại Pháp). Chuyên sâu hệ thống phân tán và kỹ nghệ phần mềm; nghiên cứu kiến trúc truyền thông điệp đám mây tại Phòng Thí nghiệm Tin học Grenoble (LIG).</p>
 </article>
 <article>
 <span class="book-badge">2006 – 2010 · Hà Nội, Việt Nam</span>
