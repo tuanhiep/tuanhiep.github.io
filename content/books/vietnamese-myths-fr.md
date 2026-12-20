@@ -54,7 +54,7 @@ faqItems:
 </div>
 <h1>Mythes &amp; Légendes Sacrées du Vietnam</h1>
 <p class="about-lede">Éveillez le Dragon, la Fée et trois mille ans de mémoire vivante — trente-six grands mythes du Vietnam racontés en <strong>français poétique</strong> et en <strong>vietnamien authentique</strong>, avec 41 planches couleur, <strong>180 pistes audio à 4 voix (Nord Hanoï &amp; Sud Saïgon · Femme &amp; Homme)</strong>, un Atlas Culturel et 3 mini-jeux sans abonnement.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">36 Mythes Bilingues FR+VI · 41 Planches Couleur · 180 Pistes Audio (4 Voix Nord/Sud) · Atlas + 3 Jeux · Kindle 5,99 € · Broché 15,99 $</p>
+<p class="book-specs" style="margin-top: 0.75rem;">36 Mythes Bilingues FR+VI · 41 Planches Couleur · 180 Pistes Audio (4 Voix Nord/Sud) · Atlas + 3 Jeux · Kindle 5,99 € · Broché 15,99 €</p>
 <div class="about-actions" aria-label="Liens du livre">
 <a href="/demo/mythes-vietnamiens/" class="book-cta-primary">🎧 Écouter 4 Mythes FR+VI Gratuits</a>
 <a href="https://www.amazon.fr/dp/B0HWF7TKXJ" rel="noopener noreferrer" target="_blank">📖 Broché Amazon.fr</a>

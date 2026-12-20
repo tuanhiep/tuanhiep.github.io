@@ -25,7 +25,7 @@ images:
 <img src="/images/books/vietnamese-folklore-omnibus-fr.jpg" alt="Couverture de Trésor des Contes et Mythes du Vietnam Intégrale" class="book-showcase-cover" />
 </div>
 <div>
-<p class="about-kicker"><span aria-hidden="true">🎁</span> Vietnamese Waves™ · Intégrale Collector (Vol. 1 + 2) · Début 2027 · Amazon.fr</p>
+<p class="about-kicker"><span aria-hidden="true">🗓️</span> Vietnamese Waves™ · Intégrale Collector (Vol. 1 + 2) · Dim. 27 déc. 2026 · Amazon.fr</p>
 <h1>Trésor des Contes &amp; Mythes du Vietnam</h1>
 <p class="about-lede">Quatre-vingt-seize récits illustrés réunis dans un seul ouvrage cadeau — les 60 contes malicieux du Volume 1 et les 36 légendes fondatrices du Volume 2, avec doubles QR codes ouvrant <strong>480 pistes audio synchronisées (français + 4 voix vietnamiennes Nord Hanoï &amp; Sud Saïgon · Femme &amp; Homme)</strong>, <strong>Atlas interactifs</strong> et <strong>96 mini-jeux culturels</strong> sans abonnement.</p>
 <p class="book-specs" style="margin-top: 0.75rem;">96 Récits FR+VI · 100+ Planches Couleur · 480 Pistes Audio (4 Voix Nord/Sud) · 96 Chapitres Gamifiés · Édition Cadeau 6 × 9"</p>

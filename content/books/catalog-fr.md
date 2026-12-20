@@ -44,30 +44,30 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇫🇷</span> Étagère Français &amp; Tiếng Việt</strong>
-<span class="vw-shelf-count-pill">5 Éditions Amazon.fr · 3 Live &amp; 2027</span>
+<span class="vw-shelf-count-pill">3 En ligne (Amazon.fr) · 2 Dim. 27 déc.</span>
 </div>
 <a class="vw-shelf-jump" href="#editions-francaises">Fiches détaillées FR+VI ↓</a>
 </div>
 <div class="vw-cover-ribbon">
 <a class="vw-cover-tile" href="/fr/books/vietnamese-folk-tales/">
 <img src="/images/books/vietnamese-folk-tales-treasury-fr.jpg" alt="Trésor des Contes Populaires du Vietnam" />
-<span class="vw-cover-cap"><b>Vol. 1 · Contes FR+VI</b><em class="is-live">🟢 Amazon.fr</em></span>
+<span class="vw-cover-cap"><b>Vol. 1 · Contes FR+VI</b><em class="is-live">🟢 En ligne</em></span>
 </a>
 <a class="vw-cover-tile" href="/fr/books/vietnamese-myths/">
 <img src="/images/books/vietnamese-myths-and-legends-fr.jpg" alt="Mythes et Légendes Sacrées du Vietnam" />
-<span class="vw-cover-cap"><b>Vol. 2 · Mythes FR+VI</b><em class="is-live">🟢 Amazon.fr</em></span>
+<span class="vw-cover-cap"><b>Vol. 2 · Mythes FR+VI</b><em class="is-live">🟢 En ligne</em></span>
 </a>
 <a class="vw-cover-tile" href="/fr/books/learn-vietnamese/">
 <img src="/images/books/learn-vietnamese-stories-fr.jpg" alt="Apprendre le Vietnamien par les Contes" />
-<span class="vw-cover-cap"><b>Tome 3 · Méthode FR+VI</b><em class="is-live">🟢 Amazon.fr</em></span>
+<span class="vw-cover-cap"><b>Tome 3 · Méthode FR+VI</b><em class="is-live">🟢 En ligne</em></span>
 </a>
 <a class="vw-cover-tile" href="/fr/books/vietnamese-heroes/">
 <img src="/images/books/vietnamese-heroes-epics-fr.jpg" alt="Héros et Épopées Historiques du Vietnam" />
-<span class="vw-cover-cap"><b>Vol. 3 · Héros FR+VI</b><em class="is-tet">🧧 Tết 2027</em></span>
+<span class="vw-cover-cap"><b>Vol. 3 · Héros FR+VI</b><em class="is-xmas">🗓️ Dim. 27 déc.</em></span>
 </a>
 <a class="vw-cover-tile" href="/fr/books/vietnamese-omnibus/">
 <img src="/images/books/vietnamese-folklore-omnibus-fr.jpg" alt="Intégrale Contes et Mythes du Vietnam FR+VI" />
-<span class="vw-cover-cap"><b>Intégrale · 96 Récits</b><em class="is-tet">🎁 Début 2027</em></span>
+<span class="vw-cover-cap"><b>Intégrale · 96 Récits</b><em class="is-xmas">🗓️ Dim. 27 déc.</em></span>
 </a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
@@ -77,7 +77,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇬🇧</span> Étagère English &amp; Tiếng Việt</strong>
-<span class="vw-shelf-count-pill">5 Éditions Internationales · Amazon.com &amp; 2027</span>
+<span class="vw-shelf-count-pill">5 En ligne (Amazon.com)</span>
 </div>
 <a class="vw-shelf-jump" href="#editions-anglaises">Éditions anglaises ↓</a>
 </div>
@@ -92,15 +92,15 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </a>
 <a class="vw-cover-tile" href="/books/learn-vietnamese/">
 <img src="/images/books/learn-vietnamese-stories.jpg" alt="Learn Vietnamese Stories EN" />
-<span class="vw-cover-cap"><b>Learn VI · Reader</b><em class="is-live">🟢 Paru · Amazon</em></span>
+<span class="vw-cover-cap"><b>Learn VI · Reader</b><em class="is-live">🟢 En ligne</em></span>
 </a>
 <a class="vw-cover-tile" href="/books/vietnamese-heroes/">
 <img src="/images/books/vietnamese-heroes-epics.jpg" alt="Vietnamese Heroes Vol. 3 EN" />
-<span class="vw-cover-cap"><b>Vol. 3 · Heroes &amp; Epics</b><em class="is-tet">🧧 Tết 2027</em></span>
+<span class="vw-cover-cap"><b>Vol. 3 · Heroes &amp; Epics</b><em class="is-live">🟢 En ligne</em></span>
 </a>
 <a class="vw-cover-tile" href="/books/vietnamese-omnibus/">
 <img src="/images/books/vietnamese-folklore-omnibus.jpg" alt="Omnibus EN" />
-<span class="vw-cover-cap"><b>Omnibus · 96 Tales</b><em class="is-tet">🎁 Early 2027</em></span>
+<span class="vw-cover-cap"><b>Omnibus · 96 Tales</b><em class="is-live">🟢 En ligne</em></span>
 </a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
@@ -152,11 +152,11 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-fr" id="editions-francaises">
-<details class="books-drawer">
+<details class="books-drawer" open>
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🇫🇷</span> Éditions Françaises Amazon.fr (Français &amp; Vietnamien)</h2>
-<p class="books-drawer-sub">Cinq éditions conçues pour les lecteurs francophones — Tomes 1, 2 &amp; 3 déjà disponibles sur Amazon.fr, couronnés par Héros &amp; Épopées Historiques et l'Intégrale en 2027.</p>
+<p class="books-drawer-sub">Cinq éditions conçues pour les lecteurs francophones — Tomes 1, 2 &amp; 3 déjà disponibles sur Amazon.fr (Kindle &amp; Broché), suivis de Héros &amp; Épopées Historiques et de l'Intégrale ce dimanche 27 déc. 2026.</p>
 </div>
 <span class="books-drawer-pill"><span class="is-closed-label">5 Éditions · Ouvrir ▾</span><span class="is-open-label">Réduire ▴</span></span>
 </summary>
@@ -216,19 +216,20 @@ De Lạc Long Quân &amp; Âu Cơ, Sơn Tinh &amp; Thủy Tinh et Thánh Gióng 
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-live">🟢 Disponible · Amazon.fr (Kindle Live · Broché en finalisation)</span>
+<span class="book-badge book-badge-live">🟢 Disponible · Amazon.fr (Kindle &amp; Broché)</span>
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h3>Apprendre le Vietnamien par les Contes</h3>
 <p class="book-subtitle">30 Leçons Bilingues Graduées (A1–B1+), Vocabulaire, Atlas Audio &amp; 4 Voix Nord/Sud</p>
-<p class="book-specs">30 Leçons (A1–B1+) · 300 Mots Clés · 30 Atlas Audio · 120 Pistes Studio 4 Voix · Kindle 6,99 € · Broché 16,99 $ (en finalisation)</p>
+<p class="book-specs">30 Leçons (A1–B1+) · 300 Mots Clés · 30 Atlas Audio · 120 Pistes Studio 4 Voix · Kindle 6,99 € · Broché 16,99 €</p>
 <p class="book-desc">
 Maîtrisez les 6 tons sans listes abstraites : chaque leçon réunit récit numéroté en regard, phonétique calée sur le français (<em>gn, parking, euh, ou</em>), Atlas d'Apprentissage, 3 exercices corrigés et nos 4 voix natives (Nord Hanoï &amp; Sud Saïgon).
 </p>
 <div class="book-links">
 <a href="/fr/books/learn-vietnamese/" class="book-cta-primary">📖 Page &amp; Extraits</a>
 <a href="/demo/apprendre-le-vietnamien/">🎧 4 Leçons FR+VI Gratuites</a>
-<a href="https://www.amazon.fr/dp/B0HVK3YYYS" rel="noopener noreferrer" target="_blank">Kindle Amazon.fr</a>
+<a href="https://www.amazon.fr/dp/B0HX14VWBH" rel="noopener noreferrer" target="_blank">Broché Amazon.fr</a>
+<a href="https://www.amazon.fr/dp/B0HVK3YYYS" rel="noopener noreferrer" target="_blank">Kindle</a>
 </div>
 </div>
 </article>
@@ -239,19 +240,19 @@ Maîtrisez les 6 tons sans listes abstraites : chaque leçon réunit récit num�
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-tet">🧧 Sortie Nouvel An Lunaire 2027 (Tết)</span>
+<span class="book-badge book-badge-xmas">🗓️ Sortie Dimanche 27 déc. 2026 · Amazon.fr</span>
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h3>Héros &amp; Épopées Historiques du Vietnam</h3>
 <p class="book-subtitle">30 Récits Illustrés de Reines Guerrières, Stratèges &amp; Dynasties — Édition Bilingue (Volume 3)</p>
-<p class="book-specs">30 Chroniques Historiques · Atlas Tactique · 150 Pistes Audio (4 Voix Nord/Sud) · Prévu Amazon.fr (5,99 € / 15,99 € / 22,99 €)</p>
+<p class="book-specs">30 Chroniques Historiques · Atlas Tactique · 150 Pistes Audio (4 Voix Nord/Sud) · Sortie Amazon.fr dim. 27 déc. (5,99 € / 15,99 €)</p>
 <p class="book-desc">
-Couronne la trilogie collector franco-vietnamienne pour le <strong>Nouvel An Lunaire 2027 (Tết)</strong> : de Cổ Loa et des Sœurs Trưng à Ngô Quyền à Bạch Đằng, Trần Hưng Đạo et Quang Trung.
+Couronne la trilogie collector franco-vietnamienne dès <strong>ce dimanche 27 décembre 2026</strong> : de Cổ Loa et des Sœurs Trưng à Ngô Quyền à Bạch Đằng, Trần Hưng Đạo et Quang Trung.
 </p>
 <div class="book-links">
 <a href="/fr/books/vietnamese-heroes/" class="book-cta-primary">📖 Page Française &amp; Programme</a>
 <a href="/demo/heros-vietnamiens/">🎧 4 Épopées FR+VI Gratuites</a>
-<a href="#books-fr-catalog-waitlist">🔔 Liste d'Attente Têt 2027</a>
+<a href="#books-fr-catalog-waitlist">🔔 Alerte Sortie</a>
 </div>
 </div>
 </article>
@@ -262,7 +263,7 @@ Couronne la trilogie collector franco-vietnamienne pour le <strong>Nouvel An Lun
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-tet">🎁 Début 2027 · Intégrale Collector 96 Récits</span>
+<span class="book-badge book-badge-xmas">🗓️ Sortie Dimanche 27 déc. 2026 · Intégrale Collector 96 Récits</span>
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h3>Trésor des Contes &amp; Mythes du Vietnam (Intégrale)</h3>
@@ -273,7 +274,7 @@ L'édition familiale de référence réunissant nos deux premiers volumes dans u
 <div class="book-links">
 <a href="/fr/books/vietnamese-omnibus/" class="book-cta-primary">📖 Fiche Intégrale</a>
 <a href="/demo/contes-vietnamiens/">🎧 Écouter des Extraits</a>
-<a href="#books-fr-catalog-waitlist">🔔 Alerte Sortie 2027</a>
+<a href="#books-fr-catalog-waitlist">🔔 Alerte Sortie</a>
 </div>
 </div>
 </article>
@@ -283,11 +284,11 @@ L'édition familiale de référence réunissant nos deux premiers volumes dans u
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-en" id="editions-anglaises">
-<details class="books-drawer">
+<details class="books-drawer" open>
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🇬🇧</span> Éditions Anglaises Collector (Anglais &amp; Vietnamien)</h2>
-<p class="books-drawer-sub">La collection originale English &amp; Vietnamese publiée mondialement sur Amazon (Vol. 1–2 #1 Amazon + Livre 3 Learn Vietnamese parus, Vol. 3 Héros &amp; Omnibus 2027).</p>
+<p class="books-drawer-sub">La collection originale English &amp; Vietnamese — les 5 éditions (Vol. 1–3, Learn Vietnamese &amp; Intégrale 96 récits) sont désormais disponibles sur Amazon.com.</p>
 </div>
 <span class="books-drawer-pill"><span class="is-closed-label">5 Éditions · Ouvrir ▾</span><span class="is-open-label">Réduire ▴</span></span>
 </summary>
@@ -362,7 +363,7 @@ L'édition familiale de référence réunissant nos deux premiers volumes dans u
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-tet">🧧 Sortie Nouvel An Lunaire (Tết Nguyên Đán 2027)</span>
+<span class="book-badge book-badge-live">🟢 En ligne · Amazon.com (Atlas Historique &amp; 150 Pistes)</span>
 <span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
 </div>
 <h3>Vietnamese Heroes &amp; Historical Epics</h3>
@@ -370,8 +371,9 @@ L'édition familiale de référence réunissant nos deux premiers volumes dans u
 <p class="book-specs">30 Chroniques Historiques · Atlas Historique · 150 Pistes Audio (4 Voix) · Chronologie Dynastique · Format 6 × 9"</p>
 <div class="book-links">
 <a href="/books/vietnamese-heroes/" class="book-cta-primary">📖 Fiche EN &amp; Extraits</a>
+<a href="https://www.amazon.com/dp/B0HX17RCFZ" rel="noopener noreferrer" target="_blank">Kindle ($5.99)</a>
+<a href="https://www.amazon.com/dp/B0HWZZ9VLF" rel="noopener noreferrer" target="_blank">Broché ($15.99)</a>
 <a href="/demo/heroes/">🎧 4 Épopées Gratuites</a>
-<a href="#books-fr-catalog-waitlist">🔔 Liste d'Attente Tết 2027</a>
 </div>
 </div>
 </article>
@@ -382,13 +384,15 @@ L'édition familiale de référence réunissant nos deux premiers volumes dans u
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-tet">🎁 Début 2027 · Intégrale 96 Récits</span>
+<span class="book-badge book-badge-live">🟢 En ligne · Amazon.com (Intégrale 96 Récits)</span>
 <span class="book-lang-tag">🇬🇧 English &amp; Tiếng Việt</span>
 </div>
 <h3>Vietnamese Folklore &amp; Mythology Treasury (Omnibus)</h3>
 <p class="book-subtitle">Volumes 1 &amp; 2 réunis (60 Contes + 36 Mythes · 480 Pistes Audio 4 Voix)</p>
 <div class="book-links">
 <a href="/books/vietnamese-omnibus/" class="book-cta-primary">📖 Fiche Omnibus</a>
+<a href="https://www.amazon.com/dp/B0HTP9T5PS" rel="noopener noreferrer" target="_blank">Kindle ($9.99)</a>
+<a href="https://www.amazon.com/dp/B0HX115NLV" rel="noopener noreferrer" target="_blank">Broché ($24.99)</a>
 </div>
 </div>
 </article>
@@ -398,11 +402,11 @@ L'édition familiale de référence réunissant nos deux premiers volumes dans u
 </section>
 
 <div id="books-fr-catalog-waitlist">
-{{< newsletter uid="books-fr-catalog" tag="vietnamese-waves" variant="vw" kicker="🪷 Cercle des Lecteurs Vietnamese Waves™" title="Nouveaux Contes Audio &amp; Alerte Tết 2027" desc="Recevez nos prochains récits audio FR+VI gratuits, le lien du Broché d'Apprendre le Vietnamien dès sa mise en ligne et l'alerte Tết 2027 pour Héros & Épopées Historiques." emailLabel="Votre adresse e-mail" placeholder="lecteur@exemple.com" button="Rejoindre le Cercle" note="Sans spam · Désinscription en 1 clic." >}}
+{{< newsletter uid="books-fr-catalog" tag="vietnamese-waves" variant="vw" kicker="🪷 Cercle des Lecteurs Vietnamese Waves™" title="Nouveaux Contes Audio &amp; Sorties FR+VI" desc="Recevez nos prochains récits audio FR+VI gratuits et l'alerte de mise en ligne de Héros &amp; Épopées FR et de l'Intégrale 96 Récits (dimanche 27 déc. 2026) ainsi que nos nouveautés Tết 2027." emailLabel="Votre adresse e-mail" placeholder="lecteur@exemple.com" button="Rejoindre le Cercle" note="Sans spam · Désinscription en 1 clic." >}}
 </div>
 
 <section class="books-section books-tp-reserve" data-shelf-group="tp" id="technocrat-press-fr">
-<details class="books-drawer">
+<details class="books-drawer" open>
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🏛️</span> Technocrat Press — Monographies d'Ingénierie &amp; IA Souveraine (2027)</h2>

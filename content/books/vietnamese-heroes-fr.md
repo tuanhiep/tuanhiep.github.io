@@ -5,7 +5,7 @@ aliases:
   - "/books/heros-vietnamiens-fr/"
   - "/fr/books/heros-du-vietnam/"
 date: 2026-11-26
-summary: "Trente épopées historiques vraies du Vietnam — reines guerrières, amiraux stratèges et dynasties millénaires — en édition bilingue français et vietnamien avec Atlas Historique et 150 pistes audio 4 voix Nord & Sud. Sortie Têt 2027 sur Amazon.fr."
+summary: "Trente épopées historiques vraies du Vietnam — reines guerrières, amiraux stratèges et dynasties millénaires — en édition bilingue français et vietnamien avec Atlas Historique et 150 pistes audio 4 voix Nord & Sud. Sortie dimanche 27 décembre 2026 sur Amazon.fr."
 description: "Découvrez Héros & Épopées Historiques du Vietnam (Volume 3, édition française bilingue FR+VI) : Sœurs Trưng, Ngô Quyền à Bạch Đằng, Trần Hưng Đạo, Quang Trung avec Atlas et 150 pistes audio (4 voix Nord & Sud)."
 keywords:
   - "histoire du Vietnam livre français"
@@ -35,7 +35,7 @@ faqItems:
   - q: "Quels grands personnages historiques figurent dans ce Volume 3 ?"
     a: "Trente tournants historiques vérifiés couvrant plus de 2 200 ans en trois actes : Livre I (Cổ Loa, Sœurs Trưng, Dame Triệu, Khúc Hạo, Ngô Quyền à Bạch Đằng, Lý Thường Kiệt) ; Livre II (Impératrice Ỷ Lan, Tô Hiến Thành, Trần Hưng Đạo à Diên Hồng, Trần Nhân Tông, Chu Văn An, Hồ Quý Ly) ; Livre III (Lê Lợi & Lê Lai, Nguyễn Trãi, Lê Thánh Tông, Quang Trung 1789, l'amirale Bùi Thị Xuân, Phan Bội Châu & Phan Châu Trinh)."
   - q: "Quand paraîtra l'édition française Héros & Épopées Historiques du Vietnam sur Amazon.fr ?"
-    a: "Le manuscrit complet (34 planches couleur 300 DPI) est achevé. La parution mondiale est programmée pour le Nouvel An Lunaire 2027 (Tết Nguyên Đán · 6 février 2027), avec ouverture des commandes mi-janvier (Kindle 5,99 €, Broché 15,99 €, Relié Collector 22,99 €)."
+    a: "Le manuscrit complet (34 planches couleur 300 DPI) et les 150 pistes audio 4 voix sont achevés. La mise en ligne sur Amazon.fr est programmée ce dimanche 27 décembre 2026 (Kindle 5,99 €, Broché 15,99 €)."
   - q: "Les pistes audio à 4 voix Nord & Sud sont-elles déjà écoutables ?"
     a: "Oui : quatre chroniques historiques complètes sont déjà ouvertes gratuitement sur ce site en français et dans nos 4 voix vietnamiennes natives (Nord Hanoï : Hoài My & Nam Minh · Sud Saïgon : Thục Đoan & Thái Sơn), avec Atlas Tactique interactif ; les 150 pistes complètes accompagneront la sortie Têt 2027."
 ---
@@ -47,15 +47,15 @@ faqItems:
 <div>
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Volume 3 (Édition Française · Amazon.fr)</p>
 <div class="book-badge-row">
-<span class="book-badge book-badge-tet">🧧 Sortie Têt 2027 · 4 Voix Nord/Sud + Atlas</span>
+<span class="book-badge book-badge-xmas">🗓️ Sortie Dim. 27 déc. 2026 · 4 Voix Nord/Sud + Atlas</span>
 <span class="book-lang-tag">🇫🇷 Français &amp; Tiếng Việt</span>
 </div>
 <h1>Héros &amp; Épopées Historiques du Vietnam</h1>
 <p class="about-lede">Trente chroniques humaines vibrantes de reines guerrières, d'amiraux lisant les marées, de maîtres intègres et de penseurs visionnaires — adaptées en <strong>français littéraire</strong> et accompagnées du texte vietnamien original (<em>Bản Kể Song Ngữ</em>), d'un <strong>Atlas Historique interactif</strong> et de <strong>150 pistes audio 4 voix Nord &amp; Sud</strong>.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">30 Épopées Historiques · 34 Planches Couleur · 150 Pistes Audio (4 Voix Nord/Sud) + Atlas · Amazon.fr Têt 2027</p>
+<p class="book-specs" style="margin-top: 0.75rem;">30 Épopées Historiques · 34 Planches Couleur · 150 Pistes Audio (4 Voix Nord/Sud) + Atlas · Amazon.fr dim. 27 déc. 2026</p>
 <div class="about-actions" aria-label="Liens du livre">
 <a href="/demo/heros-vietnamiens/" class="book-cta-primary">🎧 Écouter 4 Épopées FR+VI Gratuits</a>
-<a href="#book-vol3-fr-waitlist">🔔 Rejoindre la Liste d'Attente Têt 2027</a>
+<a href="#book-vol3-fr-waitlist">🔔 Alerte Sortie (27 déc.)</a>
 <a href="/books/vietnamese-heroes/">🇬🇧 Édition Anglaise (EN+VI) →</a>
 <a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
 <a href="/books/">← Catalogue Complet</a>
