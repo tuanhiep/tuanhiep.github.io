@@ -38,7 +38,7 @@ faqItems:
   - q: "Trình phát trên web hỗ trợ luyện tập chủ động như thế nào?"
     a: "Ngoài 3 tốc độ 0.75x / 1.0x / 1.15x và bấm chạm trực tiếp vào từng từ vựng, trình phát tích hợp sẵn 🔁 Loop Line để lặp đi lặp lại đúng một câu khó, cùng nút 👁️ Hide EN / Hide VI để che chữ kiểm tra trí nhớ. Bốn bài học đầy đủ đang mở thử miễn phí."
   - q: "Khi nào sách chính thức phát hành?"
-    a: "Sách đã chính thức phát hành toàn cầu trên Amazon với bản Sách Giấy in màu 6 × 9 inch ($16.99 · ASIN: B0HV54VC7Q) và Kindle eBook ($6.99 · ASIN: B0HTKD3MQK); phụ huynh và bạn đọc tại Việt Nam có thể học thử ngay 4 bài audio miễn phí bên dưới."
+    a: "Sách đã chính thức phát hành toàn cầu trên Amazon với bản Sách Giấy in màu 6 × 9 inch ($19.99 · ASIN: B0HV54VC7Q) và Kindle eBook ($6.99 · ASIN: B0HTKD3MQK); phụ huynh và bạn đọc tại Việt Nam có thể học thử ngay 4 bài audio miễn phí bên dưới."
 ---
 
 <section class="book-showcase-hero">
@@ -169,7 +169,7 @@ faqItems:
 </details>
 <details class="book-faq-item">
 <summary>Đặt mua bản sách giấy và Kindle ở đâu — và các bản nâng cấp audio có mất thêm phí không?</summary>
-<p>Cả bản Sách Giấy in màu 6 × 9 inch (<code>B0HV54VC7Q</code> · $16.99) và Kindle (<code>B0HTKD3MQK</code> · $6.99) đều đã mở bán chính thức trên Amazon. Mua sách một lần được cập nhật miễn phí trọn đời kho audio 4 giọng Bắc–Nam, Atlas học nói và 3 mini-game (gồm Tìm Từ Word Hunt) cùng linh vật Little Lạc.</p>
+<p>Cả bản Sách Giấy in màu 6 × 9 inch (<code>B0HV54VC7Q</code> · $19.99) và Kindle (<code>B0HTKD3MQK</code> · $6.99) đều đã mở bán chính thức trên Amazon. Mua sách một lần được cập nhật miễn phí trọn đời kho audio 4 giọng Bắc–Nam, Atlas học nói và 3 mini-game (gồm Tìm Từ Word Hunt) cùng linh vật Little Lạc.</p>
 </details>
 </div>
 </section>

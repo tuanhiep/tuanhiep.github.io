@@ -37,7 +37,7 @@ faqItems:
   - q: "Does Volume 3 include interactive English and 4-voice Vietnamese audio?"
     a: "Yes. The edition architecture pairs every chapter with sentence-synced English plus all 4 native Vietnamese voices—Northern Hanoi (Hoài My & Nam Minh) and Southern Saigon (Thục Đoan & Thái Sơn)—alongside an Interactive History Atlas and 3 mini-games, with 4 complete historical chronicles already open free to test right here."
   - q: "When will Volume 3 launch on Amazon?"
-    a: "Now live globally on Amazon! Order the Kindle eBook ($5.99 · ASIN: B0HX17RCFZ) or the full-color 6 × 9 inch Collector Paperback ($15.99 · ASIN: B0HWZZ9VLF). Four complete historical chronicles are also open free to preview right here."
+    a: "Now live globally on Amazon! Order the Kindle eBook ($5.99 · ASIN: B0HX17RCFZ) or the full-color 6 × 9 inch Collector Paperback ($18.99 · ASIN: B0HWZZ9VLF). Four complete historical chronicles are also open free to preview right here."
 ---
 
 <div class="lang-panel" data-lang-panel="en" lang="en">
@@ -49,10 +49,10 @@ faqItems:
 <p class="about-kicker"><span aria-hidden="true">🟢</span> Vietnamese Waves™ · Volume 3 · Now Live on Amazon</p>
 <h1>Vietnamese Heroes &amp; Historical Epics</h1>
 <p class="about-lede">Thirty vivid human chronicles of warrior queens, tide-reading admirals, incorruptible teachers, and scholar-reformers — uniting literary English, authentic Vietnamese (<em>Bản Kể Song Ngữ</em>), <strong>History Atlas battle maps</strong>, 3 family games, and <strong>150 synced audio tracks across 4 Northern &amp; Southern Vietnamese voices</strong>.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">30 Historical Epics · Strategic Genius &amp; History Atlas · 150-Track 4-Voice Audio QR · Kindle $5.99 (B0HX17RCFZ) · Paperback $15.99 (B0HWZZ9VLF)</p>
+<p class="book-specs" style="margin-top: 0.75rem;">30 Historical Epics · Strategic Genius &amp; History Atlas · 150-Track 4-Voice Audio QR · Kindle $5.99 (B0HX17RCFZ) · Paperback $18.99 (B0HWZZ9VLF)</p>
 <div class="about-actions" aria-label="Book Actions">
 <a href="https://www.amazon.com/dp/B0HX17RCFZ" class="book-cta-primary" rel="noopener noreferrer" target="_blank">📱 Buy Kindle eBook ($5.99)</a>
-<a href="https://www.amazon.com/dp/B0HWZZ9VLF" class="book-cta-primary" rel="noopener noreferrer" target="_blank" style="background:transparent;color:var(--primary);border:1.5px solid var(--primary);">📕 Buy Color Paperback ($15.99)</a>
+<a href="https://www.amazon.com/dp/B0HWZZ9VLF" class="book-cta-primary" rel="noopener noreferrer" target="_blank" style="background:transparent;color:var(--primary);border:1.5px solid var(--primary);">📕 Buy Color Paperback ($18.99)</a>
 <a href="/demo/heroes/">🎧 Try 4 Epics Free Live</a>
 <a href="/books/">← Full Books Catalog</a>
 <a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves YouTube</a>

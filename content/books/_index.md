@@ -264,7 +264,7 @@ Crowned <strong>#1 Amazon Best Seller</strong> in <em>Children's Asian Folk Tale
 </div>
 <h3>Learn Vietnamese Through Timeless Stories</h3>
 <p class="book-subtitle">30 Graded Bilingual Cultural Folktales with Core Vocabulary, Learning Atlas &amp; 4-Voice Audio</p>
-<p class="book-specs">30 Graded Lessons (A1–B1+) · 300 Core Words · 30 Learning Atlases · 120 MP3s (4 Voices North/South · 0.75×–1.15×) · Paperback $16.99 · Kindle $6.99</p>
+<p class="book-specs">30 Graded Lessons (A1–B1+) · 300 Core Words · 30 Learning Atlases · 120 MP3s (4 Voices North/South · 0.75×–1.15×) · Paperback $19.99 · Kindle $6.99</p>
 <p class="book-desc">
 Master real Vietnamese tones through thirty memorable stories pairing numbered dialogue, 10 clickable vocabulary cards, focused grammar lenses, 3 games (incl. Word Hunt), and per-lesson QR codes with $0 lifetime upgrades.
 </p>
@@ -295,7 +295,7 @@ Crowns the Collector Trilogy for <strong>Lunar New Year 2027 (Tết Đinh Mùi)<
 <div class="book-links">
 <a href="/books/vietnamese-heroes/" class="book-cta-primary">📖 Book Page &amp; Previews</a>
 <a href="https://www.amazon.com/dp/B0HX17RCFZ" rel="noopener noreferrer" target="_blank">Kindle ($5.99)</a>
-<a href="https://www.amazon.com/dp/B0HWZZ9VLF" rel="noopener noreferrer" target="_blank">Paperback ($15.99)</a>
+<a href="https://www.amazon.com/dp/B0HWZZ9VLF" rel="noopener noreferrer" target="_blank">Paperback ($18.99)</a>
 <a href="/demo/heroes/">🎧 4 Free Epics</a>
 </div>
 </div>
@@ -319,7 +319,7 @@ Maximum heirloom value in a single gift volume combining Volumes I and II alongs
 <div class="book-links">
 <a href="/books/vietnamese-omnibus/" class="book-cta-primary">📖 Omnibus Showcase</a>
 <a href="https://www.amazon.com/dp/B0HTP9T5PS" rel="noopener noreferrer" target="_blank">Kindle ($9.99)</a>
-<a href="https://www.amazon.com/dp/B0HX115NLV" rel="noopener noreferrer" target="_blank">Paperback ($24.99)</a>
+<a href="https://www.amazon.com/dp/B0HX115NLV" rel="noopener noreferrer" target="_blank">Paperback ($29.99)</a>
 <a href="/demo/folk-tales/">🎧 Sample Stories</a>
 </div>
 </div>
@@ -880,7 +880,7 @@ Adaptation franco-vietnamienne du Volume 3 prévue sur Amazon.fr <strong>ce dima
 </div>
 <h3>Learn Vietnamese Through Timeless Stories</h3>
 <p class="book-subtitle">30 Contes Bilingues Gradués, Vocabulaire, Grammaire &amp; Audio Natif Synchronisé — Livre 3</p>
-<p class="book-specs">30 Leçons (A1–B1+) · 300 Mots Clés · 30 Atlas Audio · 120 Pistes 4 Voix Nord/Sud · Broché 16,99 $ · Kindle 6,99 $</p>
+<p class="book-specs">30 Leçons (A1–B1+) · 300 Mots Clés · 30 Atlas Audio · 120 Pistes 4 Voix Nord/Sud · Broché 19,99 $ · Kindle 6,99 $</p>
 <div class="book-links">
 <a href="/books/learn-vietnamese/" class="book-cta-primary">📖 Fiche Complète</a>
 <a href="/demo/learn-vietnamese/">🎧 4 Leçons Gratuites</a>
@@ -905,7 +905,7 @@ Adaptation franco-vietnamienne du Volume 3 prévue sur Amazon.fr <strong>ce dima
 <div class="book-links">
 <a href="/books/vietnamese-heroes/" class="book-cta-primary">📖 Fiche &amp; Extraits</a>
 <a href="https://www.amazon.com/dp/B0HX17RCFZ" rel="noopener noreferrer" target="_blank">Kindle ($5.99)</a>
-<a href="https://www.amazon.com/dp/B0HWZZ9VLF" rel="noopener noreferrer" target="_blank">Broché ($15.99)</a>
+<a href="https://www.amazon.com/dp/B0HWZZ9VLF" rel="noopener noreferrer" target="_blank">Broché ($18.99)</a>
 <a href="/demo/heroes/">🎧 4 Épopées Gratuites</a>
 </div>
 </div>
@@ -925,7 +925,7 @@ Adaptation franco-vietnamienne du Volume 3 prévue sur Amazon.fr <strong>ce dima
 <div class="book-links">
 <a href="/books/vietnamese-omnibus/" class="book-cta-primary">📖 Fiche Omnibus</a>
 <a href="https://www.amazon.com/dp/B0HTP9T5PS" rel="noopener noreferrer" target="_blank">Kindle ($9.99)</a>
-<a href="https://www.amazon.com/dp/B0HX115NLV" rel="noopener noreferrer" target="_blank">Broché ($24.99)</a>
+<a href="https://www.amazon.com/dp/B0HX115NLV" rel="noopener noreferrer" target="_blank">Broché ($29.99)</a>
 </div>
 </div>
 </article>
@@ -1226,7 +1226,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (<st
 </div>
 <h3>Learn Vietnamese Through Timeless Stories</h3>
 <p class="book-subtitle">Giáo Trình Học Tiếng Việt Qua 30 Tích Cổ Song Ngữ Kèm Atlas &amp; Audio 4 Giọng</p>
-<p class="book-specs">30 Bài Học (A1–B1+) · 300 Từ Vựng Cốt Lõi · 30 Atlas Học Nói · 120 Track Audio 4 Giọng Bắc–Nam · Sách Giấy $16.99 · Kindle $6.99</p>
+<p class="book-specs">30 Bài Học (A1–B1+) · 300 Từ Vựng Cốt Lõi · 30 Atlas Học Nói · 120 Track Audio 4 Giọng Bắc–Nam · Sách Giấy $19.99 · Kindle $6.99</p>
 <div class="book-links">
 <a href="/vi/books/learn-vietnamese/" class="book-cta-primary">📖 Xem Trang Sách</a>
 <a href="/demo/learn-vietnamese/">🎧 Nghe Thử 4 Bài Học</a>
@@ -1251,7 +1251,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (<st
 <div class="book-links">
 <a href="/vi/books/vietnamese-heroes/" class="book-cta-primary">📖 Xem Trang Sách</a>
 <a href="https://www.amazon.com/dp/B0HX17RCFZ" rel="noopener noreferrer" target="_blank">Kindle ($5.99)</a>
-<a href="https://www.amazon.com/dp/B0HWZZ9VLF" rel="noopener noreferrer" target="_blank">Sách Giấy ($15.99)</a>
+<a href="https://www.amazon.com/dp/B0HWZZ9VLF" rel="noopener noreferrer" target="_blank">Sách Giấy ($18.99)</a>
 </div>
 </div>
 </article>
@@ -1271,7 +1271,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (<st
 <div class="book-links">
 <a href="/books/vietnamese-omnibus/" class="book-cta-primary">📖 Xem Trang Omnibus</a>
 <a href="https://www.amazon.com/dp/B0HTP9T5PS" rel="noopener noreferrer" target="_blank">Kindle ($9.99)</a>
-<a href="https://www.amazon.com/dp/B0HX115NLV" rel="noopener noreferrer" target="_blank">Sách Giấy ($24.99)</a>
+<a href="https://www.amazon.com/dp/B0HX115NLV" rel="noopener noreferrer" target="_blank">Sách Giấy ($29.99)</a>
 </div>
 </div>
 </article>

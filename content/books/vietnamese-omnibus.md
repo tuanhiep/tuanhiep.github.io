@@ -33,10 +33,10 @@ sameAsUrls:
 <p class="about-kicker"><span aria-hidden="true">🟢</span> Vietnamese Waves™ · Heirloom Collector Omnibus (Vol. I + II) · Now Live on Amazon</p>
 <h1>Vietnamese Folklore &amp; Mythology Treasury</h1>
 <p class="about-lede">Ninety-six illustrated stories in a single keepsake volume — uniting all 60 witty village folktales from Volume I and all 36 sacred creation myths from Volume II, backed by dual mid-book QR hubs unlocking <strong>480 synced audio tracks (English + 4 North &amp; South Vietnamese voices)</strong>, <strong>Interactive Atlases</strong>, and <strong>Gamify puzzles</strong> with zero subscriptions.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">96 Bilingual Stories · 105 Color Plates · 480 Synced Audio Tracks · Kindle $9.99 (B0HTP9T5PS) · Paperback $24.99 (B0HX115NLV)</p>
+<p class="book-specs" style="margin-top: 0.75rem;">96 Bilingual Stories · 105 Color Plates · 480 Synced Audio Tracks · Kindle $9.99 (B0HTP9T5PS) · Paperback $29.99 (B0HX115NLV)</p>
 <div class="about-actions" aria-label="Book Actions">
 <a href="https://www.amazon.com/dp/B0HTP9T5PS" class="book-cta-primary" rel="noopener noreferrer" target="_blank">📱 Buy Kindle eBook ($9.99)</a>
-<a href="https://www.amazon.com/dp/B0HX115NLV" class="book-cta-primary" rel="noopener noreferrer" target="_blank" style="background:transparent;color:var(--primary);border:1.5px solid var(--primary);">📕 Buy 306p Color Paperback ($24.99)</a>
+<a href="https://www.amazon.com/dp/B0HX115NLV" class="book-cta-primary" rel="noopener noreferrer" target="_blank" style="background:transparent;color:var(--primary);border:1.5px solid var(--primary);">📕 Buy 306p Color Paperback ($29.99)</a>
 <a href="/demo/folk-tales/">🎧 Sample Stories Free</a>
 <a href="/books/">← Full Books Catalog</a>
 </div>

@@ -347,7 +347,7 @@ L'édition familiale de référence réunissant nos deux premiers volumes dans u
 </div>
 <h3>Learn Vietnamese Through Timeless Stories</h3>
 <p class="book-subtitle">30 Contes Bilingues Gradués (A1–B1+), Atlas Audio &amp; 4 Voix Nord/Sud — Livre 3</p>
-<p class="book-specs">30 Leçons (A1–B1+) · 300 Mots Clés · 30 Atlas Audio · 120 Pistes 4 Voix · Broché 16,99 $ · Kindle 6,99 $</p>
+<p class="book-specs">30 Leçons (A1–B1+) · 300 Mots Clés · 30 Atlas Audio · 120 Pistes 4 Voix · Broché 19,99 $ · Kindle 6,99 $</p>
 <div class="book-links">
 <a href="/books/learn-vietnamese/" class="book-cta-primary">📖 Fiche Complète</a>
 <a href="/demo/learn-vietnamese/">🎧 4 Leçons EN+VI Gratuites</a>
@@ -372,7 +372,7 @@ L'édition familiale de référence réunissant nos deux premiers volumes dans u
 <div class="book-links">
 <a href="/books/vietnamese-heroes/" class="book-cta-primary">📖 Fiche EN &amp; Extraits</a>
 <a href="https://www.amazon.com/dp/B0HX17RCFZ" rel="noopener noreferrer" target="_blank">Kindle ($5.99)</a>
-<a href="https://www.amazon.com/dp/B0HWZZ9VLF" rel="noopener noreferrer" target="_blank">Broché ($15.99)</a>
+<a href="https://www.amazon.com/dp/B0HWZZ9VLF" rel="noopener noreferrer" target="_blank">Broché ($18.99)</a>
 <a href="/demo/heroes/">🎧 4 Épopées Gratuites</a>
 </div>
 </div>
@@ -392,7 +392,7 @@ L'édition familiale de référence réunissant nos deux premiers volumes dans u
 <div class="book-links">
 <a href="/books/vietnamese-omnibus/" class="book-cta-primary">📖 Fiche Omnibus</a>
 <a href="https://www.amazon.com/dp/B0HTP9T5PS" rel="noopener noreferrer" target="_blank">Kindle ($9.99)</a>
-<a href="https://www.amazon.com/dp/B0HX115NLV" rel="noopener noreferrer" target="_blank">Broché ($24.99)</a>
+<a href="https://www.amazon.com/dp/B0HX115NLV" rel="noopener noreferrer" target="_blank">Broché ($29.99)</a>
 </div>
 </div>
 </article>
