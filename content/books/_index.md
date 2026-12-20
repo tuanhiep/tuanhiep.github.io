@@ -195,7 +195,7 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (<
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-en" id="vietnamese-waves-en">
-<details class="books-drawer">
+<details class="books-drawer" open>
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🇬🇧</span> Vietnamese Waves™ — English &amp; Vietnamese Collector Editions</h2>
@@ -330,7 +330,7 @@ Maximum heirloom value in a single gift volume combining Volumes I and II alongs
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-fr" id="vietnamese-waves-fr">
-<details class="books-drawer">
+<details class="books-drawer" open>
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🇫🇷</span> Vietnamese Waves™ — French Collector Editions (Amazon.fr)</h2>
@@ -464,7 +464,7 @@ French-Vietnamese collector adaptation of Volume 3 scheduled for <strong>Lunar N
 </div>
 
 <section class="books-section books-tp-reserve" data-shelf-group="tp" id="technocrat-press-en">
-<details class="books-drawer">
+<details class="books-drawer" open>
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🏛️</span> Technocrat Press — Engineering &amp; Sovereign AI Reserve (2027)</h2>
@@ -689,7 +689,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-fr" id="vietnamese-waves-fr-panel">
-<details class="books-drawer">
+<details class="books-drawer" open>
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🇫🇷</span> Vietnamese Waves™ — Éditions Françaises (Amazon.fr · 3 Tomes Live)</h2>
@@ -817,7 +817,7 @@ Adaptation franco-vietnamienne du Volume 3 prévue pour le <strong>Nouvel An Lun
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-en" id="vietnamese-waves-en-frpanel">
-<details class="books-drawer">
+<details class="books-drawer" open>
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🇬🇧</span> Vietnamese Waves™ — Éditions Anglaises (Anglais &amp; Vietnamien)</h2>
@@ -936,7 +936,7 @@ Adaptation franco-vietnamienne du Volume 3 prévue pour le <strong>Nouvel An Lun
 </div>
 
 <section class="books-section books-tp-reserve" data-shelf-group="tp" id="technocrat-press-fr-panel">
-<details class="books-drawer">
+<details class="books-drawer" open>
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🏛️</span> Technocrat Press — Ingénierie &amp; IA Souveraine (Réserve 2027)</h2>
@@ -1160,7 +1160,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (<st
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-en" id="vietnamese-waves-vi-en">
-<details class="books-drawer">
+<details class="books-drawer" open>
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🇬🇧</span> Vietnamese Waves™ — Bộ Sách Song Ngữ Anh–Việt</h2>
@@ -1278,7 +1278,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (<st
 </section>
 
 <section class="books-section books-heritage" data-shelf-group="vw-fr" id="vietnamese-waves-vi-fr">
-<details class="books-drawer">
+<details class="books-drawer" open>
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🇫🇷</span> Vietnamese Waves™ — Bộ Ấn Bản Tiếng Pháp (Amazon.fr · Cả 3 Tập Đã Mở Bán)</h2>
@@ -1397,7 +1397,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (<st
 </div>
 
 <section class="books-section books-tp-reserve" data-shelf-group="tp" id="technocrat-press-vi">
-<details class="books-drawer">
+<details class="books-drawer" open>
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🏛️</span> Technocrat Press — Dự Trù Chuyên Khảo Kỹ Trị (2027)</h2>
