@@ -1,57 +1,95 @@
 /*!
- * Global Seasonal Atmosphere Engine — Pureland / Technocrat Press / Vietnamese Waves
- * Zero-dependency, GPU-only, non-blocking overlay that shifts automatically by festival window.
- * Preview anytime: ?season=christmas | ?season=tet | ?season=mid_autumn | ?season=off
+ * Seasonal Atmosphere Kernel v2.0.0 — L7 Pluggable Theme Registry
+ * Zero-dependency · GPU-only · Non-blocking · Zero-delete plug-in / plug-out
+ *
+ * Architecture:
+ *   1. Immutable Micro-Kernel (registry, schedule resolver, profile scaler, DOM lifecycle)
+ *   2. Built-in Theme Plugins (christmas, tet, mid_autumn) registered via identical public API
+ *   3. Hot-Plug External Themes: call window.SeasonalAtmosphere.register(plugin) anytime
+ *
+ * Site Profiles (set via <script data-season-profile="showcase|reader|cockpit">):
+ *   - showcase (default): full atmosphere (1.0x particles, sky flyover, corner emblem)
+ *   - reader:             gentle atmosphere for audio/book study (0.65x particles, calmer opacity)
+ *   - cockpit:            minimal atmosphere for focus/OKR/Visual (0.45x particles, slower flyover)
+ *
+ * Runtime API:
+ *   SeasonalAtmosphere.register(plugin)        // Hot-plug a new festival theme
+ *   SeasonalAtmosphere.enable(id) / disable(id)// Plug in / plug out without deleting code
+ *   SeasonalAtmosphere.preview(id, mode)       // Preview any theme ("off" hides immediately)
+ *   SeasonalAtmosphere.setMode("full"|"calm"|"off")
+ *   SeasonalAtmosphere.resolve(dateISO?)       // Deterministic schedule + priority resolver
+ *   SeasonalAtmosphere.list() / status()       // Inspect registered plugins & active state
+ *   SeasonalAtmosphere.destroy()               // Clean teardown (DOM, CSS, listeners)
+ *
+ * URL Override: ?season=christmas | ?season=tet | ?season=mid_autumn | ?season=off
  */
-(function () {
+(function (root) {
     "use strict";
-    if (typeof window === "undefined" || window.__SEASONAL_ATMOSPHERE_LOADED__) return;
-    window.__SEASONAL_ATMOSPHERE_LOADED__ = true;
+    if (!root || root.__SEASONAL_KERNEL_V2__) return;
+    root.__SEASONAL_KERNEL_V2__ = true;
 
-    var STORAGE_KEY = "tp_seasonal_mode"; // "full" | "calm" | "off"
+    var STORAGE_KEY = "tp_seasonal_mode";
     var STYLE_ID = "tp-seasonal-style";
     var ROOT_ID = "tp-seasonal-root";
     var TOGGLE_ID = "tp-seasonal-toggle";
 
-    // Lunar calendar windows (inclusive YYYY-MM-DD in local time)
-    var LUNAR_WINDOWS = {
-        tet: [
-            ["2026-02-05", "2026-02-26"],
-            ["2027-01-25", "2027-02-15"],
-            ["2028-01-15", "2028-02-05"],
-            ["2029-02-02", "2029-02-23"],
-            ["2030-01-22", "2030-02-12"]
-        ],
-        mid_autumn: [
-            ["2026-09-18", "2026-09-29"],
-            ["2027-09-08", "2027-09-19"],
-            ["2028-09-26", "2028-10-07"]
-        ]
+    // Profile policies keep focus workspaces calm while showcase pages feel festive.
+    var PROFILES = {
+        showcase: { particleScale: 1.0,  opacityScale: 1.0,  flyover: true,  flyoverDurationMul: 1.0 },
+        reader:   { particleScale: 0.65, opacityScale: 0.78, flyover: true,  flyoverDurationMul: 1.25 },
+        cockpit:  { particleScale: 0.45, opacityScale: 0.65, flyover: true,  flyoverDurationMul: 1.45 }
     };
 
-    var SEASON_META = {
-        christmas: {
-            icon: "🎄",
-            labelEn: "Christmas",
-            particleCount: 22,
-            calmCount: 0,
-            sleigh: true
-        },
-        tet: {
-            icon: "🌸",
-            labelEn: "Tết",
-            particleCount: 18,
-            calmCount: 0,
-            sleigh: true
-        },
-        mid_autumn: {
-            icon: "🏮",
-            labelEn: "Mid-Autumn",
-            particleCount: 12,
-            calmCount: 0,
-            sleigh: false
-        }
+    var KERNEL_CSS = [
+        ".tp-season-root{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:35;contain:layout style;}",
+        ".tp-season-root[data-mode='off']{display:none;}",
+        ".tp-season-flake{position:absolute;top:-24px;will-change:transform,opacity;user-select:none;pointer-events:none;}",
+        ".tp-season-snow-dot{border-radius:999px;background:radial-gradient(circle at 35% 35%,#ffffff 0%,#dbeafe 72%,rgba(147,197,253,0.45) 100%);box-shadow:0 0 5px rgba(96,165,250,0.42),0 0 2px rgba(15,23,42,0.16);}",
+        ".dark .tp-season-snow-dot,[data-theme='dark'] .tp-season-snow-dot{background:radial-gradient(circle at 35% 35%,#ffffff 0%,#e0f2fe 70%,rgba(186,230,253,0.35) 100%);box-shadow:0 0 6px rgba(224,242,254,0.55);}",
+        ".tp-season-snow-star{color:#60a5fa;text-shadow:0 0 5px rgba(147,197,253,0.7),0 0 1px rgba(15,23,42,0.18);line-height:1;}",
+        ".dark .tp-season-snow-star,[data-theme='dark'] .tp-season-snow-star{color:#e0f2fe;text-shadow:0 0 6px rgba(186,230,253,0.72);}",
+        "@keyframes tp-fall{0%{transform:translate3d(0,-3vh,0) rotate(0deg);}50%{transform:translate3d(var(--tp-sway,22px),52vh,0) rotate(180deg);}100%{transform:translate3d(calc(var(--tp-sway,22px) * -0.45),108vh,0) rotate(360deg);}}",
+        "@keyframes tp-rise{0%{transform:translate3d(0,106vh,0) rotate(-3deg);opacity:0;}12%{opacity:0.86;}88%{opacity:0.82;}100%{transform:translate3d(var(--tp-sway,28px),-10vh,0) rotate(4deg);opacity:0;}}",
+        "@keyframes tp-sleigh-glide{0%{transform:translate3d(-360px,18px,0) scale(0.9);opacity:0;}5%{opacity:0.96;}45%{transform:translate3d(44vw,2px,0) scale(1);opacity:0.98;}90%{opacity:0.92;}100%{transform:translate3d(calc(100vw + 360px),16px,0) scale(0.9);opacity:0;}}",
+        "@keyframes tp-twinkle{0%,100%{opacity:0.45;transform:scale(0.88);}50%{opacity:1;transform:scale(1.18);}}",
+        "@keyframes tp-sway-corner{0%,100%{transform:rotate(-2.2deg);}50%{transform:rotate(2.2deg);}}",
+        ".tp-season-sleigh{position:absolute;top:2px;left:0;width:320px;height:86px;will-change:transform,opacity;filter:drop-shadow(0 3px 8px rgba(15,23,42,0.22));opacity:0;}",
+        ".tp-season-root[data-mode='calm'] .tp-season-flake,.tp-season-root[data-mode='calm'] .tp-season-sleigh{display:none;}",
+        ".tp-season-corner{position:absolute;right:12px;bottom:8px;width:82px;height:108px;opacity:0.9;filter:drop-shadow(0 3px 8px rgba(15,23,42,0.18));transform-origin:bottom center;}",
+        ".tp-season-corner.is-tet{width:96px;height:96px;top:6px;bottom:auto;right:10px;transform-origin:top center;animation:tp-sway-corner 6s ease-in-out infinite;}",
+        ".tp-season-corner.is-autumn{width:76px;height:92px;top:8px;bottom:auto;right:14px;transform-origin:top center;animation:tp-sway-corner 5.5s ease-in-out infinite;}",
+        ".tp-season-light{transform-box:fill-box;transform-origin:center;animation:tp-twinkle 2.2s ease-in-out infinite;}",
+        ".tp-season-toggle{position:fixed;left:12px;bottom:12px;z-index:36;display:inline-flex;align-items:center;gap:4px;padding:4px 8px;border-radius:999px;border:1px solid rgba(148,163,184,0.38);background:rgba(255,255,255,0.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#1e293b;font-size:11px;font-weight:600;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(15,23,42,0.08);transition:opacity 0.18s ease,transform 0.18s ease;opacity:0.72;pointer-events:auto;}",
+        ".tp-season-toggle:hover{opacity:1;transform:translateY(-1px);}",
+        ".dark .tp-season-toggle,[data-theme='dark'] .tp-season-toggle{background:rgba(15,23,42,0.74);border-color:rgba(148,163,184,0.28);color:#e2e8f0;}",
+        "@media (max-width:760px){.tp-season-corner{width:58px;height:76px;right:6px;bottom:76px;opacity:0.78;}.tp-season-corner.is-tet,.tp-season-corner.is-autumn{top:4px;bottom:auto;width:62px;height:66px;right:6px;}.tp-season-toggle{left:8px;bottom:78px;padding:4px 7px;font-size:10.5px;}.tp-season-sleigh{width:176px;height:50px;}}",
+        "@media (prefers-reduced-motion:reduce){.tp-season-flake,.tp-season-sleigh{display:none!important;}.tp-season-light,.tp-season-corner{animation:none!important;}}",
+        "@media print{.tp-season-root,.tp-season-toggle{display:none!important;}}"
+    ].join("\n");
+
+    // -------------------------------------------------------------------------
+    // Kernel State
+    // -------------------------------------------------------------------------
+    var registry = new Map();
+    var state = {
+        profile: "showcase",
+        activeId: null,
+        mode: "full",
+        mounted: false
     };
+
+    var hasDOM = typeof document !== "undefined";
+
+    function detectProfile() {
+        if (!hasDOM) return "showcase";
+        var sc = document.currentScript || document.querySelector("script[src*='seasonal-atmosphere.js']");
+        var attr = sc && sc.getAttribute("data-season-profile");
+        if (attr && PROFILES[attr]) return attr;
+        if (document.documentElement && PROFILES[document.documentElement.getAttribute("data-season-profile")]) {
+            return document.documentElement.getAttribute("data-season-profile");
+        }
+        return "showcase";
+    }
 
     function pad2(n) { return n < 10 ? "0" + n : String(n); }
 
@@ -60,41 +98,83 @@
         return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate());
     }
 
-    function inRanges(iso, ranges) {
-        for (var i = 0; i < ranges.length; i++) {
-            if (iso >= ranges[i][0] && iso <= ranges[i][1]) return true;
-        }
-        return false;
+    function normalizeAlias(id) {
+        var n = String(id || "").toLowerCase().trim();
+        if (n === "xmas") return "christmas";
+        if (n === "trungthu" || n === "mid-autumn") return "mid_autumn";
+        if (n === "lunar" || n === "lunar-new-year") return "tet";
+        return n;
     }
 
-    function detectSeason() {
-        try {
-            var q = new URLSearchParams(window.location.search).get("season");
-            if (q) {
-                var norm = q.toLowerCase().trim();
-                if (norm === "off" || norm === "none") return null;
-                if (norm === "xmas") norm = "christmas";
-                if (norm === "trungthu" || norm === "mid-autumn") norm = "mid_autumn";
-                if (SEASON_META[norm]) return norm;
-            }
-        } catch (e) {}
-
-        var iso = todayISO();
+    function matchSchedule(theme, iso) {
+        var sch = theme.schedules || {};
         var mmdd = iso.slice(5);
-        // Fixed annual Christmas window: Dec 18 -> Dec 27
-        if (mmdd >= "12-18" && mmdd <= "12-27") return "christmas";
-        if (inRanges(iso, LUNAR_WINDOWS.tet)) return "tet";
-        if (inRanges(iso, LUNAR_WINDOWS.mid_autumn)) return "mid_autumn";
-        return null;
+        // Specific ISO range wins over recurring annual MM-DD (specificity: 2 vs 1)
+        if (Array.isArray(sch.isoRanges)) {
+            for (var i = 0; i < sch.isoRanges.length; i++) {
+                var r = sch.isoRanges[i];
+                if (iso >= r[0] && iso <= r[1]) return { matched: true, specificity: 2 };
+            }
+        }
+        if (Array.isArray(sch.annualMMDD)) {
+            for (var j = 0; j < sch.annualMMDD.length; j++) {
+                var a = sch.annualMMDD[j];
+                // Handles year-wrap windows like ["12-20", "01-05"]
+                var hit = a[0] <= a[1] ? (mmdd >= a[0] && mmdd <= a[1]) : (mmdd >= a[0] || mmdd <= a[1]);
+                if (hit) return { matched: true, specificity: 1 };
+            }
+        }
+        return { matched: false, specificity: 0 };
+    }
+
+    function getQueryOverride() {
+        if (!hasDOM || !root.location) return null;
+        try {
+            var q = new URLSearchParams(root.location.search).get("season");
+            if (!q) return null;
+            return normalizeAlias(q);
+        } catch (e) { return null; }
+    }
+
+    function resolve(dateISO) {
+        var iso = dateISO || todayISO();
+        var q = !dateISO ? getQueryOverride() : null;
+        if (q === "off" || q === "none") return null;
+        if (q && registry.has(q)) return q;
+
+        if (!dateISO && root.SEASONAL_OVERRIDE) {
+            var ov = normalizeAlias(root.SEASONAL_OVERRIDE);
+            if (ov === "off" || ov === "none") return null;
+            if (registry.has(ov)) return ov;
+        }
+
+        var candidates = [];
+        registry.forEach(function (theme) {
+            if (!theme.enabled) return;
+            var hit = matchSchedule(theme, iso);
+            if (hit.matched) {
+                candidates.push({
+                    id: theme.id,
+                    priority: typeof theme.priority === "number" ? theme.priority : 0,
+                    specificity: hit.specificity
+                });
+            }
+        });
+        if (!candidates.length) return null;
+        candidates.sort(function (a, b) {
+            return (b.priority - a.priority) || (b.specificity - a.specificity) || a.id.localeCompare(b.id);
+        });
+        return candidates[0].id;
     }
 
     function getPref() {
+        if (!hasDOM) return "full";
         try {
-            var v = localStorage.getItem(STORAGE_KEY);
+            var v = root.localStorage.getItem(STORAGE_KEY);
             if (v === "full" || v === "calm" || v === "off") return v;
         } catch (e) {}
         try {
-            if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            if (root.matchMedia && root.matchMedia("(prefers-reduced-motion: reduce)").matches) {
                 return "calm";
             }
         } catch (e) {}
@@ -102,259 +182,468 @@
     }
 
     function savePref(mode) {
-        try { localStorage.setItem(STORAGE_KEY, mode); } catch (e) {}
+        if (!hasDOM) return;
+        try { root.localStorage.setItem(STORAGE_KEY, mode); } catch (e) {}
     }
 
-    function injectStyles() {
-        if (document.getElementById(STYLE_ID)) return;
+    function ensureStyle() {
+        if (!hasDOM || document.getElementById(STYLE_ID)) return;
         var st = document.createElement("style");
         st.id = STYLE_ID;
-        st.textContent = [
-            ".tp-season-root{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:35;contain:layout style;}",
-            ".tp-season-root[data-mode='off']{display:none;}",
-            ".tp-season-flake{position:absolute;top:-24px;will-change:transform,opacity;user-select:none;pointer-events:none;}",
-            ".tp-season-snow-dot{border-radius:999px;background:radial-gradient(circle at 35% 35%,#ffffff 0%,#dbeafe 72%,rgba(147,197,253,0.45) 100%);box-shadow:0 0 5px rgba(96,165,250,0.42),0 0 2px rgba(15,23,42,0.16);}",
-            ".dark .tp-season-snow-dot,[data-theme='dark'] .tp-season-snow-dot{background:radial-gradient(circle at 35% 35%,#ffffff 0%,#e0f2fe 70%,rgba(186,230,253,0.35) 100%);box-shadow:0 0 6px rgba(224,242,254,0.55);}",
-            ".tp-season-snow-star{color:#60a5fa;text-shadow:0 0 5px rgba(147,197,253,0.7),0 0 1px rgba(15,23,42,0.18);line-height:1;}",
-            ".dark .tp-season-snow-star,[data-theme='dark'] .tp-season-snow-star{color:#e0f2fe;text-shadow:0 0 6px rgba(186,230,253,0.72);}",
-            "@keyframes tp-fall{0%{transform:translate3d(0,-3vh,0) rotate(0deg);}50%{transform:translate3d(var(--tp-sway,22px),52vh,0) rotate(180deg);}100%{transform:translate3d(calc(var(--tp-sway,22px) * -0.45),108vh,0) rotate(360deg);}}",
-            "@keyframes tp-rise{0%{transform:translate3d(0,106vh,0) rotate(-3deg);opacity:0;}12%{opacity:0.86;}88%{opacity:0.82;}100%{transform:translate3d(var(--tp-sway,28px),-10vh,0) rotate(4deg);opacity:0;}}",
-            "@keyframes tp-sleigh-glide{0%{transform:translate3d(-260px,14px,0) scale(0.92);opacity:0;}4%{opacity:0.94;}45%{transform:translate3d(46vw,2px,0) scale(0.98);opacity:0.95;}90%{opacity:0.9;}100%{transform:translate3d(calc(100vw + 260px),18px,0) scale(0.92);opacity:0;}}",
-            "@keyframes tp-twinkle{0%,100%{opacity:0.45;transform:scale(0.88);}50%{opacity:1;transform:scale(1.18);}}",
-            "@keyframes tp-sway-corner{0%,100%{transform:rotate(-2.2deg);}50%{transform:rotate(2.2deg);}}",
-            ".tp-season-sleigh{position:absolute;top:2px;left:0;width:236px;height:66px;will-change:transform,opacity;animation:tp-sleigh-glide 18s linear 2.5s infinite;filter:drop-shadow(0 2px 5px rgba(15,23,42,0.22));opacity:0;}",
-            ".tp-season-root[data-mode='calm'] .tp-season-flake,.tp-season-root[data-mode='calm'] .tp-season-sleigh{display:none;}",
-            ".tp-season-corner{position:absolute;right:12px;bottom:8px;width:82px;height:108px;opacity:0.9;filter:drop-shadow(0 3px 8px rgba(15,23,42,0.18));transform-origin:bottom center;}",
-            ".tp-season-corner.is-tet{width:96px;height:96px;top:6px;bottom:auto;right:10px;transform-origin:top center;animation:tp-sway-corner 6s ease-in-out infinite;}",
-            ".tp-season-corner.is-autumn{width:76px;height:92px;top:8px;bottom:auto;right:14px;transform-origin:top center;animation:tp-sway-corner 5.5s ease-in-out infinite;}",
-            ".tp-season-light{transform-box:fill-box;transform-origin:center;animation:tp-twinkle 2.2s ease-in-out infinite;}",
-            ".tp-season-toggle{position:fixed;left:12px;bottom:12px;z-index:36;display:inline-flex;align-items:center;gap:4px;padding:4px 8px;border-radius:999px;border:1px solid rgba(148,163,184,0.38);background:rgba(255,255,255,0.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#1e293b;font-size:11px;font-weight:600;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(15,23,42,0.08);transition:opacity 0.18s ease,transform 0.18s ease;opacity:0.72;pointer-events:auto;}",
-            ".tp-season-toggle:hover{opacity:1;transform:translateY(-1px);}",
-            ".dark .tp-season-toggle,[data-theme='dark'] .tp-season-toggle{background:rgba(15,23,42,0.74);border-color:rgba(148,163,184,0.28);color:#e2e8f0;}",
-            "@media (max-width:760px){.tp-season-corner{width:58px;height:76px;right:6px;bottom:76px;opacity:0.78;}.tp-season-corner.is-tet,.tp-season-corner.is-autumn{top:4px;bottom:auto;width:62px;height:66px;right:6px;}.tp-season-toggle{left:8px;bottom:78px;padding:4px 7px;font-size:10.5px;}.tp-season-sleigh{width:176px;height:50px;}}",
-            "@media (prefers-reduced-motion:reduce){.tp-season-flake,.tp-season-sleigh{display:none!important;}.tp-season-light,.tp-season-corner{animation:none!important;}}",
-            "@media print{.tp-season-root,.tp-season-toggle{display:none!important;}}"
-        ].join("\n");
+        st.textContent = KERNEL_CSS;
         document.head.appendChild(st);
     }
 
-    function christmasTreeSVG() {
-        return '<svg viewBox="0 0 90 116" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
-            '<defs>' +
-            '<linearGradient id="tpcPine1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#15803d"/><stop offset="100%" stop-color="#065f46"/></linearGradient>' +
-            '<linearGradient id="tpcPine2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#16a34a"/><stop offset="100%" stop-color="#047857"/></linearGradient>' +
-            '<linearGradient id="tpcGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fef08a"/><stop offset="100%" stop-color="#d97706"/></linearGradient>' +
-            '</defs>' +
-            '<ellipse cx="45" cy="109" rx="22" ry="4" fill="#cbd5e1" opacity="0.55"/>' +
-            '<rect x="39" y="92" width="12" height="17" rx="2" fill="#78350f"/>' +
-            '<path d="M45 48 L12 94 Q45 99 78 94 Z" fill="url(#tpcPine1)"/>' +
-            '<path d="M45 30 L17 70 Q45 75 73 70 Z" fill="url(#tpcPine2)"/>' +
-            '<path d="M45 16 L24 46 Q45 50 66 46 Z" fill="url(#tpcPine1)"/>' +
-            '<path d="M29 44 Q45 49 61 44" stroke="#e0f2fe" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.72"/>' +
-            '<path d="M22 68 Q45 74 68 68" stroke="#e0f2fe" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.65"/>' +
-            '<path d="M28 57 Q45 64 62 57" stroke="#fbbf24" stroke-width="1.3" fill="none" stroke-dasharray="2 2.5" opacity="0.9"/>' +
-            '<path d="M20 82 Q45 90 70 82" stroke="#fbbf24" stroke-width="1.3" fill="none" stroke-dasharray="2 2.5" opacity="0.9"/>' +
-            '<circle class="tp-season-light" cx="37" cy="36" r="2.7" fill="#fb7185" style="animation-delay:0.1s"/>' +
-            '<circle class="tp-season-light" cx="53" cy="40" r="2.5" fill="#fde047" style="animation-delay:0.8s"/>' +
-            '<circle class="tp-season-light" cx="31" cy="59" r="2.9" fill="#fef08a" style="animation-delay:0.4s"/>' +
-            '<circle class="tp-season-light" cx="46" cy="61" r="2.8" fill="#ef4444" style="animation-delay:1.2s"/>' +
-            '<circle class="tp-season-light" cx="60" cy="60" r="2.6" fill="#38bdf8" style="animation-delay:0.6s"/>' +
-            '<circle class="tp-season-light" cx="25" cy="83" r="3" fill="#ef4444" style="animation-delay:0.9s"/>' +
-            '<circle class="tp-season-light" cx="41" cy="86" r="2.9" fill="#fef08a" style="animation-delay:1.5s"/>' +
-            '<circle class="tp-season-light" cx="57" cy="85" r="2.9" fill="#fb7185" style="animation-delay:0.2s"/>' +
-            '<circle class="tp-season-light" cx="69" cy="83" r="2.4" fill="#38bdf8" style="animation-delay:1.1s"/>' +
-            '<polygon class="tp-season-light" points="45,4 47.6,10.6 54.6,11.2 49.2,15.6 50.9,22.4 45,18.7 39.1,22.4 40.8,15.6 35.4,11.2 42.4,10.6" fill="url(#tpcGold)"/>' +
-            '</svg>';
-    }
-
-    function santaSleighSVG() {
-        return '<svg viewBox="0 0 240 68" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
-            '<defs>' +
-            '<linearGradient id="tpcTrail" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#fde047" stop-opacity="0"/><stop offset="100%" stop-color="#f59e0b" stop-opacity="0.55"/></linearGradient>' +
-            '</defs>' +
-            '<path d="M2 46 Q24 41 44 45" stroke="url(#tpcTrail)" stroke-width="2.2" fill="none" stroke-linecap="round"/>' +
-            '<circle cx="14" cy="40" r="1.4" fill="#fbbf24" opacity="0.65"/>' +
-            '<circle cx="28" cy="49" r="1.2" fill="#f59e0b" opacity="0.65"/>' +
-            '<circle cx="38" cy="37" r="1.1" fill="#fde047" opacity="0.8"/>' +
-            // Reins
-            '<path d="M98 35 Q128 38 156 30 M156 30 Q176 34 196 29" stroke="#d97706" stroke-width="1.2" fill="none" opacity="0.72"/>' +
-            // Sleigh & Santa
-            '<g fill="#7f1d1d">' +
-            '<path d="M44 46 L94 46 C101 46 105 40 104 34 L98 34 C98 38 95 40 90 40 L52 40 L48 28 L42 29 Z"/>' +
-            '<path d="M38 51 L96 51 C104 51 109 47 109 42 L106 42 C106 45 102 48 96 48 L39 48 C35 48 34 45 36 43 L34 42 C31 46 33 51 38 51 Z" fill="#b45309"/>' +
-            '<circle cx="58" cy="31" r="7" fill="#92400e"/>' +
-            '<circle cx="76" cy="24" r="5" fill="#fed7aa"/>' +
-            '<path d="M68 40 Q69 27 77 27 Q85 27 86 40 Z" fill="#b91c1c"/>' +
-            '<path d="M71 21 Q76 11 84 18 L79 20 Z" fill="#b91c1c"/>' +
-            '<circle cx="84" cy="18" r="2" fill="#f8fafc"/>' +
-            '<path d="M73 26 Q76 32 80 26 Z" fill="#f8fafc"/>' +
-            '</g>' +
-            // Reindeer 1 (back)
-            '<g transform="translate(132,18)" fill="#78350f">' +
-            '<ellipse cx="18" cy="19" rx="12" ry="5.5"/>' +
-            '<path d="M27 16 L31 6 L37 7 L34 11 L30 18 Z"/>' +
-            '<path d="M30 6 L28 0 M30 3 L25 2 M32 6 L34 0 M33 3 L38 2" stroke="#78350f" stroke-width="1.3" fill="none" stroke-linecap="round"/>' +
-            '<path d="M10 23 L4 34 M16 24 L14 35 M24 23 L30 33 M27 22 L35 28" stroke="#78350f" stroke-width="2" fill="none" stroke-linecap="round"/>' +
-            '</g>' +
-            // Reindeer 2 (lead — Rudolph)
-            '<g transform="translate(182,13)" fill="#92400e">' +
-            '<ellipse cx="19" cy="20" rx="13" ry="5.8"/>' +
-            '<path d="M28 17 L33 6 L40 8 L36 12 L31 19 Z"/>' +
-            '<path d="M31 6 L29 -1 M31 3 L26 2 M34 6 L36 -1 M35 3 L40 2" stroke="#78350f" stroke-width="1.3" fill="none" stroke-linecap="round"/>' +
-            '<path d="M10 24 L3 36 M17 25 L15 36 M25 24 L32 34 M28 22 L37 29" stroke="#78350f" stroke-width="2.1" fill="none" stroke-linecap="round"/>' +
-            '<circle class="tp-season-light" cx="40.5" cy="9.2" r="2.6" fill="#ef4444"/>' +
-            '</g>' +
-            '</svg>';
-    }
-
-    function tetCornerSVG() {
-        return '<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
-            '<line x1="60" y1="0" x2="60" y2="20" stroke="#b45309" stroke-width="1.6"/>' +
-            '<rect x="44" y="20" width="32" height="5" rx="2" fill="#d97706"/>' +
-            '<ellipse cx="60" cy="44" rx="22" ry="20" fill="#dc2626" stroke="#f59e0b" stroke-width="1.8"/>' +
-            '<ellipse cx="60" cy="44" rx="11" ry="20" fill="none" stroke="#fbbf24" stroke-width="1.1" opacity="0.8"/>' +
-            '<rect x="46" y="63" width="28" height="5" rx="2" fill="#d97706"/>' +
-            '<path d="M60 68 L60 88 M56 68 L54 84 M64 68 L66 84" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>' +
-            '<text x="60" y="49" text-anchor="middle" fill="#fef08a" font-size="13" font-weight="bold" font-family="serif">福</text>' +
-            '<circle cx="24" cy="24" r="6" fill="#fda4af" opacity="0.9"/><circle cx="24" cy="24" r="2" fill="#fef08a"/>' +
-            '<circle cx="34" cy="14" r="5" fill="#fb7185" opacity="0.85"/><circle cx="34" cy="14" r="1.6" fill="#fef08a"/>' +
-            '<circle cx="18" cy="38" r="4.5" fill="#facc15" opacity="0.9"/><circle cx="18" cy="38" r="1.4" fill="#92400e"/>' +
-            '</svg>';
-    }
-
-    function tetSkyLanternSVG() {
-        return '<svg viewBox="0 0 180 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
-            '<g transform="translate(80,10)">' +
-            '<ellipse cx="20" cy="20" rx="14" ry="18" fill="#f59e0b" opacity="0.85"/>' +
-            '<ellipse cx="20" cy="24" rx="7" ry="9" fill="#fef08a" opacity="0.9"/>' +
-            '<rect x="14" y="36" width="12" height="3" rx="1" fill="#92400e"/>' +
-            '</g></svg>';
-    }
-
-    function autumnCornerSVG() {
-        return '<svg viewBox="0 0 80 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
-            '<line x1="40" y1="0" x2="40" y2="20" stroke="#92400e" stroke-width="1.6"/>' +
-            '<polygon class="tp-season-light" points="40,20 47,36 65,36 50,47 56,64 40,54 24,64 30,47 15,36 33,36" fill="#f59e0b" stroke="#b91c1c" stroke-width="2"/>' +
-            '<circle cx="40" cy="43" r="6" fill="#fef08a" opacity="0.85"/>' +
-            '<path d="M40 64 L40 84" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/>' +
-            '</svg>';
-    }
-
-    function buildParticles(root, season) {
-        var meta = SEASON_META[season];
-        var frag = document.createDocumentFragment();
-        var count = meta.particleCount;
-        for (var i = 0; i < count; i++) {
-            var el = document.createElement("span");
-            var leftPct = ((i * 37.3 + (i % 5) * 11) % 98) + 1;
-            var delay = -((i * 1.9) % 14);
-            var sway = ((i % 2 === 0 ? 1 : -1) * (14 + (i % 4) * 9)) + "px";
-
-            if (season === "christmas") {
-                var isStar = i % 3 === 0;
-                var sz = isStar ? (10 + (i % 3) * 3) : (4 + (i % 4) * 1.4);
-                el.className = "tp-season-flake " + (isStar ? "tp-season-snow-star" : "tp-season-snow-dot");
-                el.style.width = isStar ? "auto" : sz + "px";
-                el.style.height = isStar ? "auto" : sz + "px";
-                el.style.fontSize = isStar ? sz + "px" : "";
-                el.style.opacity = (0.38 + (i % 4) * 0.14).toFixed(2);
-                el.style.animation = "tp-fall " + (9.5 + (i % 5) * 2.2).toFixed(1) + "s linear " + delay.toFixed(1) + "s infinite";
-                if (isStar) el.textContent = i % 6 === 0 ? "❄" : "✦";
-            } else if (season === "tet") {
-                el.className = "tp-season-flake";
-                el.style.fontSize = (11 + (i % 3) * 3) + "px";
-                el.style.opacity = "0.78";
-                el.style.animation = "tp-fall " + (10 + (i % 5) * 2.4).toFixed(1) + "s linear " + delay.toFixed(1) + "s infinite";
-                el.textContent = i % 2 === 0 ? "🌸" : "🌼";
-            } else {
-                el.className = "tp-season-flake";
-                el.style.fontSize = (14 + (i % 3) * 4) + "px";
-                el.style.animation = "tp-rise " + (14 + (i % 4) * 3).toFixed(1) + "s linear " + delay.toFixed(1) + "s infinite";
-                el.textContent = "🏮";
-            }
-            el.style.left = leftPct.toFixed(1) + "%";
-            el.style.setProperty("--tp-sway", sway);
-            frag.appendChild(el);
+    function destroy() {
+        if (!hasDOM) {
+            state.activeId = null;
+            state.mounted = false;
+            return;
         }
-        root.appendChild(frag);
+        var r = document.getElementById(ROOT_ID);
+        if (r) r.remove();
+        var b = document.getElementById(TOGGLE_ID);
+        if (b) b.remove();
+        var s = document.getElementById(STYLE_ID);
+        if (s) s.remove();
+        state.activeId = null;
+        state.mounted = false;
     }
 
-    var currentSeason = null;
-    var currentMode = "full";
-
-    function render(season, mode) {
+    function mount(id, mode) {
+        if (!hasDOM) {
+            state.activeId = id && registry.has(id) ? id : null;
+            state.mode = mode || "full";
+            return;
+        }
         var oldRoot = document.getElementById(ROOT_ID);
         if (oldRoot) oldRoot.remove();
         var oldBtn = document.getElementById(TOGGLE_ID);
         if (oldBtn) oldBtn.remove();
 
-        currentSeason = season;
-        currentMode = mode;
-        if (!season || !SEASON_META[season]) return;
-
-        injectStyles();
-        var root = document.createElement("div");
-        root.id = ROOT_ID;
-        root.className = "tp-season-root";
-        root.setAttribute("aria-hidden", "true");
-        root.dataset.season = season;
-        root.dataset.mode = mode;
-
-        if (mode !== "off") {
-            buildParticles(root, season);
-            if (SEASON_META[season].sleigh) {
-                var sleigh = document.createElement("div");
-                sleigh.className = "tp-season-sleigh";
-                sleigh.innerHTML = season === "tet" ? tetSkyLanternSVG() : santaSleighSVG();
-                root.appendChild(sleigh);
-            }
-            var corner = document.createElement("div");
-            corner.className = "tp-season-corner" + (season === "tet" ? " is-tet" : season === "mid_autumn" ? " is-autumn" : "");
-            corner.innerHTML = season === "christmas" ? christmasTreeSVG() : season === "tet" ? tetCornerSVG() : autumnCornerSVG();
-            root.appendChild(corner);
+        var theme = id ? registry.get(id) : null;
+        if (!theme) {
+            var oldStyle = document.getElementById(STYLE_ID);
+            if (oldStyle) oldStyle.remove();
+            state.activeId = null;
+            state.mounted = false;
+            return;
         }
-        document.body.appendChild(root);
 
-        // Discreet 1-click toggle pill (cycles full -> calm -> off)
+        ensureStyle();
+        var prof = PROFILES[state.profile] || PROFILES.showcase;
+        var effMode = mode || "full";
+        state.activeId = theme.id;
+        state.mode = effMode;
+        state.mounted = true;
+
+        var container = document.createElement("div");
+        container.id = ROOT_ID;
+        container.className = "tp-season-root";
+        container.setAttribute("aria-hidden", "true");
+        container.dataset.season = theme.id;
+        container.dataset.mode = effMode;
+        container.dataset.profile = state.profile;
+
+        if (effMode !== "off") {
+            if (theme.particles && typeof theme.particles.render === "function") {
+                var count = Math.max(0, Math.round((theme.particles.count || 0) * prof.particleScale));
+                var frag = document.createDocumentFragment();
+                for (var i = 0; i < count; i++) {
+                    var node = theme.particles.render(i, prof);
+                    if (node) frag.appendChild(node);
+                }
+                container.appendChild(frag);
+            }
+            if (prof.flyover && theme.skyFlyover && typeof theme.skyFlyover.svg === "function") {
+                var fly = document.createElement("div");
+                fly.className = "tp-season-sleigh";
+                var dur = Math.round((theme.skyFlyover.durationSec || 18) * prof.flyoverDurationMul);
+                var del = theme.skyFlyover.delaySec != null ? theme.skyFlyover.delaySec : 2.5;
+                fly.style.animation = "tp-sleigh-glide " + dur + "s linear " + del + "s infinite";
+                fly.innerHTML = theme.skyFlyover.svg();
+                container.appendChild(fly);
+            }
+            if (theme.corner && typeof theme.corner.svg === "function") {
+                var corner = document.createElement("div");
+                corner.className = "tp-season-corner" + (theme.corner.className ? " " + theme.corner.className : "");
+                corner.innerHTML = theme.corner.svg();
+                container.appendChild(corner);
+            }
+        }
+        document.body.appendChild(container);
+
         var btn = document.createElement("button");
         btn.id = TOGGLE_ID;
         btn.type = "button";
         btn.className = "tp-season-toggle";
-        var modeLabel = mode === "full" ? "" : mode === "calm" ? "Calm" : "Off";
-        btn.textContent = SEASON_META[season].icon + (modeLabel ? " " + modeLabel : "");
-        btn.title = SEASON_META[season].labelEn + " atmosphere (" + mode.toUpperCase() + ") — click to switch Full / Calm / Off";
+        var lbl = effMode === "full" ? "" : effMode === "calm" ? "Calm" : "Off";
+        btn.textContent = (theme.icon || "✦") + (lbl ? " " + lbl : "");
+        btn.title = (theme.label || theme.id) + " (" + effMode.toUpperCase() + " · " + state.profile + ") — click to cycle Full / Calm / Off";
         btn.setAttribute("aria-label", btn.title);
         btn.addEventListener("click", function () {
-            var next = mode === "full" ? "calm" : mode === "calm" ? "off" : "full";
+            var next = effMode === "full" ? "calm" : effMode === "calm" ? "off" : "full";
             savePref(next);
-            render(season, next);
+            mount(theme.id, next);
         });
         document.body.appendChild(btn);
     }
 
-    function boot() {
-        var season = detectSeason();
-        if (!season) return;
-        render(season, getPref());
+    function register(plugin) {
+        if (!plugin || typeof plugin.id !== "string" || !plugin.id.trim()) {
+            throw new Error("[SeasonalKernel] Plugin requires a non-empty string id.");
+        }
+        var norm = Object.assign({
+            enabled: true,
+            priority: 10,
+            label: plugin.id,
+            icon: "✦",
+            schedules: {}
+        }, plugin, { id: normalizeAlias(plugin.id) });
+        registry.set(norm.id, norm);
+        return norm.id;
     }
 
-    window.SeasonalAtmosphere = {
-        getSeason: function () { return currentSeason; },
-        getMode: function () { return currentMode; },
+    function setEnabled(id, flag) {
+        var key = normalizeAlias(id);
+        var theme = registry.get(key);
+        if (!theme) return false;
+        theme.enabled = Boolean(flag);
+        if (hasDOM && state.mounted) {
+            mount(resolve(), getPref());
+        }
+        return true;
+    }
+
+    // -------------------------------------------------------------------------
+    // Built-in Reusable Theme Plugins (never deleted — just scheduled / toggled)
+    // -------------------------------------------------------------------------
+    register({
+        id: "christmas",
+        label: "Christmas",
+        icon: "🎄",
+        priority: 30,
+        enabled: true,
+        schedules: {
+            annualMMDD: [["12-18", "12-27"]]
+        },
+        particles: {
+            count: 22,
+            render: function (i, prof) {
+                var el = document.createElement("span");
+                var isStar = i % 3 === 0;
+                var sz = isStar ? (10 + (i % 3) * 3) : (4 + (i % 4) * 1.4);
+                var leftPct = ((i * 37.3 + (i % 5) * 11) % 98) + 1;
+                var delay = -((i * 1.9) % 14);
+                var sway = ((i % 2 === 0 ? 1 : -1) * (14 + (i % 4) * 9)) + "px";
+                el.className = "tp-season-flake " + (isStar ? "tp-season-snow-star" : "tp-season-snow-dot");
+                el.style.width = isStar ? "auto" : sz + "px";
+                el.style.height = isStar ? "auto" : sz + "px";
+                el.style.fontSize = isStar ? sz + "px" : "";
+                el.style.opacity = ((0.38 + (i % 4) * 0.14) * prof.opacityScale).toFixed(2);
+                el.style.left = leftPct.toFixed(1) + "%";
+                el.style.setProperty("--tp-sway", sway);
+                el.style.animation = "tp-fall " + (9.5 + (i % 5) * 2.2).toFixed(1) + "s linear " + delay.toFixed(1) + "s infinite";
+                if (isStar) el.textContent = i % 6 === 0 ? "❄" : "✦";
+                return el;
+            }
+        },
+        skyFlyover: {
+            durationSec: 20,
+            delaySec: 2.0,
+            svg: function () {
+                return '<svg viewBox="0 0 340 92" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+                    '<defs>' +
+                    '<linearGradient id="tpcDust" x1="0" y1="0" x2="1" y2="0">' +
+                    '<stop offset="0%" stop-color="#fef08a" stop-opacity="0"/>' +
+                    '<stop offset="55%" stop-color="#fbbf24" stop-opacity="0.35"/>' +
+                    '<stop offset="100%" stop-color="#fde047" stop-opacity="0.88"/>' +
+                    '</linearGradient>' +
+                    '<linearGradient id="tpcSleigh" x1="0" y1="0" x2="0" y2="1">' +
+                    '<stop offset="0%" stop-color="#991b1b"/>' +
+                    '<stop offset="100%" stop-color="#450a0a"/>' +
+                    '</linearGradient>' +
+                    '<linearGradient id="tpcDeer" x1="0" y1="0" x2="0" y2="1">' +
+                    '<stop offset="0%" stop-color="#b45309"/>' +
+                    '<stop offset="65%" stop-color="#78350f"/>' +
+                    '<stop offset="100%" stop-color="#451a03"/>' +
+                    '</linearGradient>' +
+                    '<linearGradient id="tpcGoldRail" x1="0" y1="0" x2="1" y2="0">' +
+                    '<stop offset="0%" stop-color="#d97706"/>' +
+                    '<stop offset="50%" stop-color="#fef08a"/>' +
+                    '<stop offset="100%" stop-color="#b45309"/>' +
+                    '</linearGradient>' +
+                    '<radialGradient id="tpcNoseGlow" cx="50%" cy="50%" r="50%">' +
+                    '<stop offset="0%" stop-color="#ff6b6b" stop-opacity="0.95"/>' +
+                    '<stop offset="45%" stop-color="#ef4444" stop-opacity="0.55"/>' +
+                    '<stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>' +
+                    '</radialGradient>' +
+                    '</defs>' +
+                    // Swirling stardust ribbon trailing behind sleigh
+                    '<path d="M4 69 C28 60, 44 74, 72 64 C84 60, 92 59, 98 60" stroke="url(#tpcDust)" stroke-width="2.6" fill="none" stroke-linecap="round"/>' +
+                    '<path d="M18 58 C40 52, 56 62, 82 54" stroke="url(#tpcDust)" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.7"/>' +
+                    '<g fill="#fde047">' +
+                    '<circle class="tp-season-light" cx="22" cy="61" r="1.4" style="animation-delay:0.1s"/>' +
+                    '<circle class="tp-season-light" cx="38" cy="70" r="1.1" style="animation-delay:0.6s"/>' +
+                    '<circle class="tp-season-light" cx="54" cy="57" r="1.6" style="animation-delay:0.3s"/>' +
+                    '<circle class="tp-season-light" cx="72" cy="67" r="1.2" style="animation-delay:0.9s"/>' +
+                    '<path class="tp-season-light" d="M62 50 l1 2.8 2.8 1 -2.8 1 -1 2.8 -1-2.8 -2.8-1 2.8-1z" style="animation-delay:0.4s"/>' +
+                    '<path class="tp-season-light" d="M32 51 l0.8 2 2 0.8 -2 0.8 -0.8 2 -0.8-2 -2-0.8 2-0.8z" style="animation-delay:1.1s"/>' +
+                    '</g>' +
+                    // Graceful sleigh & Santa
+                    '<g transform="translate(56,12)">' +
+                    // Gift sack overflowing behind Santa
+                    '<path d="M14 44 C10 35, 13 24, 21 21 C27 19, 34 22, 36 28 C38 35, 36 44, 30 46 Z" fill="#7c2d12"/>' +
+                    '<path d="M18 22 C16 17, 21 15, 25 18 C28 15, 33 17, 30 22 Z" fill="#b45309"/>' +
+                    // Tiny wrapped gift peek
+                    '<rect x="24" y="18" width="8" height="7" rx="1" transform="rotate(-14 28 21)" fill="#047857"/>' +
+                    '<line x1="28" y1="17" x2="28" y2="25" transform="rotate(-14 28 21)" stroke="#fde047" stroke-width="1"/>' +
+                    // Santa torso, arm waving reins, billowing hat & beard
+                    '<path d="M34 45 C32 34, 36 23, 44 23 C51 23, 55 31, 55 41 L55 46 Z" fill="#b91c1c"/>' +
+                    '<path d="M35 39 Q44 41 55 39" stroke="#f8fafc" stroke-width="2.4" fill="none" stroke-linecap="round"/>' +
+                    '<path d="M47 29 C53 27, 58 29, 63 32" stroke="#b91c1c" stroke-width="4.2" stroke-linecap="round" fill="none"/>' +
+                    '<circle cx="64" cy="32.5" r="2.2" fill="#f8fafc"/>' +
+                    '<circle cx="45" cy="18.5" r="4.6" fill="#fed7aa"/>' +
+                    '<path d="M41.5 20.5 C42 28, 49 28, 50.5 21 C47.5 22.5, 44 22.5, 41.5 20.5 Z" fill="#f8fafc"/>' +
+                    '<path d="M40 16 C40 9.5, 45.5 6.8, 50 9.2 C45.5 9.2, 41 11.2, 37.2 15.6 C35 18, 33 18.4, 31.2 17.4 L32 19.6 C35.5 20.5, 39 18.8, 41 17 L49.8 16.5 Z" fill="#b91c1c"/>' +
+                    '<ellipse cx="45" cy="16.2" rx="5.3" ry="1.9" fill="#f8fafc"/>' +
+                    '<circle cx="31" cy="18.4" r="2.2" fill="#f8fafc"/>' +
+                    // Sculpted Victorian sleigh body
+                    '<path d="M8 46 C4 39, 7 31, 14 31 C11 35, 13 41, 20 42 L48 42 C56 42, 61 36, 65 29 C69 29, 71 33, 68 39 C65 47, 57 52, 46 52 L19 52 C13 52, 10 49, 8 46 Z" fill="url(#tpcSleigh)"/>' +
+                    '<path d="M8 46 C4 39, 7 31, 14 31 C12 36, 15 41, 22 42 L48 42 C56 42, 61 36, 65 29" stroke="url(#tpcGoldRail)" stroke-width="1.8" fill="none" stroke-linecap="round"/>' +
+                    '<path d="M18 47 C30 50, 45 50, 58 45" stroke="#fde047" stroke-width="0.9" fill="none" opacity="0.65"/>' +
+                    // Curved sleigh runners + struts
+                    '<line x1="22" y1="51" x2="20" y2="59" stroke="url(#tpcGoldRail)" stroke-width="1.9"/>' +
+                    '<line x1="51" y1="51" x2="53" y2="58" stroke="url(#tpcGoldRail)" stroke-width="1.9"/>' +
+                    '<path d="M6 56 C4 60, 7 62, 13 62 L58 61 C66 61, 71 57, 73 51 C74 48, 71 47, 70 49 C69 53, 65 57, 58 58 L14 59 C9 59, 8 58, 9 56 Z" fill="url(#tpcGoldRail)"/>' +
+                    '</g>' +
+                    // Sweeping golden reins connecting sleigh to reindeer arc
+                    '<path d="M120 44 C144 48, 166 43, 194 35 C218 28, 240 24, 266 22 C282 20, 294 21, 304 20" stroke="#d97706" stroke-width="1.05" fill="none" opacity="0.8"/>' +
+                    '<path d="M121 46 C152 54, 184 48, 214 39 C238 31, 262 28, 286 25" stroke="#fbbf24" stroke-width="0.7" fill="none" opacity="0.55"/>' +
+                    // Helper leaping reindeer silhouette (4 in ascending formation: Donner, Blitzen, Dasher, Rudolph!)
+                    // Deer 1 (back-lower)
+                    '<g transform="translate(154,32) scale(0.86) rotate(-6)">' +
+                    '<path d="M5 20 C11 13, 21 13, 29 14.5 C31 12, 32.5 7, 34 4.5 C35.5 2.5, 39 3, 42 6.5 C43.5 8, 42.5 10, 40 10.2 L36.5 10.5 C35 16, 33 21.5, 27.5 23.5 C20 26, 12 25.5, 5 20 Z" fill="url(#tpcDeer)" stroke="#fbbf24" stroke-width="0.45" stroke-opacity="0.45"/>' +
+                    '<path d="M6.5 19 L2 15.5 L6.5 17.5 Z" fill="#92400e"/>' +
+                    '<path d="M10.5 22 L4.5 31.5 L1.5 30.5 M16.5 23.5 L13.5 32.5 M27 21.5 L33.5 28.5 L37.5 26.8 M29 19 L37.5 22" stroke="#78350f" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' +
+                    '<path d="M35.5 4 L33.5 -4 M34.5 0.5 L30.5 -1.5 M37 3.5 L40.5 -3 M38.5 0.5 L43.5 -1.2" stroke="#92400e" stroke-width="1.25" fill="none" stroke-linecap="round"/>' +
+                    '<path d="M29.5 14.5 L34.5 16.5" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/><circle cx="32.2" cy="15.8" r="1.3" fill="#fde047"/>' +
+                    '</g>' +
+                    // Deer 2 (mid-upper)
+                    '<g transform="translate(192,24) scale(0.9) rotate(-8)">' +
+                    '<path d="M5 20 C11 13, 21 13, 29 14.5 C31 12, 32.5 7, 34 4.5 C35.5 2.5, 39 3, 42 6.5 C43.5 8, 42.5 10, 40 10.2 L36.5 10.5 C35 16, 33 21.5, 27.5 23.5 C20 26, 12 25.5, 5 20 Z" fill="url(#tpcDeer)" stroke="#fbbf24" stroke-width="0.45" stroke-opacity="0.45"/>' +
+                    '<path d="M6.5 19 L2 15.5 L6.5 17.5 Z" fill="#92400e"/>' +
+                    '<path d="M10.5 22 L4.5 31.5 L1.5 30.5 M16.5 23.5 L13.5 32.5 M27 21.5 L33.5 28.5 L37.5 26.8 M29 19 L37.5 22" stroke="#78350f" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' +
+                    '<path d="M35.5 4 L33.5 -4 M34.5 0.5 L30.5 -1.5 M37 3.5 L40.5 -3 M38.5 0.5 L43.5 -1.2" stroke="#92400e" stroke-width="1.25" fill="none" stroke-linecap="round"/>' +
+                    '<path d="M29.5 14.5 L34.5 16.5" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/><circle cx="32.2" cy="15.8" r="1.3" fill="#fde047"/>' +
+                    '</g>' +
+                    // Deer 3 (forward-lower)
+                    '<g transform="translate(232,19) scale(0.94) rotate(-7)">' +
+                    '<path d="M5 20 C11 13, 21 13, 29 14.5 C31 12, 32.5 7, 34 4.5 C35.5 2.5, 39 3, 42 6.5 C43.5 8, 42.5 10, 40 10.2 L36.5 10.5 C35 16, 33 21.5, 27.5 23.5 C20 26, 12 25.5, 5 20 Z" fill="url(#tpcDeer)" stroke="#fbbf24" stroke-width="0.45" stroke-opacity="0.45"/>' +
+                    '<path d="M6.5 19 L2 15.5 L6.5 17.5 Z" fill="#92400e"/>' +
+                    '<path d="M10.5 22 L4.5 31.5 L1.5 30.5 M16.5 23.5 L13.5 32.5 M27 21.5 L33.5 28.5 L37.5 26.8 M29 19 L37.5 22" stroke="#78350f" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' +
+                    '<path d="M35.5 4 L33.5 -4 M34.5 0.5 L30.5 -1.5 M37 3.5 L40.5 -3 M38.5 0.5 L43.5 -1.2" stroke="#92400e" stroke-width="1.25" fill="none" stroke-linecap="round"/>' +
+                    '<path d="M29.5 14.5 L34.5 16.5" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/><circle cx="32.2" cy="15.8" r="1.3" fill="#fde047"/>' +
+                    '</g>' +
+                    // Deer 4 (Lead — Rudolph with radiant nose & golden bell!)
+                    '<g transform="translate(274,12) scale(1.0) rotate(-10)">' +
+                    '<path d="M5 20 C11 13, 21 13, 29 14.5 C31 12, 32.5 7, 34 4.5 C35.5 2.5, 39 3, 42.5 6.8 C44 8.2, 43 10.2, 40.2 10.4 L36.5 10.5 C35 16, 33 21.5, 27.5 23.5 C20 26, 12 25.5, 5 20 Z" fill="url(#tpcDeer)" stroke="#fbbf24" stroke-width="0.55" stroke-opacity="0.6"/>' +
+                    '<path d="M6.5 19 L2 15.5 L6.5 17.5 Z" fill="#92400e"/>' +
+                    '<path d="M10.5 22 L4 32 L1 30.8 M16.5 23.5 L13 33 M27 21.5 L34.5 29 L38.5 27.2 M29 19 L38.5 22.5" stroke="#78350f" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>' +
+                    '<path d="M35.5 4 L32.5 -5 M34 0 L29.5 -2 M37 3.5 L41.5 -3.5 M38.5 0 L44 -1.5" stroke="#92400e" stroke-width="1.3" fill="none" stroke-linecap="round"/>' +
+                    '<path d="M29.5 14.5 L34.5 16.5" stroke="#dc2626" stroke-width="2.1" stroke-linecap="round"/><circle cx="32.2" cy="15.8" r="1.4" fill="#fde047"/>' +
+                    '<circle cx="43.5" cy="8.2" r="6.8" fill="url(#tpcNoseGlow)"/>' +
+                    '<circle class="tp-season-light" cx="43.5" cy="8.2" r="2.3" fill="#ff3b30"/>' +
+                    '</g>' +
+                    '</svg>';
+            }
+        },
+        corner: {
+            className: "is-christmas",
+            svg: function () {
+                return '<svg viewBox="0 0 90 116" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+                    '<defs><linearGradient id="tpcPine1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#15803d"/><stop offset="100%" stop-color="#065f46"/></linearGradient>' +
+                    '<linearGradient id="tpcPine2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#16a34a"/><stop offset="100%" stop-color="#047857"/></linearGradient>' +
+                    '<linearGradient id="tpcGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#fef08a"/><stop offset="100%" stop-color="#d97706"/></linearGradient></defs>' +
+                    '<ellipse cx="45" cy="109" rx="22" ry="4" fill="#cbd5e1" opacity="0.55"/>' +
+                    '<rect x="39" y="92" width="12" height="17" rx="2" fill="#78350f"/>' +
+                    '<path d="M45 48 L12 94 Q45 99 78 94 Z" fill="url(#tpcPine1)"/>' +
+                    '<path d="M45 30 L17 70 Q45 75 73 70 Z" fill="url(#tpcPine2)"/>' +
+                    '<path d="M45 16 L24 46 Q45 50 66 46 Z" fill="url(#tpcPine1)"/>' +
+                    '<path d="M29 44 Q45 49 61 44" stroke="#e0f2fe" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.72"/>' +
+                    '<path d="M22 68 Q45 74 68 68" stroke="#e0f2fe" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.65"/>' +
+                    '<path d="M28 57 Q45 64 62 57" stroke="#fbbf24" stroke-width="1.3" fill="none" stroke-dasharray="2 2.5" opacity="0.9"/>' +
+                    '<path d="M20 82 Q45 90 70 82" stroke="#fbbf24" stroke-width="1.3" fill="none" stroke-dasharray="2 2.5" opacity="0.9"/>' +
+                    '<circle class="tp-season-light" cx="37" cy="36" r="2.7" fill="#fb7185" style="animation-delay:0.1s"/>' +
+                    '<circle class="tp-season-light" cx="53" cy="40" r="2.5" fill="#fde047" style="animation-delay:0.8s"/>' +
+                    '<circle class="tp-season-light" cx="31" cy="59" r="2.9" fill="#fef08a" style="animation-delay:0.4s"/>' +
+                    '<circle class="tp-season-light" cx="46" cy="61" r="2.8" fill="#ef4444" style="animation-delay:1.2s"/>' +
+                    '<circle class="tp-season-light" cx="60" cy="60" r="2.6" fill="#38bdf8" style="animation-delay:0.6s"/>' +
+                    '<circle class="tp-season-light" cx="25" cy="83" r="3" fill="#ef4444" style="animation-delay:0.9s"/>' +
+                    '<circle class="tp-season-light" cx="41" cy="86" r="2.9" fill="#fef08a" style="animation-delay:1.5s"/>' +
+                    '<circle class="tp-season-light" cx="57" cy="85" r="2.9" fill="#fb7185" style="animation-delay:0.2s"/>' +
+                    '<circle class="tp-season-light" cx="69" cy="83" r="2.4" fill="#38bdf8" style="animation-delay:1.1s"/>' +
+                    '<polygon class="tp-season-light" points="45,4 47.6,10.6 54.6,11.2 49.2,15.6 50.9,22.4 45,18.7 39.1,22.4 40.8,15.6 35.4,11.2 42.4,10.6" fill="url(#tpcGold)"/></svg>';
+            }
+        }
+    });
+
+    register({
+        id: "tet",
+        label: "Tết (Lunar New Year)",
+        icon: "🌸",
+        priority: 40,
+        enabled: true,
+        schedules: {
+            isoRanges: [
+                ["2026-02-05", "2026-02-26"],
+                ["2027-01-25", "2027-02-15"],
+                ["2028-01-15", "2028-02-05"],
+                ["2029-02-02", "2029-02-23"],
+                ["2030-01-22", "2030-02-12"]
+            ]
+        },
+        particles: {
+            count: 18,
+            render: function (i, prof) {
+                var el = document.createElement("span");
+                var leftPct = ((i * 37.3 + (i % 5) * 11) % 98) + 1;
+                var delay = -((i * 1.9) % 14);
+                var sway = ((i % 2 === 0 ? 1 : -1) * (16 + (i % 4) * 9)) + "px";
+                el.className = "tp-season-flake";
+                el.style.fontSize = (11 + (i % 3) * 3) + "px";
+                el.style.opacity = (0.78 * prof.opacityScale).toFixed(2);
+                el.style.left = leftPct.toFixed(1) + "%";
+                el.style.setProperty("--tp-sway", sway);
+                el.style.animation = "tp-fall " + (10 + (i % 5) * 2.4).toFixed(1) + "s linear " + delay.toFixed(1) + "s infinite";
+                el.textContent = i % 2 === 0 ? "🌸" : "🌼";
+                return el;
+            }
+        },
+        skyFlyover: {
+            durationSec: 22,
+            delaySec: 3,
+            svg: function () {
+                return '<svg viewBox="0 0 180 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+                    '<g transform="translate(80,10)"><ellipse cx="20" cy="20" rx="14" ry="18" fill="#f59e0b" opacity="0.85"/>' +
+                    '<ellipse cx="20" cy="24" rx="7" ry="9" fill="#fef08a" opacity="0.9"/>' +
+                    '<rect x="14" y="36" width="12" height="3" rx="1" fill="#92400e"/></g></svg>';
+            }
+        },
+        corner: {
+            className: "is-tet",
+            svg: function () {
+                return '<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+                    '<line x1="60" y1="0" x2="60" y2="20" stroke="#b45309" stroke-width="1.6"/>' +
+                    '<rect x="44" y="20" width="32" height="5" rx="2" fill="#d97706"/>' +
+                    '<ellipse cx="60" cy="44" rx="22" ry="20" fill="#dc2626" stroke="#f59e0b" stroke-width="1.8"/>' +
+                    '<ellipse cx="60" cy="44" rx="11" ry="20" fill="none" stroke="#fbbf24" stroke-width="1.1" opacity="0.8"/>' +
+                    '<rect x="46" y="63" width="28" height="5" rx="2" fill="#d97706"/>' +
+                    '<path d="M60 68 L60 88 M56 68 L54 84 M64 68 L66 84" stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round"/>' +
+                    '<text x="60" y="49" text-anchor="middle" fill="#fef08a" font-size="13" font-weight="bold" font-family="serif">福</text>' +
+                    '<circle cx="24" cy="24" r="6" fill="#fda4af" opacity="0.9"/><circle cx="24" cy="24" r="2" fill="#fef08a"/>' +
+                    '<circle cx="34" cy="14" r="5" fill="#fb7185" opacity="0.85"/><circle cx="34" cy="14" r="1.6" fill="#fef08a"/>' +
+                    '<circle cx="18" cy="38" r="4.5" fill="#facc15" opacity="0.9"/><circle cx="18" cy="38" r="1.4" fill="#92400e"/></svg>';
+            }
+        }
+    });
+
+    register({
+        id: "mid_autumn",
+        label: "Mid-Autumn",
+        icon: "🏮",
+        priority: 20,
+        enabled: true,
+        schedules: {
+            isoRanges: [
+                ["2026-09-18", "2026-09-29"],
+                ["2027-09-08", "2027-09-19"],
+                ["2028-09-26", "2028-10-07"],
+                ["2029-09-15", "2029-09-26"],
+                ["2030-09-05", "2030-09-16"]
+            ]
+        },
+        particles: {
+            count: 12,
+            render: function (i, prof) {
+                var el = document.createElement("span");
+                var leftPct = ((i * 37.3 + (i % 5) * 11) % 98) + 1;
+                var delay = -((i * 2.1) % 14);
+                var sway = ((i % 2 === 0 ? 1 : -1) * (18 + (i % 4) * 8)) + "px";
+                el.className = "tp-season-flake";
+                el.style.fontSize = (14 + (i % 3) * 4) + "px";
+                el.style.opacity = (0.82 * prof.opacityScale).toFixed(2);
+                el.style.left = leftPct.toFixed(1) + "%";
+                el.style.setProperty("--tp-sway", sway);
+                el.style.animation = "tp-rise " + (14 + (i % 4) * 3).toFixed(1) + "s linear " + delay.toFixed(1) + "s infinite";
+                el.textContent = "🏮";
+                return el;
+            }
+        },
+        corner: {
+            className: "is-autumn",
+            svg: function () {
+                return '<svg viewBox="0 0 80 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+                    '<line x1="40" y1="0" x2="40" y2="20" stroke="#92400e" stroke-width="1.6"/>' +
+                    '<polygon class="tp-season-light" points="40,20 47,36 65,36 50,47 56,64 40,54 24,64 30,47 15,36 33,36" fill="#f59e0b" stroke="#b91c1c" stroke-width="2"/>' +
+                    '<circle cx="40" cy="43" r="6" fill="#fef08a" opacity="0.85"/>' +
+                    '<path d="M40 64 L40 84" stroke="#b91c1c" stroke-width="2" stroke-linecap="round"/></svg>';
+            }
+        }
+    });
+
+    // Public Kernel API
+    var api = {
+        version: "2.0.0",
+        register: register,
+        enable: function (id) { return setEnabled(id, true); },
+        disable: function (id) { return setEnabled(id, false); },
+        resolve: resolve,
+        preview: function (id, mode) {
+            if (!id || normalizeAlias(id) === "off" || normalizeAlias(id) === "none") return destroy();
+            var key = normalizeAlias(id);
+            if (!registry.has(key)) return false;
+            mount(key, mode || "full");
+            return true;
+        },
         setMode: function (mode) {
             if (mode !== "full" && mode !== "calm" && mode !== "off") return;
             savePref(mode);
-            render(currentSeason || detectSeason(), mode);
+            mount(state.activeId || resolve(), mode);
         },
-        preview: function (season, mode) {
-            if (!season || season === "off") return render(null, "off");
-            render(season, mode || "full");
-        }
+        setProfile: function (profile) {
+            if (!PROFILES[profile]) return false;
+            state.profile = profile;
+            if (state.mounted) mount(state.activeId, state.mode);
+            return true;
+        },
+        list: function () {
+            var out = [];
+            registry.forEach(function (t) {
+                out.push({ id: t.id, label: t.label, icon: t.icon, enabled: t.enabled, priority: t.priority });
+            });
+            return out;
+        },
+        status: function () {
+            return { version: "2.0.0", profile: state.profile, activeId: state.activeId, mode: state.mode, mounted: state.mounted, count: registry.size };
+        },
+        destroy: destroy
     };
 
-    if (document.readyState === "loading") {
-        document.addEventListener("DOMContentLoaded", boot, { once: true });
-    } else {
-        boot();
+    root.SeasonalAtmosphere = api;
+
+    function boot() {
+        state.profile = detectProfile();
+        var active = resolve();
+        if (!active) return; // Zero DOM, zero CSS, zero CPU off-season
+        mount(active, getPref());
     }
-})();
+
+    if (hasDOM) {
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", boot, { once: true });
+        } else {
+            boot();
+        }
+    }
+})(typeof window !== "undefined" ? window : globalThis);
