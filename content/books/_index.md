@@ -28,9 +28,9 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (3
 </section>
 
 <div class="vw-shelf-tabs" role="group" aria-label="Filter Vietnamese Waves shelves">
-<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 All Shelves (10)</button>
-<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (5)</button>
-<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Français &amp; Tiếng Việt (5)</button>
+<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 All Shelves (20)</button>
+<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (10)</button>
+<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Français &amp; Tiếng Việt (10)</button>
 </div>
 
 <div class="vw-visual-shelf" aria-label="Vietnamese Waves Visual Bookshelves">
@@ -38,7 +38,7 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (3
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇬🇧</span> Shelf English &amp; Tiếng Việt</strong>
-<span class="vw-shelf-count-pill">5 Collector Editions · Amazon.com &amp; 2027</span>
+<span class="vw-shelf-count-pill">5 Live &amp; Launching · 5 Coming Soon</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-en">Full specs &amp; audio demos ↓</a>
 </div>
@@ -65,13 +65,37 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (3
 </a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
+<p class="vw-shelf-sublabel">✨ Next on the Shelf · Coming Soon (2027)</p>
+<div class="vw-cover-ribbon">
+<a class="vw-cover-tile" href="#books-en-waitlist">
+<img src="/images/books/tet-stories-traditions.jpg" alt="Tết Stories and Traditions (Upcoming)" loading="lazy" />
+<span class="vw-cover-cap"><b>Tết Stories &amp; Traditions</b><em class="is-tet">🧧 Priority · Q1 2027</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-en-waitlist">
+<img src="/images/books/vietnamese-bedtime-stories.jpg" alt="Vietnamese Bedtime Stories for Bilingual Families (Upcoming)" loading="lazy" />
+<span class="vw-cover-cap"><b>Bedtime Stories</b><em class="is-soon">🌙 Coming Soon</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-en-waitlist">
+<img src="/images/books/vietnamese-multicultural-families.jpg" alt="Vietnamese for Multicultural Families (Upcoming)" loading="lazy" />
+<span class="vw-cover-cap"><b>Multicultural Families</b><em class="is-soon">🏡 Coming Soon</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-en-waitlist">
+<img src="/images/books/vietnamese-kitchen-stories.jpg" alt="Vietnamese Kitchen Stories (Upcoming)" loading="lazy" />
+<span class="vw-cover-cap"><b>Kitchen Stories</b><em class="is-soon">🍜 Coming Soon</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-en-waitlist">
+<img src="/images/books/vietnamese-animal-fables.jpg" alt="Vietnamese Animal Fables (Upcoming)" loading="lazy" />
+<span class="vw-cover-cap"><b>Animal Fables · 3–7y</b><em class="is-soon">🐸 Coming Soon</em></span>
+</a>
+</div>
+<div class="vw-shelf-ledge" aria-hidden="true"></div>
 </div>
 
 <div class="vw-shelf-tier vw-shelf-tier-fr" data-shelf-group="vw-fr">
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇫🇷</span> Shelf Français &amp; Tiếng Việt</strong>
-<span class="vw-shelf-count-pill">5 Éditions Amazon.fr · 3 Live &amp; 2027</span>
+<span class="vw-shelf-count-pill">3 Live · 2 Launching · 5 Coming Soon</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-fr">Éditions françaises ↓</a>
 </div>
@@ -95,6 +119,30 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (3
 <a class="vw-cover-tile" href="/fr/books/vietnamese-omnibus/">
 <img src="/images/books/vietnamese-folklore-omnibus-fr.jpg" alt="Trésor des Contes et Mythes du Vietnam Intégrale" />
 <span class="vw-cover-cap"><b>Intégrale · 96 Récits</b><em class="is-tet">🎁 Début 2027</em></span>
+</a>
+</div>
+<div class="vw-shelf-ledge" aria-hidden="true"></div>
+<p class="vw-shelf-sublabel">✨ Prochainement sur l'Étagère · 2027</p>
+<div class="vw-cover-ribbon">
+<a class="vw-cover-tile" href="#books-en-waitlist">
+<img src="/images/books/tet-stories-traditions-fr.jpg" alt="Contes et Traditions du Tết (À paraître)" loading="lazy" />
+<span class="vw-cover-cap"><b>Contes &amp; Traditions du Tết</b><em class="is-tet">🧧 Priorité · T1 2027</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-en-waitlist">
+<img src="/images/books/vietnamese-bedtime-stories-fr.jpg" alt="Contes du Soir du Vietnam (À paraître)" loading="lazy" />
+<span class="vw-cover-cap"><b>Contes du Soir</b><em class="is-soon">🌙 À paraître</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-en-waitlist">
+<img src="/images/books/vietnamese-multicultural-families-fr.jpg" alt="Vietnamien pour Familles Multiculturelles (À paraître)" loading="lazy" />
+<span class="vw-cover-cap"><b>Familles Multiculturelles</b><em class="is-soon">🏡 À paraître</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-en-waitlist">
+<img src="/images/books/vietnamese-kitchen-stories-fr.jpg" alt="Histoires de Cuisine Vietnamienne (À paraître)" loading="lazy" />
+<span class="vw-cover-cap"><b>Cuisine Vietnamienne</b><em class="is-soon">🍜 À paraître</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-en-waitlist">
+<img src="/images/books/vietnamese-animal-fables-fr.jpg" alt="Fables d'Animaux du Vietnam (À paraître)" loading="lazy" />
+<span class="vw-cover-cap"><b>Fables d’Animaux · 3–7 ans</b><em class="is-soon">🐸 À paraître</em></span>
 </a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
@@ -471,9 +519,9 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </section>
 
 <div class="vw-shelf-tabs" role="group" aria-label="Filtrer par collection">
-<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Toutes les Étagères (10)</button>
-<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Français &amp; Tiếng Việt (5)</button>
-<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (5)</button>
+<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Toutes les Étagères (20)</button>
+<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Français &amp; Tiếng Việt (10)</button>
+<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 English &amp; Tiếng Việt (10)</button>
 </div>
 
 <div class="vw-visual-shelf" aria-label="Aperçu visuel Vietnamese Waves">
@@ -481,7 +529,7 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇫🇷</span> Étagère Français &amp; Tiếng Việt</strong>
-<span class="vw-shelf-count-pill">5 Éditions Amazon.fr · 3 Live &amp; 2027</span>
+<span class="vw-shelf-count-pill">3 Live · 2 Bientôt · 5 À Paraître</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-fr-panel">Fiches détaillées FR+VI ↓</a>
 </div>
@@ -508,13 +556,37 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 </a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
+<p class="vw-shelf-sublabel">✨ Prochainement sur l'Étagère · 2027</p>
+<div class="vw-cover-ribbon">
+<a class="vw-cover-tile" href="#books-fr-waitlist">
+<img src="/images/books/tet-stories-traditions-fr.jpg" alt="Contes et Traditions du Tết (À paraître)" loading="lazy" />
+<span class="vw-cover-cap"><b>Contes &amp; Traditions du Tết</b><em class="is-tet">🧧 Priorité · T1 2027</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-fr-waitlist">
+<img src="/images/books/vietnamese-bedtime-stories-fr.jpg" alt="Contes du Soir du Vietnam (À paraître)" loading="lazy" />
+<span class="vw-cover-cap"><b>Contes du Soir</b><em class="is-soon">🌙 À paraître</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-fr-waitlist">
+<img src="/images/books/vietnamese-multicultural-families-fr.jpg" alt="Vietnamien pour Familles Multiculturelles (À paraître)" loading="lazy" />
+<span class="vw-cover-cap"><b>Familles Multiculturelles</b><em class="is-soon">🏡 À paraître</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-fr-waitlist">
+<img src="/images/books/vietnamese-kitchen-stories-fr.jpg" alt="Histoires de Cuisine Vietnamienne (À paraître)" loading="lazy" />
+<span class="vw-cover-cap"><b>Cuisine Vietnamienne</b><em class="is-soon">🍜 À paraître</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-fr-waitlist">
+<img src="/images/books/vietnamese-animal-fables-fr.jpg" alt="Fables d'Animaux du Vietnam (À paraître)" loading="lazy" />
+<span class="vw-cover-cap"><b>Fables d’Animaux · 3–7 ans</b><em class="is-soon">🐸 À paraître</em></span>
+</a>
+</div>
+<div class="vw-shelf-ledge" aria-hidden="true"></div>
 </div>
 
 <div class="vw-shelf-tier" data-shelf-group="vw-en">
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇬🇧</span> Étagère English &amp; Tiếng Việt</strong>
-<span class="vw-shelf-count-pill">5 Éditions Internationales · Amazon.com</span>
+<span class="vw-shelf-count-pill">5 Actuelles · 5 À Paraître</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-en-frpanel">Éditions anglaises ↓</a>
 </div>
@@ -538,6 +610,30 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <a class="vw-cover-tile" href="/books/vietnamese-omnibus/">
 <img src="/images/books/vietnamese-folklore-omnibus.jpg" alt="Omnibus Vol I & II" />
 <span class="vw-cover-cap"><b>Omnibus · 96 Récits</b><em class="is-tet">🎁 Début 2027</em></span>
+</a>
+</div>
+<div class="vw-shelf-ledge" aria-hidden="true"></div>
+<p class="vw-shelf-sublabel">✨ Prochainement · Éditions EN+VI 2027</p>
+<div class="vw-cover-ribbon">
+<a class="vw-cover-tile" href="#books-fr-waitlist">
+<img src="/images/books/tet-stories-traditions.jpg" alt="Tết Stories and Traditions" loading="lazy" />
+<span class="vw-cover-cap"><b>Tết Stories &amp; Traditions</b><em class="is-tet">🧧 Priorité · T1 2027</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-fr-waitlist">
+<img src="/images/books/vietnamese-bedtime-stories.jpg" alt="Vietnamese Bedtime Stories" loading="lazy" />
+<span class="vw-cover-cap"><b>Bedtime Stories</b><em class="is-soon">🌙 À paraître</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-fr-waitlist">
+<img src="/images/books/vietnamese-multicultural-families.jpg" alt="Vietnamese for Multicultural Families" loading="lazy" />
+<span class="vw-cover-cap"><b>Multicultural Families</b><em class="is-soon">🏡 À paraître</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-fr-waitlist">
+<img src="/images/books/vietnamese-kitchen-stories.jpg" alt="Vietnamese Kitchen Stories" loading="lazy" />
+<span class="vw-cover-cap"><b>Kitchen Stories</b><em class="is-soon">🍜 À paraître</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-fr-waitlist">
+<img src="/images/books/vietnamese-animal-fables.jpg" alt="Vietnamese Animal Fables" loading="lazy" />
+<span class="vw-cover-cap"><b>Animal Fables · 3–7 ans</b><em class="is-soon">🐸 À paraître</em></span>
 </a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
@@ -893,9 +989,9 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (3 �
 </section>
 
 <div class="vw-shelf-tabs" role="group" aria-label="Lọc theo kệ sách">
-<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Tất Cả Kệ Sách (10)</button>
-<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 Bộ Anh–Việt (5)</button>
-<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Bộ Pháp–Việt (5)</button>
+<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 Tất Cả Kệ Sách (20)</button>
+<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-en" aria-pressed="false">🇬🇧 Bộ Anh–Việt (10)</button>
+<button type="button" class="vw-shelf-tab" data-shelf-filter="vw-fr" aria-pressed="false">🇫🇷 Bộ Pháp–Việt (10)</button>
 </div>
 
 <div class="vw-visual-shelf" aria-label="Hai kệ sách Vietnamese Waves">
@@ -903,7 +999,7 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (3 �
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇬🇧</span> Kệ Song Ngữ Anh–Việt (EN+VI)</strong>
-<span class="vw-shelf-count-pill">5 Ấn Bản Sưu Tầm · Amazon.com &amp; 2027</span>
+<span class="vw-shelf-count-pill">5 Hiện Hành · 5 Sắp Ra Mắt</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-vi-en">Xem mô tả &amp; nghe thử ↓</a>
 </div>
@@ -930,13 +1026,37 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (3 �
 </a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
+<p class="vw-shelf-sublabel">✨ Sắp Lên Kệ · Ưu Tiên 2027</p>
+<div class="vw-cover-ribbon">
+<a class="vw-cover-tile" href="#books-vi-waitlist">
+<img src="/images/books/tet-stories-traditions.jpg" alt="Tết Stories and Traditions" loading="lazy" />
+<span class="vw-cover-cap"><b>Tết &amp; Phong Tục</b><em class="is-tet">🧧 Ưu tiên · Q1 2027</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-vi-waitlist">
+<img src="/images/books/vietnamese-bedtime-stories.jpg" alt="Vietnamese Bedtime Stories" loading="lazy" />
+<span class="vw-cover-cap"><b>Truyện Kể Trước Giờ Ngủ</b><em class="is-soon">🌙 Sắp ra mắt</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-vi-waitlist">
+<img src="/images/books/vietnamese-multicultural-families.jpg" alt="Vietnamese for Multicultural Families" loading="lazy" />
+<span class="vw-cover-cap"><b>Gia Đình Đa Văn Hóa</b><em class="is-soon">🏡 Sắp ra mắt</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-vi-waitlist">
+<img src="/images/books/vietnamese-kitchen-stories.jpg" alt="Vietnamese Kitchen Stories" loading="lazy" />
+<span class="vw-cover-cap"><b>Ẩm Thực Việt Nam</b><em class="is-soon">🍜 Sắp ra mắt</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-vi-waitlist">
+<img src="/images/books/vietnamese-animal-fables.jpg" alt="Vietnamese Animal Fables" loading="lazy" />
+<span class="vw-cover-cap"><b>Ngụ Ngôn Loài Vật · 3–7t</b><em class="is-soon">🐸 Sắp ra mắt</em></span>
+</a>
+</div>
+<div class="vw-shelf-ledge" aria-hidden="true"></div>
 </div>
 
 <div class="vw-shelf-tier vw-shelf-tier-fr" data-shelf-group="vw-fr">
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🇫🇷</span> Kệ Song Ngữ Pháp–Việt (FR+VI)</strong>
-<span class="vw-shelf-count-pill">5 Ấn Bản Amazon.fr · Giáng Sinh &amp; 2027</span>
+<span class="vw-shelf-count-pill">3 Live · 2 Phát Hành · 5 Sắp Ra Mắt</span>
 </div>
 <a class="vw-shelf-jump" href="#vietnamese-waves-vi-fr">Xem bộ Pháp–Việt ↓</a>
 </div>
@@ -960,6 +1080,30 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (3 �
 <a class="vw-cover-tile" href="/fr/books/vietnamese-omnibus/">
 <img src="/images/books/vietnamese-folklore-omnibus-fr.jpg" alt="Tuyển Tập Omnibus Pháp-Việt" />
 <span class="vw-cover-cap"><b>Omnibus · Pháp–Việt</b><em class="is-tet">🎁 Đầu 2027</em></span>
+</a>
+</div>
+<div class="vw-shelf-ledge" aria-hidden="true"></div>
+<p class="vw-shelf-sublabel">✨ Sắp Lên Kệ Pháp–Việt · 2027</p>
+<div class="vw-cover-ribbon">
+<a class="vw-cover-tile" href="#books-vi-waitlist">
+<img src="/images/books/tet-stories-traditions-fr.jpg" alt="Contes et Traditions du Tết" loading="lazy" />
+<span class="vw-cover-cap"><b>Tết &amp; Phong Tục (FR)</b><em class="is-tet">🧧 Ưu tiên · Q1 2027</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-vi-waitlist">
+<img src="/images/books/vietnamese-bedtime-stories-fr.jpg" alt="Contes du Soir du Vietnam" loading="lazy" />
+<span class="vw-cover-cap"><b>Contes du Soir (FR)</b><em class="is-soon">🌙 Sắp ra mắt</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-vi-waitlist">
+<img src="/images/books/vietnamese-multicultural-families-fr.jpg" alt="Vietnamien pour Familles Multiculturelles" loading="lazy" />
+<span class="vw-cover-cap"><b>Gia Đình Đa Văn Hóa (FR)</b><em class="is-soon">🏡 Sắp ra mắt</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-vi-waitlist">
+<img src="/images/books/vietnamese-kitchen-stories-fr.jpg" alt="Histoires de Cuisine Vietnamienne" loading="lazy" />
+<span class="vw-cover-cap"><b>Ẩm Thực Việt (FR)</b><em class="is-soon">🍜 Sắp ra mắt</em></span>
+</a>
+<a class="vw-cover-tile" href="#books-vi-waitlist">
+<img src="/images/books/vietnamese-animal-fables-fr.jpg" alt="Fables d'Animaux du Vietnam" loading="lazy" />
+<span class="vw-cover-cap"><b>Ngụ Ngôn Loài Vật (FR)</b><em class="is-soon">🐸 Sắp ra mắt</em></span>
 </a>
 </div>
 <div class="vw-shelf-ledge" aria-hidden="true"></div>

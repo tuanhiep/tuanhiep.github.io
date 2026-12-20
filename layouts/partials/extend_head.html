@@ -705,6 +705,36 @@
         border-color: rgba(158, 42, 43, 0.35);
     }
 
+    .vw-cover-cap em.is-soon {
+        color: #1e40af;
+        background: rgba(37, 99, 235, 0.09);
+        border-color: rgba(37, 99, 235, 0.30);
+    }
+
+    .vw-shelf-sublabel {
+        display: flex;
+        align-items: center;
+        gap: 0.45rem;
+        margin: 0.85rem 0 0.55rem;
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--secondary);
+    }
+
+    .vw-shelf-sublabel::after {
+        content: "";
+        flex: 1;
+        height: 1px;
+        background: var(--border);
+    }
+
+    :root[data-theme="dark"] .vw-cover-cap em.is-soon {
+        color: #93c5fd;
+        background: rgba(59, 130, 246, 0.18);
+    }
+
     :root[data-theme="dark"] .vw-cover-cap em.is-live {
         color: #6ee7b7;
         background: rgba(16, 185, 129, 0.18);
