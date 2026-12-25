@@ -2107,6 +2107,36 @@
         margin-bottom: 0.15rem;
     }
 
+    .sdb-diagram-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.15rem;
+        margin: 1.1rem 0 0;
+    }
+
+    .sdb-diagram-grid .book-gallery-card a {
+        display: block;
+        background: #ffffff;
+        padding: 0.7rem;
+        border-bottom: 1px solid var(--border);
+        box-shadow: none !important;
+    }
+
+    .sdb-diagram-grid .book-gallery-card img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: auto;
+        object-fit: contain;
+        display: block;
+        margin: 0 auto !important;
+    }
+
+    @media (max-width: 720px) {
+        .sdb-diagram-grid {
+            grid-template-columns: minmax(0, 1fr);
+        }
+    }
+
     .book-video-wrap {
         position: relative;
         width: 100%;

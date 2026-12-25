@@ -39,7 +39,7 @@ faqItems:
 <p class="about-kicker"><span aria-hidden="true">🏛️</span> Technocrat Press · First Edition Monograph</p>
 <h1>System Design Battlegrounds</h1>
 <p class="about-lede">The Staff+ Architect's Playbook for High-Throughput Distributed Engines. Ten adversarial <strong>Socratic Battles</strong> dissecting ultra-low latency order books, double-entry payment ledgers, flash-sale admission control, lock-free PostgreSQL queues, spatial dispatch, WebSocket meshes, and LLM serving backpressure—plus three production field appendices.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">10 Battlegrounds + 3 Field Appendices · 13 Vector Diagrams · 6 × 9" Paperback ($39.99) &amp; Kindle ($24.99) · <strong>Edition Ready · KDP Launch Pending</strong></p>
+<p class="book-specs" style="margin-top: 0.75rem;">10 Battlegrounds + 3 Field Appendices · 13 Vector Diagrams · 6 × 9" Paperback ($39.99) &amp; Kindle ($24.99) · <strong>Coming Soon · Amazon KDP</strong></p>
 <div class="about-actions" aria-label="Book Actions">
 <a href="#tp-notify" class="book-cta-primary">🔔 Get Amazon Release Alert</a>
 <a href="/posts/system-design/">⚡ Read Free System Design Essays</a>
@@ -90,22 +90,22 @@ faqItems:
 
 <section class="about-section">
 <h2><span aria-hidden="true">📐</span> Sample Architecture Diagrams from the Edition</h2>
-<p class="books-intro">Deterministic vector diagrams embedded inside the 6 × 9" print edition and Kindle EPUB 3—zero AI-garbled text.</p>
-<div class="book-gallery-grid">
+<p class="books-intro">Deterministic vector diagrams embedded inside the 6 × 9" print edition and Kindle EPUB 3 — zero cropped labels, click any diagram to inspect full resolution.</p>
+<div class="sdb-diagram-grid">
 <figure class="book-gallery-card">
-<img src="/images/books/previews/sdb-order-book.png" alt="Composite order book supporting O(1) cancellation" loading="lazy" />
+<a href="/images/books/previews/sdb-order-book.png" target="_blank" rel="noopener noreferrer"><img src="/images/books/previews/sdb-order-book.png" alt="Composite order book supporting O(1) cancellation" loading="lazy" /></a>
 <figcaption><strong>Figure 1.1 · Order Book</strong>Price-level tree + doubly linked FIFO queue + O(1) hash map index.</figcaption>
 </figure>
 <figure class="book-gallery-card">
-<img src="/images/books/previews/sdb-payment-ledger.png" alt="Global payment gateway idempotency and double-entry ledger" loading="lazy" />
+<a href="/images/books/previews/sdb-payment-ledger.png" target="_blank" rel="noopener noreferrer"><img src="/images/books/previews/sdb-payment-ledger.png" alt="Global payment gateway idempotency and double-entry ledger" loading="lazy" /></a>
 <figcaption><strong>Figure 3.1 · Payment Ledger</strong>Validate-Lock-Commit idempotency and immutable zero-sum legs.</figcaption>
 </figure>
 <figure class="book-gallery-card">
-<img src="/images/books/previews/sdb-skip-locked.png" alt="PostgreSQL SKIP LOCKED lock-free queue pattern" loading="lazy" />
+<a href="/images/books/previews/sdb-skip-locked.png" target="_blank" rel="noopener noreferrer"><img src="/images/books/previews/sdb-skip-locked.png" alt="PostgreSQL SKIP LOCKED lock-free queue pattern" loading="lazy" /></a>
 <figcaption><strong>Figure 5.1 · Lock-Free Queue</strong>Defeating row-lock serialization and 20 ms pool exhaustion.</figcaption>
 </figure>
 <figure class="book-gallery-card">
-<img src="/images/books/previews/sdb-llm-backpressure.png" alt="High-throughput LLM serving with continuous batching and backpressure" loading="lazy" />
+<a href="/images/books/previews/sdb-llm-backpressure.png" target="_blank" rel="noopener noreferrer"><img src="/images/books/previews/sdb-llm-backpressure.png" alt="High-throughput LLM serving with continuous batching and backpressure" loading="lazy" /></a>
 <figcaption><strong>Figure 9.1 · LLM Serving</strong>PagedAttention, continuous batching, and active SSE cancellation.</figcaption>
 </figure>
 </div>

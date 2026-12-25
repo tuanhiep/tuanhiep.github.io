@@ -18,7 +18,7 @@ images:
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ · Interactive Audio-Visual Editions</p>
 <h1>Books Shelf</h1>
 <p class="about-lede">
-Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (<strong>all 5 editions live on Amazon.com</strong>, Vol. 1–2 #1 Best Sellers) and <strong>French &amp; Vietnamese</strong> (<strong>all 3 launch editions live in Kindle &amp; Paperback on Amazon.fr</strong>) — with private QR codes unlocking synced 4-voice audio, interactive Atlases, and 3 family games.
+Three curated shelves — <strong>Technocrat Press</strong> (forthcoming Staff+ engineering, political economy &amp; sovereign AI monographs), <strong>English &amp; Vietnamese</strong> (<strong>all 5 editions live on Amazon.com</strong>, Vol. 1–2 #1 Best Sellers), and <strong>French &amp; Vietnamese</strong> (<strong>all 3 launch editions live on Amazon.fr</strong>) — backed by synced 4-voice audio, interactive Atlases, and 3 family games.
 </p>
 <div class="about-actions" aria-label="Shelf Quick Links">
 <a href="/demo/" class="book-cta-primary">🎧 Try 32 Free Audio, Atlas &amp; Gamify Previews</a>
@@ -39,25 +39,25 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (<
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🏛️</span> Shelf Technocrat Press — Engineering, Economics &amp; Strategy</strong>
-<span class="vw-shelf-count-pill">1 Ready (KDP Pending) · 3 Forthcoming</span>
+<span class="vw-shelf-count-pill">4 Forthcoming · Amazon KDP</span>
 </div>
-<a class="vw-shelf-jump" href="#technocrat-press-en">Monograph specs &amp; essays ↓</a>
+<a class="vw-shelf-jump" href="#technocrat-press-en">Full specs &amp; free essays ↓</a>
 </div>
 <div class="vw-cover-ribbon">
 <a class="vw-cover-tile" href="/books/system-design-battlegrounds/">
 <img src="/images/books/system-design-battlegrounds.jpg" alt="System Design Battlegrounds by Tuan-Hiep TRAN" />
-<span class="vw-cover-cap"><b>System Design Battlegrounds</b><em class="is-live">🟢 Ready · $39.99 / $24.99</em></span>
+<span class="vw-cover-cap"><b>System Design Battlegrounds</b><em class="is-soon">⏳ Coming Soon</em></span>
 </a>
-<a class="vw-cover-tile" href="/posts/principal-craft/">
-<div class="tp-upcoming-cover"><span class="tp-k">TECHNOCRAT · L7</span><strong class="tp-t">L7 Systems Architecture</strong><span class="tp-a">NEXT · 2027</span></div>
+<a class="vw-cover-tile" href="#technocrat-press-en">
+<img src="/images/books/l7-systems-architecture.jpg" alt="L7 Systems Architecture by Tuan-Hiep TRAN" />
 <span class="vw-cover-cap"><b>L7 Systems Architecture</b><em class="is-soon">🛠️ In Development</em></span>
 </a>
 <a class="vw-cover-tile" href="#technocrat-press-en">
-<div class="tp-upcoming-cover"><span class="tp-k">POLITICAL ECONOMY</span><strong class="tp-t">Vietnam Decoded: Economy &amp; Capital</strong><span class="tp-a">FOR INVESTORS · 2027</span></div>
+<img src="/images/books/vietnam-decoded.jpg" alt="Vietnam Decoded by Tuan-Hiep TRAN" />
 <span class="vw-cover-cap"><b>Vietnam Decoded</b><em class="is-soon">🌏 Next After SD</em></span>
 </a>
-<a class="vw-cover-tile" href="/posts/sovereignty-gov/">
-<div class="tp-upcoming-cover"><span class="tp-k">GEM DBA TRACK</span><strong class="tp-t">Sovereign Cloud &amp; AI Governance</strong><span class="tp-a">DORA · PDPL 91</span></div>
+<a class="vw-cover-tile" href="#technocrat-press-en">
+<img src="/images/books/sovereign-cloud-governance.jpg" alt="Sovereign Cloud and AI Governance by Tuan-Hiep TRAN" />
 <span class="vw-cover-cap"><b>Sovereign Cloud &amp; AI</b><em class="is-soon">🎓 Research Track</em></span>
 </a>
 </div>
@@ -497,51 +497,90 @@ French-Vietnamese collector adaptation of Volume 3 scheduled to launch <strong>t
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🏛️</span> Technocrat Press — Engineering, Political Economy &amp; Sovereign AI</h2>
-<p class="books-drawer-sub">High-rigor technical monographs and institutional analyses published non-exclusively on Amazon KDP. Read foundational essays live across this site before buying.</p>
+<p class="books-drawer-sub">High-rigor technical monographs and institutional analyses planned for non-exclusive Amazon KDP release. Explore foundational essays live across this site while each edition ships.</p>
 </div>
 <span class="books-drawer-pill"><span class="is-closed-label">4 Titles · Expand ▾</span><span class="is-open-label">Collapse ▴</span></span>
 </summary>
 <div class="books-drawer-body">
-<div class="books-featured-grid" style="margin-bottom: 1.25rem;">
+<div class="books-featured-grid">
 <article class="book-card">
 <div class="book-cover-wrap">
 <img src="/images/books/system-design-battlegrounds.jpg" alt="Front cover of System Design Battlegrounds" class="book-cover" />
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-live">🟢 Edition Ready · KDP Launch Pending</span>
+<span class="book-badge">⏳ Coming Soon · Amazon KDP</span>
 <span class="book-lang-tag">🇬🇧 English · Non-Exclusive</span>
 </div>
 <h3>System Design Battlegrounds</h3>
 <p class="book-subtitle">The Staff+ Architect's Playbook for High-Throughput Distributed Engines</p>
-<p class="book-specs">10 Battlegrounds + 3 Field Appendices · 13 Vector Diagrams · 6 × 9" Paperback <strong>$39.99</strong> · Kindle <strong>$24.99</strong></p>
+<p class="book-specs">10 Battlegrounds + 3 Field Appendices · 13 Vector Diagrams · Target: Paperback <strong>$39.99</strong> · Kindle <strong>$24.99</strong></p>
 <p class="book-desc">Adversarial Socratic deep dives across microsecond order books, double-entry payment ledgers, flash-sale Lua admission, lock-free PostgreSQL queues, Uber H3 dispatch, WebSocket meshes, LLM serving backpressure, and 3 AM failure autopsies.</p>
 <div class="book-links">
-<a href="/books/system-design-battlegrounds/" class="book-cta-primary">📖 Book Page &amp; Diagrams</a>
+<a href="/books/system-design-battlegrounds/" class="book-cta-primary">📖 Preview Page &amp; Diagrams</a>
 <a href="/posts/system-design/">⚡ Free System Design Essays</a>
 <a href="/principal/">🪞 Failure Autopsies</a>
 </div>
 </div>
 </article>
+
+<article class="book-card">
+<div class="book-cover-wrap">
+<img src="/images/books/l7-systems-architecture.jpg" alt="Front cover of L7 Systems Architecture" class="book-cover" loading="lazy" />
 </div>
-<div class="about-grid">
-<article>
-<span class="book-badge">In Development · 2027</span>
+<div class="book-details">
+<div class="book-badge-row">
+<span class="book-badge">🛠️ In Development · 2027</span>
+<span class="book-lang-tag">🇬🇧 English · Non-Exclusive</span>
+</div>
 <h3>L7 Systems Architecture</h3>
-<p><em>Deterministic Invariants, Backpressure &amp; High-Throughput Distributed Systems</em> (8 Chapters, EN). Distills bounded concurrency, hybrid reactive bridges, and production failure autopsies.</p>
-<p class="book-inline-links"><a href="/posts/principal-craft/">Read Production Engineering Articles →</a></p>
+<p class="book-subtitle">Deterministic Invariants, Backpressure &amp; High-Throughput Distributed Systems</p>
+<p class="book-specs">8 Treatise Chapters · Vector Topology Plates · Formal Verification &amp; Recovery DAGs</p>
+<p class="book-desc">Distills bounded concurrency, multi-region causal ordering, hybrid reactive bridges, transactional outboxes, and cell-based blast radius containment below 2%.</p>
+<div class="book-links">
+<a href="/posts/principal-craft/" class="book-cta-primary">🪞 Read Production Engineering</a>
+<a href="/books/system-design-battlegrounds/#tp-notify">🔔 Release Alert</a>
+</div>
+</div>
 </article>
-<article>
-<span class="book-badge">Next After SD · 2027</span>
-<h3>Vietnam Decoded: Economy &amp; Capital</h3>
-<p>An institutional, data-grounded guide to Vietnam's economic transformation, banking–real estate cycles, FDI, and semiconductor transition—written for foreign investors, expats, and overseas Vietnamese.</p>
-<p class="book-inline-links"><a href="/books/system-design-battlegrounds/#tp-notify">Join Technocrat Dispatch →</a></p>
+
+<article class="book-card">
+<div class="book-cover-wrap">
+<img src="/images/books/vietnam-decoded.jpg" alt="Front cover of Vietnam Decoded" class="book-cover" loading="lazy" />
+</div>
+<div class="book-details">
+<div class="book-badge-row">
+<span class="book-badge">🌏 Next After SD · 2027</span>
+<span class="book-lang-tag">🇬🇧 English · Global Readers</span>
+</div>
+<h3>Vietnam Decoded</h3>
+<p class="book-subtitle">Institutions, Capital Cycles &amp; Industrial Reality for Global Investors &amp; Diaspora</p>
+<p class="book-specs">Audited Open-Source Data · Macro Credit Cycles · FDI, SOEs &amp; Private Champions</p>
+<p class="book-desc">An objective, institutional guide to Vietnam's economic journey from Đổi Mới to Economy 2.0—banking–real estate cycles, supply-chain geopolitics, semiconductors, and practical investor reality.</p>
+<div class="book-links">
+<a href="/books/system-design-battlegrounds/#tp-notify" class="book-cta-primary">🔔 Join Release Waitlist</a>
+</div>
+</div>
 </article>
-<article>
-<span class="book-badge">GEM DBA Research Track · 2027</span>
+
+<article class="book-card">
+<div class="book-cover-wrap">
+<img src="/images/books/sovereign-cloud-governance.jpg" alt="Front cover of Sovereign Cloud and AI Governance" class="book-cover" loading="lazy" />
+</div>
+<div class="book-details">
+<div class="book-badge-row">
+<span class="book-badge">🎓 GEM DBA Track · 2027</span>
+<span class="book-lang-tag">🇬🇧 English · Executive Monograph</span>
+</div>
 <h3>Sovereign Cloud &amp; AI Governance</h3>
-<p><em>Technology Governance, Digital Sovereignty &amp; Cloud Exitability under EU DORA Art. 28, GDPR &amp; Vietnam PDPL 91</em>. Bridging institutional strategy, BIAN Core Banking, and auditable sovereign systems.</p>
-<p class="book-inline-links"><a href="/posts/sovereignty-gov/">Explore Sovereign Governance Articles →</a></p>
+<p class="book-subtitle">Digital Sovereignty, Cloud Exitability &amp; Cross-Border Compliance for Boards</p>
+<p class="book-specs">EU DORA Art. 28 · GDPR / Schrems II · Vietnam PDPL 91 · BIAN Core Banking</p>
+<p class="book-desc">Bridges institutional technology governance, cryptographic key isolation (BYOK/HYOK), and auditable sovereign AI systems built for C-Level and risk leadership.</p>
+<div class="book-links">
+<a href="/posts/sovereignty-gov/" class="book-cta-primary">⛩️ Sovereign Governance Essays</a>
+<a href="/sovera/">🛠️ Sovera Engine</a>
+</div>
+</div>
 </article>
 </div>
 </div>
@@ -584,25 +623,25 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🏛️</span> Étagère Technocrat Press — Ingénierie, Économie &amp; Stratégie</strong>
-<span class="vw-shelf-count-pill">1 Prêt (KDP) · 3 À Paraître</span>
+<span class="vw-shelf-count-pill">4 À Paraître · Amazon KDP</span>
 </div>
 <a class="vw-shelf-jump" href="#technocrat-press-fr-panel">Monographies &amp; essais ↓</a>
 </div>
 <div class="vw-cover-ribbon">
 <a class="vw-cover-tile" href="/books/system-design-battlegrounds/">
 <img src="/images/books/system-design-battlegrounds.jpg" alt="System Design Battlegrounds" />
-<span class="vw-cover-cap"><b>System Design Battlegrounds</b><em class="is-live">🟢 Prêt · EN</em></span>
+<span class="vw-cover-cap"><b>System Design Battlegrounds</b><em class="is-soon">⏳ Bientôt · EN</em></span>
 </a>
-<a class="vw-cover-tile" href="/posts/principal-craft/">
-<div class="tp-upcoming-cover"><span class="tp-k">TECHNOCRAT · L7</span><strong class="tp-t">L7 Systems Architecture</strong><span class="tp-a">2027</span></div>
+<a class="vw-cover-tile" href="#technocrat-press-fr-panel">
+<img src="/images/books/l7-systems-architecture.jpg" alt="L7 Systems Architecture" />
 <span class="vw-cover-cap"><b>L7 Systems Architecture</b><em class="is-soon">🛠️ À paraître</em></span>
 </a>
 <a class="vw-cover-tile" href="#technocrat-press-fr-panel">
-<div class="tp-upcoming-cover"><span class="tp-k">ÉCONOMIE POLITIQUE</span><strong class="tp-t">Vietnam Decoded: Economy &amp; Capital</strong><span class="tp-a">INVESTISSEURS · 2027</span></div>
+<img src="/images/books/vietnam-decoded.jpg" alt="Vietnam Decoded" />
 <span class="vw-cover-cap"><b>Vietnam Decoded</b><em class="is-soon">🌏 Suivant (2027)</em></span>
 </a>
-<a class="vw-cover-tile" href="/posts/sovereignty-gov/">
-<div class="tp-upcoming-cover"><span class="tp-k">PARCOURS GEM DBA</span><strong class="tp-t">Sovereign Cloud &amp; AI Governance</strong><span class="tp-a">DORA · RGPD</span></div>
+<a class="vw-cover-tile" href="#technocrat-press-fr-panel">
+<img src="/images/books/sovereign-cloud-governance.jpg" alt="Sovereign Cloud and AI Governance" />
 <span class="vw-cover-cap"><b>Sovereign Cloud &amp; AI</b><em class="is-soon">🎓 Recherche</em></span>
 </a>
 </div>
@@ -1023,49 +1062,77 @@ Adaptation franco-vietnamienne du Volume 3 prévue sur Amazon.fr <strong>ce dima
 <summary class="books-drawer-summary">
 <div class="books-drawer-heading">
 <h2><span aria-hidden="true">🏛️</span> Technocrat Press — Ingénierie, Économie &amp; IA Souveraine</h2>
-<p class="books-drawer-sub">Monographies techniques et analyses institutionnelles publiées hors exclusivité Amazon KDP.</p>
+<p class="books-drawer-sub">Monographies techniques et analyses institutionnelles prévues hors exclusivité Amazon KDP.</p>
 </div>
 <span class="books-drawer-pill"><span class="is-closed-label">4 Titres · Ouvrir ▾</span><span class="is-open-label">Réduire ▴</span></span>
 </summary>
 <div class="books-drawer-body">
-<div class="books-featured-grid" style="margin-bottom: 1.25rem;">
+<div class="books-featured-grid">
 <article class="book-card">
 <div class="book-cover-wrap">
 <img src="/images/books/system-design-battlegrounds.jpg" alt="Couverture System Design Battlegrounds" class="book-cover" />
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-live">🟢 Prêt · Lancement KDP imminent</span>
+<span class="book-badge">⏳ Bientôt · Amazon KDP</span>
 <span class="book-lang-tag">🇬🇧 English</span>
 </div>
 <h3>System Design Battlegrounds</h3>
 <p class="book-subtitle">The Staff+ Architect's Playbook for High-Throughput Distributed Engines</p>
-<p class="book-specs">10 architectures + 3 annexes · 13 schémas vectoriels · Broché $39.99 · Kindle $24.99</p>
+<p class="book-specs">10 architectures + 3 annexes · 13 schémas vectoriels · Cible : Broché $39.99 · Kindle $24.99</p>
 <div class="book-links">
-<a href="/books/system-design-battlegrounds/" class="book-cta-primary">📖 Fiche &amp; Schémas</a>
+<a href="/books/system-design-battlegrounds/" class="book-cta-primary">📖 Aperçu &amp; Schémas</a>
 <a href="/posts/system-design/">⚡ Essais System Design</a>
 </div>
 </div>
 </article>
+<article class="book-card">
+<div class="book-cover-wrap">
+<img src="/images/books/l7-systems-architecture.jpg" alt="Couverture L7 Systems Architecture" class="book-cover" loading="lazy" />
 </div>
-<div class="about-grid">
-<article>
-<span class="book-badge">En préparation · 2027</span>
+<div class="book-details">
+<div class="book-badge-row">
+<span class="book-badge">🛠️ En préparation · 2027</span>
+<span class="book-lang-tag">🇬🇧 English</span>
+</div>
 <h3>L7 Systems Architecture</h3>
-<p><em>Deterministic Invariants, Backpressure &amp; High-Throughput Distributed Systems</em> (8 chapitres, EN).</p>
-<p class="book-inline-links"><a href="/posts/principal-craft/">Lire Production Engineering →</a></p>
+<p class="book-subtitle">Deterministic Invariants, Backpressure &amp; High-Throughput Distributed Systems</p>
+<div class="book-links">
+<a href="/posts/principal-craft/" class="book-cta-primary">🪞 Lire Production Engineering</a>
+</div>
+</div>
 </article>
-<article>
-<span class="book-badge">Suivant · 2027</span>
-<h3>Vietnam Decoded: Economy &amp; Capital</h3>
-<p>Guide analytique de l'économie vietnamienne et de ses cycles pour investisseurs internationaux, expatriés et diaspora.</p>
-<p class="book-inline-links"><a href="/books/system-design-battlegrounds/#tp-notify">Recevoir l'alerte de parution →</a></p>
+<article class="book-card">
+<div class="book-cover-wrap">
+<img src="/images/books/vietnam-decoded.jpg" alt="Couverture Vietnam Decoded" class="book-cover" loading="lazy" />
+</div>
+<div class="book-details">
+<div class="book-badge-row">
+<span class="book-badge">🌏 Suivant · 2027</span>
+<span class="book-lang-tag">🇬🇧 English</span>
+</div>
+<h3>Vietnam Decoded</h3>
+<p class="book-subtitle">Guide analytique de l'économie vietnamienne pour investisseurs internationaux et diaspora.</p>
+<div class="book-links">
+<a href="/books/system-design-battlegrounds/#tp-notify" class="book-cta-primary">🔔 Alerte de parution</a>
+</div>
+</div>
 </article>
-<article>
-<span class="book-badge">Parcours Recherche GEM DBA · 2027</span>
+<article class="book-card">
+<div class="book-cover-wrap">
+<img src="/images/books/sovereign-cloud-governance.jpg" alt="Couverture Sovereign Cloud and AI Governance" class="book-cover" loading="lazy" />
+</div>
+<div class="book-details">
+<div class="book-badge-row">
+<span class="book-badge">🎓 GEM DBA · 2027</span>
+<span class="book-lang-tag">🇬🇧 English</span>
+</div>
 <h3>Sovereign Cloud &amp; AI Governance</h3>
-<p><em>Technology Governance, Digital Sovereignty &amp; Cloud Exitability (UE DORA Art. 28, RGPD &amp; PDPL 91)</em>.</p>
-<p class="book-inline-links"><a href="/posts/sovereignty-gov/">Explorer Sovereign Governance →</a></p>
+<p class="book-subtitle">Souveraineté numérique, réversibilité cloud (UE DORA, RGPD &amp; PDPL 91).</p>
+<div class="book-links">
+<a href="/posts/sovereignty-gov/" class="book-cta-primary">⛩️ Sovereign Governance</a>
+</div>
+</div>
 </article>
 </div>
 </div>
@@ -1107,25 +1174,25 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (<st
 <div class="vw-shelf-header">
 <div class="vw-shelf-header-title">
 <strong><span aria-hidden="true">🏛️</span> Kệ Technocrat Press — Kỹ Trị, Kinh Tế &amp; Chiến Lược</strong>
-<span class="vw-shelf-count-pill">1 Sẵn Sàng (KDP) · 3 Dự Kiến</span>
+<span class="vw-shelf-count-pill">4 Sắp Ra Mắt · Amazon KDP</span>
 </div>
 <a class="vw-shelf-jump" href="#technocrat-press-vi">Xem chuyên khảo &amp; bài viết ↓</a>
 </div>
 <div class="vw-cover-ribbon">
 <a class="vw-cover-tile" href="/books/system-design-battlegrounds/">
 <img src="/images/books/system-design-battlegrounds.jpg" alt="System Design Battlegrounds" />
-<span class="vw-cover-cap"><b>System Design Battlegrounds</b><em class="is-live">🟢 Sẵn sàng · $39.99</em></span>
+<span class="vw-cover-cap"><b>System Design Battlegrounds</b><em class="is-soon">⏳ Sắp ra mắt</em></span>
 </a>
-<a class="vw-cover-tile" href="/posts/principal-craft/">
-<div class="tp-upcoming-cover"><span class="tp-k">TECHNOCRAT · L7</span><strong class="tp-t">L7 Systems Architecture</strong><span class="tp-a">2027</span></div>
+<a class="vw-cover-tile" href="#technocrat-press-vi">
+<img src="/images/books/l7-systems-architecture.jpg" alt="L7 Systems Architecture" />
 <span class="vw-cover-cap"><b>L7 Systems Architecture</b><em class="is-soon">🛠️ Đang phát triển</em></span>
 </a>
 <a class="vw-cover-tile" href="#technocrat-press-vi">
-<div class="tp-upcoming-cover"><span class="tp-k">KINH TẾ VIỆT NAM</span><strong class="tp-t">Vietnam Decoded: Economy &amp; Capital</strong><span class="tp-a">CHO NĐT QUỐC TẾ</span></div>
+<img src="/images/books/vietnam-decoded.jpg" alt="Vietnam Decoded" />
 <span class="vw-cover-cap"><b>Vietnam Decoded</b><em class="is-soon">🌏 Làm sau quyển SD</em></span>
 </a>
-<a class="vw-cover-tile" href="/posts/sovereignty-gov/">
-<div class="tp-upcoming-cover"><span class="tp-k">GEM DBA TRACK</span><strong class="tp-t">Sovereign Cloud &amp; AI Governance</strong><span class="tp-a">DORA · PDPL 91</span></div>
+<a class="vw-cover-tile" href="#technocrat-press-vi">
+<img src="/images/books/sovereign-cloud-governance.jpg" alt="Sovereign Cloud and AI Governance" />
 <span class="vw-cover-cap"><b>Sovereign Cloud &amp; AI</b><em class="is-soon">🎓 Nghiên cứu</em></span>
 </a>
 </div>
@@ -1538,45 +1605,72 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (<st
 <span class="books-drawer-pill"><span class="is-closed-label">4 Chuyên Khảo · Mở chi tiết ▾</span><span class="is-open-label">Thu gọn ▴</span></span>
 </summary>
 <div class="books-drawer-body">
-<div class="books-featured-grid" style="margin-bottom: 1.25rem;">
+<div class="books-featured-grid">
 <article class="book-card">
 <div class="book-cover-wrap">
 <img src="/images/books/system-design-battlegrounds.jpg" alt="Bìa sách System Design Battlegrounds" class="book-cover" />
 </div>
 <div class="book-details">
 <div class="book-badge-row">
-<span class="book-badge book-badge-live">🟢 Đã Hoàn Thiện · Chờ Publish KDP</span>
+<span class="book-badge">⏳ Sắp Ra Mắt · Amazon KDP</span>
 <span class="book-lang-tag">🇬🇧 Tiếng Anh · Non-Exclusive</span>
 </div>
 <h3>System Design Battlegrounds</h3>
 <p class="book-subtitle">The Staff+ Architect's Playbook for High-Throughput Distributed Engines</p>
-<p class="book-specs">10 Trận Đánh + 3 Phụ Lục Thực Chiến · 13 Sơ Đồ Vector · Sách Giấy <strong>$39.99</strong> · Kindle <strong>$24.99</strong></p>
+<p class="book-specs">10 Trận Đánh + 3 Phụ Lục Thực Chiến · 13 Sơ Đồ Vector · Dự kiến: Sách Giấy <strong>$39.99</strong> · Kindle <strong>$24.99</strong></p>
 <div class="book-links">
-<a href="/books/system-design-battlegrounds/" class="book-cta-primary">📖 Trang Sách &amp; Sơ Đồ Mẫu</a>
+<a href="/books/system-design-battlegrounds/" class="book-cta-primary">📖 Trang Xem Trước &amp; Sơ Đồ</a>
 <a href="/posts/system-design/">⚡ Đọc Loạt Bài System Design</a>
-<a href="/principal/">🪞 Giải Phẫu Sự Cố</a>
 </div>
 </div>
 </article>
+<article class="book-card">
+<div class="book-cover-wrap">
+<img src="/images/books/l7-systems-architecture.jpg" alt="Bìa sách L7 Systems Architecture" class="book-cover" loading="lazy" />
 </div>
-<div class="about-grid">
-<article>
-<span class="book-badge">Đang phát triển · 2027</span>
+<div class="book-details">
+<div class="book-badge-row">
+<span class="book-badge">🛠️ Đang phát triển · 2027</span>
+<span class="book-lang-tag">🇬🇧 Tiếng Anh</span>
+</div>
 <h3>L7 Systems Architecture</h3>
-<p><em>Deterministic Invariants, Backpressure &amp; High-Throughput Distributed Systems</em> (8 chương, EN).</p>
-<p class="book-inline-links"><a href="/posts/principal-craft/">Đọc Production Engineering →</a></p>
+<p class="book-subtitle">Deterministic Invariants, Backpressure &amp; High-Throughput Distributed Systems</p>
+<div class="book-links">
+<a href="/posts/principal-craft/" class="book-cta-primary">🪞 Đọc Production Engineering</a>
+</div>
+</div>
 </article>
-<article>
-<span class="book-badge">Làm sau quyển SD · 2027</span>
-<h3>Vietnam Decoded: Economy &amp; Capital</h3>
-<p>Cẩm nang phân tích thực trạng kinh tế Việt Nam, chu kỳ ngân hàng – BĐS, FDI &amp; bán dẫn dành cho nhà đầu tư nước ngoài, chuyên gia và Việt kiều.</p>
-<p class="book-inline-links"><a href="/books/system-design-battlegrounds/#tp-notify">Đăng ký nhận tin phát hành →</a></p>
+<article class="book-card">
+<div class="book-cover-wrap">
+<img src="/images/books/vietnam-decoded.jpg" alt="Bìa sách Vietnam Decoded" class="book-cover" loading="lazy" />
+</div>
+<div class="book-details">
+<div class="book-badge-row">
+<span class="book-badge">🌏 Làm sau quyển SD · 2027</span>
+<span class="book-lang-tag">🇬🇧 Tiếng Anh</span>
+</div>
+<h3>Vietnam Decoded</h3>
+<p class="book-subtitle">Cẩm nang phân tích kinh tế Việt Nam dành cho nhà đầu tư nước ngoài, chuyên gia và Việt kiều.</p>
+<div class="book-links">
+<a href="/books/system-design-battlegrounds/#tp-notify" class="book-cta-primary">🔔 Đăng ký nhận tin</a>
+</div>
+</div>
 </article>
-<article>
-<span class="book-badge">Nhánh Nghiên Cứu GEM DBA · 2027</span>
+<article class="book-card">
+<div class="book-cover-wrap">
+<img src="/images/books/sovereign-cloud-governance.jpg" alt="Bìa sách Sovereign Cloud and AI Governance" class="book-cover" loading="lazy" />
+</div>
+<div class="book-details">
+<div class="book-badge-row">
+<span class="book-badge">🎓 GEM DBA · 2027</span>
+<span class="book-lang-tag">🇬🇧 Tiếng Anh</span>
+</div>
 <h3>Sovereign Cloud &amp; AI Governance</h3>
-<p><em>Technology Governance, Digital Sovereignty &amp; Cloud Exitability (EU DORA, GDPR &amp; PDPL 91)</em>.</p>
-<p class="book-inline-links"><a href="/posts/sovereignty-gov/">Khám phá Sovereign Governance →</a></p>
+<p class="book-subtitle">Quản trị chủ quyền số, khả năng thoát đám mây (EU DORA, GDPR &amp; PDPL 91).</p>
+<div class="book-links">
+<a href="/posts/sovereignty-gov/" class="book-cta-primary">⛩️ Sovereign Governance</a>
+</div>
+</div>
 </article>
 </div>
 </div>
