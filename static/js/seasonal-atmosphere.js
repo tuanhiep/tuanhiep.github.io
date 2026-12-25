@@ -60,11 +60,12 @@
         ".tp-season-corner.is-tet{width:96px;height:96px;top:6px;bottom:auto;left:12px;transform-origin:top center;animation:tp-sway-corner 6s ease-in-out infinite;}",
         ".tp-season-corner.is-autumn{width:76px;height:92px;top:8px;bottom:auto;left:14px;transform-origin:top center;animation:tp-sway-corner 5.5s ease-in-out infinite;}",
         ".tp-season-light{transform-box:fill-box;transform-origin:center;animation:tp-twinkle 2.2s ease-in-out infinite;}",
-        ".tp-season-toggle{position:fixed;right:30px;bottom:12px;z-index:36;display:inline-flex;align-items:center;justify-content:center;gap:3px;min-width:38px;height:38px;padding:0 9px;border-radius:999px;border:1px solid rgba(148,163,184,0.42);background:rgba(255,255,255,0.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#1e293b;font-size:18px;font-weight:600;line-height:1;cursor:pointer;box-shadow:0 3px 10px rgba(15,23,42,0.12);transition:opacity 0.18s ease,transform 0.18s ease;opacity:0.9;pointer-events:auto;}",
-        ".tp-season-toggle[data-mode='calm'],.tp-season-toggle[data-mode='off']{font-size:13px;padding:0 10px;}",
-        ".tp-season-toggle:hover{opacity:1;transform:translateY(-2px);}",
-        ".dark .tp-season-toggle,[data-theme='dark'] .tp-season-toggle{background:rgba(15,23,42,0.82);border-color:rgba(148,163,184,0.32);color:#e2e8f0;}",
-        "@media (max-width:760px){.tp-season-corner{width:54px;height:70px;left:8px;bottom:78px;opacity:0.82;}.tp-season-corner.is-tet,.tp-season-corner.is-autumn{top:4px;bottom:auto;width:60px;height:64px;left:6px;}.tp-season-toggle{right:10px;bottom:78px;min-width:34px;height:34px;font-size:16px;padding:0 8px;}.tp-season-sleigh{width:236px;height:78px;}}",
+        ".tp-season-toggle{position:fixed;right:24px;bottom:14px;z-index:36;display:inline-flex;align-items:center;justify-content:center;gap:5px;height:34px;padding:0 11px;border-radius:999px;border:1px solid rgba(148,163,184,0.48);background:rgba(255,255,255,0.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#1e293b;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:12.5px;font-weight:600;line-height:1;letter-spacing:0.01em;white-space:nowrap;cursor:pointer;box-shadow:0 3px 12px rgba(15,23,42,0.12);transition:opacity 0.18s ease,transform 0.18s ease,border-color 0.18s ease;opacity:0.94;pointer-events:auto;}",
+        ".tp-season-toggle[data-mode='off']{opacity:0.78;color:#64748b;}",
+        ".tp-season-toggle:hover{opacity:1;transform:translateY(-1px);border-color:rgba(100,116,139,0.7);}",
+        ".dark .tp-season-toggle,[data-theme='dark'] .tp-season-toggle{background:rgba(15,23,42,0.88);border-color:rgba(148,163,184,0.36);color:#e2e8f0;}",
+        ".dark .tp-season-toggle[data-mode='off'],[data-theme='dark'] .tp-season-toggle[data-mode='off']{color:#94a3b8;}",
+        "@media (max-width:760px){.tp-season-corner{width:54px;height:70px;left:8px;bottom:78px;opacity:0.82;}.tp-season-corner.is-tet,.tp-season-corner.is-autumn{top:4px;bottom:auto;width:60px;height:64px;left:6px;}.tp-season-toggle{right:10px;bottom:78px;height:31px;font-size:11.5px;padding:0 9px;gap:4px;}.tp-season-sleigh{width:236px;height:78px;}}",
         "@media (prefers-reduced-motion:reduce){.tp-season-flake,.tp-season-sleigh{display:none!important;}.tp-season-light,.tp-season-corner{animation:none!important;}}",
         "@media print{.tp-season-root,.tp-season-toggle{display:none!important;}}"
     ].join("\n");
@@ -289,9 +290,9 @@
         btn.type = "button";
         btn.className = "tp-season-toggle";
         btn.dataset.mode = effMode;
-        var lbl = effMode === "full" ? "" : effMode === "calm" ? "Calm" : "Off";
-        btn.textContent = (theme.icon || "✦") + (lbl ? " " + lbl : "");
-        btn.title = (theme.label || theme.id) + " (" + effMode.toUpperCase() + " · " + state.profile + ") — click to cycle Full / Calm / Off";
+        var lbl = effMode === "full" ? "FX: On" : effMode === "calm" ? "FX: Calm" : "FX: Off";
+        btn.textContent = (theme.icon || "✦") + " " + lbl;
+        btn.title = (theme.label || theme.id) + " (" + effMode.toUpperCase() + " · " + state.profile + ") — click to switch On / Calm / Off";
         btn.setAttribute("aria-label", btn.title);
         btn.addEventListener("click", function () {
             var next = effMode === "full" ? "calm" : effMode === "calm" ? "off" : "full";
