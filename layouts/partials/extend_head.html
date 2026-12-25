@@ -1657,11 +1657,11 @@
         font-weight: 500;
     }
 
-    /* Option B: Full-Width Dual Showcase Grid (Sovera Engine + Books Shelf) */
+    /* Full-Width Stacked Showcase Strips (Sovera, Technocrat Press, Vietnamese Waves) */
     .home-showcase-grid {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 1rem;
+        grid-template-columns: 1fr;
+        gap: 0.72rem;
         margin-top: 1rem;
     }
 
@@ -1669,9 +1669,9 @@
         display: flex;
         align-items: center;
         justify-content: space-between;
-        gap: 0.9rem;
+        gap: 1.25rem;
         min-width: 0;
-        padding: 0.85rem 1.05rem;
+        padding: 0.82rem 1.15rem;
         border: 1px solid var(--border);
         border-left: 4px solid var(--primary);
         border-radius: 8px;
@@ -1682,38 +1682,20 @@
         border-left-color: var(--track-sd-color);
     }
 
+    .home-strip-tp {
+        border-left-color: #d97706;
+    }
+
+    .home-strip-vw {
+        border-left-color: #0d9488;
+    }
+
     .books-strip-copy {
         display: flex;
         flex-direction: column;
         align-items: flex-start;
-        gap: 0.35rem;
+        gap: 0.28rem;
         min-width: 0;
-    }
-
-    .books-strip-lines {
-        display: flex;
-        flex-direction: column;
-        gap: 0.24rem;
-        font-size: 0.84rem;
-        line-height: 1.42;
-    }
-
-    .books-strip-lines a {
-        color: var(--secondary);
-        text-decoration: none;
-        box-shadow: none !important;
-        transition: color 0.16s ease;
-    }
-
-    .books-strip-lines a strong {
-        color: var(--primary);
-        font-weight: 700;
-    }
-
-    .books-strip-lines a:hover,
-    .books-strip-lines a:hover strong {
-        color: var(--track-arch-color, var(--primary));
-        text-decoration: underline;
     }
 
     .books-strip-tag {
