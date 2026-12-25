@@ -21,7 +21,7 @@ images:
   - "/images/books/l7-systems-architecture.jpg"
 faqItems:
   - q: "How does L7 Systems Architecture differ from System Design Battlegrounds?"
-    a: "System Design Battlegrounds walks through 10 concrete end-to-end interview and production architectures (order books, ledgers, flash sales, LLM serving). L7 Systems Architecture zooms into the underlying theoretical invariants—consensus, backpressure, idempotency, dual-writes, and causal ordering—that govern every distributed system."
+    a: "System Design Battlegrounds walks through 12 concrete end-to-end interview and production architectures (order books, ledgers, flash sales, rate limiting, vector search, and LLM serving). L7 Systems Architecture zooms into the underlying theoretical invariants—consensus, backpressure, idempotency, dual-writes, and causal ordering—that govern every distributed system."
   - q: "When will this edition be published?"
     a: "It follows System Design Battlegrounds on the Technocrat Press schedule in 2027. Join the Technocrat Press Dispatch below for the release notice and early companion essays."
   - q: "Where can I read related essays right now?"
