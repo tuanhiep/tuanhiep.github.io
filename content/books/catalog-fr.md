@@ -21,15 +21,14 @@ images:
 
 <div data-shelf-scope>
 <section class="about-hero books-hero">
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ &amp; Technocrat Press · Éditions Bilingues &amp; Audio QR</p>
-<h1>Toute la Collection Vietnamese Waves™</h1>
+<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ &nbsp;·&nbsp; <span aria-hidden="true">🏛️</span> Technocrat Press</p>
+<h1>Étagères de Livres</h1>
 <p class="about-lede">
-Cliquez sur chaque couverture pour ouvrir sa page dédiée, ses aperçus illustrés, son audio synchronisé en 4 voix et son Atlas interactif — deux maisons distinctes : <strong>Vietnamese Waves™</strong> (<strong>FR–VI</strong> &amp; <strong>EN–VI</strong>) et <strong>Technocrat Press</strong>.
+Deux maisons d’édition indépendantes animées par la même exigence — des <strong>trésors bilingues interactifs</strong> pour familles et apprenants, et des <strong>monographies techniques &amp; stratégiques</strong> pour ingénieurs et dirigeants.
 </p>
 <div class="about-actions" aria-label="Liens rapides catalogue">
-<a href="/demo/" class="book-cta-primary">🎧 Écouter 36 extraits gratuits avec audio, atlas &amp; jeux</a>
-<a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Page Auteur Amazon</a>
-<a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
+<a href="https://www.amazon.com/author/tuanhieptran" class="book-cta-primary" rel="noopener noreferrer" target="_blank">📖 Page Auteur Amazon</a>
+<a href="/demo/">🎧 Extraits Interactifs Gratuits</a>
 </div>
 </section>
 

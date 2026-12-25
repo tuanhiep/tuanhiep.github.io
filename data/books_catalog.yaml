@@ -17,6 +17,10 @@ shelves:
       en: "5 Forthcoming · Amazon KDP"
       fr: "5 À paraître · Amazon KDP"
       vi: "5 Sắp phát hành · Amazon KDP"
+    tagline:
+      en: "Visual architecture playbooks, political economy &amp; forensic DD — forged from <strong>real production failure modes</strong> for Staff+ engineers, CTOs &amp; founders."
+      fr: "Playbooks d’architecture visuelle, économie politique &amp; audit forensique — forgés à partir de <strong>vrais incidents de production</strong> pour architectes Staff+, CTO &amp; fondateurs."
+      vi: "Sách kiến trúc trực quan, kinh tế chính trị &amp; thẩm định tài chính — đúc kết từ <strong>lỗi thực chiến hệ thống lớn</strong> cho Principal/Staff+, CTO &amp; nhà sáng lập."
     jump_label:
       en: "Get release alerts ↓"
       fr: "Alertes de parution ↓"
@@ -101,10 +105,14 @@ shelves:
       en: "🇬🇧 5 Live · 1 Demo · 4 Upcoming"
       fr: "🇬🇧 5 En ligne · 1 Démo · 4 À paraître"
       vi: "🇬🇧 5 Đang bán · 1 Demo · 4 Sắp ra"
+    tagline:
+      en: "300 DPI color editions with <strong>4-voice synced audio (North &amp; South)</strong>, <strong>Interactive Atlases &amp; Deep Simulators</strong>, and <strong>3 ad-free family games</strong> — buy once, no app or subscription."
+      fr: "Éditions couleur 300 DPI avec <strong>audio synchronisé 4 voix (Nord &amp; Sud)</strong>, <strong>Atlas interactifs</strong> et <strong>3 jeux familiaux sans pub</strong> — achat unique, sans abonnement."
+      vi: "Ấn phẩm màu 300 DPI kèm <strong>audio 4 giọng Bắc–Nam đồng bộ</strong>, <strong>Atlas &amp; mô phỏng tương tác sâu</strong> và <strong>3 trò chơi không quảng cáo</strong> — mua 1 lần, không thuê bao."
     jump_label:
-      en: "Try free audio demos ↗"
-      fr: "Écouter les démos ↗"
-      vi: "Nghe thử miễn phí ↗"
+      en: "🎧 36 Free Previews ↗"
+      fr: "🎧 36 Démos Gratuites ↗"
+      vi: "🎧 Nghe thử 36 bài ↗"
     jump_target:
       en: "/demo/"
       fr: "/demo/"
@@ -259,9 +267,13 @@ shelves:
       en: "🇫🇷 3 Live · 2 Dec 27 · 5 2027"
       fr: "🇫🇷 3 En ligne · 2 Dim. 27 déc. · 5 2027"
       vi: "🇫🇷 3 Đang bán · 2 Mở bán 27/12 · 5 2027"
+    tagline:
+      en: "Illustrated French–Vietnamese editions paired with <strong>4-voice synced audio (North &amp; South)</strong>, <strong>Interactive Atlases</strong>, and <strong>3 ad-free family games</strong> — zero subscriptions."
+      fr: "Éditions illustrées 300 DPI avec <strong>audio synchronisé 4 voix (Nord &amp; Sud)</strong>, <strong>Atlas interactifs</strong> et <strong>3 jeux familiaux sans pub</strong> — achat unique, sans application ni abonnement."
+      vi: "Ấn phẩm Pháp–Việt minh họa 300 DPI kèm <strong>audio 4 giọng Bắc–Nam</strong>, <strong>Atlas tương tác</strong> và <strong>3 trò chơi gia đình không quảng cáo</strong> — không thuê bao."
     jump_label:
       en: "Full FR catalog ↗"
-      fr: "Écouter les démos FR ↗"
+      fr: "🎧 Écouter les démos ↗"
       vi: "Xem kệ Pháp–Việt ↗"
     jump_target:
       en: "/fr/books/"

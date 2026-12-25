@@ -15,15 +15,14 @@ images:
 
 <div class="lang-panel" data-lang-panel="en" lang="en" data-shelf-scope>
 <section class="about-hero books-hero">
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ &amp; Technocrat Press · Book Showroom</p>
+<p class="about-kicker"><span aria-hidden="true">🏛️</span> Technocrat Press &nbsp;·&nbsp; <span aria-hidden="true">🪷</span> Vietnamese Waves™</p>
 <h1>Books Shelf</h1>
 <p class="about-lede">
-Tap any cover to explore its dedicated preview page, synced 4-voice audio demos, Interactive Atlas, and Amazon edition — two distinct imprints: <strong>Technocrat Press</strong> (engineering, strategy &amp; AI) and <strong>Vietnamese Waves™</strong> (<strong>EN–VI</strong> &amp; <strong>FR–VI</strong> illustrated bilingual editions).
+Two independent imprints built with the same obsession for craft and clarity — <strong>rigorous monographs</strong> for builders and leaders, and <strong>interactive bilingual treasuries</strong> for families and learners.
 </p>
 <div class="about-actions" aria-label="Shelf Quick Links">
-<a href="/demo/" class="book-cta-primary">🎧 Try 36 Free Audio, Atlas &amp; Gamify Previews</a>
-<a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Amazon Author Central</a>
-<a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
+<a href="https://www.amazon.com/author/tuanhieptran" class="book-cta-primary" rel="noopener noreferrer" target="_blank">📖 Amazon Author Central</a>
+<a href="/demo/">🎧 Free Interactive Previews</a>
 </div>
 </section>
 
@@ -41,15 +40,14 @@ Tap any cover to explore its dedicated preview page, synced 4-voice audio demos,
 
 <div class="lang-panel" data-lang-panel="fr" lang="fr" hidden data-shelf-scope>
 <section class="about-hero books-hero">
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ &amp; Technocrat Press · Bibliothèque</p>
+<p class="about-kicker"><span aria-hidden="true">🏛️</span> Technocrat Press &nbsp;·&nbsp; <span aria-hidden="true">🪷</span> Vietnamese Waves™</p>
 <h1>Étagères de Livres</h1>
 <p class="about-lede">
-Cliquez sur une couverture pour ouvrir sa fiche complète, ses extraits audio synchronisés en 4 voix, son Atlas interactif et son lien Amazon — deux maisons distinctes : <strong>Vietnamese Waves™</strong> (éditions bilingues <strong>FR–VI</strong> &amp; <strong>EN–VI</strong>) et <strong>Technocrat Press</strong> (ingénierie, stratégie &amp; IA).
+Deux maisons d’édition indépendantes animées par la même exigence — des <strong>monographies techniques &amp; stratégiques</strong> pour ingénieurs et dirigeants, et des <strong>trésors bilingues interactifs</strong> pour familles et apprenants.
 </p>
 <div class="about-actions" aria-label="Liens rapides">
-<a href="/demo/" class="book-cta-primary">🎧 Écouter 36 extraits gratuits avec audio &amp; atlas</a>
-<a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Page Auteur Amazon</a>
-<a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
+<a href="https://www.amazon.com/author/tuanhieptran" class="book-cta-primary" rel="noopener noreferrer" target="_blank">📖 Page Auteur Amazon</a>
+<a href="/demo/">🎧 Extraits Interactifs Gratuits</a>
 </div>
 </section>
 
@@ -67,15 +65,14 @@ Cliquez sur une couverture pour ouvrir sa fiche complète, ses extraits audio sy
 
 <div class="lang-panel" data-lang-panel="vi" lang="vi" hidden data-shelf-scope>
 <section class="about-hero books-hero">
-<p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ &amp; Technocrat Press · Tủ Sách</p>
+<p class="about-kicker"><span aria-hidden="true">🏛️</span> Technocrat Press &nbsp;·&nbsp; <span aria-hidden="true">🪷</span> Vietnamese Waves™</p>
 <h1>Kệ Sách Tổng Hợp</h1>
 <p class="about-lede">
-Chạm vào bất kỳ bìa sách nào để mở trang giới thiệu riêng, nghe thử audio 4 giọng Bắc–Nam đồng bộ, trải nghiệm Atlas tương tác và xem link Amazon — hai thương hiệu tách bạch: <strong>Technocrat Press</strong> (kỹ nghệ, chiến lược &amp; AI) và <strong>Vietnamese Waves™</strong> (sách song ngữ <strong>Anh–Việt</strong> &amp; <strong>Pháp–Việt</strong>).
+Hai thương hiệu xuất bản độc lập cùng chung chuẩn mực chỉn chu — <strong>sách chuyên khảo kỹ nghệ &amp; chiến lược</strong> cho người làm nghề, và <strong>bộ sách song ngữ tương tác</strong> cho gia đình &amp; người học tiếng Việt.
 </p>
 <div class="about-actions" aria-label="Liên kết nhanh">
-<a href="/demo/" class="book-cta-primary">🎧 Nghe thử 36 bản Audio, Atlas &amp; Trò chơi miễn phí</a>
-<a href="https://www.amazon.com/author/tuanhieptran" rel="noopener noreferrer" target="_blank">📖 Trang Tác Giả Amazon</a>
-<a href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
+<a href="https://www.amazon.com/author/tuanhieptran" class="book-cta-primary" rel="noopener noreferrer" target="_blank">📖 Trang Tác Giả Amazon</a>
+<a href="/demo/">🎧 Xem &amp; Nghe Thử Miễn Phí</a>
 </div>
 </section>
 

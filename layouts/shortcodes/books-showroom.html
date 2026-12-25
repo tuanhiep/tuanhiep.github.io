@@ -47,8 +47,16 @@
 <strong><span aria-hidden="true">{{ $s.icon }}</span> {{ $title }}</strong>
 <span class="vw-shelf-count-pill">{{ $pill }}</span>
 </div>
+<div class="vw-shelf-header-actions">
+{{- if eq $s.id "vw-en" -}}
+<a class="vw-shelf-jump" href="https://www.youtube.com/@VietnameseWaves" rel="noopener noreferrer" target="_blank">📺 @VietnameseWaves</a>
+{{- end -}}
 <a class="vw-shelf-jump" href="{{ $jumpHref }}">{{ $jumpLbl }}</a>
 </div>
+</div>
+{{- with $s.tagline -}}
+<p class="vw-shelf-tagline">{{ (index . $lang | default .en) | safeHTML }}</p>
+{{- end -}}
 <div class="vw-cover-ribbon">
 {{- range $b := $s.books -}}
   {{- $bTitle := index $b.title $lang | default $b.title.en -}}
