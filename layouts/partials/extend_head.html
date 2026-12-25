@@ -1399,8 +1399,8 @@
 
     html[data-ui-lang="fr"]:has([data-lang-panel="fr"]) [data-lang-panel]:not([data-lang-panel="fr"]),
     html[data-ui-lang="vi"]:has([data-lang-panel="vi"]) [data-lang-panel]:not([data-lang-panel="vi"]),
-    html[data-ui-lang="en"] [data-lang-panel]:not([data-lang-panel="en"]),
-    html:not([data-ui-lang]) [data-lang-panel]:not([data-lang-panel="en"]) {
+    html[data-ui-lang="en"]:has([data-lang-panel="en"]) [data-lang-panel]:not([data-lang-panel="en"]),
+    html:not([data-ui-lang]):has([data-lang-panel="en"]) [data-lang-panel]:not([data-lang-panel="en"]) {
         display: none;
     }
 
@@ -4374,12 +4374,12 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
     function hasLanguageOnPage(lang) {
-        if (lang === "en") return true;
         if (langPanels.length > 0) {
             return Array.from(langPanels).some(function (p) {
                 return p.getAttribute("data-lang-panel") === lang;
             });
         }
+        if (lang === "en") return true;
         return Array.from(i18nNodes).some(function (n) {
             return Boolean(n.getAttribute("data-i18n-" + lang));
         });
@@ -4387,7 +4387,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
     function applyLanguage(lang, persistChoice) {
         const requested = supportedLangs.includes(lang) ? lang : "en";
-        const effective = hasLanguageOnPage(requested) ? requested : "en";
+        const fallbackLang = langPanels.length > 0
+            ? (hasLanguageOnPage("en") ? "en" : (langPanels[0].getAttribute("data-lang-panel") || "en"))
+            : "en";
+        const effective = hasLanguageOnPage(requested) ? requested : fallbackLang;
 
         langButtons.forEach(function (btn) {
             const isSelected = btn.getAttribute("data-lang-switch") === effective;
