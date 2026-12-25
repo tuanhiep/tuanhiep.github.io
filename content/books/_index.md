@@ -67,9 +67,9 @@ Two curated illustrated shelves — <strong>English &amp; Vietnamese</strong> (<
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
 <p class="vw-shelf-sublabel">✨ Next on the Shelf · Coming Soon (2027)</p>
 <div class="vw-cover-ribbon">
-<a class="vw-cover-tile" href="#books-en-waitlist">
-<img src="/images/books/tet-stories-traditions.jpg" alt="Tết Stories and Traditions (Upcoming)" loading="lazy" />
-<span class="vw-cover-cap"><b>Tết Stories &amp; Traditions</b><em class="is-tet">🧧 Priority · Q1 2027</em></span>
+<a class="vw-cover-tile" href="/books/tet-stories/">
+<img src="/images/books/tet-stories-traditions.jpg" alt="Tết Stories and Traditions — Preview Live" loading="lazy" />
+<span class="vw-cover-cap"><b>Tết Stories &amp; Traditions</b><em class="is-tet">🏮 Live Demo · 18 Tales</em></span>
 </a>
 <a class="vw-cover-tile" href="#books-en-waitlist">
 <img src="/images/books/vietnamese-bedtime-stories.jpg" alt="Vietnamese Bedtime Stories for Bilingual Families (Upcoming)" loading="lazy" />
@@ -618,9 +618,9 @@ Deux étagères bilingues illustrées — <strong>Français &amp; Vietnamien</st
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
 <p class="vw-shelf-sublabel">✨ Prochainement · Éditions EN+VI 2027</p>
 <div class="vw-cover-ribbon">
-<a class="vw-cover-tile" href="#books-fr-waitlist">
+<a class="vw-cover-tile" href="/books/tet-stories/">
 <img src="/images/books/tet-stories-traditions.jpg" alt="Tết Stories and Traditions" loading="lazy" />
-<span class="vw-cover-cap"><b>Tết Stories &amp; Traditions</b><em class="is-tet">🧧 Priorité · T1 2027</em></span>
+<span class="vw-cover-cap"><b>Tết Stories &amp; Traditions</b><em class="is-tet">🏮 Démo Live · 18 Récits</em></span>
 </a>
 <a class="vw-cover-tile" href="#books-fr-waitlist">
 <img src="/images/books/vietnamese-bedtime-stories.jpg" alt="Vietnamese Bedtime Stories" loading="lazy" />
@@ -1035,9 +1035,9 @@ Hai kệ sách song ngữ minh họa màu — <strong>Anh–Việt</strong> (<st
 <div class="vw-shelf-ledge" aria-hidden="true"></div>
 <p class="vw-shelf-sublabel">✨ Sắp Lên Kệ · Ưu Tiên 2027</p>
 <div class="vw-cover-ribbon">
-<a class="vw-cover-tile" href="#books-vi-waitlist">
+<a class="vw-cover-tile" href="/books/tet-stories/">
 <img src="/images/books/tet-stories-traditions.jpg" alt="Tết Stories and Traditions" loading="lazy" />
-<span class="vw-cover-cap"><b>Tết &amp; Phong Tục</b><em class="is-tet">🧧 Ưu tiên · Q1 2027</em></span>
+<span class="vw-cover-cap"><b>Tết &amp; Phong Tục</b><em class="is-tet">🏮 Demo Live · 18 Truyện</em></span>
 </a>
 <a class="vw-cover-tile" href="#books-vi-waitlist">
 <img src="/images/books/vietnamese-bedtime-stories.jpg" alt="Vietnamese Bedtime Stories" loading="lazy" />

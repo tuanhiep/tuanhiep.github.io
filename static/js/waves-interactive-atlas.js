@@ -94,6 +94,16 @@
                 wrongPrefix: tr(lang, "🔍 Tale Check: ", "🔍 Regard Critique : ", "🔍 Gợi ý từ truyện: ")
             };
         }
+        if (vol === "tet") {
+            return {
+                tabSim: "🏮 Tết Cultural Lab",
+                tabQuiz: "⚖️ Custom Check",
+                footPrefix: "Interactive Tết Lab · Vietnamese Waves™",
+                footNote: "Compare north vs. south blossoms, zodiac twists, and holiday customs hands-on.",
+                correctPrefix: "✅ Spot-On — Tết Heritage: ",
+                wrongPrefix: "🔍 Cultural Check: "
+            };
+        }
         if (vol === "vol2") {
             return {
                 tabSim: tr(lang, "🌌 Myth & Cosmos Studio", "🌌 Studio Mythique", "🌌 Không Gian Thần Thoại"),
@@ -351,6 +361,211 @@
     // STORY SPECIFICATIONS REGISTRY (12 SHOWCASES ACROSS VOL I, II, III)
     // ==================================================================
     var STORY_REGISTRY = {
+
+        "tet:01": {
+            type: "tradeoff",
+            defaultIdx: 1,
+            meta: function (fr) {
+                return {
+                    kicker: fr ? "🧹 Atelier Têt 01 · Chổi Mới Đón Xuân" : "🧹 Tết Custom Lab 01 · Don’t Touch That Broom!",
+                    title: fr ? "Balayer le Jour 1 vs. Tout Préparer Avant Minuit" : "Day-One Broom Taboo: Sweep at Dawn vs. Finish Before Giao Thừa",
+                    quiz: {
+                        prompt: "Why does Grandma tell Dad Sam to give the bamboo broom a paid holiday on Mùng 1 morning?",
+                        options: [
+                            { tag: "Option A · Keep Fortune Inside", text: "Deep-cleaning finishes BEFORE midnight so Day One rests peacefully and sweeps zero good luck out the door.", ok: true, feedback: "Spot-on! Vietnamese families scrub everything in the week before Tết (tổng vệ sinh) so Mùng 1 welcomes calm warmth and good fortune." },
+                            { tag: "Option B · Broken Broom", text: "Because bamboo brooms melt in cool morning sunshine.", ok: false, feedback: "Not quite! The broom is totally fine—it is resting symbolically so luck stays indoors on New Year's Day." },
+                            { tag: "Option C · Wait a Month", text: "Families never clean their floors for an entire lunar month.", ok: false, feedback: "No worries—the pause only lasts the main festival days, and if crumbs spill you gently tuck them into a corner!" }
+                        ]
+                    }
+                };
+            },
+            compute: function (st, lang) {
+                var rest = st.idx === 1;
+                var artSrc = /^\/demo\//.test(window.location.pathname) ? "/images/books/previews/tet-story-01.jpg" : "/images/story-art/tet/01.jpg";
+                return {
+                    badge: rest ? "🏮 Mùng 1 Peace: Broom Resting!" : "⚠️ Oops! Sweeping Luck Out!",
+                    controlTitle: "Choose Dad Sam's Mùng 1 Morning Plan",
+                    pill: rest ? "Rest & Smile (Lucky!)" : "Sweep Porch at 7 AM",
+                    choices: [
+                        { label: "🧹 Sweep Right Now", danger: true },
+                        { label: "🪷 Rest the Broom" }
+                    ],
+                    m1: { label: "Family Fortune Kept", value: rest ? "100% Inside" : "Swept Outside!", tone: rest ? "is-good" : "is-danger" },
+                    m2: { label: "Dad Sam's Stress", value: rest ? "0% (Porch VP)" : "High (Kids Yelling!)", tone: rest ? "is-good" : "is-warn" },
+                    brief: rest
+                        ? "<strong>Chổi Mới Đón Xuân:</strong> Clean hard <em>before</em> midnight on New Year's Eve (<em>Giao Thừa</em>). On Day One, leave stray pink petals by the doorway—sip tangerine tea and let good luck settle indoors."
+                        : "<strong>Classic Rookie Move:</strong> Sweeping straight out the front door on <em>Mùng 1</em> playfully symbolizes pushing warm blessings out into the street!",
+                    svg: framedSvg({
+                        label: "Mùng 1 Broom Custom Simulator",
+                        topPill: rest ? "🏮 Day One Hospitality: Rest, Tea & Good Fortune" : "⚠️ Classic Tết Oops: Sweeping Pink Petals Out!",
+                        footerNote: rest ? "Tổng vệ sinh before midnight → Rest on Mùng 1" : "Kids: 'DAD! FREEZE! That peach petal is lucky!'",
+                        frames: [
+                            { shape: "rect", x: 34, y: 58, w: 360, h: 244, src: artSrc, fx: 50, fy: 45, zoom: 1.06, dimmed: !rest, accent: rest ? "jade" : "danger", badge: rest ? "🪷 Peach Petals Kept" : "🧹 Freeze!", caption: rest ? "Vice President of Relaxation" : "Luck Heading for the Gutter!" }
+                        ],
+                        extraSvg: '<rect x="418" y="72" width="188" height="94" rx="14" fill="' + (rest ? "#ecfdf5" : "#fff1f2") + '" stroke="' + (rest ? "#059669" : "#e11d48") + '" stroke-width="2.5"/>' +
+                            '<text x="512" y="108" text-anchor="middle" font-size="24">' + (rest ? "🍊 🍵 ✨" : "😱 🧹 💨") + '</text>' +
+                            '<text x="512" y="140" text-anchor="middle" fill="' + (rest ? "#065f46" : "#be123c") + '" font-size="12.5" font-weight="800">' + (rest ? "Broom on Holiday" : "Sweep = Luck Out") + '</text>' +
+                            '<rect x="418" y="182" width="188" height="98" rx="14" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>' +
+                            '<text x="512" y="216" text-anchor="middle" fill="#92400e" font-size="12" font-weight="800">Polite Rule</text>' +
+                            '<text x="512" y="238" text-anchor="middle" fill="#78350f" font-size="11">' + (rest ? "Scrub before Giao Thừa" : "Tuck crumbs in a corner") + '</text>' +
+                            '<text x="512" y="256" text-anchor="middle" fill="#78350f" font-size="11">Rest on Mùng 1</text>'
+                    })
+                };
+            }
+        },
+        "tet:03": {
+            type: "tradeoff",
+            defaultIdx: 0,
+            meta: function () {
+                return {
+                    kicker: "🌸 Tết Blossom Atlas 03 · Hoa Đào Bắc · Hoa Mai Nam",
+                    title: "North vs. South Spring: How Climate Picks Vietnam’s Tết Flowers",
+                    quiz: {
+                        prompt: "Why do Hanoi homes glow with pink peach blossoms (Hoa Đào) while Saigon shines with yellow apricot flowers (Hoa Mai)?",
+                        options: [
+                            { tag: "Option A · Climate Shapes Blooms", text: "Cool misty Northern winters wake pink Hoa Đào, while sunny Southern warmth opens golden Hoa Mai right on time for Tết.", ok: true, feedback: "Exact geography! Climate drives both flowers—and golden kumquat trees (cây quất) unite both regions as symbols of thriving generations." },
+                            { tag: "Option B · Royal Ban", text: "Pink paint ran out south of Huế centuries ago.", ok: false, feedback: "Haha, good joke! Pure temperature and sunlight decide which spring blossom opens naturally before lunar New Year." },
+                            { tag: "Option C · Same Plant", text: "They are actually identical flowers dyed different colors.", ok: false, feedback: "Different botanical cousins! Peach (Hoa Đào) and tropical apricot (Hoa Mai) each bloom right on cue in their own region." }
+                        ]
+                    }
+                };
+            },
+            compute: function (st) {
+                var north = st.idx === 0;
+                var artSrc = /^\/demo\//.test(window.location.pathname) ? "/images/books/previews/tet-story-03.jpg" : "/images/story-art/tet/03.jpg";
+                return {
+                    badge: north ? "🌸 Northern Hanoi: Hoa Đào (15–18°C)" : "🌼 Southern Saigon: Hoa Mai (28–32°C)",
+                    controlTitle: "Switch Region Across Vietnam's Spring Map",
+                    pill: north ? "North · Hoa Đào" : "South · Hoa Mai",
+                    choices: [
+                        { label: "🌸 North: Hanoi (Hoa Đào)" },
+                        { label: "🌼 South: Saigon (Hoa Mai)" }
+                    ],
+                    m1: { label: "Signature Blossom", value: north ? "Pink Peach (5+ petals)" : "Golden Apricot (5 petals)", tone: "is-good" },
+                    m2: { label: "Traditional Tết Cake", value: north ? "Square Bánh Chưng" : "Round Bánh Tét", tone: "is-warn" },
+                    brief: north
+                        ? "<strong>Northern Spring (Hanoi):</strong> Cool mist awakens velvety pink <em>Hoa Đào</em> branches, paired with square <em>Bánh Chưng</em> and fruiting kumquat trees (<em>cây quất</em>) symbolizing multi-generational blessing."
+                        : "<strong>Southern Spring (Saigon &amp; Mekong):</strong> Warm sunshine bursts golden <em>Hoa Mai</em> blossoms open like tiny fireworks, paired with cylindrical <em>Bánh Tét</em> and the playful Five-Fruit tray.",
+                    svg: framedSvg({
+                        label: "North vs South Tết Blossom Map",
+                        topPill: north ? "🌸 Northern Vietnam · Misty Pink Hoa Đào & Bánh Chưng" : "🌼 Southern Vietnam · Sunny Golden Hoa Mai & Bánh Tét",
+                        footerNote: "Both regions treasure lush orange kumquat trees (cây quất) for abundance!",
+                        frames: [
+                            { shape: "rect", x: 30, y: 58, w: 356, h: 244, src: artSrc, fx: north ? 28 : 74, fy: 45, zoom: 1.18, accent: north ? "gold" : "jade", badge: north ? "🌸 Hanoi · 16°C" : "🌼 Saigon · 30°C", caption: north ? "Velvet Pink Peach" : "Golden Sun Apricot" }
+                        ],
+                        extraSvg: '<rect x="410" y="70" width="198" height="218" rx="16" fill="' + (north ? "#fdf2f8" : "#fefce8") + '" stroke="' + (north ? "#db2777" : "#ca8a04") + '" stroke-width="2.5"/>' +
+                            '<text x="509" y="108" text-anchor="middle" font-size="30">' + (north ? "🌸 🟩 🍊" : "🌼 🟢 🥥") + '</text>' +
+                            '<text x="509" y="142" text-anchor="middle" fill="' + (north ? "#9d174d" : "#854d0e") + '" font-size="13.5" font-weight="800">' + (north ? "HOA ĐÀO (NORTH)" : "HOA MAI (SOUTH)") + '</text>' +
+                            '<text x="509" y="168" text-anchor="middle" fill="#475569" font-size="11.5">Avg Tết Weather: ' + (north ? "Cool Mist 15–18°C" : "Sunny 28–32°C") + '</text>' +
+                            '<text x="509" y="192" text-anchor="middle" fill="#475569" font-size="11.5">Rice Cake: ' + (north ? "Square Bánh Chưng" : "Round Bánh Tét") + '</text>' +
+                            '<text x="509" y="216" text-anchor="middle" fill="#475569" font-size="11.5">Meaning: ' + (north ? "Warmth & New Life" : "Bright Prosperity") + '</text>' +
+                            '<text x="509" y="252" text-anchor="middle" fill="#065f46" font-size="11" font-weight="800">Shared Icon: Cây Quất (Kumquat)</text>'
+                    })
+                };
+            }
+        },
+        "tet:05": {
+            type: "tradeoff",
+            defaultIdx: 1,
+            meta: function () {
+                return {
+                    kicker: "🥬 Tết Kitchen Lab 05 · Đêm Nấu Bánh Chưng",
+                    title: "Build the Classic Square Cake vs. Dad Sam’s Football Rice Cake",
+                    quiz: {
+                        prompt: "Why do families simmer square Bánh Chưng for 10 to 12 hours through the night before Tết?",
+                        options: [
+                            { tag: "Option A · Earth Geometry & Togetherness", text: "The square represents generous Earth (dong leaf, sticky rice, mung bean, pork)—and tending the warm pot all night binds generations in stories.", ok: true, feedback: "Heart of Tết! Legend says Prince Lang Liêu shaped Earth as a square Bánh Chưng, and the midnight pot glow is pure family memory." },
+                            { tag: "Option B · Broken Timer", text: "Because ancient stoves could never boil water hotter than warm tea.", ok: false, feedback: "No—boiling for 10–12 hours transforms glutinous rice and mung beans into silky, fragrant harmony that keeps for days!" },
+                            { tag: "Option C · Pure Decoration", text: "Nobody actually eats Bánh Chưng; it is only for table photos.", ok: false, feedback: "Oh, families definitely eat it—especially pan-fried crispy golden slices with pickled scallions (dưa hành)!" }
+                        ]
+                    }
+                };
+            },
+            compute: function (st) {
+                var classic = st.idx === 1;
+                var artSrc = /^\/demo\//.test(window.location.pathname) ? "/images/books/previews/tet-story-05.jpg" : "/images/story-art/tet/05.jpg";
+                return {
+                    badge: classic ? "🟩 Grandma's Perfect Square (Earth!)" : "🏈 Dad's Bánh Bầu Dục (Super Bowl Ready!)",
+                    controlTitle: "Compare Wrapping Techniques at Grandma's Table",
+                    pill: classic ? "Square Wooden Mold" : "Freehand Extra-Rice Roll",
+                    choices: [
+                        { label: "🏈 Dad's Football Cake", danger: true },
+                        { label: "🟩 Grandma's Square Cake" }
+                    ],
+                    m1: { label: "4 Classic Layers", value: classic ? "Leaf · Rice · Bean · Pork" : "Extra! Extra! Rice!", tone: classic ? "is-good" : "is-warn" },
+                    m2: { label: "Kitchen Laughter", value: classic ? "Warm Pride" : "100% Double-Over Laughs!", tone: "is-good" },
+                    brief: classic
+                        ? "<strong>Grandma's Blueprint:</strong> Fold four glossy green <em>lá dong</em> leaves around pearl sticky rice, golden mung bean, and peppered pork—tie crisp red bamboo strings across a square honoring generous Earth."
+                        : "<strong>Bánh Bầu Dục:</strong> Over-stuffing one corner without a mold turns Earth into Sunday Football—still delicious after 10 hours by the pot, and guaranteed to become family legend!",
+                    svg: framedSvg({
+                        label: "Bánh Chưng Layer & Folding Lab",
+                        topPill: classic ? "🟩 Traditional Bánh Chưng: Leaf → Rice → Mung Bean → Pork" : "🏈 Dad Sam's Edition: Bánh Bầu Dục!",
+                        footerNote: "Simmer gently 10–12 hours beside stories, laughter & warm ginger tea",
+                        frames: [
+                            { shape: classic ? "square" : "circle", x: 38, y: 58, w: 256, h: 244, src: artSrc, fx: classic ? 35 : 68, fy: 50, zoom: 1.24, accent: classic ? "jade" : "gold", badge: classic ? "Grandma's Square" : "Dad's Football!", caption: classic ? "Symbol of Earth" : "Sunday Sports Edition" }
+                        ],
+                        extraSvg: '<rect x="330" y="72" width="276" height="44" rx="10" fill="#dcfce7" stroke="#059669" stroke-width="2"/><text x="468" y="99" text-anchor="middle" fill="#065f46" font-size="12.5" font-weight="800">1. Glossy Lá Dong Leaves (Earth Green)</text>' +
+                            '<rect x="330" y="126" width="276" height="44" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/><text x="468" y="153" text-anchor="middle" fill="#334155" font-size="12.5" font-weight="800">2. Sticky Rice (Gạo Nếp)' + (classic ? "" : " × 2!") + '</text>' +
+                            '<rect x="330" y="180" width="276" height="44" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="2"/><text x="468" y="207" text-anchor="middle" fill="#854d0e" font-size="12.5" font-weight="800">3. Golden Mung Bean (Đậu Xanh)</text>' +
+                            '<rect x="330" y="234" width="276" height="44" rx="10" fill="#ffe4e6" stroke="#e11d48" stroke-width="2"/><text x="468" y="261" text-anchor="middle" fill="#9f1239" font-size="12.5" font-weight="800">4. Pepper Pork (Thịt Ba Chỉ) + Tie String</text>'
+                    })
+                };
+            }
+        },
+        "tet:14": {
+            type: "tradeoff",
+            defaultIdx: 0,
+            meta: function () {
+                return {
+                    kicker: "🐈 Tết Zodiac Comparator 14 · 12 Con Giáp Việt Nam",
+                    title: "Vietnam’s Unique Trio: Cat, Water Buffalo & Goat vs. Neighboring Calendars",
+                    quiz: {
+                        prompt: "Which three zodiac animals make Vietnam’s 12-animal lunar calendar unmistakably distinct from China’s?",
+                        options: [
+                            { tag: "Option A · Cat, Buffalo & Goat", text: "Water Buffalo (Sửu instead of Ox), Cat (Mão instead of Rabbit), and Goat (Mùi instead of Sheep).", ok: true, feedback: "Bingo! Both rice-farming life and the playful Mão/Mèo sound-alike pun keep the Cat, Buffalo, and Goat proudly on Vietnam's walls." },
+                            { tag: "Option B · Duck, Turtle & Crane", text: "Duck, Turtle, and Crane swap into the first three spots.", ok: false, feedback: "Those animals appear in lovely folklore, but the 12 zodiac twists are Water Buffalo, Cat, and Goat!" },
+                            { tag: "Option C · Zero Differences", text: "Every single East Asian calendar uses the exact same 12 animals.", ok: false, feedback: "Look closer at Year 2, Year 4, and Year 8—Vietnam treasures three distinct rural heroes!" }
+                        ]
+                    }
+                };
+            },
+            compute: function (st) {
+                var vn = st.idx === 0;
+                var artSrc = /^\/demo\//.test(window.location.pathname) ? "/images/books/previews/tet-story-14.jpg" : "/images/story-art/tet/14.jpg";
+                return {
+                    badge: vn ? "🇻🇳 Vietnamese Zodiac: Buffalo · Cat · Goat" : "🌍 Neighboring Calendar: Ox · Rabbit · Sheep",
+                    controlTitle: "Compare Lunar Zodiac Animals Side by Side",
+                    pill: vn ? "Vietnamese Tết (Unique Trio)" : "Neighboring Lunar Calendar",
+                    choices: [
+                        { label: "🇻🇳 Vietnam Zodiac" },
+                        { label: "🐇 Neighboring Calendar" }
+                    ],
+                    m1: { label: "Year 4 Guardian", value: vn ? "🐈 Cat (Mão / Mèo)" : "🐇 Rabbit", tone: "is-good" },
+                    m2: { label: "Years 2 & 8", value: vn ? "🐃 Buffalo · 🐐 Goat" : "🐂 Ox · 🐑 Sheep", tone: "is-warn" },
+                    brief: vn
+                        ? "<strong>Why Vietnam Loves the Cat:</strong> Old pronunciation of Year 4 (<em>Mão</em>) sounded just like <em>Mèo</em> (cat)—and in rice-farming deltas, brave cats actually guarded village grain barns from mice!"
+                        : "<strong>Great Classroom Hook:</strong> Comparing Vietnam's <em>Water Buffalo, Cat &amp; Goat</em> alongside neighboring <em>Ox, Rabbit &amp; Sheep</em> turns every Lunar New Year lesson into joyful curiosity.",
+                    svg: framedSvg({
+                        label: "Vietnamese Zodiac vs Neighboring Calendar",
+                        topPill: vn ? "🇻🇳 Vietnam's Unforgettable Trio: Sửu · Mão · Mùi" : "🌍 Neighboring Lunar Trio: Ox · Rabbit · Sheep",
+                        footerNote: "Nine animals stay identical — these three give Vietnam its distinct heartbeat!",
+                        frames: [
+                            { shape: "rect", x: 30, y: 58, w: 332, h: 244, src: artSrc, fx: 52, fy: 45, zoom: 1.08, accent: vn ? "gold" : "jade", badge: vn ? "🐈 Miu Guards the Rice!" : "🐇 Friendly Comparison", caption: vn ? "Mão sounds like Mèo!" : "Year 2 · Year 4 · Year 8" }
+                        ],
+                        extraSvg: '<rect x="386" y="72" width="222" height="62" rx="12" fill="' + (vn ? "#fef3c7" : "#f1f5f9") + '" stroke="#d97706" stroke-width="2"/>' +
+                            '<text x="497" y="100" text-anchor="middle" font-size="14" font-weight="800" fill="#92400e">' + (vn ? "Year 2 · 🐃 Water Buffalo (Sửu)" : "Year 2 · 🐂 Ox") + '</text>' +
+                            '<text x="497" y="120" text-anchor="middle" font-size="10.5" fill="#78350f">' + (vn ? "Steady paddy partner" : "Classic neighboring symbol") + '</text>' +
+                            '<rect x="386" y="148" width="222" height="62" rx="12" fill="' + (vn ? "#ecfdf5" : "#f1f5f9") + '" stroke="#059669" stroke-width="2"/>' +
+                            '<text x="497" y="176" text-anchor="middle" font-size="14" font-weight="800" fill="#065f46">' + (vn ? "Year 4 · 🐈 Cat (Mão)" : "Year 4 · 🐇 Rabbit") + '</text>' +
+                            '<text x="497" y="196" text-anchor="middle" font-size="10.5" fill="#064e3b">' + (vn ? "Pun + rice-barn hero!" : "Classic neighboring symbol") + '</text>' +
+                            '<rect x="386" y="224" width="222" height="62" rx="12" fill="' + (vn ? "#fef2f2" : "#f1f5f9") + '" stroke="#e11d48" stroke-width="2"/>' +
+                            '<text x="497" y="252" text-anchor="middle" font-size="14" font-weight="800" fill="#9f1239">' + (vn ? "Year 8 · 🐐 Goat (Mùi)" : "Year 8 · 🐑 Sheep") + '</text>' +
+                            '<text x="497" y="272" text-anchor="middle" font-size="10.5" fill="#881337">' + (vn ? "Gentle, creative team-builder" : "Classic neighboring symbol") + '</text>'
+                    })
+                };
+            }
+        },
+
         // ---------------- VOL III: HISTORICAL EPICS ----------------
         "vol3:01": {
             type: "threshold",

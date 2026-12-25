@@ -124,6 +124,38 @@
                 vi: "Khí phách thần tốc đi cùng tấm lòng trọng hiền tài và mở mang chữ Nôm làm rạng danh nước Việt."
             }
         },
+        "tet:01": {
+            art: "/images/books/previews/tet-story-01.jpg",
+            lesson: {
+                en: "Families finish deep-cleaning before midnight on Giao Thừa so Day One stays peaceful—resting the broom lets warmth and good fortune settle inside!",
+                fr: "On termine le grand ménage avant minuit à Giao Thừa pour laisser le balai se reposer le premier jour et garder la chance à la maison !",
+                vi: "Tổng vệ sinh xong trước Giao Thừa để sáng Mùng Một cây chổi nghỉ ngơi, giữ trọn phúc khí và sự an vui trong nhà!"
+            }
+        },
+        "tet:03": {
+            art: "/images/books/previews/tet-story-03.jpg",
+            lesson: {
+                en: "Climate shapes tradition: cool misty Hanoi blooms pink Hoa Đào, sunny Saigon bursts with golden Hoa Mai, and lush kumquats symbolize full family abundance.",
+                fr: "Le climat façonne le Têt : pêcher rose Hoa Đào au Nord frais, abricotier d'or Hoa Mai au Sud ensoleillé, et kumquat symbole d'abondance.",
+                vi: "Khí hậu tạo nên sắc xuân ba miền: miền Bắc ấm hồng hoa đào, miền Nam rực vàng hoa mai, cây quất trĩu quả tượng trưng sum vầy."
+            }
+        },
+        "tet:05": {
+            art: "/images/books/previews/tet-story-05.jpg",
+            lesson: {
+                en: "Square Bánh Chưng honors Earth and round Bánh Tét/Dầy honors Sky—and every uneven kitchen fold becomes a warm family laugh you remember for years!",
+                fr: "Le Bánh Chưng carré honore la Terre et le Bánh Tét rond le Ciel — même un pli un peu tordu devient un souvenir rieur en famille !",
+                vi: "Bánh chưng vuông tượng trưng Đất, bánh tét/dầy tròn tượng trưng Trời — và mỗi chiếc bánh gói vụng lại thành kỷ niệm Tết cười mãi không quên!"
+            }
+        },
+        "tet:14": {
+            art: "/images/books/previews/tet-story-14.jpg",
+            lesson: {
+                en: "Vietnam's zodiac treasures three signature stars: the Cat (Mão) guarding rice barns, the hardworking Water Buffalo (Sửu), and the gentle creative Goat (Mùi).",
+                fr: "Le zodiaque vietnamien chérit trois animaux uniques : le Chat (Mão) protecteur du riz, le Buffle d'eau (Sửu) et la Chèvre créative (Mùi).",
+                vi: "Mười hai con giáp Việt Nam mang dấu ấn riêng với ba linh vật quý: Mèo (Mão) giữ thóc gạo, Trâu (Sửu) cần cù và Dê (Mùi) hiền hòa."
+            }
+        },
         "learn:01": {
             art: "/images/books/previews/vol3-lesson-01.jpg",
             lesson: {
@@ -406,6 +438,8 @@
             key = "vol1:" + lesson; vol = "vol1";
         } else if (/^\/demo\/(?:myths|mythes-vietnamiens)/.test(path)) {
             key = "vol2:" + lesson; vol = "vol2";
+        } else if (/^\/demo\/tet/.test(path)) {
+            key = "tet:" + lesson; vol = "tet";
         } else if (/^\/demo\/(?:heroes|heros-vietnamiens)/.test(path)) {
             key = "vol3:" + lesson; vol = "vol3";
         } else if (/^\/demo\/kitchen-stories/.test(path)) {
@@ -421,6 +455,9 @@
         } else if (/^\/vaf?\//.test(path)) {
             key = "learn:" + lesson; vol = "learn"; isLearning = true;
             artUrl = "/images/story-art/learn/" + lesson + ".jpg";
+        } else if (/^\/vtet\//.test(path)) {
+            key = "tet:" + lesson; vol = "tet";
+            artUrl = "/images/story-art/tet/" + lesson + ".jpg";
         } else if (/^\/vhf?\//.test(path)) {
             key = "vol3:" + lesson; vol = "vol3";
             artUrl = "/images/story-art/vol3/" + lesson + ".jpg";
@@ -840,6 +877,7 @@
         if (k === "vm") return num >= 1 && num <= 36;
         if (k === "va") return num >= 1 && num <= 30;
         if (k === "vh") return num >= 1 && num <= 30;
+        if (k === "vtet") return num >= 1 && num <= 18;
         return false;
     }
 
