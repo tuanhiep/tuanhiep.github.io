@@ -24,7 +24,7 @@ images:
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ &amp; Technocrat Press · Éditions Bilingues &amp; Audio QR</p>
 <h1>Toute la Collection Vietnamese Waves™</h1>
 <p class="about-lede">
-Cliquez sur chaque couverture pour ouvrir sa page dédiée, ses aperçus illustrés, son audio synchronisé en 4 voix et son Atlas interactif — <strong>Français &amp; Tiếng Việt</strong>, <strong>English &amp; Tiếng Việt</strong> et <strong>Technocrat Press</strong>.
+Cliquez sur chaque couverture pour ouvrir sa page dédiée, ses aperçus illustrés, son audio synchronisé en 4 voix et son Atlas interactif — deux maisons distinctes : <strong>Vietnamese Waves™</strong> (<strong>FR–VI</strong> &amp; <strong>EN–VI</strong>) et <strong>Technocrat Press</strong>.
 </p>
 <div class="about-actions" aria-label="Liens rapides catalogue">
 <a href="/demo/" class="book-cta-primary">🎧 Écouter 36 extraits gratuits avec audio, atlas &amp; jeux</a>

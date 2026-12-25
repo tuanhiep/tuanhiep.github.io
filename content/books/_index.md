@@ -18,7 +18,7 @@ images:
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ &amp; Technocrat Press · Book Showroom</p>
 <h1>Books Shelf</h1>
 <p class="about-lede">
-Tap any cover to explore its dedicated preview page, synced 4-voice audio demos, Interactive Atlas, and Amazon edition — three clean shelves built to grow smoothly across <strong>Technocrat Press</strong>, <strong>English &amp; Tiếng Việt</strong>, and <strong>Français &amp; Tiếng Việt</strong>.
+Tap any cover to explore its dedicated preview page, synced 4-voice audio demos, Interactive Atlas, and Amazon edition — two distinct imprints: <strong>Technocrat Press</strong> (engineering, strategy &amp; AI) and <strong>Vietnamese Waves™</strong> (<strong>EN–VI</strong> &amp; <strong>FR–VI</strong> illustrated bilingual editions).
 </p>
 <div class="about-actions" aria-label="Shelf Quick Links">
 <a href="/demo/" class="book-cta-primary">🎧 Try 36 Free Audio, Atlas &amp; Gamify Previews</a>
@@ -44,7 +44,7 @@ Tap any cover to explore its dedicated preview page, synced 4-voice audio demos,
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ &amp; Technocrat Press · Bibliothèque</p>
 <h1>Étagères de Livres</h1>
 <p class="about-lede">
-Cliquez sur une couverture pour ouvrir sa fiche complète, ses extraits audio synchronisés en 4 voix, son Atlas interactif et son lien Amazon — trois étagères harmonisées pour <strong>Français &amp; Tiếng Việt</strong>, <strong>English &amp; Tiếng Việt</strong> et <strong>Technocrat Press</strong>.
+Cliquez sur une couverture pour ouvrir sa fiche complète, ses extraits audio synchronisés en 4 voix, son Atlas interactif et son lien Amazon — deux maisons distinctes : <strong>Vietnamese Waves™</strong> (éditions bilingues <strong>FR–VI</strong> &amp; <strong>EN–VI</strong>) et <strong>Technocrat Press</strong> (ingénierie, stratégie &amp; IA).
 </p>
 <div class="about-actions" aria-label="Liens rapides">
 <a href="/demo/" class="book-cta-primary">🎧 Écouter 36 extraits gratuits avec audio &amp; atlas</a>
@@ -70,7 +70,7 @@ Cliquez sur une couverture pour ouvrir sa fiche complète, ses extraits audio sy
 <p class="about-kicker"><span aria-hidden="true">🪷</span> Vietnamese Waves™ &amp; Technocrat Press · Tủ Sách</p>
 <h1>Kệ Sách Tổng Hợp</h1>
 <p class="about-lede">
-Chạm vào bất kỳ bìa sách nào để mở trang giới thiệu riêng, nghe thử audio 4 giọng Bắc–Nam đồng bộ, trải nghiệm Atlas tương tác và xem link Amazon — thiết kế gọn nhẹ sẵn sàng mở rộng lên <strong>50+ đầu sách</strong>.
+Chạm vào bất kỳ bìa sách nào để mở trang giới thiệu riêng, nghe thử audio 4 giọng Bắc–Nam đồng bộ, trải nghiệm Atlas tương tác và xem link Amazon — hai thương hiệu tách bạch: <strong>Technocrat Press</strong> (kỹ nghệ, chiến lược &amp; AI) và <strong>Vietnamese Waves™</strong> (sách song ngữ <strong>Anh–Việt</strong> &amp; <strong>Pháp–Việt</strong>).
 </p>
 <div class="about-actions" aria-label="Liên kết nhanh">
 <a href="/demo/" class="book-cta-primary">🎧 Nghe thử 36 bản Audio, Atlas &amp; Trò chơi miễn phí</a>

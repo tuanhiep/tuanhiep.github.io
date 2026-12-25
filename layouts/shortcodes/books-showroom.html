@@ -20,16 +20,17 @@
 {{- end -}}
 
 <div class="vw-shelf-tabs" role="group" aria-label="{{ if eq $lang "fr" }}Filtrer les étagères{{ else if eq $lang "vi" }}Lọc kệ sách{{ else }}Filter bookshelves{{ end }}">
-<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 {{ if eq $lang "fr" }}Toutes les Étagères{{ else if eq $lang "vi" }}Tất Cả Kệ Sách{{ else }}All Shelves{{ end }} ({{ $totalCount }})</button>
+<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 {{ if eq $lang "fr" }}Tout{{ else if eq $lang "vi" }}Tất cả{{ else }}All{{ end }} ({{ $totalCount }})</button>
 {{- range $shelves -}}
   {{- $cnt := len .books -}}
   {{- with .upcoming -}}{{- $cnt = add $cnt (len .) -}}{{- end -}}
+  {{- $tabIcon := .icon -}}
   {{- $tabLabel := .id -}}
-  {{- if eq .id "tp" -}}{{- $tabLabel = "Technocrat Press" -}}
-  {{- else if eq .id "vw-en" -}}{{- $tabLabel = "English & Tiếng Việt" -}}
-  {{- else if eq .id "vw-fr" -}}{{- $tabLabel = "Français & Tiếng Việt" -}}
+  {{- if eq .id "tp" -}}{{- $tabIcon = "🏛️" -}}{{- $tabLabel = "Technocrat Press" -}}
+  {{- else if eq .id "vw-en" -}}{{- $tabIcon = "🇬🇧" -}}{{- $tabLabel = "Vietnamese Waves · EN" -}}
+  {{- else if eq .id "vw-fr" -}}{{- $tabIcon = "🇫🇷" -}}{{- $tabLabel = "Vietnamese Waves · FR" -}}
   {{- end -}}
-<button type="button" class="vw-shelf-tab" data-shelf-filter="{{ .id }}" aria-pressed="false">{{ .icon }} {{ $tabLabel }} ({{ $cnt }})</button>
+<button type="button" class="vw-shelf-tab" data-shelf-filter="{{ .id }}" aria-pressed="false">{{ $tabIcon }} {{ $tabLabel }} ({{ $cnt }})</button>
 {{- end -}}
 </div>
 
