@@ -40,7 +40,7 @@ Cliquez sur chaque couverture pour ouvrir sa page dédiée, ses aperçus illustr
 {{< newsletter uid="catalog-fr" tag="vietnamese-waves" variant="vw" kicker="🪷 Cercle des Lecteurs Vietnamese Waves™" title="Contes Audio Gratuits & Nouvelles Parutions" desc="Mises à jour du compagnon audio interactif, alertes Héros & Intégrale FR (dim. 27 déc. 2026) et nouveautés Tết 2027." emailLabel="Votre adresse e-mail" placeholder="lecteur@exemple.com" button="Rejoindre le Cercle" note="Sans spam · Désinscription en 1 clic." >}}
 </div>
 <div id="books-fr-waitlist-tp">
-{{< newsletter uid="catalog-fr-tp" tag="technocrat-press" variant="tp" kicker="🏛️ Dépêche Technocrat Press" title="Monographies Architecture, Stratégie & IA" desc="Soyez averti dès la parution de System Design Battlegrounds, L7 Systems Architecture et Sovereign Cloud & AI." emailLabel="Votre adresse e-mail" placeholder="architecte@entreprise.com" button="Être alerté" note="Sans bruit · Uniquement les sorties majeures." >}}
+{{< newsletter uid="catalog-fr-tp" tag="technocrat-press" variant="tp" kicker="🏛️ Dépêche Technocrat Press" title="Monographies Architecture, Stratégie & IA" desc="Soyez averti dès la parution de System Design Battlegrounds, L7 Systems Architecture, Vietnam Decoded, Sovereign Cloud & AI et Financial Forensics." emailLabel="Votre adresse e-mail" placeholder="architecte@entreprise.com" button="Être alerté" note="Sans bruit · Uniquement les sorties majeures." >}}
 </div>
 </div>
 </div>

@@ -128,7 +128,7 @@ faqItems:
 </article>
 <article>
 <h3>What comes next on the Technocrat Press shelf?</h3>
-<p><em>L7 Systems Architecture</em> (distributed invariants), <em>Vietnam Decoded</em> (an analytical economic &amp; institutional guide for global investors and diaspora), and <em>Sovereign Cloud &amp; AI Governance</em>.</p>
+<p><a href="/books/l7-systems-architecture/"><em>L7 Systems Architecture</em></a> (distributed invariants), <a href="/books/vietnam-decoded/"><em>Vietnam Decoded</em></a> (macro &amp; institutional guide for global investors), <a href="/books/sovereign-cloud-governance/"><em>Sovereign Cloud &amp; AI Governance</em></a>, and <a href="/books/financial-forensics/"><em>Financial Forensics</em></a> (Dual Due Diligence).</p>
 </article>
 </div>
 </section>
