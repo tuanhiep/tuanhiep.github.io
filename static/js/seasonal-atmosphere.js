@@ -290,7 +290,7 @@
         btn.type = "button";
         btn.className = "tp-season-toggle";
         btn.dataset.mode = effMode;
-        var lbl = effMode === "full" ? "FX: On" : effMode === "calm" ? "FX: Calm" : "FX: Off";
+        var lbl = effMode === "full" ? "Effects: On" : effMode === "calm" ? "Effects: Calm" : "Effects: Off";
         btn.textContent = (theme.icon || "✦") + " " + lbl;
         btn.title = (theme.label || theme.id) + " (" + effMode.toUpperCase() + " · " + state.profile + ") — click to switch On / Calm / Off";
         btn.setAttribute("aria-label", btn.title);
