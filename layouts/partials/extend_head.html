@@ -509,6 +509,12 @@
         background: linear-gradient(180deg, #f9fefd 0%, #f3faf8 100%);
     }
 
+    .vw-shelf-tier-tp {
+        border-color: rgba(30, 41, 59, 0.28);
+        border-top-color: #0f172a;
+        background: linear-gradient(180deg, #f8fafc 0%, #eef2f6 100%);
+    }
+
     .vw-shelf-tier[hidden] {
         display: none !important;
     }
@@ -526,6 +532,13 @@
         background: linear-gradient(180deg, #0d1d22 0%, #0c1720 100%);
         border-color: rgba(45, 212, 191, 0.28);
         border-top-color: #2dd4bf;
+    }
+
+    :root[data-theme="dark"] .vw-shelf-tier-tp,
+    .dark .vw-shelf-tier-tp {
+        background: linear-gradient(180deg, #0b1324 0%, #080f1d 100%);
+        border-color: rgba(245, 158, 11, 0.34);
+        border-top-color: #f59e0b;
     }
 
     .vw-shelf-header {
@@ -571,6 +584,12 @@
         border-color: rgba(13, 148, 136, 0.28);
     }
 
+    .vw-shelf-tier-tp .vw-shelf-count-pill {
+        color: #0f172a;
+        background: rgba(245, 158, 11, 0.14);
+        border-color: rgba(217, 119, 6, 0.34);
+    }
+
     :root[data-theme="dark"] .vw-shelf-count-pill {
         color: #fcd34d;
         background: rgba(217, 119, 6, 0.18);
@@ -579,6 +598,11 @@
     :root[data-theme="dark"] .vw-shelf-tier-fr .vw-shelf-count-pill {
         color: #5eead4;
         background: rgba(20, 184, 166, 0.16);
+    }
+
+    :root[data-theme="dark"] .vw-shelf-tier-tp .vw-shelf-count-pill {
+        color: #fcd34d;
+        background: rgba(245, 158, 11, 0.18);
     }
 
     .vw-shelf-header span.vw-shelf-hint,
@@ -613,6 +637,56 @@
     .vw-shelf-tier-fr .vw-shelf-ledge {
         border-top-color: rgba(13, 148, 136, 0.45);
         background: linear-gradient(180deg, rgba(13, 148, 136, 0.16) 0%, rgba(13, 148, 136, 0.02) 100%);
+    }
+
+    .vw-shelf-tier-tp .vw-shelf-ledge {
+        border-top-color: rgba(245, 158, 11, 0.55);
+        background: linear-gradient(180deg, rgba(245, 158, 11, 0.16) 0%, rgba(15, 23, 42, 0.02) 100%);
+    }
+
+    @media (min-width: 721px) {
+        .vw-shelf-tier-tp .vw-cover-ribbon {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1.15rem;
+        }
+    }
+
+    .tp-upcoming-cover {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        aspect-ratio: 2 / 3;
+        width: 100%;
+        padding: 0.9rem 0.72rem;
+        border-radius: 6px;
+        border: 1px solid rgba(245, 158, 11, 0.32);
+        background: linear-gradient(160deg, #0b1324 0%, #111c33 55%, #09111f 100%);
+        color: #f8fafc;
+        box-shadow: 0 6px 16px rgba(15, 23, 42, 0.18);
+    }
+
+    .tp-upcoming-cover span.tp-k {
+        font-family: Menlo, Monaco, monospace;
+        font-size: 0.56rem;
+        letter-spacing: 0.08em;
+        color: #2dd4bf;
+        text-transform: uppercase;
+    }
+
+    .tp-upcoming-cover strong.tp-t {
+        font-size: 0.78rem;
+        line-height: 1.22;
+        font-weight: 800;
+        color: #f8fafc;
+    }
+
+    .tp-upcoming-cover span.tp-a {
+        font-family: Menlo, Monaco, monospace;
+        font-size: 0.56rem;
+        letter-spacing: 0.06em;
+        color: #fbbf24;
+        border-top: 1px solid rgba(245, 158, 11, 0.45);
+        padding-top: 0.35rem;
     }
 
     .vw-cover-tile {
