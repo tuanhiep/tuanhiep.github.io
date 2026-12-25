@@ -111,4 +111,13 @@ faqItems:
 {{< newsletter uid="book-omnibus-fr" tag="vietnamese-waves" variant="vw" kicker="🎁 Édition Intégrale FR+VI" title="Être averti dès la parution de l'Intégrale 96 Récits sur Amazon.fr" desc="Recevez le lien direct le jour de la sortie ainsi que nos nouveaux extraits audio gratuits." emailLabel="Votre adresse e-mail" placeholder="lecteur@example.com" button="M'avertir gratuitement" note="Zéro spam · Désinscription libre." >}}
 </div>
 
-<nav class="va-pager" aria-label="Navigation"><a href="/fr/books/vietnamese-folk-tales/">📖 Vol. 1 Contes</a><a href="/fr/books/vietnamese-myths/">🌌 Vol. 2 Mythes</a><a href="/fr/books/">🪷 Catalogue Français</a></nav>
+<section class="about-section">
+<h2><span aria-hidden="true">📚</span> Découvrir Toute la Collection Franco-Vietnamienne</h2>
+<div class="about-actions">
+<a href="/fr/books/vietnamese-folk-tales/">🌾 Vol. 1 : 60 Contes Populaires →</a>
+<a href="/fr/books/vietnamese-myths/">🐉 Vol. 2 : 36 Mythes Sacrés →</a>
+<a href="/fr/books/learn-vietnamese/">🎓 Méthode FR+VI →</a>
+<a href="/fr/books/vietnamese-heroes/">🛡️ Vol. 3 : 30 Héros &amp; Épopées →</a>
+<a href="/fr/books/">🪷 Catalogue Français</a>
+</div>
+</section>

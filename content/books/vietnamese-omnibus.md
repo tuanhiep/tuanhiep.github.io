@@ -117,4 +117,13 @@ faqItems:
 {{< newsletter uid="book-omnibus" tag="vietnamese-waves" variant="vw" kicker="🪷 Vietnamese Waves™ Reader Circle" title="Get Free Bonus Audio Stories & Upcoming Release Alerts" desc="Join readers receiving new bilingual previews, Tết 2027 updates, and seasonal Kindle promotions." emailLabel="Your email address" placeholder="reader@example.com" button="Join Free Circle" note="No spam · Unsubscribe anytime." >}}
 </div>
 
-<nav class="va-pager" aria-label="Navigation"><a href="/books/vietnamese-folk-tales/">📖 Vol. I Folk Tales</a><a href="/books/vietnamese-myths/">🌌 Vol. II Myths</a><a href="/books/">🪷 Full Shelf</a></nav>
+<section class="about-section">
+<h2><span aria-hidden="true">📚</span> Explore the Complete Bilingual Shelf</h2>
+<div class="about-actions">
+<a href="/books/vietnamese-folk-tales/">🌾 Vol. I: 60 Folk Tales →</a>
+<a href="/books/vietnamese-myths/">🐉 Vol. II: 36 Sacred Myths →</a>
+<a href="/books/learn-vietnamese/">🎓 Learn Vietnamese →</a>
+<a href="/books/vietnamese-heroes/">🛡️ Vol. III: 30 Heroes &amp; Epics →</a>
+<a href="/books/">🪷 Full Catalog</a>
+</div>
+</section>
