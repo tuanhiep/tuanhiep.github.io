@@ -1690,6 +1690,32 @@
         min-width: 0;
     }
 
+    .books-strip-lines {
+        display: flex;
+        flex-direction: column;
+        gap: 0.24rem;
+        font-size: 0.84rem;
+        line-height: 1.42;
+    }
+
+    .books-strip-lines a {
+        color: var(--secondary);
+        text-decoration: none;
+        box-shadow: none !important;
+        transition: color 0.16s ease;
+    }
+
+    .books-strip-lines a strong {
+        color: var(--primary);
+        font-weight: 700;
+    }
+
+    .books-strip-lines a:hover,
+    .books-strip-lines a:hover strong {
+        color: var(--track-arch-color, var(--primary));
+        text-decoration: underline;
+    }
+
     .books-strip-tag {
         display: inline-flex;
         align-items: center;
