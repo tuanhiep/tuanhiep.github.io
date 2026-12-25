@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="580" viewBox="0 0 1120 580">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2430"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A1C1F"/>
+    </marker>
+    <marker id="arr-jade" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F5132"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#12355B"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#92400E"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1120" height="580" fill="#FFFFFF"/>
+  <rect x="12" y="12" width="1096" height="556" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="32" y="46" font-family="Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#1B2430">Figure 4.3 — Edge Waiting Room and Deterministic Admission Token Sequence</text>
+  <text x="32" y="70" font-family="Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">Decoupling 3.5 billion edge hits from a 1,200 TPS relational ledger via HMAC queue tokens and 16-shard Lua leases</text>
+  <line x1="32" y1="84" x2="1088" y2="84" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="29" y="104" width="172" height="56" rx="6" fill="#EFF6FF" stroke="#12355B" stroke-width="2"/>
+  <text x="115.0" y="127" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#12355B">Fan Browser</text>
+  <text x="115.0" y="147.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1B2430">3.5B Req Spike</text>
+  <line x1="115" y1="160" x2="115" y2="490" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <rect x="239" y="104" width="172" height="56" rx="6" fill="#EEF2FF" stroke="#312E81" stroke-width="2"/>
+  <text x="325.0" y="127" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#312E81">L1/L2 Edge CDN</text>
+  <text x="325.0" y="147.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1B2430">WAF + Waiting Room</text>
+  <line x1="325" y1="160" x2="325" y2="490" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <rect x="459" y="104" width="172" height="56" rx="6" fill="#FFFBEB" stroke="#92400E" stroke-width="2"/>
+  <text x="545.0" y="127" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#92400E">L3 Checkout API</text>
+  <text x="545.0" y="147.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1B2430">Token Validator</text>
+  <line x1="545" y1="160" x2="545" y2="490" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <rect x="679" y="104" width="172" height="56" rx="6" fill="#ECFDF5" stroke="#0F5132" stroke-width="2"/>
+  <text x="765.0" y="127" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F5132">L4 Redis Cluster</text>
+  <text x="765.0" y="147.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1B2430">16 Shards · Lua</text>
+  <line x1="765" y1="160" x2="765" y2="490" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <rect x="899" y="104" width="172" height="56" rx="6" fill="#FDF2F2" stroke="#7A1C1F" stroke-width="2"/>
+  <text x="985.0" y="127" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#7A1C1F">L5 Postgres DB</text>
+  <text x="985.0" y="147.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1B2430">1,200 TPS Cap</text>
+  <line x1="985" y1="160" x2="985" y2="490" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="115" y1="194" x2="325" y2="194" stroke="#12355B" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <text x="220.0" y="186.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#12355B" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">1. GET /tickets (Bot + Fan flood)</text>
+  <rect x="225" y="204" width="200" height="52" rx="6" fill="#FFFFFF" stroke="#312E81" stroke-width="2"/>
+  <text x="325.0" y="227" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#312E81">L1 Bot/Turnstile + Stateless Queue</text>
+  <text x="325.0" y="247.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1B2430">Assigns HMAC position + poll jitter</text>
+  <line x1="325" y1="276" x2="115" y2="276" stroke="#312E81" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arr)"/>
+  <text x="220.0" y="268.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#312E81" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">2. HTTP 202 Waiting Room (99.9% absorbed at Edge)</text>
+  <rect x="265" y="290" width="340" height="36" rx="6" fill="#FFFBEB" stroke="#92400E" stroke-width="1.8"/>
+  <text x="435" y="312" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#92400E">Drip Gate: R_leak = 1,200 TPS x 0.70 = 840 admits/sec</text>
+  <line x1="115" y1="352" x2="545" y2="352" stroke="#92400E" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <text x="330.0" y="344.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#92400E" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">3. POST /reserve + Signed Admission Token (only 840 req/s pass)</text>
+  <line x1="545" y1="390" x2="765" y2="390" stroke="#0F5132" stroke-width="2" marker-end="url(#arr-jade)"/>
+  <text x="655.0" y="382.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0F5132" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">4. EVALSHA reserve_ticket_shard.lua {event:shard_k}</text>
+  <line x1="765" y1="424" x2="545" y2="424" stroke="#0F5132" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arr-jade)"/>
+  <text x="655.0" y="416.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0F5132" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">5. Atomic stock -= 1 + 10-min Lease ZSET (p99 &lt; 2 ms)</text>
+  <line x1="545" y1="458" x2="985" y2="458" stroke="#7A1C1F" stroke-width="2" marker-end="url(#arr-red)"/>
+  <text x="765.0" y="450.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#7A1C1F" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">6. Persist Confirmed Order after PSP Auth (42 in-flight)</text>
+  <line x1="985" y1="484" x2="115" y2="484" stroke="#7A1C1F" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arr-red)"/>
+  <text x="550.0" y="476.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#7A1C1F" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">7. HTTP 201 Ticket Issued (DB never sees the 3.5B surge)</text>
+  <rect x="32" y="506" width="1056" height="52" rx="6" fill="#F8FAFC" stroke="#334155" stroke-width="2"/>
+  <text x="560.0" y="529" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#1B2430">Dimensional Safety Proof: 840 admits/sec x 50 ms avg DB commit = 42 in-flight checkouts (Little's Law) — keeping Postgres at &lt; 35% CPU during an Eras-Tour-scale spike.</text>
+</svg>

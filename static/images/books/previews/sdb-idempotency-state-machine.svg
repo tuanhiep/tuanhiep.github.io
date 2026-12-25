@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="600" viewBox="0 0 1120 600">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2430"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A1C1F"/>
+    </marker>
+    <marker id="arr-jade" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F5132"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1120" height="600" fill="#FFFFFF"/>
+  <rect x="12" y="12" width="1096" height="576" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="32" y="46" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1B2430">Figure 3.2 — Validate-Lock-Commit State Machine &amp; Crash Takeover</text>
+  <text x="32" y="70" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#475569">Eliminating double charges under OOM crashes, concurrent retries, and ambiguous network timeouts</text>
+  <line x1="32" y1="84" x2="1088" y2="84" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="36" y="120" width="215" height="92" rx="6" fill="#EFF6FF" stroke="#12355B" stroke-width="2"/>
+  <text x="143.5" y="144" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#12355B">1. Client POST /charges</text>
+  <text x="143.5" y="164" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">idempotency_key + JSON</text>
+  <text x="143.5" y="182" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">Compute SHA-256</text>
+  <text x="143.5" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">canonical request_hash</text>
+  <rect x="310" y="120" width="265" height="92" rx="6" fill="#ECFDF5" stroke="#0F5132" stroke-width="2"/>
+  <text x="442.5" y="144" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F5132">2. Phase 1 Atomic Insert</text>
+  <text x="442.5" y="164" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">INSERT ... ON CONFLICT</text>
+  <text x="442.5" y="182" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">DO NOTHING RETURNING *</text>
+  <text x="442.5" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">status='PENDING', attempt=1</text>
+  <rect x="640" y="120" width="215" height="92" rx="6" fill="#FFFBEB" stroke="#92400E" stroke-width="2"/>
+  <text x="747.5" y="144" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#92400E">3. External Acquirer</text>
+  <text x="747.5" y="164" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">POST /acquirer/charges</text>
+  <text x="747.5" y="182" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">external_ref = idemp_key</text>
+  <text x="747.5" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">Network timeout / OOM risk</text>
+  <rect x="905" y="120" width="180" height="92" rx="6" fill="#ECFDF5" stroke="#0F5132" stroke-width="2"/>
+  <text x="995.0" y="144" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F5132">4. Fenced Commit</text>
+  <text x="995.0" y="164" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">DEFERRABLE 0-sum</text>
+  <text x="995.0" y="182" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">ledger + attempt_id</text>
+  <text x="995.0" y="200" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">-&gt; COMMITTED (200)</text>
+  <line x1="251" y1="166" x2="308" y2="166" stroke="#1B2430" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="279.5" y="158.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1B2430" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">Fresh</text>
+  <line x1="575" y1="166" x2="638" y2="166" stroke="#1B2430" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="606.5" y="158.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1B2430" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">Row acquired</text>
+  <line x1="855" y1="166" x2="903" y2="166" stroke="#1B2430" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="879.0" y="158.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1B2430" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">Captured</text>
+  <rect x="36" y="290" width="225" height="92" rx="6" fill="#FDF2F2" stroke="#7A1C1F" stroke-width="2"/>
+  <text x="148.5" y="314" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#7A1C1F">Hash Mismatch Guard</text>
+  <text x="148.5" y="334" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">existing.hash != req_hash</text>
+  <text x="148.5" y="352" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">Reject HTTP 422</text>
+  <text x="148.5" y="370" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">Prevent silent reuse bug</text>
+  <rect x="305" y="290" width="235" height="92" rx="6" fill="#EEF2FF" stroke="#312E81" stroke-width="2"/>
+  <text x="422.5" y="314" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#312E81">Terminal Replay</text>
+  <text x="422.5" y="334" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">COMMITTED / FAILED</text>
+  <text x="422.5" y="352" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">Bypass acquirer completely</text>
+  <text x="422.5" y="370" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">Replay cached response</text>
+  <rect x="580" y="290" width="225" height="92" rx="6" fill="#FFFBEB" stroke="#92400E" stroke-width="2"/>
+  <text x="692.5" y="314" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#92400E">Active In-Flight Lock</text>
+  <text x="692.5" y="334" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">PENDING &amp; locked_until</text>
+  <text x="692.5" y="352" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">&gt;= NOW() -&gt; HTTP 409</text>
+  <text x="692.5" y="370" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">Client backs off safely</text>
+  <rect x="845" y="290" width="240" height="92" rx="6" fill="#FDF2F2" stroke="#7A1C1F" stroke-width="2"/>
+  <text x="965.0" y="314" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#7A1C1F">Expired Lock Takeover</text>
+  <text x="965.0" y="334" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">UPDATE ... attempt_id+1</text>
+  <text x="965.0" y="352" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">WHERE locked_until &lt; NOW()</text>
+  <text x="965.0" y="370" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">At most 1 winner (PG RC)</text>
+  <line x1="400" y1="212" x2="150" y2="288" stroke="#7A1C1F" stroke-width="2" marker-end="url(#arr-red)"/>
+  <text x="245.0" y="248.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#7A1C1F" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">0 rows: hash !=</text>
+  <line x1="430" y1="212" x2="422" y2="288" stroke="#312E81" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="464.0" y="242.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#312E81" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">0 rows: done</text>
+  <line x1="460" y1="212" x2="680" y2="288" stroke="#92400E" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="588.0" y="242.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#92400E" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">0 rows: active</text>
+  <line x1="515" y1="212" x2="955" y2="288" stroke="#7A1C1F" stroke-width="2" marker-end="url(#arr-red)"/>
+  <text x="770.0" y="242.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#7A1C1F" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">0 rows: expired</text>
+  <rect x="220" y="450" width="680" height="108" rx="6" fill="#FDF2F2" stroke="#7A1C1F" stroke-width="2"/>
+  <text x="560.0" y="474" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#7A1C1F">MANDATORY SAFETY GATE FOR TAKEOVER WORKERS (attempt_id &gt; 1)</text>
+  <text x="560.0" y="494" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">FORBIDDEN to call POST /acquirer/charges blindly -&gt; Execute GET /acquirer/charges?external_ref=key first.</text>
+  <text x="560.0" y="512" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">  • Acquirer returns CAPTURED -&gt; Reconcile local ledger with fenced attempt_id (ZERO double charge).</text>
+  <text x="560.0" y="530" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">  • Acquirer returns NOT_FOUND -&gt; Safe to submit fresh charge reusing identical idempotency_key.</text>
+  <text x="560.0" y="548" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">  • Acquirer 5xx / timeout -&gt; Fail closed (HTTP 503); escalate to T+0/T+1 reconciliation queue.</text>
+  <line x1="965" y1="382" x2="760" y2="448" stroke="#7A1C1F" stroke-width="2" marker-end="url(#arr-red)"/>
+  <text x="907.5" y="407.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#7A1C1F" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">attempt_id &gt; 1</text>
+</svg>

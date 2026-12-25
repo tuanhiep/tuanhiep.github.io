@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2430"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A1C1F"/>
+    </marker>
+    <marker id="arr-jade" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F5132"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#12355B"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#92400E"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1120" height="560" fill="#FFFFFF"/>
+  <rect x="12" y="12" width="1096" height="536" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="32" y="46" font-family="Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#1B2430">Figure 6.2 — Geohash Boundary Cliff vs. Uber H3 Uniform Hexagonal k-Ring Geometry</text>
+  <text x="32" y="70" font-family="Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">Why ride-sharing dispatch rejects square prefix grids in favor of equidistant hexagonal rings</text>
+  <line x1="32" y1="84" x2="1088" y2="84" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="30" y="102" width="514" height="376" rx="8" fill="#FDF2F2" stroke="#7A1C1F" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="44" y="124" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#7A1C1F">GEOHASH (Rectangular Grid): 2 Neighbor Distances &amp; Seam Cliff</text>
+  <rect x="110" y="148" width="86" height="86" fill="#FFFFFF" stroke="#334155" stroke-width="1.8"/>
+  <text x="153.0" y="195.0" text-anchor="middle" font-family="Courier New, monospace" font-size="11.5" font-weight="700" fill="#1B2430">u4pru</text>
+  <rect x="196" y="148" width="86" height="86" fill="#FFFFFF" stroke="#334155" stroke-width="1.8"/>
+  <text x="239.0" y="195.0" text-anchor="middle" font-family="Courier New, monospace" font-size="11.5" font-weight="700" fill="#1B2430">u4prv</text>
+  <rect x="282" y="148" width="86" height="86" fill="#FEF3C7" stroke="#334155" stroke-width="1.8"/>
+  <text x="325.0" y="195.0" text-anchor="middle" font-family="Courier New, monospace" font-size="11.5" font-weight="700" fill="#1B2430">u4pry</text>
+  <rect x="110" y="234" width="86" height="86" fill="#FFFFFF" stroke="#334155" stroke-width="1.8"/>
+  <text x="153.0" y="281.0" text-anchor="middle" font-family="Courier New, monospace" font-size="11.5" font-weight="700" fill="#1B2430">u4prg</text>
+  <rect x="196" y="234" width="86" height="86" fill="#FEE2E2" stroke="#7A1C1F" stroke-width="1.8"/>
+  <text x="239.0" y="281.0" text-anchor="middle" font-family="Courier New, monospace" font-size="11.5" font-weight="700" fill="#1B2430">Rider</text>
+  <rect x="282" y="234" width="86" height="86" fill="#FEF3C7" stroke="#334155" stroke-width="1.8"/>
+  <text x="325.0" y="281.0" text-anchor="middle" font-family="Courier New, monospace" font-size="11.5" font-weight="700" fill="#1B2430">Seam!</text>
+  <rect x="110" y="320" width="86" height="86" fill="#FFFFFF" stroke="#334155" stroke-width="1.8"/>
+  <text x="153.0" y="367.0" text-anchor="middle" font-family="Courier New, monospace" font-size="11.5" font-weight="700" fill="#1B2430">u4pre</text>
+  <rect x="196" y="320" width="86" height="86" fill="#FFFFFF" stroke="#334155" stroke-width="1.8"/>
+  <text x="239.0" y="367.0" text-anchor="middle" font-family="Courier New, monospace" font-size="11.5" font-weight="700" fill="#1B2430">u4prs</text>
+  <rect x="282" y="320" width="86" height="86" fill="#FEF3C7" stroke="#334155" stroke-width="1.8"/>
+  <text x="325.0" y="367.0" text-anchor="middle" font-family="Courier New, monospace" font-size="11.5" font-weight="700" fill="#1B2430">u4prt</text>
+  <line x1="282" y1="142" x2="282" y2="412" stroke="#7A1C1F" stroke-width="4" stroke-dasharray="6,3"/>
+  <text x="290" y="140" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#7A1C1F">Prefix Boundary Seam</text>
+  <circle cx="270" cy="295.0" r="5.5" fill="#12355B"/>
+  <circle cx="294" cy="295.0" r="5.5" fill="#0F5132"/>
+  <text x="287" y="426" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#7A1C1F">4 edge neighbors (1.0x) vs 4 corners (1.414x diagonal distortion)</text>
+  <text x="287" y="446" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B2430">20 m across a prefix seam shares ZERO string prefix -> missed drivers</text>
+  <rect x="576" y="102" width="514" height="376" rx="8" fill="#ECFDF5" stroke="#0F5132" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="590" y="124" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F5132">UBER H3 (Hexagonal Grid): 6 Equidistant Neighbors &amp; k-Ring</text>
+  <polygon points="743.4,255.8 743.4,288.2 715.2,304.5 687.1,288.2 687.1,255.8 715.2,239.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+  <text x="715.2" y="276.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#475569">k=2</text>
+  <polygon points="772.8,306.8 772.8,339.2 744.7,355.5 716.5,339.2 716.5,306.8 744.7,290.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+  <text x="744.7" y="327.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#475569">k=2</text>
+  <polygon points="802.3,357.8 802.3,390.2 774.1,406.5 746.0,390.2 746.0,357.8 774.1,341.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+  <text x="774.1" y="378.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#475569">k=2</text>
+  <polygon points="772.8,204.8 772.8,237.2 744.7,253.5 716.5,237.2 716.5,204.8 744.7,188.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+  <text x="744.7" y="225.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#475569">k=2</text>
+  <polygon points="802.3,255.8 802.3,288.2 774.1,304.5 746.0,288.2 746.0,255.8 774.1,239.5" fill="#DBEAFE" stroke="#12355B" stroke-width="1.8"/>
+  <text x="774.1" y="276.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2430">k=1</text>
+  <polygon points="831.7,306.8 831.7,339.2 803.6,355.5 775.4,339.2 775.4,306.8 803.6,290.5" fill="#DBEAFE" stroke="#12355B" stroke-width="1.8"/>
+  <text x="803.6" y="327.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2430">k=1</text>
+  <polygon points="861.1,357.8 861.1,390.2 833.0,406.5 804.9,390.2 804.9,357.8 833.0,341.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+  <text x="833.0" y="378.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#475569">k=2</text>
+  <polygon points="802.3,153.8 802.3,186.2 774.1,202.5 746.0,186.2 746.0,153.8 774.1,137.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+  <text x="774.1" y="174.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#475569">k=2</text>
+  <polygon points="831.7,204.8 831.7,237.2 803.6,253.5 775.4,237.2 775.4,204.8 803.6,188.5" fill="#DBEAFE" stroke="#12355B" stroke-width="1.8"/>
+  <text x="803.6" y="225.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2430">k=1</text>
+  <polygon points="861.1,255.8 861.1,288.2 833.0,304.5 804.9,288.2 804.9,255.8 833.0,239.5" fill="#A7F3D0" stroke="#0F5132" stroke-width="1.8"/>
+  <text x="833.0" y="276.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2430">k=0</text>
+  <polygon points="890.6,306.8 890.6,339.2 862.4,355.5 834.3,339.2 834.3,306.8 862.4,290.5" fill="#DBEAFE" stroke="#12355B" stroke-width="1.8"/>
+  <text x="862.4" y="327.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2430">k=1</text>
+  <polygon points="920.0,357.8 920.0,390.2 891.9,406.5 863.7,390.2 863.7,357.8 891.9,341.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+  <text x="891.9" y="378.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#475569">k=2</text>
+  <polygon points="861.1,153.8 861.1,186.2 833.0,202.5 804.9,186.2 804.9,153.8 833.0,137.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+  <text x="833.0" y="174.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#475569">k=2</text>
+  <polygon points="890.6,204.8 890.6,237.2 862.4,253.5 834.3,237.2 834.3,204.8 862.4,188.5" fill="#DBEAFE" stroke="#12355B" stroke-width="1.8"/>
+  <text x="862.4" y="225.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2430">k=1</text>
+  <polygon points="920.0,255.8 920.0,288.2 891.9,304.5 863.7,288.2 863.7,255.8 891.9,239.5" fill="#DBEAFE" stroke="#12355B" stroke-width="1.8"/>
+  <text x="891.9" y="276.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1B2430">k=1</text>
+  <polygon points="949.5,306.8 949.5,339.2 921.3,355.5 893.2,339.2 893.2,306.8 921.3,290.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+  <text x="921.3" y="327.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#475569">k=2</text>
+  <polygon points="920.0,153.8 920.0,186.2 891.9,202.5 863.7,186.2 863.7,153.8 891.9,137.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+  <text x="891.9" y="174.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#475569">k=2</text>
+  <polygon points="949.5,204.8 949.5,237.2 921.3,253.5 893.2,237.2 893.2,204.8 921.3,188.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+  <text x="921.3" y="225.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#475569">k=2</text>
+  <polygon points="978.9,255.8 978.9,288.2 950.8,304.5 922.6,288.2 922.6,255.8 950.8,239.5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.8"/>
+  <text x="950.8" y="276.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#475569">k=2</text>
+  <text x="833" y="426" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#0F5132">Uniform center-to-center distance: k=1 (7 cells) · k=2 (19 cells)</text>
+  <text x="833" y="446" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B2430">Res 8 edge = 531 m (0.74 km^2) · Res 9 edge = 201 m (0.105 km^2)</text>
+  <rect x="30" y="490" width="1060" height="56" rx="6" fill="#F8FAFC" stroke="#334155" stroke-width="2"/>
+  <text x="560.0" y="513" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B2430">Spherical Geometry Note (Icosahedron Projection)</text>
+  <text x="560.0" y="533.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.4" fill="#1B2430">Tiling a sphere with hexagons mathematically requires exactly 12 pentagons on icosahedron vertices (placed over oceans/low-density regions; 5 neighbors instead of 6).</text>
+</svg>

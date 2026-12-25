@@ -90,443 +90,357 @@ faqItems:
 </section>
 
 <section class="about-section" id="architecture-plates">
-<h2><span aria-hidden="true">📐</span> Interactive Architecture Plates from the Edition (8 of 34)</h2>
-<p class="books-intro">Every diagram in the 6 × 9" print edition and Kindle EPUB 3 is rendered deterministically at 300 DPI — zero AI-garbled labels. Switch plates below, <strong>zoom in/out up to 300%</strong>, <strong>drag to pan</strong>, or open <strong>Fullscreen Inspector</strong>.</p>
+<h2><span aria-hidden="true">📐</span> Sample Architecture Plates from the Edition (8 of 34)</h2>
+<p class="books-intro">Every plate is rendered as true deterministic vector geometry (zero AI-garbled text). Displayed large for comfortable reading — <strong>click any diagram</strong> to open the <strong>Vector Diagram Inspector</strong> with stepped zoom (<code>50% → 300%</code>) and natural scroll, just like Technocrat Visual.</p>
 
 <style>
-.sdb-viewer-shell {
-  margin-top: 1.1rem;
+.sdb-plate-stack {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+}
+.sdb-plate-card {
+  margin: 0;
   border: 1px solid var(--border, #d8dee9);
-  border-radius: 14px;
+  border-radius: 12px;
   background: var(--entry, #ffffff);
   overflow: hidden;
-  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
 }
-.sdb-plate-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-  padding: 0.85rem 1rem;
-  background: var(--code-bg, #f8fafc);
-  border-bottom: 1px solid var(--border, #e2e8f0);
-}
-.sdb-plate-tab {
-  appearance: none;
-  border: 1px solid var(--border, #cbd5e1);
-  background: var(--entry, #ffffff);
-  color: var(--primary, #1e293b);
-  border-radius: 999px;
-  padding: 0.36rem 0.78rem;
-  font-size: 0.82rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.16s ease;
-}
-.sdb-plate-tab:hover {
+.sdb-plate-card:hover {
   border-color: #7a1c1f;
-  color: #7a1c1f;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+  transform: translateY(-2px);
 }
-.sdb-plate-tab.is-active {
-  background: #7a1c1f;
-  border-color: #7a1c1f;
-  color: #ffffff;
-}
-.sdb-toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.6rem;
-  padding: 0.65rem 1rem;
-  border-bottom: 1px solid var(--border, #e2e8f0);
-  background: var(--entry, #ffffff);
-}
-.sdb-toolbar-meta {
-  display: flex;
-  flex-direction: column;
-  gap: 0.1rem;
-}
-.sdb-toolbar-title {
-  font-size: 0.96rem;
-  font-weight: 700;
-  color: var(--primary, #0f172a);
-}
-.sdb-toolbar-sub {
-  font-size: 0.82rem;
-  color: var(--secondary, #475569);
-}
-.sdb-zoom-controls {
-  display: flex;
-  align-items: center;
-  gap: 0.35rem;
-  flex-wrap: wrap;
-}
-.sdb-btn {
+.sdb-plate-trigger {
   appearance: none;
-  border: 1px solid var(--border, #cbd5e1);
-  background: var(--code-bg, #f8fafc);
-  color: var(--primary, #1e293b);
-  border-radius: 8px;
-  padding: 0.34rem 0.66rem;
-  font-size: 0.82rem;
-  font-weight: 600;
-  cursor: pointer;
-  line-height: 1.2;
-}
-.sdb-btn:hover {
-  border-color: #12355b;
-  background: #eff6ff;
-  color: #12355b;
-}
-.sdb-btn-primary {
-  background: #12355b;
-  border-color: #12355b;
-  color: #ffffff;
-}
-.sdb-btn-primary:hover {
-  background: #0d2744;
-  color: #ffffff;
-}
-.sdb-zoom-readout {
-  min-width: 48px;
-  text-align: center;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.8rem;
-  font-weight: 700;
-  color: var(--secondary, #475569);
-}
-.sdb-stage-viewport {
-  position: relative;
-  width: 100%;
-  min-height: 420px;
-  max-height: 74vh;
-  overflow: hidden;
-  background: #ffffff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: grab;
-  user-select: none;
-  touch-action: none;
-}
-.sdb-stage-viewport.is-dragging {
-  cursor: grabbing;
-}
-.sdb-stage-img {
   display: block;
   width: 100%;
-  max-width: 100%;
+  padding: 0.75rem;
+  margin: 0;
+  border: 0;
+  background: #ffffff;
+  cursor: zoom-in;
+  position: relative;
+}
+.sdb-plate-trigger img {
+  display: block;
+  width: 100%;
   height: auto;
-  transform-origin: center center;
-  transition: transform 0.12s ease-out;
+  border-radius: 6px;
+}
+.sdb-plate-zoom-hint {
+  position: absolute;
+  top: 1.15rem;
+  right: 1.15rem;
+  background: rgba(27, 36, 48, 0.84);
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
   pointer-events: none;
-  padding: 0.65rem;
-  box-sizing: border-box;
+  opacity: 0.88;
 }
-.sdb-stage-viewport.is-dragging .sdb-stage-img {
-  transition: none;
+.sdb-plate-card:hover .sdb-plate-zoom-hint {
+  background: #7a1c1f;
+  opacity: 1;
 }
-.sdb-stage-hint {
-  padding: 0.52rem 1rem;
-  font-size: 0.78rem;
-  color: var(--secondary, #64748b);
-  background: var(--code-bg, #f8fafc);
+.sdb-plate-cap {
+  padding: 0.8rem 1.05rem;
   border-top: 1px solid var(--border, #e2e8f0);
+  background: var(--code-bg, #faf8f4);
+  font-size: 0.9rem;
+  color: var(--secondary, #475569);
   display: flex;
   justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.sdb-plate-cap strong {
+  color: var(--primary, #111827);
+  font-size: 0.96rem;
+}
+
+/* Exact Technocrat Visual <dialog class="tp-lightbox"> stepped-zoom modal */
+dialog.tp-lightbox {
+  max-width: 96vw;
+  width: min(96vw, 1600px);
+  max-height: 92vh;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  background: #FAF8F4;
+  box-shadow: 0 24px 64px rgba(11, 16, 26, 0.45);
+  flex-direction: column;
+  margin: auto;
+}
+dialog[open].tp-lightbox {
+  display: flex;
+}
+dialog.tp-lightbox::backdrop {
+  background: rgba(11, 16, 26, 0.82);
+  backdrop-filter: blur(5px);
+}
+.tp-lb-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.55rem;
   flex-wrap: wrap;
   gap: 0.5rem;
 }
-/* Fullscreen Lightbox */
-.sdb-lightbox {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  background: rgba(15, 23, 42, 0.92);
-  backdrop-filter: blur(6px);
-  display: none;
-  flex-direction: column;
+.tp-lb-title {
+  color: #111827;
+  font-size: 0.92rem;
+  font-weight: 700;
 }
-.sdb-lightbox.is-open {
+.tp-lb-controls {
   display: flex;
-}
-.sdb-lb-bar {
-  display: flex;
+  gap: 0.35rem;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  padding: 0.75rem 1.25rem;
-  background: rgba(15, 23, 42, 0.95);
-  color: #f8fafc;
-  border-bottom: 1px solid rgba(148, 163, 184, 0.25);
   flex-wrap: wrap;
 }
-.sdb-lb-bar .sdb-btn {
-  background: rgba(30, 41, 59, 0.9);
-  color: #f8fafc;
-  border-color: rgba(148, 163, 184, 0.35);
+.tp-chip {
+  appearance: none;
+  border: 1px solid #cbd5e1;
+  background: #FFFFFF;
+  color: #1f2937;
+  border-radius: 999px;
+  padding: 0.28rem 0.68rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  line-height: 1.25;
+  transition: all 0.14s ease;
 }
-.sdb-lb-bar .sdb-btn:hover {
-  background: #334155;
-  color: #ffffff;
+.tp-chip:hover {
+  border-color: #12355b;
+  color: #12355b;
 }
-.sdb-lb-bar .sdb-zoom-readout {
-  color: #e2e8f0;
+.tp-chip[aria-pressed="true"] {
+  background: #12355b;
+  border-color: #12355b;
+  color: #FFFFFF;
 }
-.sdb-lb-viewport {
+.tp-btn-lb {
+  appearance: none;
+  border: 1px solid #cbd5e1;
+  background: #FFFFFF;
+  color: #111827;
+  border-radius: 8px;
+  padding: 0.28rem 0.68rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  line-height: 1.25;
+}
+.tp-btn-lb:hover {
+  border-color: #7a1c1f;
+  color: #7a1c1f;
+}
+.tp-lightbox-canvas {
+  overflow: auto;
   flex: 1;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: grab;
-  user-select: none;
-  touch-action: none;
-  padding: 1rem;
+  background: #FFFFFF;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 0.75rem;
+  text-align: center;
 }
-.sdb-lb-viewport.is-dragging {
-  cursor: grabbing;
+.tp-lightbox-canvas img {
+  max-width: 100%;
+  max-height: 76vh;
+  width: auto;
+  height: auto;
+  display: block;
+  margin-inline: auto;
+  transition: width 0.15s ease;
 }
-.sdb-lb-img {
-  max-width: 94vw;
-  max-height: 84vh;
-  background: #ffffff;
-  border-radius: 10px;
-  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
-  transform-origin: center center;
-  transition: transform 0.1s ease-out;
-  pointer-events: none;
-}
-.sdb-lb-viewport.is-dragging .sdb-lb-img {
-  transition: none;
-}
-@media (max-width: 640px) {
-  .sdb-stage-viewport { min-height: 240px; }
+.tp-lightbox-canvas.is-manual img {
+  max-width: none;
+  max-height: none;
 }
 </style>
 
-<div class="sdb-viewer-shell" id="sdbPlateViewer">
-  <div class="sdb-plate-tabs" role="tablist" aria-label="Architecture plates">
-    <button type="button" class="sdb-plate-tab is-active" data-idx="0">Fig 1.3 · LMAX Disruptor</button>
-    <button type="button" class="sdb-plate-tab" data-idx="1">Fig 1.2 · 64B Order Struct</button>
-    <button type="button" class="sdb-plate-tab" data-idx="2">Fig 3.2 · Idempotency</button>
-    <button type="button" class="sdb-plate-tab" data-idx="3">Fig 4.3 · Waiting Room</button>
-    <button type="button" class="sdb-plate-tab" data-idx="4">Fig 6.2 · H3 vs Geohash</button>
-    <button type="button" class="sdb-plate-tab" data-idx="5">Fig 9.2 · DistServe &amp; KV</button>
-    <button type="button" class="sdb-plate-tab" data-idx="6">Fig 10.2 · Gradient2 &amp; CoDel</button>
-    <button type="button" class="sdb-plate-tab" data-idx="7">Fig 11.2 · DiskANN Memory Wall</button>
-  </div>
+<div class="sdb-plate-stack">
+  <figure class="sdb-plate-card">
+    <button type="button" class="sdb-plate-trigger" data-zoom-idx="0" aria-label="Zoom Figure 1.3 LMAX Disruptor Pipeline">
+      <span class="sdb-plate-zoom-hint">Click to zoom</span>
+      <img src="/images/books/previews/sdb-disruptor-pipeline.svg" alt="Figure 1.3 LMAX Disruptor Ring Buffer and Pinned Matching Core" loading="lazy" />
+    </button>
+    <figcaption class="sdb-plate-cap"><strong>Figure 1.3 · LMAX Disruptor Ring Buffer &amp; Pinned Matching Core</strong><span>Eliminating kernel interrupts, heap GC, and MESI false sharing along the wire-to-wire path.</span></figcaption>
+  </figure>
 
-  <div class="sdb-toolbar">
-    <div class="sdb-toolbar-meta">
-      <span class="sdb-toolbar-title" id="sdbTitle">Figure 1.3 · LMAX Disruptor Ring Buffer &amp; Pinned Matching Core</span>
-      <span class="sdb-toolbar-sub" id="sdbDesc">Eliminating kernel interrupts, heap GC, and MESI false sharing along the wire-to-wire matching path.</span>
-    </div>
-    <div class="sdb-zoom-controls">
-      <button type="button" class="sdb-btn" id="sdbPrev" aria-label="Previous plate">← Prev</button>
-      <button type="button" class="sdb-btn" id="sdbNext" aria-label="Next plate">Next →</button>
-      <button type="button" class="sdb-btn" id="sdbZoomOut" aria-label="Zoom out">−</button>
-      <span class="sdb-zoom-readout" id="sdbZoomVal">100%</span>
-      <button type="button" class="sdb-btn" id="sdbZoomIn" aria-label="Zoom in">+</button>
-      <button type="button" class="sdb-btn" id="sdbReset" aria-label="Reset zoom">Reset</button>
-      <button type="button" class="sdb-btn sdb-btn-primary" id="sdbFullscreen">⛶ Fullscreen</button>
-    </div>
-  </div>
+  <figure class="sdb-plate-card">
+    <button type="button" class="sdb-plate-trigger" data-zoom-idx="1" aria-label="Zoom Figure 1.2 64-Byte Order Struct">
+      <span class="sdb-plate-zoom-hint">Click to zoom</span>
+      <img src="/images/books/previews/sdb-order-cache-line.svg" alt="Figure 1.2 64-Byte Cache-Line Layout of C++20 Order Struct" loading="lazy" />
+    </button>
+    <figcaption class="sdb-plate-cap"><strong>Figure 1.2 · 64-Byte Cache-Line Layout (C++20 Order Struct)</strong><span>Compiled <code>static_assert(sizeof == 64)</code> with O(1) <code>parent_level*</code> empty-level unlink.</span></figcaption>
+  </figure>
 
-  <div class="sdb-stage-viewport" id="sdbViewport" title="Double-click to zoom · Drag to pan when zoomed">
-    <img id="sdbImg" class="sdb-stage-img" src="/images/books/previews/sdb-disruptor-pipeline.png" alt="Figure 1.3 LMAX Disruptor Ring Buffer and Pinned Matching Core" />
-  </div>
+  <figure class="sdb-plate-card">
+    <button type="button" class="sdb-plate-trigger" data-zoom-idx="2" aria-label="Zoom Figure 3.2 Idempotency State Machine">
+      <span class="sdb-plate-zoom-hint">Click to zoom</span>
+      <img src="/images/books/previews/sdb-idempotency-state-machine.svg" alt="Figure 3.2 Validate-Lock-Commit Idempotency State Machine" loading="lazy" />
+    </button>
+    <figcaption class="sdb-plate-cap"><strong>Figure 3.2 · Validate-Lock-Commit Idempotency &amp; Crash Takeover</strong><span>Atomic expired-lock takeover, HTTP 422 hash check, and mandatory external acquirer lookup.</span></figcaption>
+  </figure>
 
-  <div class="sdb-stage-hint">
-    <span>Tip: Click <strong>+ / −</strong> or <strong>double-click</strong> to zoom up to 300%; drag to pan; click <strong>⛶ Fullscreen</strong> for wheel zoom &amp; full-bleed inspection.</span>
-    <span id="sdbCounter">Plate 1 / 8 (34 total inside the 204-page edition)</span>
-  </div>
+  <figure class="sdb-plate-card">
+    <button type="button" class="sdb-plate-trigger" data-zoom-idx="3" aria-label="Zoom Figure 4.3 Edge Waiting Room Sequence">
+      <span class="sdb-plate-zoom-hint">Click to zoom</span>
+      <img src="/images/books/previews/sdb-waiting-room-sequence.svg" alt="Figure 4.3 Edge Waiting Room and Admission Token Sequence" loading="lazy" />
+    </button>
+    <figcaption class="sdb-plate-cap"><strong>Figure 4.3 · Edge Waiting Room &amp; Deterministic Admission Sequence</strong><span>Absorbing 3.5B spikes at the edge and dripping 840 admits/sec safely into Postgres.</span></figcaption>
+  </figure>
+
+  <figure class="sdb-plate-card">
+    <button type="button" class="sdb-plate-trigger" data-zoom-idx="4" aria-label="Zoom Figure 6.2 Geohash vs Uber H3">
+      <span class="sdb-plate-zoom-hint">Click to zoom</span>
+      <img src="/images/books/previews/sdb-h3-vs-geohash.svg" alt="Figure 6.2 Geohash Boundary Cliff vs Uber H3 Hexagonal k-Ring" loading="lazy" />
+    </button>
+    <figcaption class="sdb-plate-cap"><strong>Figure 6.2 · Geohash Boundary Cliff vs. Uber H3 Hexagonal k-Ring</strong><span>Why ride-sharing dispatch rejects square prefix seams for equidistant hexagonal rings.</span></figcaption>
+  </figure>
+
+  <figure class="sdb-plate-card">
+    <button type="button" class="sdb-plate-trigger" data-zoom-idx="5" aria-label="Zoom Figure 9.2 DistServe and PagedAttention">
+      <span class="sdb-plate-zoom-hint">Click to zoom</span>
+      <img src="/images/books/previews/sdb-distserve-paged-attention.svg" alt="Figure 9.2 DistServe Prefill-Decode Disaggregation and PagedAttention" loading="lazy" />
+    </button>
+    <figcaption class="sdb-plate-cap"><strong>Figure 9.2 · DistServe PD Disaggregation &amp; PagedAttention KV Virtualization</strong><span>Isolating TTFT from TPOT with exact Llama-3-70B 320 KiB/token GQA math.</span></figcaption>
+  </figure>
+
+  <figure class="sdb-plate-card">
+    <button type="button" class="sdb-plate-trigger" data-zoom-idx="6" aria-label="Zoom Figure 10.2 Gradient2 and CoDel">
+      <span class="sdb-plate-zoom-hint">Click to zoom</span>
+      <img src="/images/books/previews/sdb-gradient2-codel.svg" alt="Figure 10.2 Netflix Gradient2 Adaptive Concurrency and CoDel LIFO" loading="lazy" />
+    </button>
+    <figcaption class="sdb-plate-cap"><strong>Figure 10.2 · Netflix Gradient2 Adaptive Concurrency &amp; CoDel LIFO</strong><span>Breaking metastable retry amplification via RTT knee tracking and 10% retry budgets.</span></figcaption>
+  </figure>
+
+  <figure class="sdb-plate-card">
+    <button type="button" class="sdb-plate-trigger" data-zoom-idx="7" aria-label="Zoom Figure 11.2 Vector Memory Wall and DiskANN">
+      <span class="sdb-plate-zoom-hint">Click to zoom</span>
+      <img src="/images/books/previews/sdb-vector-memory-wall.svg" alt="Figure 11.2 Billion-Scale Vector Memory Wall and DiskANN Two-Stage Rerank" loading="lazy" />
+    </button>
+    <figcaption class="sdb-plate-cap"><strong>Figure 11.2 · Billion-Scale Vector Memory Wall &amp; DiskANN Rerank</strong><span>Compressing 5.588 TiB FP32 into 59.6 GiB PQ64 RAM + co-located NVMe rerank &amp; BM25 RRF.</span></figcaption>
+  </figure>
 </div>
 
-<div class="sdb-lightbox" id="sdbLightbox" role="dialog" aria-modal="true" aria-label="Fullscreen Architecture Plate Inspector">
-  <div class="sdb-lb-bar">
-    <div>
-      <strong id="sdbLbTitle">Figure 1.3</strong>
-      <span id="sdbLbSub" style="margin-left:0.65rem;font-size:0.84rem;color:#cbd5e1;"></span>
-    </div>
-    <div class="sdb-zoom-controls">
-      <button type="button" class="sdb-btn" id="sdbLbPrev">← Prev</button>
-      <button type="button" class="sdb-btn" id="sdbLbNext">Next →</button>
-      <button type="button" class="sdb-btn" id="sdbLbZoomOut">−</button>
-      <span class="sdb-zoom-readout" id="sdbLbZoomVal">100%</span>
-      <button type="button" class="sdb-btn" id="sdbLbZoomIn">+</button>
-      <button type="button" class="sdb-btn" id="sdbLbReset">100%</button>
-      <button type="button" class="sdb-btn" id="sdbLbClose">✕ Close (Esc)</button>
+<dialog id="svg-lightbox" class="tp-lightbox" aria-label="Vector Diagram Inspector">
+  <div class="tp-lb-head">
+    <strong class="tp-lb-title" id="lb-title">Vector Diagram Inspector (Esc to close)</strong>
+    <div class="tp-lb-controls">
+      <button type="button" class="tp-btn-lb" id="lb-prev" aria-label="Previous diagram">← Prev</button>
+      <button type="button" class="tp-btn-lb" id="lb-next" aria-label="Next diagram">Next →</button>
+      <button type="button" class="tp-chip" data-lb-zoom="50" aria-pressed="false">50%</button>
+      <button type="button" class="tp-chip" data-lb-zoom="75" aria-pressed="false">75%</button>
+      <button type="button" class="tp-chip" data-lb-zoom="fit" aria-pressed="true">Fit (100%)</button>
+      <button type="button" class="tp-chip" data-lb-zoom="150" aria-pressed="false">150%</button>
+      <button type="button" class="tp-chip" data-lb-zoom="220" aria-pressed="false">220%</button>
+      <button type="button" class="tp-chip" data-lb-zoom="300" aria-pressed="false">300%</button>
+      <button type="button" id="close-lightbox" class="tp-btn-lb" style="margin-left:0.3rem;">✕ Close</button>
     </div>
   </div>
-  <div class="sdb-lb-viewport" id="sdbLbViewport">
-    <img id="sdbLbImg" class="sdb-lb-img" src="/images/books/previews/sdb-disruptor-pipeline.png" alt="Fullscreen architecture diagram" />
+  <div class="tp-lightbox-canvas" id="lightbox-canvas">
+    <img id="lightbox-img" src="" alt="Zoomed Vector Diagram" />
   </div>
-</div>
+</dialog>
 
 <script>
 (function () {
   var plates = [
-    {
-      src: "/images/books/previews/sdb-disruptor-pipeline.png",
-      title: "Figure 1.3 · LMAX Disruptor Ring Buffer & Pinned Matching Core",
-      desc: "Eliminating kernel interrupts, heap GC, and MESI false sharing along the wire-to-wire matching path."
-    },
-    {
-      src: "/images/books/previews/sdb-order-cache-line.png",
-      title: "Figure 1.2 · 64-Byte Cache-Line Layout of C++20 Order Struct",
-      desc: "Compiled static_assert(sizeof(Order) == 64) geometry with O(1) parent_level* empty-level unlink."
-    },
-    {
-      src: "/images/books/previews/sdb-idempotency-state-machine.png",
-      title: "Figure 3.2 · Validate-Lock-Commit Idempotency & Crash Takeover",
-      desc: "Atomic expired-lock takeover, payload-hash verification (HTTP 422), and mandatory external acquirer lookup."
-    },
-    {
-      src: "/images/books/previews/sdb-waiting-room-sequence.png",
-      title: "Figure 4.3 · Edge Waiting Room & Deterministic Admission Sequence",
-      desc: "Decoupling 3.5B Eras-Tour-scale hits from a 1,200 TPS relational ledger via 840 admits/sec HMAC queue tokens."
-    },
-    {
-      src: "/images/books/previews/sdb-h3-vs-geohash.png",
-      title: "Figure 6.2 · Geohash Boundary Cliff vs. Uber H3 Hexagonal k-Ring",
-      desc: "Why ride-sharing dispatch rejects square prefix seams in favor of equidistant hexagonal k-rings."
-    },
-    {
-      src: "/images/books/previews/sdb-distserve-paged-attention.png",
-      title: "Figure 9.2 · DistServe PD Disaggregation & PagedAttention KV Virtualization",
-      desc: "Isolating compute-bound TTFT from bandwidth-bound TPOT with Llama-3-70B 320 KiB/token GQA math."
-    },
-    {
-      src: "/images/books/previews/sdb-gradient2-codel.png",
-      title: "Figure 10.2 · Netflix Gradient2 Adaptive Concurrency & CoDel LIFO",
-      desc: "Preventing queueing knee collapse and metastable retry amplification via 10% retry budgets."
-    },
-    {
-      src: "/images/books/previews/sdb-vector-memory-wall.png",
-      title: "Figure 11.2 · Billion-Scale Vector Memory Wall & DiskANN Two-Stage Rerank",
-      desc: "Compressing 5.588 TiB raw FP32 vectors into 59.6 GiB PQ64 RAM + co-located NVMe rerank and BM25 RRF."
-    }
+    { src: "/images/books/previews/sdb-disruptor-pipeline.svg", title: "Figure 1.3 · LMAX Disruptor Ring Buffer & Pinned Matching Core (1/8)" },
+    { src: "/images/books/previews/sdb-order-cache-line.svg", title: "Figure 1.2 · 64-Byte Cache-Line Layout — C++20 Order Struct (2/8)" },
+    { src: "/images/books/previews/sdb-idempotency-state-machine.svg", title: "Figure 3.2 · Validate-Lock-Commit Idempotency & Crash Takeover (3/8)" },
+    { src: "/images/books/previews/sdb-waiting-room-sequence.svg", title: "Figure 4.3 · Edge Waiting Room & Deterministic Admission Sequence (4/8)" },
+    { src: "/images/books/previews/sdb-h3-vs-geohash.svg", title: "Figure 6.2 · Geohash Boundary Cliff vs. Uber H3 Hexagonal k-Ring (5/8)" },
+    { src: "/images/books/previews/sdb-distserve-paged-attention.svg", title: "Figure 9.2 · DistServe PD Disaggregation & PagedAttention KV (6/8)" },
+    { src: "/images/books/previews/sdb-gradient2-codel.svg", title: "Figure 10.2 · Netflix Gradient2 Adaptive Concurrency & CoDel LIFO (7/8)" },
+    { src: "/images/books/previews/sdb-vector-memory-wall.svg", title: "Figure 11.2 · Billion-Scale Vector Memory Wall & DiskANN Rerank (8/8)" }
   ];
 
-  var idx = 0;
-  var inlineState = { scale: 1, tx: 0, ty: 0, dragging: false, sx: 0, sy: 0 };
-  var lbState = { scale: 1, tx: 0, ty: 0, dragging: false, sx: 0, sy: 0 };
+  var dlg = document.getElementById("svg-lightbox");
+  var cv = document.getElementById("lightbox-canvas");
+  var img = document.getElementById("lightbox-img");
+  var titleEl = document.getElementById("lb-title");
+  var cls = document.getElementById("close-lightbox");
+  var prevBtn = document.getElementById("lb-prev");
+  var nextBtn = document.getElementById("lb-next");
+  var baseFitW = 0;
+  var curIdx = 0;
+  var zoomModes = ["50", "75", "fit", "150", "220", "300"];
+  var curZoom = "fit";
 
-  var tabs = document.querySelectorAll(".sdb-plate-tab");
-  var img = document.getElementById("sdbImg");
-  var vp = document.getElementById("sdbViewport");
-  var titleEl = document.getElementById("sdbTitle");
-  var descEl = document.getElementById("sdbDesc");
-  var counterEl = document.getElementById("sdbCounter");
-  var zoomVal = document.getElementById("sdbZoomVal");
+  if (!dlg || !img) return;
 
-  var lb = document.getElementById("sdbLightbox");
-  var lbVp = document.getElementById("sdbLbViewport");
-  var lbImg = document.getElementById("sdbLbImg");
-  var lbTitle = document.getElementById("sdbLbTitle");
-  var lbSub = document.getElementById("sdbLbSub");
-  var lbZoomVal = document.getElementById("sdbLbZoomVal");
-
-  function applyTransform(el, st, readout) {
-    el.style.transform = "translate(" + st.tx + "px, " + st.ty + "px) scale(" + st.scale + ")";
-    readout.textContent = Math.round(st.scale * 100) + "%";
-  }
-  function resetState(el, st, readout) {
-    st.scale = 1; st.tx = 0; st.ty = 0;
-    applyTransform(el, st, readout);
-  }
-  function setZoom(el, st, readout, nextScale) {
-    st.scale = Math.max(0.6, Math.min(3.2, nextScale));
-    if (st.scale <= 1.01) { st.tx = 0; st.ty = 0; }
-    applyTransform(el, st, readout);
-  }
-  function selectPlate(newIdx) {
-    idx = (newIdx + plates.length) % plates.length;
-    var p = plates[idx];
-    img.src = p.src; img.alt = p.title;
-    lbImg.src = p.src; lbImg.alt = p.title;
-    titleEl.textContent = p.title;
-    descEl.textContent = p.desc;
-    lbTitle.textContent = p.title;
-    lbSub.textContent = p.desc;
-    counterEl.textContent = "Plate " + (idx + 1) + " / " + plates.length + " (34 total inside the 204-page edition)";
-    tabs.forEach(function (t, i) { t.classList.toggle("is-active", i === idx); });
-    resetState(img, inlineState, zoomVal);
-    resetState(lbImg, lbState, lbZoomVal);
-  }
-
-  function bindPanZoom(viewport, targetImg, st, readout, allowPlainWheel) {
-    viewport.addEventListener("pointerdown", function (e) {
-      if (st.scale <= 1.01) return;
-      st.dragging = true;
-      st.sx = e.clientX - st.tx;
-      st.sy = e.clientY - st.ty;
-      viewport.classList.add("is-dragging");
-      viewport.setPointerCapture(e.pointerId);
-    });
-    viewport.addEventListener("pointermove", function (e) {
-      if (!st.dragging) return;
-      st.tx = e.clientX - st.sx;
-      st.ty = e.clientY - st.sy;
-      applyTransform(targetImg, st, readout);
-    });
-    function stopDrag() {
-      st.dragging = false;
-      viewport.classList.remove("is-dragging");
+  function setZ(m) {
+    curZoom = String(m);
+    if (m === "fit") {
+      cv.classList.remove("is-manual");
+      img.style.width = "";
+      baseFitW = Math.round(img.getBoundingClientRect().width) || baseFitW || 960;
+    } else {
+      if (!baseFitW) baseFitW = Math.round(img.getBoundingClientRect().width) || 960;
+      cv.classList.add("is-manual");
+      img.style.width = Math.max(240, Math.round((baseFitW * Number(m)) / 100)) + "px";
     }
-    viewport.addEventListener("pointerup", stopDrag);
-    viewport.addEventListener("pointercancel", stopDrag);
-    viewport.addEventListener("dblclick", function () {
-      if (st.scale > 1.1) resetState(targetImg, st, readout);
-      else setZoom(targetImg, st, readout, 1.8);
+    dlg.querySelectorAll("[data-lb-zoom]").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.lbZoom) === String(m) ? "true" : "false");
     });
-    viewport.addEventListener("wheel", function (e) {
-      if (!allowPlainWheel && !e.ctrlKey && !e.metaKey) return;
-      e.preventDefault();
-      var delta = e.deltaY < 0 ? 0.2 : -0.2;
-      setZoom(targetImg, st, readout, st.scale + delta);
-    }, { passive: false });
   }
 
-  bindPanZoom(vp, img, inlineState, zoomVal, false);
-  bindPanZoom(lbVp, lbImg, lbState, lbZoomVal, true);
+  function showPlate(nextIdx) {
+    curIdx = (nextIdx + plates.length) % plates.length;
+    var p = plates[curIdx];
+    baseFitW = 0;
+    titleEl.textContent = p.title + " — Esc to close";
+    img.src = p.src;
+    img.alt = p.title;
+    setZ("fit");
+    if (cv) { cv.scrollTop = 0; cv.scrollLeft = 0; }
+    requestAnimationFrame(function () {
+      baseFitW = Math.round(img.getBoundingClientRect().width) || baseFitW || 960;
+    });
+  }
 
-  tabs.forEach(function (btn) {
-    btn.addEventListener("click", function () { selectPlate(parseInt(btn.getAttribute("data-idx"), 10)); });
+  dlg.querySelectorAll("[data-lb-zoom]").forEach(function (b) {
+    b.addEventListener("click", function () { setZ(b.dataset.lbZoom); });
   });
-  document.getElementById("sdbPrev").addEventListener("click", function () { selectPlate(idx - 1); });
-  document.getElementById("sdbNext").addEventListener("click", function () { selectPlate(idx + 1); });
-  document.getElementById("sdbZoomIn").addEventListener("click", function () { setZoom(img, inlineState, zoomVal, inlineState.scale + 0.25); });
-  document.getElementById("sdbZoomOut").addEventListener("click", function () { setZoom(img, inlineState, zoomVal, inlineState.scale - 0.25); });
-  document.getElementById("sdbReset").addEventListener("click", function () { resetState(img, inlineState, zoomVal); });
 
-  function openLb() {
-    lb.classList.add("is-open");
-    document.body.style.overflow = "hidden";
-    resetState(lbImg, lbState, lbZoomVal);
-  }
-  function closeLb() {
-    lb.classList.remove("is-open");
-    document.body.style.overflow = "";
-  }
-  document.getElementById("sdbFullscreen").addEventListener("click", openLb);
-  document.getElementById("sdbLbClose").addEventListener("click", closeLb);
-  document.getElementById("sdbLbPrev").addEventListener("click", function () { selectPlate(idx - 1); });
-  document.getElementById("sdbLbNext").addEventListener("click", function () { selectPlate(idx + 1); });
-  document.getElementById("sdbLbZoomIn").addEventListener("click", function () { setZoom(lbImg, lbState, lbZoomVal, lbState.scale + 0.25); });
-  document.getElementById("sdbLbZoomOut").addEventListener("click", function () { setZoom(lbImg, lbState, lbZoomVal, lbState.scale - 0.25); });
-  document.getElementById("sdbLbReset").addEventListener("click", function () { resetState(lbImg, lbState, lbZoomVal); });
-  lb.addEventListener("click", function (e) { if (e.target === lb || e.target === lbVp) closeLb(); });
+  document.querySelectorAll("[data-zoom-idx]").forEach(function (el) {
+    el.addEventListener("click", function () {
+      showPlate(parseInt(el.dataset.zoomIdx, 10));
+      if (!dlg.open) dlg.showModal();
+      requestAnimationFrame(function () {
+        baseFitW = Math.round(img.getBoundingClientRect().width) || baseFitW || 960;
+      });
+    });
+  });
+
+  prevBtn.addEventListener("click", function () { showPlate(curIdx - 1); });
+  nextBtn.addEventListener("click", function () { showPlate(curIdx + 1); });
+  cls.addEventListener("click", function () { dlg.close(); });
+  dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
 
   document.addEventListener("keydown", function (e) {
-    if (!lb.classList.contains("is-open")) return;
-    if (e.key === "Escape") closeLb();
-    else if (e.key === "ArrowLeft") selectPlate(idx - 1);
-    else if (e.key === "ArrowRight") selectPlate(idx + 1);
-    else if (e.key === "+" || e.key === "=") setZoom(lbImg, lbState, lbZoomVal, lbState.scale + 0.25);
-    else if (e.key === "-") setZoom(lbImg, lbState, lbZoomVal, lbState.scale - 0.25);
-    else if (e.key === "0") resetState(lbImg, lbState, lbZoomVal);
+    if (!dlg.open) return;
+    if (e.key === "ArrowLeft") showPlate(curIdx - 1);
+    else if (e.key === "ArrowRight") showPlate(curIdx + 1);
+    else if (e.key === "+" || e.key === "=") {
+      var i = zoomModes.indexOf(curZoom);
+      if (i < zoomModes.length - 1) setZ(zoomModes[i + 1]);
+    } else if (e.key === "-") {
+      var j = zoomModes.indexOf(curZoom);
+      if (j > 0) setZ(zoomModes[j - 1]);
+    } else if (e.key === "0") {
+      setZ("fit");
+    }
   });
 })();
 </script>
