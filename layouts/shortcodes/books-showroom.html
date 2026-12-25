@@ -1,0 +1,94 @@
+{{- $lang := .Get "lang" | default "en" -}}
+{{- $orderCsv := .Get "order" | default "tp,vw-en,vw-fr" -}}
+{{- $order := split $orderCsv "," -}}
+{{- $catalog := site.Data.books_catalog.shelves -}}
+{{- $waitlistVw := printf "#books-%s-waitlist" $lang -}}
+{{- $waitlistTp := printf "#books-%s-waitlist-tp" $lang -}}
+
+{{- $shelves := slice -}}
+{{- $totalCount := 0 -}}
+{{- range $sid := $order -}}
+  {{- range $catalog -}}
+    {{- if eq .id $sid -}}
+      {{- $shelves = $shelves | append . -}}
+      {{- $totalCount = add $totalCount (len .books) -}}
+      {{- with .upcoming -}}
+        {{- $totalCount = add $totalCount (len .) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+<div class="vw-shelf-tabs" role="group" aria-label="{{ if eq $lang "fr" }}Filtrer les étagères{{ else if eq $lang "vi" }}Lọc kệ sách{{ else }}Filter bookshelves{{ end }}">
+<button type="button" class="vw-shelf-tab is-active" data-shelf-filter="all" aria-pressed="true">🪷 {{ if eq $lang "fr" }}Toutes les Étagères{{ else if eq $lang "vi" }}Tất Cả Kệ Sách{{ else }}All Shelves{{ end }} ({{ $totalCount }})</button>
+{{- range $shelves -}}
+  {{- $cnt := len .books -}}
+  {{- with .upcoming -}}{{- $cnt = add $cnt (len .) -}}{{- end -}}
+  {{- $tabLabel := .id -}}
+  {{- if eq .id "tp" -}}{{- $tabLabel = "Technocrat Press" -}}
+  {{- else if eq .id "vw-en" -}}{{- $tabLabel = "English & Tiếng Việt" -}}
+  {{- else if eq .id "vw-fr" -}}{{- $tabLabel = "Français & Tiếng Việt" -}}
+  {{- end -}}
+<button type="button" class="vw-shelf-tab" data-shelf-filter="{{ .id }}" aria-pressed="false">{{ .icon }} {{ $tabLabel }} ({{ $cnt }})</button>
+{{- end -}}
+</div>
+
+<div class="vw-visual-shelf" aria-label="{{ if eq $lang "fr" }}Étagères visuelles{{ else if eq $lang "vi" }}Kệ sách trực quan{{ else }}Visual Bookshelves{{ end }}">
+{{- range $s := $shelves -}}
+  {{- $anchor := index $s (printf "anchor_%s" $lang) | default $s.id -}}
+  {{- $title := index $s.title $lang | default $s.title.en -}}
+  {{- $pill := index $s.pill $lang | default $s.pill.en -}}
+  {{- $jumpLbl := index $s.jump_label $lang | default $s.jump_label.en -}}
+  {{- $jumpHref := index $s.jump_target $lang | default $s.jump_target.en -}}
+<div class="vw-shelf-tier{{ with $s.tier_class }} {{ . }}{{ end }}" data-shelf-group="{{ $s.id }}" id="{{ $anchor }}">
+<div class="vw-shelf-header">
+<div class="vw-shelf-header-title">
+<strong><span aria-hidden="true">{{ $s.icon }}</span> {{ $title }}</strong>
+<span class="vw-shelf-count-pill">{{ $pill }}</span>
+</div>
+<a class="vw-shelf-jump" href="{{ $jumpHref }}">{{ $jumpLbl }}</a>
+</div>
+<div class="vw-cover-ribbon">
+{{- range $b := $s.books -}}
+  {{- $bTitle := index $b.title $lang | default $b.title.en -}}
+  {{- $bBadge := index $b.badge $lang | default $b.badge.en -}}
+  {{- $href := $b.href -}}
+  {{- if and (eq $lang "vi") $b.href_vi -}}{{- $href = $b.href_vi -}}{{- end -}}
+  {{- if eq $b.href_key "waitlist_tp" -}}{{- $href = $waitlistTp -}}{{- else if eq $b.href_key "waitlist_vw" -}}{{- $href = $waitlistVw -}}{{- end -}}
+<a class="vw-cover-tile" href="{{ $href }}">
+<img src="/images/books/{{ $b.cover }}" alt="{{ $b.alt }}" />
+<span class="vw-cover-cap"><b>{{ $bTitle }}</b><em class="{{ $b.badge_class }}">{{ $bBadge }}</em></span>
+</a>
+{{- end -}}
+{{- with $s.empty_slots -}}
+  {{- range $e := . -}}
+    {{- $eHref := cond (eq $e.href_key "waitlist_tp") $waitlistTp $waitlistVw -}}
+    {{- $eKick := index $e.kicker $lang | default $e.kicker.en -}}
+    {{- $eLbl := index $e.label $lang | default $e.label.en -}}
+<a class="vw-cover-tile vw-cover-slot-empty" href="{{ $eHref }}">
+<span class="vw-empty-plinth"><span class="vw-empty-plus" aria-hidden="true">+</span><span class="vw-empty-kicker">{{ $eKick }}</span><span class="vw-empty-label">{{ $eLbl }}</span></span>
+<span class="vw-cover-cap"><b>{{ $eLbl }}</b><em class="is-soon">{{ if eq $lang "fr" }}🔔 Alerte{{ else if eq $lang "vi" }}🔔 Chờ ra mắt{{ else }}🔔 Notify Me{{ end }}</em></span>
+</a>
+  {{- end -}}
+{{- end -}}
+</div>
+<div class="vw-shelf-ledge" aria-hidden="true"></div>
+{{- with $s.upcoming -}}
+<p class="vw-shelf-sublabel">✨ {{ index $s.upcoming_label $lang | default $s.upcoming_label.en }}</p>
+<div class="vw-cover-ribbon">
+{{- range $u := . -}}
+  {{- $uTitle := index $u.title $lang | default $u.title.en -}}
+  {{- $uBadge := index $u.badge $lang | default $u.badge.en -}}
+  {{- $uHref := $u.href -}}
+  {{- if eq $u.href_key "waitlist_tp" -}}{{- $uHref = $waitlistTp -}}{{- else if eq $u.href_key "waitlist_vw" -}}{{- $uHref = $waitlistVw -}}{{- end -}}
+<a class="vw-cover-tile" href="{{ $uHref }}">
+<img src="/images/books/{{ $u.cover }}" alt="{{ $u.alt }}"{{ if $u.lazy }} loading="lazy"{{ end }} />
+<span class="vw-cover-cap"><b>{{ $uTitle }}</b><em class="{{ $u.badge_class }}">{{ $uBadge }}</em></span>
+</a>
+{{- end -}}
+</div>
+<div class="vw-shelf-ledge" aria-hidden="true"></div>
+{{- end -}}
+</div>
+{{- end -}}
+</div>

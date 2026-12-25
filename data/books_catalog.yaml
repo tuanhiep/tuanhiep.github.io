@@ -1,0 +1,398 @@
+# Single Source of Truth (SSOT) for the unified /books/ & /fr/books/ visual showroom.
+# Add any new book once here (EN/FR/VI shelves stay 100% synchronized).
+# Cover images live under static/images/books/<cover>.
+
+shelves:
+  - id: tp
+    tier_class: "vw-shelf-tier-tp"
+    anchor_en: "technocrat-press-en"
+    anchor_fr: "technocrat-press-fr"
+    anchor_vi: "technocrat-press-vi"
+    icon: "🏛️"
+    title:
+      en: "Technocrat Press — Engineering, Economics & Strategy"
+      fr: "Technocrat Press — Ingénierie, Économie & Stratégie"
+      vi: "Technocrat Press — Kỹ Nghệ, Kinh Tế & Chiến Lược"
+    pill:
+      en: "4 Forthcoming · Amazon KDP"
+      fr: "4 À paraître · Amazon KDP"
+      vi: "4 Sắp phát hành · Amazon KDP"
+    jump_label:
+      en: "Get release alerts ↓"
+      fr: "Alertes de parution ↓"
+      vi: "Đăng ký chờ ra mắt ↓"
+    jump_target:
+      en: "#books-en-waitlist-tp"
+      fr: "#books-fr-waitlist-tp"
+      vi: "#books-vi-waitlist-tp"
+    books:
+      - title:
+          en: "System Design Battlegrounds"
+          fr: "System Design Battlegrounds"
+          vi: "System Design Battlegrounds"
+        alt: "System Design Battlegrounds by Tuan-Hiep TRAN"
+        cover: "system-design-battlegrounds.jpg"
+        href: "/books/system-design-battlegrounds/"
+        badge_class: "is-soon"
+        badge:
+          en: "⏳ Coming Soon"
+          fr: "⏳ À paraître"
+          vi: "⏳ Sắp phát hành"
+      - title:
+          en: "L7 Systems Architecture"
+          fr: "L7 Systems Architecture"
+          vi: "L7 Systems Architecture"
+        alt: "L7 Systems Architecture by Tuan-Hiep TRAN"
+        cover: "l7-systems-architecture.jpg"
+        href_key: "waitlist_tp"
+        badge_class: "is-soon"
+        badge:
+          en: "🛠️ In Development"
+          fr: "🛠️ En rédaction"
+          vi: "🛠️ Đang biên soạn"
+      - title:
+          en: "Vietnam Decoded"
+          fr: "Vietnam Decoded"
+          vi: "Vietnam Decoded"
+        alt: "Vietnam Decoded by Tuan-Hiep TRAN"
+        cover: "vietnam-decoded.jpg"
+        href_key: "waitlist_tp"
+        badge_class: "is-soon"
+        badge:
+          en: "🌏 Next After SD"
+          fr: "🌏 Après SD"
+          vi: "🌏 Sau quyển SD"
+      - title:
+          en: "Sovereign Cloud & AI"
+          fr: "Sovereign Cloud & AI"
+          vi: "Sovereign Cloud & AI"
+        alt: "Sovereign Cloud and AI Governance by Tuan-Hiep TRAN"
+        cover: "sovereign-cloud-governance.jpg"
+        href_key: "waitlist_tp"
+        badge_class: "is-soon"
+        badge:
+          en: "🎓 Research Track"
+          fr: "🎓 Recherche DBA"
+          vi: "🎓 Hướng nghiên cứu"
+    empty_slots:
+      - href_key: "waitlist_tp"
+        kicker:
+          en: "NEXT MONOGRAPH"
+          fr: "PROCHAIN TITRE"
+          vi: "TÁC PHẨM KẾ TIẾP"
+        label:
+          en: "2027 Track"
+          fr: "Série 2027"
+          vi: "Lộ trình 2027"
+
+  - id: vw-en
+    tier_class: ""
+    anchor_en: "vietnamese-waves-en"
+    anchor_fr: "vietnamese-waves-en-frpanel"
+    anchor_vi: "vietnamese-waves-vi-en"
+    icon: "🇬🇧"
+    title:
+      en: "Vietnamese Waves™ · English & Tiếng Việt"
+      fr: "Vietnamese Waves™ · English & Tiếng Việt"
+      vi: "Vietnamese Waves™ · Anh – Việt"
+    pill:
+      en: "5 Live · 1 Demo Live · 4 Upcoming"
+      fr: "5 En ligne · 1 Démo · 4 À paraître"
+      vi: "5 Đang bán · 1 Demo · 4 Sắp ra"
+    jump_label:
+      en: "Try free audio demos ↗"
+      fr: "Écouter les démos ↗"
+      vi: "Nghe thử miễn phí ↗"
+    jump_target:
+      en: "/demo/"
+      fr: "/demo/"
+      vi: "/demo/"
+    books:
+      - title:
+          en: "Vol. 1 · Folk Tales"
+          fr: "Vol. 1 · Folk Tales"
+          vi: "Tập 1 · Truyện Cười"
+        alt: "The Complete Vietnamese Folk Tales and Witty Parables"
+        cover: "vietnamese-folk-tales-treasury.jpg"
+        href: "/books/vietnamese-folk-tales/"
+        href_vi: "/vi/books/vietnamese-folk-tales/"
+        badge_class: "is-live"
+        badge:
+          en: "⭐ #1 Best Seller"
+          fr: "⭐ #1 Best Seller"
+          vi: "⭐ #1 Amazon"
+      - title:
+          en: "Vol. 2 · Sacred Myths"
+          fr: "Vol. 2 · Sacred Myths"
+          vi: "Tập 2 · Thần Thoại"
+        alt: "Vietnamese Myths and Sacred Legends"
+        cover: "vietnamese-myths-and-legends.jpg"
+        href: "/books/vietnamese-myths/"
+        href_vi: "/vi/books/vietnamese-myths/"
+        badge_class: "is-live"
+        badge:
+          en: "⭐ #1 Amazon"
+          fr: "⭐ #1 Amazon"
+          vi: "⭐ #1 Amazon"
+      - title:
+          en: "Learn VI · Reader"
+          fr: "Learn VI · Reader"
+          vi: "Học Tiếng Việt"
+        alt: "Learn Vietnamese Through Timeless Stories"
+        cover: "learn-vietnamese-stories.jpg"
+        href: "/books/learn-vietnamese/"
+        href_vi: "/vi/books/learn-vietnamese/"
+        badge_class: "is-live"
+        badge:
+          en: "🟢 Live Now"
+          fr: "🟢 En ligne"
+          vi: "🟢 Đang mở bán"
+      - title:
+          en: "Vol. 3 · Heroes & Epics"
+          fr: "Vol. 3 · Heroes & Epics"
+          vi: "Tập 3 · Anh Hùng Sử Thi"
+        alt: "Vietnamese Heroes and Historical Epics"
+        cover: "vietnamese-heroes-epics.jpg"
+        href: "/books/vietnamese-heroes/"
+        href_vi: "/vi/books/vietnamese-heroes/"
+        badge_class: "is-live"
+        badge:
+          en: "🟢 Live Now"
+          fr: "🟢 En ligne"
+          vi: "🟢 Đang mở bán"
+      - title:
+          en: "Omnibus · 96 Tales"
+          fr: "Omnibus · 96 Tales"
+          vi: "Tuyển Tập · 96 Truyện"
+        alt: "Vietnamese Folklore and Mythology Treasury Omnibus"
+        cover: "vietnamese-folklore-omnibus.jpg"
+        href: "/books/vietnamese-omnibus/"
+        badge_class: "is-live"
+        badge:
+          en: "🟢 Live Now"
+          fr: "🟢 En ligne"
+          vi: "🟢 Đang mở bán"
+    upcoming_label:
+      en: "Next on the Shelf · Coming Soon (2027)"
+      fr: "Prochainement · Éditions EN+VI 2027"
+      vi: "Sắp Lên Kệ · Ưu Tiên 2027"
+    upcoming:
+      - title:
+          en: "Tết Stories & Traditions"
+          fr: "Tết Stories & Traditions"
+          vi: "Tết & Phong Tục"
+        alt: "Tết Stories and Traditions — Preview Live"
+        cover: "tet-stories-traditions.jpg"
+        href: "/books/tet-stories/"
+        lazy: true
+        badge_class: "is-tet"
+        badge:
+          en: "🏮 Live Demo · 18 Tales"
+          fr: "🏮 Démo Live · 18 Récits"
+          vi: "🏮 Demo Live · 18 Truyện"
+      - title:
+          en: "Bedtime Stories"
+          fr: "Bedtime Stories"
+          vi: "Truyện Kể Giờ Ngủ"
+        alt: "Vietnamese Bedtime Stories for Bilingual Families (Upcoming)"
+        cover: "vietnamese-bedtime-stories.jpg"
+        href_key: "waitlist_vw"
+        lazy: true
+        badge_class: "is-soon"
+        badge:
+          en: "🌙 Coming Soon"
+          fr: "🌙 À paraître"
+          vi: "🌙 Sắp phát hành"
+      - title:
+          en: "Multicultural Families"
+          fr: "Multicultural Families"
+          vi: "Gia Đình Đa Văn Hóa"
+        alt: "Vietnamese for Multicultural Families (Upcoming)"
+        cover: "vietnamese-multicultural-families.jpg"
+        href_key: "waitlist_vw"
+        lazy: true
+        badge_class: "is-soon"
+        badge:
+          en: "🏡 Coming Soon"
+          fr: "🏡 À paraître"
+          vi: "🏡 Sắp phát hành"
+      - title:
+          en: "Kitchen Stories"
+          fr: "Kitchen Stories"
+          vi: "Chuyện Bếp Việt"
+        alt: "Vietnamese Kitchen Stories (Upcoming)"
+        cover: "vietnamese-kitchen-stories.jpg"
+        href_key: "waitlist_vw"
+        lazy: true
+        badge_class: "is-soon"
+        badge:
+          en: "🍜 Coming Soon"
+          fr: "🍜 À paraître"
+          vi: "🍜 Sắp phát hành"
+      - title:
+          en: "Animal Fables · 3–7y"
+          fr: "Animal Fables · 3–7y"
+          vi: "Ngụ Ngôn Loài Vật"
+        alt: "Vietnamese Animal Fables (Upcoming)"
+        cover: "vietnamese-animal-fables.jpg"
+        href_key: "waitlist_vw"
+        lazy: true
+        badge_class: "is-soon"
+        badge:
+          en: "🐸 Coming Soon"
+          fr: "🐸 À paraître"
+          vi: "🐸 Sắp phát hành"
+
+  - id: vw-fr
+    tier_class: "vw-shelf-tier-fr"
+    anchor_en: "vietnamese-waves-fr"
+    anchor_fr: "editions-francaises"
+    anchor_vi: "vietnamese-waves-vi-fr"
+    icon: "🇫🇷"
+    title:
+      en: "Vietnamese Waves™ · Français & Tiếng Việt"
+      fr: "Vietnamese Waves™ · Français & Tiếng Việt"
+      vi: "Vietnamese Waves™ · Pháp – Việt"
+    pill:
+      en: "3 Live (Amazon.fr) · 2 Dec 27 · 5 2027"
+      fr: "3 En ligne (Amazon.fr) · 2 Dim. 27 déc. · 5 2027"
+      vi: "3 Đang bán · 2 Mở bán 27/12 · 5 năm 2027"
+    jump_label:
+      en: "Full FR catalog ↗"
+      fr: "Écouter les démos FR ↗"
+      vi: "Xem kệ Pháp–Việt ↗"
+    jump_target:
+      en: "/fr/books/"
+      fr: "/demo/"
+      vi: "/fr/books/"
+    books:
+      - title:
+          en: "Vol. 1 · Contes FR+VI"
+          fr: "Vol. 1 · Contes FR+VI"
+          vi: "Tập 1 · Contes FR+VI"
+        alt: "Trésor des Contes Populaires du Vietnam"
+        cover: "vietnamese-folk-tales-treasury-fr.jpg"
+        href: "/fr/books/vietnamese-folk-tales/"
+        badge_class: "is-live"
+        badge:
+          en: "🟢 Live (FR)"
+          fr: "🟢 En ligne"
+          vi: "🟢 Đang bán"
+      - title:
+          en: "Vol. 2 · Mythes FR+VI"
+          fr: "Vol. 2 · Mythes FR+VI"
+          vi: "Tập 2 · Mythes FR+VI"
+        alt: "Mythes et Légendes Sacrées du Vietnam"
+        cover: "vietnamese-myths-and-legends-fr.jpg"
+        href: "/fr/books/vietnamese-myths/"
+        badge_class: "is-live"
+        badge:
+          en: "🟢 Live (FR)"
+          fr: "🟢 En ligne"
+          vi: "🟢 Đang bán"
+      - title:
+          en: "Tome 3 · Méthode FR+VI"
+          fr: "Tome 3 · Méthode FR+VI"
+          vi: "Tập 3 · Méthode FR+VI"
+        alt: "Apprendre le Vietnamien par les Contes"
+        cover: "learn-vietnamese-stories-fr.jpg"
+        href: "/fr/books/learn-vietnamese/"
+        badge_class: "is-live"
+        badge:
+          en: "🟢 Live (FR)"
+          fr: "🟢 En ligne"
+          vi: "🟢 Đang bán"
+      - title:
+          en: "Vol. 3 · Héros FR+VI"
+          fr: "Vol. 3 · Héros FR+VI"
+          vi: "Tập 3 · Héros FR+VI"
+        alt: "Héros et Épopées Historiques du Vietnam"
+        cover: "vietnamese-heroes-epics-fr.jpg"
+        href: "/fr/books/vietnamese-heroes/"
+        badge_class: "is-xmas"
+        badge:
+          en: "🗓️ Dec 27"
+          fr: "🗓️ Dim. 27 déc."
+          vi: "🗓️ CN 27/12"
+      - title:
+          en: "Intégrale · 96 Récits"
+          fr: "Intégrale · 96 Récits"
+          vi: "Intégrale · 96 Truyện"
+        alt: "Trésor des Contes et Mythes du Vietnam Intégrale"
+        cover: "vietnamese-folklore-omnibus-fr.jpg"
+        href: "/fr/books/vietnamese-omnibus/"
+        badge_class: "is-xmas"
+        badge:
+          en: "🗓️ Dec 27"
+          fr: "🗓️ Dim. 27 déc."
+          vi: "🗓️ CN 27/12"
+    upcoming_label:
+      en: "Coming Soon · French–Vietnamese (2027)"
+      fr: "Prochainement sur l'Étagère · 2027"
+      vi: "Sắp Lên Kệ Pháp–Việt · 2027"
+    upcoming:
+      - title:
+          en: "Contes & Traditions du Tết"
+          fr: "Contes & Traditions du Tết"
+          vi: "Tết & Phong Tục (FR)"
+        alt: "Contes et Traditions du Tết (À paraître)"
+        cover: "tet-stories-traditions-fr.jpg"
+        href_key: "waitlist_vw"
+        lazy: true
+        badge_class: "is-tet"
+        badge:
+          en: "🧧 Priority · Q1 2027"
+          fr: "🧧 Priorité · T1 2027"
+          vi: "🧧 Ưu tiên · Q1 2027"
+      - title:
+          en: "Contes du Soir"
+          fr: "Contes du Soir"
+          vi: "Truyện Giờ Ngủ (FR)"
+        alt: "Contes du Soir du Vietnam (À paraître)"
+        cover: "vietnamese-bedtime-stories-fr.jpg"
+        href_key: "waitlist_vw"
+        lazy: true
+        badge_class: "is-soon"
+        badge:
+          en: "🌙 Coming Soon"
+          fr: "🌙 À paraître"
+          vi: "🌙 Sắp phát hành"
+      - title:
+          en: "Familles Multiculturelles"
+          fr: "Familles Multiculturelles"
+          vi: "Gia Đình Đa Văn Hóa (FR)"
+        alt: "Vietnamien pour Familles Multiculturelles (À paraître)"
+        cover: "vietnamese-multicultural-families-fr.jpg"
+        href_key: "waitlist_vw"
+        lazy: true
+        badge_class: "is-soon"
+        badge:
+          en: "🏡 Coming Soon"
+          fr: "🏡 À paraître"
+          vi: "🏡 Sắp phát hành"
+      - title:
+          en: "Cuisine Vietnamienne"
+          fr: "Cuisine Vietnamienne"
+          vi: "Chuyện Bếp Việt (FR)"
+        alt: "Histoires de Cuisine Vietnamienne (À paraître)"
+        cover: "vietnamese-kitchen-stories-fr.jpg"
+        href_key: "waitlist_vw"
+        lazy: true
+        badge_class: "is-soon"
+        badge:
+          en: "🍜 Coming Soon"
+          fr: "🍜 À paraître"
+          vi: "🍜 Sắp phát hành"
+      - title:
+          en: "Fables d’Animaux · 3–7y"
+          fr: "Fables d’Animaux · 3–7 ans"
+          vi: "Ngụ Ngôn Loài Vật (FR)"
+        alt: "Fables d'Animaux du Vietnam (À paraître)"
+        cover: "vietnamese-animal-fables-fr.jpg"
+        href_key: "waitlist_vw"
+        lazy: true
+        badge_class: "is-soon"
+        badge:
+          en: "🐸 Coming Soon"
+          fr: "🐸 À paraître"
+          vi: "🐸 Sắp phát hành"
