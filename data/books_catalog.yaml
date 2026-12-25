@@ -14,9 +14,9 @@ shelves:
       fr: "Technocrat Press — Ingénierie, Économie & Stratégie"
       vi: "Technocrat Press — Kỹ Nghệ, Kinh Tế & Chiến Lược"
     pill:
-      en: "4 Forthcoming · Amazon KDP"
-      fr: "4 À paraître · Amazon KDP"
-      vi: "4 Sắp phát hành · Amazon KDP"
+      en: "5 Forthcoming · Amazon KDP"
+      fr: "5 À paraître · Amazon KDP"
+      vi: "5 Sắp phát hành · Amazon KDP"
     jump_label:
       en: "Get release alerts ↓"
       fr: "Alertes de parution ↓"
@@ -27,9 +27,9 @@ shelves:
       vi: "#books-vi-waitlist-tp"
     books:
       - title:
-          en: "System Design Battlegrounds"
-          fr: "System Design Battlegrounds"
-          vi: "System Design Battlegrounds"
+          en: "System Design"
+          fr: "System Design"
+          vi: "System Design"
         alt: "System Design Battlegrounds by Tuan-Hiep TRAN"
         cover: "system-design-battlegrounds.jpg"
         href: "/books/system-design-battlegrounds/"
@@ -44,7 +44,7 @@ shelves:
           vi: "L7 Systems Architecture"
         alt: "L7 Systems Architecture by Tuan-Hiep TRAN"
         cover: "l7-systems-architecture.jpg"
-        href_key: "waitlist_tp"
+        href: "/books/l7-systems-architecture/"
         badge_class: "is-soon"
         badge:
           en: "🛠️ In Development"
@@ -56,7 +56,7 @@ shelves:
           vi: "Vietnam Decoded"
         alt: "Vietnam Decoded by Tuan-Hiep TRAN"
         cover: "vietnam-decoded.jpg"
-        href_key: "waitlist_tp"
+        href: "/books/vietnam-decoded/"
         badge_class: "is-soon"
         badge:
           en: "🌏 Next After SD"
@@ -68,22 +68,24 @@ shelves:
           vi: "Sovereign Cloud & AI"
         alt: "Sovereign Cloud and AI Governance by Tuan-Hiep TRAN"
         cover: "sovereign-cloud-governance.jpg"
-        href_key: "waitlist_tp"
+        href: "/books/sovereign-cloud-governance/"
         badge_class: "is-soon"
         badge:
           en: "🎓 Research Track"
           fr: "🎓 Recherche DBA"
           vi: "🎓 Hướng nghiên cứu"
-    empty_slots:
-      - href_key: "waitlist_tp"
-        kicker:
-          en: "NEXT MONOGRAPH"
-          fr: "PROCHAIN TITRE"
-          vi: "TÁC PHẨM KẾ TIẾP"
-        label:
-          en: "2027 Track"
-          fr: "Série 2027"
-          vi: "Lộ trình 2027"
+      - title:
+          en: "Financial Forensics"
+          fr: "Financial Forensics"
+          vi: "Financial Forensics"
+        alt: "Financial Forensics by Tuan-Hiep TRAN"
+        cover: "financial-forensics.jpg"
+        href: "/books/financial-forensics/"
+        badge_class: "is-soon"
+        badge:
+          en: "⚖️ Dual DD · 2027"
+          fr: "⚖️ Audit Dual · 2027"
+          vi: "⚖️ Thẩm định · 2027"
 
   - id: vw-en
     tier_class: ""
