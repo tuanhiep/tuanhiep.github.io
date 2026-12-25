@@ -1786,6 +1786,7 @@
         if (ctx.vol === "vol1") return "/images/books/previews/vol1-story-" + ctx.lesson + ".jpg";
         if (ctx.vol === "vol2") return "/images/books/previews/vol2-myth-" + ctx.lesson + ".jpg";
         if (ctx.vol === "vol3") return "/images/books/previews/vol3-heroes-" + ctx.lesson + ".jpg";
+        if (ctx.vol === "tet") return "/images/books/previews/tet-story-" + ctx.lesson + ".jpg";
         return "";
     }
 

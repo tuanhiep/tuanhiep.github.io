@@ -2,7 +2,7 @@
 title: "Tết Stories & Traditions (Vietnamese Lunar New Year)"
 url: "/books/tet-stories/"
 date: 2026-12-25
-summary: "Eighteen original full-color bilingual stories celebrating Vietnamese Lunar New Year (Tết Nguyên Đán) — with 90 synced audio tracks across English and 4 Northern & Southern Vietnamese voices, Interactive Tết Cultural Atlas, and 3 family mini-games."
+summary: "Eighteen original full-color bilingual stories celebrating Vietnamese Lunar New Year (Tết Nguyên Đán) — with 90 synced audio tracks across English and 4 Northern & Southern Vietnamese voices, Interactive Tết Cultural Atlas, and ad-free family mini-games."
 description: "Celebrate Vietnamese Lunar New Year with 18 illustrated English–Vietnamese stories, 25 Chúc Tết greetings, Bầu Cua game rules, 90 synced audio tracks (4 North & South voices), and Interactive Tết Atlas."
 keywords:
   - "Vietnamese Lunar New Year book"
@@ -31,7 +31,7 @@ faqItems:
   - q: "Do I need to speak Vietnamese to enjoy Tết Stories & Traditions?"
     a: "Not at all. Every story reads naturally in lively English alongside warm modern Vietnamese (Bản Kể Song Ngữ), backed by easy English sound cues for 25 Chúc Tết greetings and a 1-page Multicultural Guest Survival Card so every family member, partner, student, or first-time guest feels welcomed."
   - q: "Does it include audio and interactive extras?"
-    a: "Yes. Every collector copy pairs with 90 sentence-synced audio tracks (English plus 4 native Northern Hanoi & Southern Saigon voices at 0.75× / 1.0× / 1.15×), Interactive Tết Cultural Atlas Simulators, and 3 ad-free family mini-games (Picture Lego, Order Sentences, and Word Hunt)—no apps or subscriptions."
+    a: "Yes. Every collector copy pairs with 90 sentence-synced audio tracks (English plus 4 native Northern Hanoi & Southern Saigon voices at 0.75× / 1.0× / 1.15×), Interactive Tết Cultural Atlas Simulators, and ad-free family mini-games (Picture Lego, Order Sentences, and Word Hunt)—no apps or subscriptions."
   - q: "What print & classroom extras are inside the backmatter?"
     a: "A 1-page Multicultural Guest Survival Card, 25 Essential Chúc Tết Greetings with sound cues, 5-minute Bầu Cua Tôm Cá dice rules, an Origami Red Envelope folding guide, a 12-Zodiac Birth-Year Chart, and a Family Tết Keepsake Wish Page."
 ---
@@ -44,7 +44,7 @@ faqItems:
 <div>
 <p class="about-kicker"><span aria-hidden="true">🏮</span> Vietnamese Waves™ · Holiday Special · Evergreen Collector Edition</p>
 <h1>Tết Stories &amp; Traditions</h1>
-<p class="about-lede">Eighteen laugh-out-loud, full-color illustrated stories bringing Vietnamese Lunar New Year straight to your table — crafted for bilingual kids, American/British/French &amp; multicultural households, teachers, and first-time guests. Includes <strong>90 synced audio tracks (English + 4 North &amp; South voices)</strong>, <strong>Interactive Tết Atlas Simulators</strong>, and 3 family mini-games.</p>
+<p class="about-lede">Eighteen laugh-out-loud, full-color illustrated stories bringing Vietnamese Lunar New Year straight to your table — crafted for bilingual kids, American/British/French &amp; multicultural households, teachers, and first-time guests. Includes <strong>90 synced audio tracks (English + 4 North &amp; South voices)</strong>, <strong>Interactive Tết Atlas Simulators</strong>, and ad-free family mini-games.</p>
 <p class="book-specs" style="margin-top: 0.75rem;">18 Full-Color Stories · 90-Track 4-Voice Audio QR · 25 Chúc Tết Greetings · Bầu Cua &amp; Origami Kit · Zero Subscriptions</p>
 <div class="about-actions" aria-label="Book Actions">
 <a href="/demo/tet/" class="book-cta-primary">🎧 Try 4 Tết Stories Free Live</a>
@@ -101,7 +101,7 @@ faqItems:
 
 <section class="about-section">
 <h2><span aria-hidden="true">🎧</span> Try 4 Complete Interactive Tết Stories Free</h2>
-<p class="books-intro">Test the sentence-synced English + 4-voice Northern &amp; Southern Vietnamese audio player, Interactive Tết Cultural Atlas simulators, and 3 family mini-games right in your browser — no sign-up needed.</p>
+<p class="books-intro">Test the sentence-synced English + 4-voice Northern &amp; Southern Vietnamese audio player, Interactive Tết Cultural Atlas simulators, and ad-free family mini-games right in your browser — no sign-up needed.</p>
 <div class="book-demo-grid">
 <a class="book-demo-card" href="/demo/tet/">
 <span class="book-demo-tag">▶ FREE INTERACTIVE SAMPLE · STORY 01</span>
@@ -139,7 +139,7 @@ faqItems:
 </details>
 <details class="book-faq-item">
 <summary>What audio, Atlas &amp; family toolkit extras are included?</summary>
-<p>90 sentence-synced audio tracks (English + 4 native Northern Hanoi &amp; Southern Saigon voices at 0.75× / 1.0× / 1.15×), Interactive Tết Cultural Atlas Simulators, 3 ad-free family mini-games (<em>Picture Lego, Order Sentences &amp; Word Hunt</em>), <em>Bầu Cua Tôm Cá</em> dice rules, an Origami Red Envelope folding guide, a 12-Zodiac Chart, and a Family Keepsake Wish Page.</p>
+<p>90 sentence-synced audio tracks (English + 4 native Northern Hanoi &amp; Southern Saigon voices at 0.75× / 1.0× / 1.15×), Interactive Tết Cultural Atlas Simulators, ad-free family mini-games (<em>Picture Lego, Order Sentences &amp; Word Hunt</em>), <em>Bầu Cua Tôm Cá</em> dice rules, an Origami Red Envelope folding guide, a 12-Zodiac Chart, and a Family Keepsake Wish Page.</p>
 </details>
 </div>
 </section>
