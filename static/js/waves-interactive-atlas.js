@@ -52,6 +52,8 @@
             vol = "vol2";
         } else if (/^\/(?:fr\/)?demo\/hero/.test(path) || /^\/vhf?\//.test(path) || /vol\.\s*iii\b|historical epics|épopées historiques/i.test(kicker)) {
             vol = "vol3";
+        } else if (/^\/(?:fr\/)?demo\/tet/.test(path) || /^\/vtet\//.test(path) || /tết stories|tet stories/i.test(kicker)) {
+            vol = "tet";
         } else if (/^\/(?:fr\/)?demo\/kitchen-stories/.test(path) || /^\/vk\//.test(path)) {
             vol = "kitchen";
         } else if (/^\/(?:fr\/)?demo\/proverbs-cadao/.test(path) || /^\/vp\//.test(path)) {
@@ -366,9 +368,10 @@
             type: "tradeoff",
             defaultIdx: 1,
             meta: function (fr) {
+                var isFr = fr === true || fr === "fr";
                 return {
-                    kicker: fr ? "🧹 Atelier Têt 01 · Chổi Mới Đón Xuân" : "🧹 Tết Custom Lab 01 · Don’t Touch That Broom!",
-                    title: fr ? "Balayer le Jour 1 vs. Tout Préparer Avant Minuit" : "Day-One Broom Taboo: Sweep at Dawn vs. Finish Before Giao Thừa",
+                    kicker: isFr ? "🧹 Atelier Têt 01 · Chổi Mới Đón Xuân" : "🧹 Tết Custom Lab 01 · Don’t Touch That Broom!",
+                    title: isFr ? "Balayer le Jour 1 vs. Tout Préparer Avant Minuit" : "Day-One Broom Taboo: Sweep at Dawn vs. Finish Before Giao Thừa",
                     quiz: {
                         prompt: "Why does Grandma tell Dad Sam to give the bamboo broom a paid holiday on Mùng 1 morning?",
                         options: [
