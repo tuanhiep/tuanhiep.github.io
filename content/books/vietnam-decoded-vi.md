@@ -452,6 +452,8 @@ dialog.tp-lightbox::backdrop {
 {{< newsletter uid="vd-vi-page" tag="technocrat-press" variant="tp" kicker="🏛️ Bản Tin Technocrat Press™" title="Theo Dõi Ấn Bản Giải Mã Việt Nam (VI & EN)" desc="Nhận thông báo khi bản Tiếng Anh lên kệ Amazon KDP và thông tin hợp tác xuất bản bản Tiếng Việt cùng NXB / đối tác chiến lược trong nước." emailLabel="Email công việc hoặc cá nhân" placeholder="lanhdao@congty.com" button="Nhận Thông Báo" note="Không spam · Hủy bất kỳ lúc nào." >}}
 </div>
 
+{{< tp-contact lang="vi" uid="vd-vi-contact" subject="Giải Mã Việt Nam — Liên hệ NXB / Tọa đàm / HĐQT" >}}
+
 <section class="about-section">
 <h2><span aria-hidden="true">❓</span> Câu Hỏi Thường Gặp</h2>
 <div class="about-grid">

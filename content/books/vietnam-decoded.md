@@ -453,6 +453,8 @@ dialog.tp-lightbox::backdrop {
 {{< newsletter uid="vd-page" tag="technocrat-press" variant="tp" kicker="🏛️ Technocrat Press™ Dispatch" title="Follow the Vietnam Decoded (EN & VI) Release" desc="Get notified when the Amazon KDP English and Vietnamese editions of Vietnam Decoded launch alongside interactive macro plates." emailLabel="Work or personal email" placeholder="investor@firm.com" button="Notify Me on Launch" note="Zero spam · Unsubscribe anytime." >}}
 </div>
 
+{{< tp-contact lang="en" uid="vd-en-contact" subject="Vietnam Decoded — Publishing, Policy or Boardroom Inquiry" >}}
+
 <section class="about-section">
 <h2><span aria-hidden="true">❓</span> Frequently Asked Questions</h2>
 <div class="about-grid">

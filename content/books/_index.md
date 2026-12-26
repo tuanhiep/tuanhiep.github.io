@@ -36,6 +36,7 @@ Two independent imprints built with the same obsession for craft and clarity —
 {{< newsletter uid="books-en-tp" tag="technocrat-press" variant="tp" kicker="🏛️ Technocrat Press Dispatch" title="Engineering, Strategy & AI Monographs" desc="First look at System Design Battlegrounds, L7 Systems Architecture, Vietnam Decoded, Sovereign Cloud & AI, and Financial Forensics." emailLabel="Your work or personal email" placeholder="architect@company.com" button="Notify Me" note="Zero fluff · Only major monograph releases." >}}
 </div>
 </div>
+{{< tp-contact lang="en" uid="books-en-contact" subject="Technocrat Press — Advisory, Publishing or Reader Inquiry" >}}
 </div>
 
 <div class="lang-panel" data-lang-panel="fr" lang="fr" hidden data-shelf-scope>
@@ -61,6 +62,7 @@ Deux maisons d’édition indépendantes animées par la même exigence — des 
 {{< newsletter uid="books-fr-tp" tag="technocrat-press" variant="tp" kicker="🏛️ Dépêche Technocrat Press" title="Monographies Architecture, Stratégie & IA" desc="Soyez averti dès la parution de System Design Battlegrounds, L7 Systems Architecture, Vietnam Decoded, Sovereign Cloud & AI et Financial Forensics." emailLabel="Votre adresse e-mail" placeholder="architecte@entreprise.com" button="Être alerté" note="Sans bruit · Uniquement les sorties majeures." >}}
 </div>
 </div>
+{{< tp-contact lang="fr" uid="books-fr-contact" subject="Technocrat Press — Contact Édition / Conseil" >}}
 </div>
 
 <div class="lang-panel" data-lang-panel="vi" lang="vi" hidden data-shelf-scope>
@@ -86,4 +88,5 @@ Hai thương hiệu xuất bản độc lập cùng chung chuẩn mực chỉn c
 {{< newsletter uid="books-vi-tp" tag="technocrat-press" variant="tp" kicker="🏛️ Bản Tin Technocrat Press" title="Sách Kỹ Nghệ Hệ Thống, Chiến Lược & AI" desc="Cập nhật đầu tiên khi System Design Battlegrounds, L7 Systems Architecture, Vietnam Decoded, Sovereign Cloud & AI và Financial Forensics ra mắt." emailLabel="Email của bạn" placeholder="ten@congty.com" button="Nhận Thông Báo" note="Không làm phiền · Chỉ gửi khi ra sách mới." >}}
 </div>
 </div>
+{{< tp-contact lang="vi" uid="books-vi-contact" subject="Technocrat Press — Liên hệ Xuất bản / HĐQT / Chuyên môn" >}}
 </div>
