@@ -145,6 +145,7 @@
 
 {{- if and (not .IsHome) (not .Params.cleanHub) }}
 {{- partial "newsletter_card.html" (dict "uid" (printf "list-%s" (.RelPermalink | md5)) "tag" "technocrat-press" "variant" "tp") -}}
+{{- partial "tp_contact.html" (dict "page" . "lang" "en" "uid" (printf "contact-list-%s" (.RelPermalink | md5)) "subject" "Technocrat Press — Advisory, Speaking or Technical Inquiry") -}}
 {{- end }}
 
 {{- end }}{{/* end profileMode */}}

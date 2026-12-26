@@ -25,5 +25,6 @@
 </ul>
 
 {{- partial "newsletter_card.html" (dict "uid" (printf "tax-%s" (.Data.Plural | default "index")) "tag" "technocrat-press" "variant" "tp") -}}
+{{- partial "tp_contact.html" (dict "page" . "lang" "en" "uid" (printf "contact-tax-%s" (.Data.Plural | default "index")) "subject" "Technocrat Press — Advisory, Speaking or Technical Inquiry") -}}
 
 {{- end }}{{/* end main */ -}}

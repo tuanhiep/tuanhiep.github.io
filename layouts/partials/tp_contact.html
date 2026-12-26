@@ -1,0 +1,96 @@
+{{- $page := .page -}}
+{{- $lang := .lang | default "en" -}}
+{{- $uid := .uid | default "tp-contact" -}}
+{{- $subject := .subject | default "Technocrat Press Inquiry" -}}
+{{- $kicker := "🏛️ Direct Inquiry · Technocrat Press™" -}}
+{{- $title := "Publishing, Speaking & Executive Advisory" -}}
+{{- $desc := "For publishers, institutional funds, corporate boards, policymakers, journalists, or thoughtful reader feedback." -}}
+{{- $reveal := "✉️ Reveal Email" -}}
+{{- $copy := "📋 Copy" -}}
+{{- $copied := "Copied ✓" -}}
+{{- $openMail := "Open Mail App ↗" -}}
+{{- $liLabel := "🌐 LinkedIn" -}}
+{{- $topics := "Topics: Publishing & Rights · Keynotes & Boards · Technical & Policy Feedback" -}}
+{{- $note := "Address is revealed client-side on click to prevent automated spam scraping." -}}
+{{- if eq $lang "vi" -}}
+  {{- $kicker = "🏛️ Liên Hệ Đối Ngoại · Technocrat Press™" -}}
+  {{- $title = "Hợp Tác Xuất Bản, Tọa Đàm & Tư Vấn Cấp Cao" -}}
+  {{- $desc = "Dành cho Nhà xuất bản, quỹ đầu tư, HĐQT doanh nghiệp, cơ quan chính sách, báo chí hoặc độc giả trao đổi chuyên môn." -}}
+  {{- $reveal = "✉️ Hiện Email Liên Hệ" -}}
+  {{- $copy = "📋 Sao chép" -}}
+  {{- $copied = "Đã sao chép ✓" -}}
+  {{- $openMail = "Mở ứng dụng Mail ↗" -}}
+  {{- $liLabel = "🌐 LinkedIn" -}}
+  {{- $topics = "Chủ đề: NXB & Bản quyền · Tọa đàm & HĐQT · Góp ý chuyên môn" -}}
+  {{- $note = "Địa chỉ chỉ hiển thị khi bấm để chống bot tự động thu thập thư rác." -}}
+{{- else if eq $lang "fr" -}}
+  {{- $kicker = "🏛️ Contact Direct · Technocrat Press™" -}}
+  {{- $title = "Édition, Conférences & Conseil Exécutif" -}}
+  {{- $desc = "Pour les maisons d’édition, fonds d’investissement, conseils d’administration, décideurs publics, médias ou retours de lecteurs." -}}
+  {{- $reveal = "✉️ Afficher l’e-mail" -}}
+  {{- $copy = "📋 Copier" -}}
+  {{- $copied = "Copié ✓" -}}
+  {{- $openMail = "Ouvrir Mail ↗" -}}
+  {{- $liLabel = "🌐 LinkedIn" -}}
+  {{- $topics = "Sujets : Édition & Droits · Conférences & Boards · Retours techniques" -}}
+  {{- $note = "Adresse assemblée côté client au clic pour bloquer les robots collecteurs." -}}
+{{- end -}}
+
+<section class="about-section tp-contact-box" id="{{ $uid }}" data-tp-contact data-tp-subj="{{ $subject }}" data-tp-copied="{{ $copied }}" style="width:100%;box-sizing:border-box;margin-top:1.25rem;padding:1.25rem 1.4rem;border:1px solid var(--border,#d8dee9);border-radius:14px;background:var(--entry,#faf8f4);border-top:3px solid #0f766e;">
+  <p class="about-kicker" style="margin:0 0 0.35rem 0;font-size:0.78rem;letter-spacing:0.06em;text-transform:uppercase;color:#0f766e;font-weight:700;">{{ $kicker }}</p>
+  <h2 style="margin:0 0 0.45rem 0;font-size:1.2rem;">{{ $title }}</h2>
+  <p style="margin:0 0 0.5rem 0;color:var(--secondary,#475569);font-size:0.93rem;">{{ $desc }}</p>
+  <p style="margin:0 0 0.85rem 0;font-size:0.84rem;color:var(--secondary,#64748b);"><strong>{{ $topics }}</strong></p>
+  <div style="display:flex;flex-wrap:wrap;gap:0.55rem;align-items:center;">
+    <button type="button" data-tp-reveal style="cursor:pointer;border:0;font:inherit;min-height:40px;padding:0.48rem 1.05rem;border-radius:8px;font-size:0.88rem;font-weight:600;color:#ffffff;background:#0f766e;">{{ $reveal }}</button>
+    <span data-tp-out hidden style="display:none;align-items:center;flex-wrap:wrap;gap:0.45rem;">
+      <code data-tp-addr style="padding:0.42rem 0.72rem;border-radius:8px;background:var(--code-bg,#fff);border:1px solid var(--border,#cbd5e1);font-size:0.88rem;"></code>
+      <button type="button" data-tp-copy style="cursor:pointer;min-height:38px;padding:0.4rem 0.78rem;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--entry,#fff);color:var(--primary,#111827);font:inherit;font-size:0.84rem;font-weight:600;">{{ $copy }}</button>
+      <a data-tp-mailto href="#{{ $uid }}" style="min-height:38px;display:inline-flex;align-items:center;padding:0.4rem 0.78rem;border-radius:8px;border:1px solid #0f766e;color:#0f766e;font-size:0.84rem;font-weight:600;text-decoration:none;">{{ $openMail }}</a>
+    </span>
+    <a href="https://www.linkedin.com/in/tuan-hiep-tran/" rel="noopener noreferrer" target="_blank" style="min-height:40px;display:inline-flex;align-items:center;padding:0.45rem 0.95rem;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--theme,#fff);font-size:0.88rem;font-weight:600;text-decoration:none;">{{ $liLabel }}</a>
+  </div>
+  <p style="margin:0.65rem 0 0 0;font-size:0.78rem;color:var(--secondary,#64748b);">{{ $note }}</p>
+</section>
+{{- if or (not $page) (not ($page.Scratch.Get "tpContactJs")) -}}
+{{- if $page -}}{{- $page.Scratch.Set "tpContactJs" true -}}{{- end -}}
+<script>
+(function(){
+  if(window.__tpContactBound) return;
+  window.__tpContactBound = true;
+  // Base64-encoded segments keep static HTML/JS completely free of plain email/mailto patterns.
+  var _a = ["dHVhbmhpZXA=", "dHJhbg==", "cHJv"], _b = ["Z21haWw=", "Y29t"], _m = "bWFpbHRvOg==";
+  function addr(){
+    return _a.map(atob).join(".") + String.fromCharCode(64) + _b.map(atob).join(".");
+  }
+  document.addEventListener("click", function(e){
+    var rev = e.target.closest("[data-tp-reveal]");
+    if(rev){
+      var box = rev.closest("[data-tp-contact]");
+      var email = addr();
+      var out = box.querySelector("[data-tp-out]");
+      var code = box.querySelector("[data-tp-addr]");
+      var lnk = box.querySelector("[data-tp-mailto]");
+      code.textContent = email;
+      lnk.setAttribute("href", atob(_m) + email + "?subject=" + encodeURIComponent(box.dataset.tpSubj || "Technocrat Press Inquiry"));
+      out.hidden = false;
+      out.style.display = "inline-flex";
+      rev.style.display = "none";
+      return;
+    }
+    var cp = e.target.closest("[data-tp-copy]");
+    if(cp){
+      var box = cp.closest("[data-tp-contact]");
+      var email = addr();
+      var prev = cp.textContent;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(email).then(function(){
+          cp.textContent = box.dataset.tpCopied || "Copied";
+          setTimeout(function(){ cp.textContent = prev; }, 1800);
+        });
+      }
+    }
+  });
+})();
+</script>
+{{- end -}}
