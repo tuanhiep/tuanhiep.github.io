@@ -54,7 +54,7 @@ Deux maisons d’édition indépendantes animées par la même exigence — des 
 </div>
 </section>
 
-{{< books-showroom lang="fr" order="vw-fr,vw-en,tp" >}}
+{{< books-showroom lang="fr" order="tp,vw-fr,vw-en" >}}
 
 <div class="books-waitlist-pair">
 <div id="books-fr-waitlist">
