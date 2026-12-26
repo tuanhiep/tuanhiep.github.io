@@ -2,7 +2,7 @@
 title: "Vietnam Decoded — Institutions, Capital Cycles & Industrial Statecraft"
 url: "/books/vietnam-decoded/"
 date: 2026-12-26
-summary: "A 192-page political-economy and industrial-strategy monograph with 12 analytical chapters, 3 boardroom field appendices, and 26 deterministic 300-DPI vector plates decoding Vietnam's tri-pillar economy, capital cycles, digital formalization, semiconductor/power realities, and 2026–2036 scenarios."
+summary: "A 206-page English flagship political-economy and industrial-strategy monograph (with 192-page Vietnamese Master Edition) uniting 12 analytical chapters, 3 boardroom field appendices, and 26 deterministic 300-DPI vector plates decoding Vietnam's tri-pillar economy, capital cycles, digital formalization, semiconductor/power realities, and 2026–2036 scenarios."
 description: "Technocrat Press political-economy monograph decoding Vietnam's institutional architecture, 20-year banking and real-estate cycle, digital formalization, semiconductor and power-grid physics, bamboo diplomacy, and 2026–2036 investor and policy playbooks using audited open sources."
 keywords:
   - "Vietnam Decoded"
@@ -28,7 +28,7 @@ faqItems:
   - q: "Is this an investment advisory book?"
     a: "No. It is an institutional, macroeconomic, and risk-governance field guide designed to sharpen analytical literacy and due-diligence discipline—never stock picks, price targets, or transaction legal advice."
   - q: "What editions and timeline are planned?"
-    a: "The 192-page Vietnamese Master Edition (Giải Mã Việt Nam — 12 chapters, 3 boardroom appendices, 26 vector plates) has completed sovereign audit and enters author Read-to-Sharpen review ahead of English transcreation (Vietnam Decoded) and non-exclusive Amazon KDP Paperback ($44.99) & Kindle ($24.99) release."
+    a: "Both the 206-page English Flagship Edition (Vietnam Decoded — Amazon KDP US/EU Paperback $44.99 & non-exclusive Kindle $24.99) and the 192-page Vietnamese Master Edition (Giải Mã Việt Nam — Active Reading & domestic publishing) have completed full 100/100 sovereign audit, executable math proofs, and 26-plate vector rendering."
 ---
 
 <section class="book-showcase-hero">
@@ -38,8 +38,8 @@ faqItems:
 <div>
 <p class="about-kicker"><span aria-hidden="true">🏛️</span> Technocrat Press™ · Political Economy Monograph · EN &amp; VI Editions</p>
 <h1>Vietnam Decoded</h1>
-<p class="about-lede"><em>Institutions, Capital Cycles &amp; Industrial Statecraft in a Fractured World</em> (<strong>Giải Mã Việt Nam</strong>). A 192-page systems-level field guide uniting <strong>12 analytical chapters</strong>, <strong>3 boardroom field appendices</strong>, and <strong>26 deterministic 300-DPI vector plates</strong>—decoding Vietnam's tri-pillar economy, 20-year banking and real-estate cycle, digital formalization, semiconductor and power-grid physics, bamboo diplomacy, and 2026–2036 strategic playbooks.</p>
-<p class="book-specs" style="margin-top: 0.75rem;">192 Pages · 12 Chapters + 3 Appendices · 26 Vector Plates · Audited Open Sources · 6 × 9" Paperback ($44.99) &amp; Kindle ($24.99) · <strong>Coming Soon · EN &amp; VI Editions</strong></p>
+<p class="about-lede"><em>Institutions, Capital Cycles &amp; Industrial Statecraft in a Fractured World</em> (<strong>Giải Mã Việt Nam</strong>). A 206-page English flagship monograph (alongside a 192-page Vietnamese Master Edition) uniting <strong>12 analytical chapters</strong>, <strong>3 boardroom field appendices</strong>, and <strong>26 deterministic 300-DPI vector plates</strong>—decoding Vietnam's tri-pillar economy, 20-year banking and real-estate cycle, digital formalization, semiconductor and power-grid physics, bamboo diplomacy, and 2026–2036 strategic playbooks.</p>
+<p class="book-specs" style="margin-top: 0.75rem;">206 Pages (EN) · 192 Pages (VI) · 12 Chapters + 3 Appendices · 26 Vector Plates · 6 × 9" Paperback ($44.99) &amp; Kindle ($24.99) · <strong>Coming Soon · EN &amp; VI Editions</strong></p>
 <div class="about-actions" aria-label="Book Actions">
 <a href="#tp-notify" class="book-cta-primary">🔔 Get Release Alert</a>
 <a href="#macro-plates">📐 Inspect Interactive Plates (8 of 26)</a>
@@ -89,7 +89,7 @@ faqItems:
 </section>
 
 <section class="about-section" id="macro-plates">
-<h2><span aria-hidden="true">📐</span> Sample Vector Plates from the Edition (8 of 26 — VI Master Edition)</h2>
+<h2><span aria-hidden="true">📐</span> Sample Vector Plates from the Edition (8 of 26 — English Edition)</h2>
 <p class="books-intro">Every plate is compiled as pure deterministic vector geometry (zero AI-garbled labels). Displayed large for comfortable reading — <strong>click any plate</strong> to open the <strong>Vector Diagram Inspector</strong> with stepped zoom (<code>50% → 300%</code>) and smooth scroll, identical to Technocrat Visual.</p>
 
 <style>

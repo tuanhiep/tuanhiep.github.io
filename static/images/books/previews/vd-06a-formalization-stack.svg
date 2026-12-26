@@ -18,54 +18,54 @@
   </defs>
   <rect x="0" y="0" width="1120" height="540" fill="#FFFFFF"/>
   <rect x="12" y="12" width="1096" height="516" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
-  <text x="32" y="45" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="18.5" font-weight="700" fill="#1B2430">Hình 6.1 — Kiến Trúc Ba Trụ Cột Minh Bạch Hóa Số Quốc Gia (Đề Án 06 · NĐ 70/2025 · QĐ 2345)</text>
-  <text x="32" y="69" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.5" fill="#475569">Cách ba đường ray định danh, thuế thời gian thực và thanh toán sinh trắc học liên kết thành hệ điều hành dữ liệu</text>
+  <text x="32" y="45" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="18.5" font-weight="700" fill="#1B2430">Figure 6.1 — Vietnam's Three-Pillar Digital Formalization Stack (Project 06 · Decree 70 · Decision 2345)</text>
+  <text x="32" y="69" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.5" fill="#475569">How citizen identity, real-time tax telemetry, and biometric payment rails merge into a unified data operating system</text>
   <line x1="32" y1="84" x2="1088" y2="84" stroke="#E2E8F0" stroke-width="1.5"/>
   <rect x="30" y="102" width="336" height="356" rx="8" fill="#EFF6FF" stroke="#12355B" stroke-width="1.7" stroke-dasharray="6,4"/>
-  <text x="44" y="124" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.2" font-weight="700" fill="#12355B">TRỤ 1: ĐỊNH DANH &amp; DỮ LIỆU GỐC</text>
+  <text x="44" y="124" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.2" font-weight="700" fill="#12355B">PILLAR 1: NATIONAL ID &amp; CORE DATA</text>
   <rect x="48" y="140" width="300" height="136" rx="6" fill="#FFFFFF" stroke="#12355B" stroke-width="1.9"/>
-  <text x="198.0" y="163" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#12355B">Đề Án 06 &amp; VNeID (Khóa Chính)</text>
-  <text x="198.0" y="183.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">QĐ 06/QĐ-TTg &amp; Luật Căn cước 26/2023</text>
-  <text x="198.0" y="200.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Khóa chính công dân duy nhất (CCCD)</text>
-  <text x="198.0" y="218.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Bẻ gãy cát cứ dữ liệu giữa các bộ ngành</text>
-  <text x="198.0" y="235.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Tích hợp thuế, đất đai, bảo hiểm, y tế</text>
+  <text x="198.0" y="163" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#12355B">Project 06 &amp; VNeID (Primary Key)</text>
+  <text x="198.0" y="183.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Dec. 06/QD-TTg &amp; ID Law 26/2023</text>
+  <text x="198.0" y="200.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Single citizen primary key (Chip ID)</text>
+  <text x="198.0" y="218.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Breaks ministerial data silos nationwide</text>
+  <text x="198.0" y="235.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Links tax, land, social insurance &amp; health</text>
   <rect x="48" y="294" width="300" height="146" rx="6" fill="#FFFFFF" stroke="#312E81" stroke-width="1.9"/>
-  <text x="198.0" y="317" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#312E81">Trung Tâm Dữ Liệu Quốc Gia</text>
-  <text x="198.0" y="337.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Luật Dữ liệu 60/2024 (hiệu lực 07/2025)</text>
-  <text x="198.0" y="354.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Luật BVDLCN 91/2025 (hiệu lực 01/2026)</text>
-  <text x="198.0" y="372.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Phân loại dữ liệu cốt lõi &amp; quan trọng</text>
-  <text x="198.0" y="389.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Chế tài tới 5% doanh thu vi phạm nặng</text>
+  <text x="198.0" y="317" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#312E81">National Data Center &amp; Data Laws</text>
+  <text x="198.0" y="337.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Data Law 60/2024 (effective Jul 2025)</text>
+  <text x="198.0" y="354.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">PDPL 91/2025 (effective Jan 2026)</text>
+  <text x="198.0" y="372.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Classifies core &amp; important data tiers</text>
+  <text x="198.0" y="389.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Penalties up to 5% of revenue for breaches</text>
   <rect x="392" y="102" width="336" height="356" rx="8" fill="#FFFBEB" stroke="#92400E" stroke-width="1.7" stroke-dasharray="6,4"/>
-  <text x="406" y="124" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.2" font-weight="700" fill="#92400E">TRỤ 2: HÓA ĐƠN ĐIỆN TỬ THỜI GIAN THỰC</text>
+  <text x="406" y="124" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.2" font-weight="700" fill="#92400E">PILLAR 2: REAL-TIME E-INVOICING</text>
   <rect x="410" y="140" width="300" height="136" rx="6" fill="#FFFFFF" stroke="#92400E" stroke-width="1.9"/>
-  <text x="560.0" y="163" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#92400E">NĐ 123/2020 &amp; NĐ 70/2025 (01/06/2025)</text>
-  <text x="560.0" y="183.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Kết nối thẳng máy tính tiền POS về Thuế</text>
-  <text x="560.0" y="200.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Từng hóa đơn bán lẻ/F&amp;B ghi nhận tức thì</text>
-  <text x="560.0" y="218.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Xóa dần khoảng trống thuế khoán thủ công</text>
-  <text x="560.0" y="235.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Áp dụng đồng bộ cả TMĐT &amp; nền tảng số</text>
+  <text x="560.0" y="163" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#92400E">Decree 123/2020 &amp; 70/2025 (Jun 2025)</text>
+  <text x="560.0" y="183.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Direct POS cash-register link to Tax Authority</text>
+  <text x="560.0" y="200.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Every retail/F&amp;B ticket logged in real time</text>
+  <text x="560.0" y="218.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Phases out manual lump-sum tax gaps</text>
+  <text x="560.0" y="235.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Covers e-commerce &amp; digital platforms alike</text>
   <rect x="410" y="294" width="300" height="146" rx="6" fill="#FDF2F2" stroke="#7A1C1F" stroke-width="1.9"/>
-  <text x="560.0" y="317" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#7A1C1F">Cáo Chung Của Chênh Lệch Tiền Mặt</text>
-  <text x="560.0" y="337.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Mô hình chỉ lãi nhờ trốn hóa đơn bị nén</text>
-  <text x="560.0" y="354.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Bắt buộc quản trị chi phí &amp; biên gộp thực</text>
-  <text x="560.0" y="372.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Mở rộng cơ sở thu ngân sách bền vững</text>
-  <text x="560.0" y="389.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Cú hích cho B2B SaaS kế toán – bán hàng</text>
+  <text x="560.0" y="317" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#7A1C1F">End of Cash-Arbitrage Margins</text>
+  <text x="560.0" y="337.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Models reliant on uninvoiced cash compress</text>
+  <text x="560.0" y="354.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Forces real unit-cost &amp; gross-margin rigor</text>
+  <text x="560.0" y="372.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Expands sustainable fiscal revenue base</text>
+  <text x="560.0" y="389.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Tailwind for B2B tax/accounting SaaS</text>
   <rect x="754" y="102" width="336" height="356" rx="8" fill="#ECFDF5" stroke="#0D4F3C" stroke-width="1.7" stroke-dasharray="6,4"/>
-  <text x="768" y="124" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.2" font-weight="700" fill="#0D4F3C">TRỤ 3: ĐƯỜNG RAY THANH TOÁN SINH TRẮC</text>
+  <text x="768" y="124" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.2" font-weight="700" fill="#0D4F3C">PILLAR 3: BIOMETRIC PAYMENT RAILS</text>
   <rect x="772" y="140" width="300" height="136" rx="6" fill="#FFFFFF" stroke="#0D4F3C" stroke-width="1.9"/>
-  <text x="922.0" y="163" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#0D4F3C">VietQR / NAPAS 247 + QĐ 2345</text>
-  <text x="922.0" y="183.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Thanh toán QR phổ cập tới sạp chợ nhỏ</text>
-  <text x="922.0" y="200.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">QĐ 2345 (07/2024) &amp; TT 50/2024 (01/2025)</text>
-  <text x="922.0" y="218.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Khóa giao dịch &gt;10M/lần, &gt;20M/ngày,</text>
-  <text x="922.0" y="235.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">thanh toán hàng hóa &gt;100M/ngày vào CCCD</text>
+  <text x="922.0" y="163" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#0D4F3C">VietQR / NAPAS 247 + Decision 2345</text>
+  <text x="922.0" y="183.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Instant QR payments down to wet markets</text>
+  <text x="922.0" y="200.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Dec. 2345 (Jul 2024) &amp; Cir. 50 (Jan 2025)</text>
+  <text x="922.0" y="218.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Binds &gt;VND 10M/tx, &gt;VND 20M/day, and</text>
+  <text x="922.0" y="235.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">&gt;VND 100M/day cumulative pay to Chip ID</text>
   <rect x="772" y="294" width="300" height="146" rx="6" fill="#FFFFFF" stroke="#12355B" stroke-width="1.9"/>
-  <text x="922.0" y="317" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#12355B">Mở Khóa Tín Dụng Dòng Tiền (NĐ 94/2025)</text>
-  <text x="922.0" y="337.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Triệt tiêu tài khoản rác giấu doanh thu</text>
-  <text x="922.0" y="354.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Lịch sử dòng tiền sạch thay thế sổ đỏ</text>
-  <text x="922.0" y="372.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Sandbox Fintech NĐ 94/2025 (07/2025)</text>
-  <text x="922.0" y="389.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">cho chấm điểm tín dụng &amp; Open Banking</text>
+  <text x="922.0" y="317" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#12355B">Unlocking Cash-Flow Credit (Dec. 94)</text>
+  <text x="922.0" y="337.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Eliminates mule accounts hiding revenue</text>
+  <text x="922.0" y="354.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Verified cash flows replace land collateral</text>
+  <text x="922.0" y="372.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Fintech Sandbox Decree 94/2025 (Jul 2025)</text>
+  <text x="922.0" y="389.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">enables credit scoring &amp; Open Banking</text>
   <line x1="366" y1="210" x2="392" y2="210" stroke="#12355B" stroke-width="2" marker-end="url(#arr-blue)"/>
   <line x1="728" y1="210" x2="754" y2="210" stroke="#92400E" stroke-width="2" marker-end="url(#arr-amber)"/>
   <rect x="30" y="474" width="1060" height="56" rx="6" fill="#F8FAFC" stroke="#334155" stroke-width="1.9"/>
-  <text x="560.0" y="497" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#1B2430">Đối Sánh Quốc Tế: Vietnam Stack (VNeID + VietQR + HĐĐT) ~ India Stack (Aadhaar + UPI + GSTN) &amp; Estonia X-Road</text>
-  <text x="560.0" y="517.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Đây không phải cú sốc suy thoái mà là cuộc chuẩn hóa lược đồ cơ sở dữ liệu quy mô quốc gia — đặt nền móng minh bạch cho Kinh tế 2.0.</text>
+  <text x="560.0" y="497" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#1B2430">Global Benchmark: Vietnam Stack (VNeID + VietQR + E-Invoice) ~ India Stack (Aadhaar + UPI + GSTN) &amp; Estonia X-Road</text>
+  <text x="560.0" y="517.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">This is not a cyclical downturn but a sovereign-scale database schema migration — laying the transparent foundation for Economy 2.0.</text>
 </svg>

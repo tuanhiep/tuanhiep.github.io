@@ -18,44 +18,44 @@
   </defs>
   <rect x="0" y="0" width="1120" height="576" fill="#FFFFFF"/>
   <rect x="12" y="12" width="1096" height="552" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
-  <text x="32" y="45" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="18.5" font-weight="700" fill="#1B2430">Hình 7.1 — Ma Trận Năm Hình Mẫu Phân Bổ Vốn Doanh Nghiệp Đầu Tàu Việt Nam</text>
-  <text x="32" y="69" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.5" fill="#475569">Định vị 5 mô hình kinh doanh kiểm toán trên hai trục: Cường độ vốn cố định và Chu kỳ chuyển đổi tiền mặt (CCC)</text>
+  <text x="32" y="45" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="18.5" font-weight="700" fill="#1B2430">Figure 7.1 — Capital-Allocation Matrix of Five Leading Vietnamese Corporate Archetypes</text>
+  <text x="32" y="69" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.5" fill="#475569">Positioning five audited business models across Fixed-Capital Intensity and Cash Conversion Cycle (CCC)</text>
   <line x1="32" y1="84" x2="1088" y2="84" stroke="#E2E8F0" stroke-width="1.5"/>
   <rect x="52" y="108" width="1016" height="378" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
   <line x1="560" y1="120" x2="560" y2="474" stroke="#334155" stroke-width="1.8" stroke-dasharray="5,4"/>
   <line x1="70" y1="298" x2="1050" y2="298" stroke="#334155" stroke-width="1.8" stroke-dasharray="5,4"/>
-  <text x="560" y="102" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#7A1C1F">CƯỜNG ĐỘ VỐN CỐ ĐỊNH CAO (CapEx / Tài Sản Nặng)</text>
-  <text x="560" y="500" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#0D4F3C">CƯỜNG ĐỘ VỐN NHẸ (Tài Sản Trí Tuệ / Phần Mềm / Dịch Vụ)</text>
+  <text x="560" y="102" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#7A1C1F">HIGH FIXED-CAPITAL INTENSITY (Heavy CapEx / Physical Assets)</text>
+  <text x="560" y="500" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#0D4F3C">ASSET-LIGHT INTENSITY (Intellectual Property / Software / Services)</text>
   <rect x="86" y="126" width="420" height="146" rx="6" fill="#EFF6FF" stroke="#12355B" stroke-width="1.9"/>
-  <text x="296.0" y="149" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#12355B">HÌNH MẪU 4: HỆ SINH THÁI BÁN LẺ – CASA – TRÁI PHIẾU</text>
-  <text x="296.0" y="169.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#1B2430">Masan (MSN: 81.621 tỷ · LNST sau CĐTS 4.108 tỷ FY25)</text>
-  <text x="296.0" y="186.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#1B2430">Techcombank (TCB: TOI 53.391 tỷ · LNST 25.954 tỷ, +19,3%)</text>
-  <text x="296.0" y="204.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#1B2430">Dòng tiền bán lẻ hằng ngày kết hợp nguồn CASA giá rẻ</text>
+  <text x="296.0" y="149" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.6" font-weight="700" fill="#12355B">ARCHETYPE 4: RETAIL – CASA – BOND ECOSYSTEM</text>
+  <text x="296.0" y="169.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.6" fill="#1B2430">Masan (MSN: VND 81,621B · NPAT post-MI VND 4,108B FY25)</text>
+  <text x="296.0" y="186.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.6" fill="#1B2430">Techcombank (TCB: TOI VND 53,391B · NPAT 25,954B, +19.3%)</text>
+  <text x="296.0" y="204.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.6" fill="#1B2430">Daily consumer cash flows paired with low-cost CASA funding</text>
   <rect x="600" y="122" width="444" height="72" rx="6" fill="#FFFBEB" stroke="#92400E" stroke-width="1.9"/>
-  <text x="822.0" y="145" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.2" font-weight="700" fill="#92400E">HÌNH MẪU 1: TÍCH HỢP DỌC CHI PHÍ THẤP NHẤT (Hòa Phát · HPG)</text>
-  <text x="822.0" y="165.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Dung Quất · FY24: 138.855 tỷ (LNST 12.020 tỷ, 8,66%) -&gt; FY25: 156–173k tỷ</text>
-  <text x="822.0" y="182.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Phòng thủ chu kỳ bằng dự trữ tiền mặt dày &amp; cắt lỗ ngành ngoài lõi</text>
+  <text x="822.0" y="145" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" font-weight="700" fill="#92400E">ARCHETYPE 1: LOWEST-COST VERTICAL STEEL (Hoa Phat · HPG)</text>
+  <text x="822.0" y="165.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#1B2430">Dung Quat · FY24: VND 138,855B (NPAT 12,020B, 8.66%) -&gt; FY25: 156–173T VND</text>
+  <text x="822.0" y="182.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#1B2430">Cyclical defense via fortress cash buffer &amp; ruthless non-core exits</text>
   <rect x="600" y="202" width="444" height="72" rx="6" fill="#FDF2F2" stroke="#7A1C1F" stroke-width="1.9"/>
-  <text x="822.0" y="225" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" font-weight="700" fill="#7A1C1F">HÌNH MẪU 5: SIÊU CAPEX EV &amp; TÁI CẤU TRÚC HÀNG HÓA (VIC/VFS · HAG)</text>
-  <text x="822.0" y="245.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#1B2430">VIC FY25: 331.838 tỷ | VFS: 3.599,7M $ (196.919 xe, biên gộp -57,4% -&gt; -42,5%)</text>
-  <text x="822.0" y="262.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#1B2430">Đối chiếu HAG (FY25: 4.885 tỷ / LNST 1.486 tỷ): bài học lệch kỳ hạn nợ</text>
-  <rect x="116" y="286" width="320" height="22" rx="11" fill="#FFFFFF" stroke="#0D4F3C" stroke-width="1.2"/>
-  <text x="276" y="301" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.8" font-weight="700" fill="#0D4F3C">&lt;- Vốn Lưu Động Âm / Thu Tiền Trước (CCC &lt; 0)</text>
-  <rect x="684" y="286" width="310" height="22" rx="11" fill="#FFFFFF" stroke="#7A1C1F" stroke-width="1.2"/>
-  <text x="839" y="301" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.8" font-weight="700" fill="#7A1C1F">Chu Kỳ Vốn Dài / Nợ Nặng (CCC &gt; 0) -&gt;</text>
+  <text x="822.0" y="225" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.8" font-weight="700" fill="#7A1C1F">ARCHETYPE 5: MEGA-CAPEX EV &amp; COMMODITY RESET (VIC/VFS · HAG)</text>
+  <text x="822.0" y="245.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.0" fill="#1B2430">VIC FY25: VND 331,838B | VFS: $3,599.7M (196,919 EVs, GM -57.4% -&gt; -42.5%)</text>
+  <text x="822.0" y="262.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.0" fill="#1B2430">Contrast HAG (FY25: VND 4,885B / NPAT 1,486B): duration-mismatch lesson</text>
+  <rect x="106" y="286" width="340" height="22" rx="11" fill="#FFFFFF" stroke="#0D4F3C" stroke-width="1.2"/>
+  <text x="276" y="301" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="700" fill="#0D4F3C">&lt;- Negative Working Capital / Upfront Float (CCC &lt; 0)</text>
+  <rect x="674" y="286" width="330" height="22" rx="11" fill="#FFFFFF" stroke="#7A1C1F" stroke-width="1.2"/>
+  <text x="839" y="301" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.6" font-weight="700" fill="#7A1C1F">Long Cash Cycle / Heavy Leverage (CCC &gt; 0) -&gt;</text>
   <rect x="86" y="326" width="420" height="138" rx="6" fill="#ECFDF5" stroke="#0D4F3C" stroke-width="1.9"/>
-  <text x="296.0" y="349" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#0D4F3C">HÌNH MẪU 3: HÀO TUÂN THỦ B2B SAAS (MISA)</text>
-  <text x="296.0" y="369.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#1B2430">FY2024 doanh thu công bố: 1.681 tỷ đồng</text>
-  <text x="296.0" y="386.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#1B2430">Biến chuẩn kế toán TT200/99, TT133 &amp; HĐĐT NĐ 70/2025</text>
-  <text x="296.0" y="404.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#1B2430">thành doanh thu định kỳ trả trước (CCC âm sâu),</text>
-  <text x="296.0" y="421.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#1B2430">chi phí biên thấp và biên lợi nhuận phần mềm bền vững</text>
+  <text x="296.0" y="349" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.6" font-weight="700" fill="#0D4F3C">ARCHETYPE 3: B2B COMPLIANCE SAAS MOAT (MISA)</text>
+  <text x="296.0" y="369.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.6" fill="#1B2430">FY2024 reported revenue: VND 1,681B</text>
+  <text x="296.0" y="386.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.6" fill="#1B2430">Converts Circular 99/2025 &amp; 133/2016 + Decree 70/2025</text>
+  <text x="296.0" y="404.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.6" fill="#1B2430">into prepaid recurring subscriptions (deep negative CCC),</text>
+  <text x="296.0" y="421.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.6" fill="#1B2430">low marginal cost, and durable software margins</text>
   <rect x="600" y="326" width="444" height="138" rx="6" fill="#EEF2FF" stroke="#312E81" stroke-width="1.9"/>
-  <text x="822.0" y="349" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#312E81">HÌNH MẪU 2: XUẤT KHẨU CHẤT XÁM + FLOAT GIÁO DỤC (FPT)</text>
-  <text x="822.0" y="369.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#1B2430">FY24: 62.849 tỷ / LNTT 10.508 tỷ -&gt; FY25: 70.113 tỷ (+11,56%)</text>
-  <text x="822.0" y="386.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#1B2430">LNTT FY25: 13.044 tỷ đồng (biên LNTT 18,60%)</text>
-  <text x="822.0" y="404.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#1B2430">Kết hợp xuất khẩu dịch vụ CNTT toàn cầu với học phí thu trước</text>
-  <text x="822.0" y="421.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.8" fill="#1B2430">tạo sức đề kháng cao trước chu kỳ thắt chặt tín dụng nội địa</text>
+  <text x="822.0" y="349" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.6" font-weight="700" fill="#312E81">ARCHETYPE 2: GLOBAL IT EXPORT + EDUCATION FLOAT (FPT)</text>
+  <text x="822.0" y="369.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.6" fill="#1B2430">FY24: VND 62,849B / PBT 10,508B -&gt; FY25: VND 70,113B (+11.56%)</text>
+  <text x="822.0" y="386.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.6" fill="#1B2430">FY25 PBT: VND 13,044B (18.60% pre-tax margin)</text>
+  <text x="822.0" y="404.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.6" fill="#1B2430">Combines global IT services exports with prepaid tuition float</text>
+  <text x="822.0" y="421.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.6" fill="#1B2430">for high immunity against domestic credit-tightening cycles</text>
   <rect x="30" y="512" width="1060" height="56" rx="6" fill="#F8FAFC" stroke="#334155" stroke-width="1.9"/>
-  <text x="560.0" y="535" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#1B2430">Bất Biến Phân Bổ Vốn (HOSE &amp; SEC Form 20-F Kiểm Toán FY2024–FY2025)</text>
-  <text x="560.0" y="555.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Cùng một thời tiết vĩ mô, cấu trúc ROIC &gt; WACC và Chu kỳ chuyển đổi tiền mặt (CCC = DIO + DSO - DPO) quyết định tập đoàn nào tạo lãi kép bền vững.</text>
+  <text x="560.0" y="535" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#1B2430">Capital-Allocation Invariant (Audited HOSE &amp; SEC Form 20-F Filings, FY2024–FY2025)</text>
+  <text x="560.0" y="555.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Under identical macro weather, ROIC &gt; WACC spread and Cash Conversion Cycle (CCC = DIO + DSO - DPO) decide which champions compound value.</text>
 </svg>
