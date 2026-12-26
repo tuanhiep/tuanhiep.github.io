@@ -17,7 +17,7 @@ images:
 Hi, I'm Tuan Hiep Tran — a distributed systems and AI architect, a doctoral researcher at Grenoble Ecole de Management, and the founder of <strong>Technocrat Press™</strong> and <strong>Vietnamese Waves™</strong>.
 </p>
 <p class="about-sublede">
-Over the past decade across France and the United States — at <strong>Walmart Global Tech</strong> (Silicon Valley), <strong>BNP Paribas</strong> (New York &amp; Paris), <strong>Goldman Sachs</strong> (Dallas), <strong>Société Générale</strong>, and <strong>Sopra Steria</strong> — I built backend, trading, credit-risk, and large-scale data systems. Working in <strong>English</strong>, <strong>French</strong>, and my native <strong>Vietnamese</strong> taught me one plain lesson: complex systems rarely break from a lack of clever code. They break when invariants, contention, or organizational boundaries stay implicit.
+Over the past decade across France and the United States — at <strong>Walmart Global Tech</strong> (Silicon Valley), <strong>BNP Paribas</strong> (New York &amp; Paris), <strong>Goldman Sachs</strong> (Dallas), <strong>Société Générale</strong>, and <strong>Sopra Steria</strong> — I built backend, trading, credit-risk, and large-scale data systems. Operating across <strong>English</strong>, <strong>French</strong>, and my native <strong>Vietnamese</strong> reinforced a recurring pattern: complex systems rarely break from a lack of clever code. They fail when invariants, contention, or organizational boundaries stay implicit.
 </p>
 <div class="about-actions" aria-label="Connect">
 <a href="https://www.linkedin.com/in/tuan-hiep-tran/" rel="noopener noreferrer" target="_blank">🌐 LinkedIn</a>
@@ -34,7 +34,7 @@ Over the past decade across France and the United States — at <strong>Walmart 
 <article>
 <span class="book-badge">2026 – Present · Grenoble, France</span>
 <h3>Doctor of Business Administration (DBA)</h3>
-<p class="about-inst"><strong>Grenoble Ecole de Management (GEM)</strong> — <em>Triple Crown accredited (AACSB, AMBA, EQUIS; Financial Times Top 25 European Business School)</em>.</p>
+<p class="about-inst"><strong>Grenoble Ecole de Management (GEM)</strong> — <em>Triple Crown accredited (AACSB, AMBA, EQUIS — ~1% of business schools globally; Financial Times Top 25 European Business School)</em>.</p>
 <p>Researching <strong>Digital Sovereignty &amp; Strategic Resilience</strong> — how regulated institutions translate cross-border data laws and cloud exit rules into durable architecture and board-level governance.</p>
 </article>
 <article>
@@ -64,7 +64,7 @@ Over the past decade across France and the United States — at <strong>Walmart 
 <article>
 <span class="book-badge">Silicon Valley, CA</span>
 <h3>Walmart Global Tech</h3>
-<p>Architected and scaled the Kafka + REST <em>Matching Orchestrator</em> resolving catalog identity across millions of products. Automated Spark/GCP DataProc pipelines to cut manual operations by 70%, earning the <strong>Walmart Bravo Award</strong>.</p>
+<p>Architected and scaled the Kafka + REST <em>Matching Orchestrator</em> resolving catalog identity across millions of products. Automated Spark/GCP DataProc pipelines to cut manual operations by 70%, earning the <strong>Walmart Bravo Award for Engineering Excellence</strong>.</p>
 </article>
 <article>
 <span class="book-badge">Manhattan, NY &amp; Paris</span>
@@ -142,7 +142,7 @@ I write and publish here to test ideas against real constraints rather than slog
 Bonjour, je suis Tuan Hiep Tran — architecte de systèmes distribués et d’IA, chercheur doctorant à Grenoble Ecole de Management, et fondateur de <strong>Technocrat Press™</strong> et <strong>Vietnamese Waves™</strong>.
 </p>
 <p class="about-sublede">
-Au fil de plus d’une décennie entre la France et les États-Unis — chez <strong>Walmart Global Tech</strong> (Silicon Valley), <strong>BNP Paribas</strong> (New York &amp; Paris), <strong>Goldman Sachs</strong> (Dallas), <strong>Société Générale</strong> et <strong>Sopra Steria</strong> — j’ai conçu des plateformes backend, de trading, de risque de crédit et de données à grande échelle. De langue maternelle <strong>vietnamienne</strong>, évoluant chaque jour en <strong>français</strong> comme en <strong>anglais</strong>, j’ai retenu une leçon simple&nbsp;: les systèmes exigeants cèdent rarement faute de code ingénieux. Ils cassent lorsque les invariants, la contention ou les frontières organisationnelles restent implicites.
+Depuis plus de dix ans, j’ai conçu des plateformes backend, de trading, de risque de crédit et de données à grande échelle en France et aux États-Unis — chez <strong>Walmart Global Tech</strong> (Silicon Valley), <strong>BNP Paribas</strong> (New York &amp; Paris), <strong>Goldman Sachs</strong> (Dallas), <strong>Société Générale</strong> et <strong>Sopra Steria</strong>. Exercer au quotidien en <strong>français</strong>, en <strong>anglais</strong> et dans ma langue maternelle <strong>vietnamienne</strong> confirme une constante&nbsp;: les systèmes exigeants cèdent rarement faute de code ingénieux. Ils cassent lorsque les invariants, la contention ou les frontières organisationnelles restent implicites.
 </p>
 <div class="about-actions" aria-label="Liens de contact">
 <a href="https://www.linkedin.com/in/tuan-hiep-tran/" rel="noopener noreferrer" target="_blank">🌐 LinkedIn</a>
@@ -159,7 +159,7 @@ Au fil de plus d’une décennie entre la France et les États-Unis — chez <st
 <article>
 <span class="book-badge">2026 – Présent · Grenoble, France</span>
 <h3>Doctor of Business Administration (DBA)</h3>
-<p class="about-inst"><strong>Grenoble Ecole de Management (GEM)</strong> — <em>Triple accréditation AACSB, AMBA, EQUIS ; Top 25 européen Financial Times</em>.</p>
+<p class="about-inst"><strong>Grenoble Ecole de Management (GEM)</strong> — <em>Triple accréditation AACSB, AMBA, EQUIS (~1&nbsp;% des écoles mondiales) ; Top 25 européen Financial Times</em>.</p>
 <p>Travaux sur la <strong>Souveraineté Numérique &amp; Résilience Stratégique</strong>&nbsp;: comment les institutions réglementées traduisent les lois sur les données et les exigences de réversibilité cloud en architecture durable et en gouvernance exécutive.</p>
 </article>
 <article>
@@ -172,7 +172,7 @@ Au fil de plus d’une décennie entre la France et les États-Unis — chez <st
 <span class="book-badge">2010 – 2014 · Grenoble, France</span>
 <h3>Diplôme d’Ingénieur (Grade de Master) — Systèmes Distribués</h3>
 <p class="about-inst"><strong>Ensimag (Grenoble INP)</strong> — <em>Grande École d’informatique n°&nbsp;1 en France ; UGA Top 150 mondial en informatique</em>.</p>
-<p>Titre d’ingénieur accrédité <strong>CTI</strong> (<strong>Bac+5 · 300 ECTS</strong>), conférant officiellement le <strong>Grade de Master</strong>. Spécialisation systèmes distribués et génie logiciel, avec des travaux sur les courtiers de messages cloud au Laboratoire d’Informatique de Grenoble (LIG).</p>
+<p>Titre d’ingénieur accrédité <strong>CTI</strong> (<strong>Bac+5 · 300 ECTS</strong>), conférant officiellement le <strong>Grade de Master</strong> (équivalent M.Eng.&nbsp;/&nbsp;M.S.). Spécialisation systèmes distribués et génie logiciel, avec des travaux sur les courtiers de messages cloud au Laboratoire d’Informatique de Grenoble (LIG).</p>
 </article>
 <article>
 <span class="book-badge">2006 – 2010 · Hanoï, Vietnam</span>
@@ -189,7 +189,7 @@ Au fil de plus d’une décennie entre la France et les États-Unis — chez <st
 <article>
 <span class="book-badge">Silicon Valley, CA</span>
 <h3>Walmart Global Tech</h3>
-<p>Architecture et mise à l’échelle du <em>Matching Orchestrator</em> (Kafka + REST) sur des millions de références catalogue. Automatisation Spark/GCP DataProc (-70&nbsp;% de charge manuelle) et lauréat du <strong>Walmart Bravo Award</strong>.</p>
+<p>Architecture et mise à l’échelle du <em>Matching Orchestrator</em> (Kafka + REST) sur des millions de références catalogue. Automatisation Spark/GCP DataProc (-70&nbsp;% de charge manuelle) et lauréat du <strong>Walmart Bravo Award for Engineering Excellence</strong>.</p>
 </article>
 <article>
 <span class="book-badge">Manhattan, NY &amp; Paris</span>
@@ -267,7 +267,7 @@ J’écris ici pour confronter mes idées aux contraintes du réel plutôt qu’
 Xin chào, tôi là Trần Tuấn Hiệp — kiến trúc sư hệ thống phân tán và hạ tầng AI, nghiên cứu sinh Tiến sĩ Quản trị Kinh doanh (DBA), đồng sáng lập hai tủ sách <strong>Technocrat Press™</strong> và <strong>Vietnamese Waves™</strong>.
 </p>
 <p class="about-sublede">
-Hơn một thập kỷ làm việc tại Pháp và Hoa Kỳ — ở <strong>Walmart Global Tech</strong> (Silicon Valley), <strong>BNP Paribas</strong> (New York &amp; Paris), <strong>Goldman Sachs</strong> (Dallas), <strong>Société Générale</strong> và <strong>Sopra Steria</strong> — tôi trực tiếp xây dựng hạ tầng backend lõi, hệ thống giao dịch, mô hình rủi ro tín dụng và dữ liệu quy mô lớn. Dùng tiếng Việt làm tiếng mẹ đẻ cùng <strong>tiếng Anh</strong> và <strong>tiếng Pháp</strong> hằng ngày, tôi rút ra một điều giản dị: hệ thống lớn hiếm khi gãy vì thiếu mã nguồn thông minh. Chúng gãy khi bất biến, điểm nghẽn tranh chấp hay ranh giới tổ chức bị bỏ ngỏ.
+Hơn một thập kỷ qua, tôi trực tiếp xây dựng hạ tầng backend lõi, hệ thống giao dịch, mô hình rủi ro tín dụng và dữ liệu quy mô lớn tại Pháp và Hoa Kỳ — ở <strong>Walmart Global Tech</strong> (Silicon Valley), <strong>BNP Paribas</strong> (New York &amp; Paris), <strong>Goldman Sachs</strong> (Dallas), <strong>Société Générale</strong> và <strong>Sopra Steria</strong>. Làm việc xuyên suốt bằng tiếng Việt, <strong>tiếng Anh</strong> và <strong>tiếng Pháp</strong> củng cố một quy luật rõ ràng: hệ thống lớn hiếm khi gãy vì thiếu mã nguồn thông minh. Chúng đổ vỡ khi bất biến, điểm nghẽn tranh chấp hay ranh giới tổ chức bị bỏ ngỏ.
 </p>
 <div class="about-actions" aria-label="Liên kết">
 <a href="https://www.linkedin.com/in/tuan-hiep-tran/" rel="noopener noreferrer" target="_blank">🌐 LinkedIn</a>
@@ -284,7 +284,7 @@ Hơn một thập kỷ làm việc tại Pháp và Hoa Kỳ — ở <strong>Walm
 <article>
 <span class="book-badge">2026 – Hiện tại · Grenoble, Pháp</span>
 <h3>Tiến Sĩ Quản Trị Kinh Doanh (DBA)</h3>
-<p class="about-inst"><strong>Grenoble Ecole de Management (GEM)</strong> — <em>Chuẩn Triple Crown (AACSB, AMBA, EQUIS; Top 25 trường kinh doanh châu Âu theo Financial Times)</em>.</p>
+<p class="about-inst"><strong>Grenoble Ecole de Management (GEM)</strong> — <em>Chuẩn Triple Crown (AACSB, AMBA, EQUIS — nhóm ~1% trường kinh doanh toàn cầu; Top 25 trường kinh doanh châu Âu theo Financial Times)</em>.</p>
 <p>Nghiên cứu về <strong>Chủ Quyền Số &amp; Sức Bền Chiến Lược</strong> — cách các định chế tài chính chuyển hóa quy định dữ liệu xuyên biên giới và quyền thoát đám mây thành kiến trúc bền vững và cơ chế điều hành cấp HĐQT.</p>
 </article>
 <article>
@@ -297,7 +297,7 @@ Hơn một thập kỷ làm việc tại Pháp và Hoa Kỳ — ở <strong>Walm
 <span class="book-badge">2010 – 2014 · Grenoble, Pháp</span>
 <h3>Bằng Kỹ Sư Grande École (Grade de Master) — Hệ Thống Phân Tán</h3>
 <p class="about-inst"><strong>Ensimag (Grenoble INP)</strong> — <em>Grande École đứng số 1 tại Pháp về Khoa học Máy tính; thuộc UGA Top 150 thế giới ngành CS</em>.</p>
-<p>Văn bằng Kỹ sư kiểm định bởi <strong>CTI</strong> (<strong>Bac+5 · 300 ECTS</strong>), chính thức mang bậc <strong>Grade de Master</strong>. Chuyên sâu hệ thống phân tán và kỹ nghệ phần mềm; nghiên cứu kiến trúc truyền thông điệp đám mây tại Phòng Thí nghiệm Tin học Grenoble (LIG).</p>
+<p>Văn bằng Kỹ sư kiểm định bởi <strong>CTI</strong> (<strong>Bac+5 · 300 ECTS</strong>), chính thức mang bậc <strong>Grade de Master</strong> (tương đương M.Eng. / M.S.). Chuyên sâu hệ thống phân tán và kỹ nghệ phần mềm; nghiên cứu kiến trúc truyền thông điệp đám mây tại Phòng Thí nghiệm Tin học Grenoble (LIG).</p>
 </article>
 <article>
 <span class="book-badge">2006 – 2010 · Hà Nội, Việt Nam</span>
@@ -314,7 +314,7 @@ Hơn một thập kỷ làm việc tại Pháp và Hoa Kỳ — ở <strong>Walm
 <article>
 <span class="book-badge">Silicon Valley, California</span>
 <h3>Walmart Global Tech</h3>
-<p>Kiến trúc và mở rộng <em>Matching Orchestrator</em> (Kafka + REST) định danh hàng triệu sản phẩm. Tự động hóa luồng Spark/GCP DataProc giảm 70% công vận hành thủ công và nhận giải <strong>Walmart Bravo Award</strong>.</p>
+<p>Kiến trúc và mở rộng <em>Matching Orchestrator</em> (Kafka + REST) định danh hàng triệu sản phẩm. Tự động hóa luồng Spark/GCP DataProc giảm 70% công vận hành thủ công và nhận giải <strong>Walmart Bravo Award for Engineering Excellence</strong>.</p>
 </article>
 <article>
 <span class="book-badge">Manhattan, New York &amp; Paris</span>
