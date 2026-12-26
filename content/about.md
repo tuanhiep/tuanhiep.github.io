@@ -114,6 +114,8 @@ I write here to test my own thinking and share practical engineering trade-offs 
 
 {{< newsletter uid="about-en" tag="technocrat-press" variant="tp" kicker="🏛️ Technocrat Press Dispatch" title="Architecture Essays, SOVERA & 2027 Book Updates" desc="Occasional deep dives on L7 distributed architecture, sovereign AI governance (EU DORA / GDPR / PDPL), and upcoming technical books." emailLabel="Work or personal email" placeholder="architect@company.com" button="Join Dispatch" note="Looking for bilingual children's audio books? Visit Books & Vietnamese Waves™." >}}
 
+{{< tp-contact lang="en" uid="contact" subject="Executive Advisory, Speaking, Publishing or Role Inquiry" >}}
+
 </div>
 
 <div class="lang-panel" data-lang-panel="fr" lang="fr" hidden>
@@ -221,6 +223,8 @@ J'écris ici pour éprouver mes convictions techniques par le réel plutôt que 
 
 {{< newsletter uid="about-fr" tag="technocrat-press" variant="tp" kicker="🏛️ Lettre Technocrat Press" title="Notes d'Architecture L7, SOVERA & Livres 2027" desc="Essais occasionnels sur les systèmes distribués, la souveraineté numérique (DORA / RGPD) et nos prochains ouvrages techniques." emailLabel="Adresse e-mail" placeholder="vous@entreprise.com" button="S'abonner" note="Pour les contes audio bilingues pour enfants, consultez la page Books." >}}
 
+{{< tp-contact lang="fr" uid="contact-fr" subject="Contact Conseil, Conférence, Édition ou Opportunité" >}}
+
 </div>
 
 <div class="lang-panel" data-lang-panel="vi" lang="vi" hidden>
@@ -327,5 +331,7 @@ Tôi viết blog này để tự rèn giũa tư duy và chia sẻ thẳng thắn
 </section>
 
 {{< newsletter uid="about-vi" tag="technocrat-press" variant="tp" kicker="🏛️ Bản Tin Technocrat Press" title="Ghi Chép Kiến Trúc L7, SOVERA & Tủ Sách 2027" desc="Nhận các bài viết chuyên sâu về hệ thống phân tán, chủ quyền số (EU DORA / PDPL 91) và tiến độ ra mắt 3 đầu sách kỹ thuật." emailLabel="Email công việc hoặc cá nhân" placeholder="ten@congty.com" button="Đăng Ký Nhận Tin" note="Tìm sách song ngữ & truyện audio cho thiếu nhi? Mời ghé trang Books." >}}
+
+{{< tp-contact lang="vi" uid="contact-vi" subject="Liên hệ Tư vấn, Tọa đàm, Xuất bản hoặc Hợp tác" >}}
 
 </div>
