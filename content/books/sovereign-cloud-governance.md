@@ -89,6 +89,8 @@ faqItems:
 {{< newsletter uid="scg-page" tag="technocrat-press" variant="tp" kicker="🏛️ Technocrat Press Dispatch" title="Receive Updates on Sovereign Cloud & AI Governance" desc="Get early notice for forthcoming trilingual governance essays (EN / FR / VI) and the Amazon KDP release of Sovereign Cloud & AI Governance." emailLabel="Work or institutional email" placeholder="cto@bank.com" button="Notify Me on Launch" note="Zero spam · Unsubscribe anytime." >}}
 </div>
 
+{{< tp-contact lang="en" uid="scg-contact" subject="Sovereign Cloud & AI Governance — Board Advisory, Research or Publishing Inquiry" >}}
+
 <section class="about-section">
 <h2><span aria-hidden="true">❓</span> Frequently Asked Questions</h2>
 <div class="about-grid">

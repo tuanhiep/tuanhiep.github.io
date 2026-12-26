@@ -450,6 +450,8 @@ dialog.tp-lightbox::backdrop {
 {{< newsletter uid="sdb-page" tag="technocrat-press" variant="tp" kicker="🏛️ Technocrat Press Dispatch" title="Get the Live Amazon Link & Upcoming Series 4 Essays" desc="Receive one concise note when System Design Battlegrounds goes live on Amazon KDP, plus upcoming deep dives on LLM backpressure, distributed systems, and sovereign AI governance." emailLabel="Work or personal email" placeholder="architect@company.com" button="Notify Me on Launch" note="Zero spam · Unsubscribe anytime." >}}
 </div>
 
+{{< tp-contact lang="en" uid="sdb-contact" subject="System Design Battlegrounds — Publishing, Speaking or Technical Inquiry" >}}
+
 <section class="about-section">
 <h2><span aria-hidden="true">❓</span> Frequently Asked Questions</h2>
 <div class="about-grid">

@@ -89,6 +89,8 @@ faqItems:
 {{< newsletter uid="l7-page" tag="technocrat-press" variant="tp" kicker="🏛️ Technocrat Press Dispatch" title="Get Early Notice When L7 Systems Architecture Launches" desc="Receive one concise note when chapters open for preview and when the 6 × 9 inch paperback and Kindle edition publish on Amazon KDP." emailLabel="Work or personal email" placeholder="architect@company.com" button="Notify Me on Launch" note="Zero spam · Unsubscribe anytime." >}}
 </div>
 
+{{< tp-contact lang="en" uid="l7-contact" subject="L7 Systems Architecture — Publishing, Speaking or Advisory Inquiry" >}}
+
 <section class="about-section">
 <h2><span aria-hidden="true">❓</span> Frequently Asked Questions</h2>
 <div class="about-grid">

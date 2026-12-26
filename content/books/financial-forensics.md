@@ -89,6 +89,8 @@ faqItems:
 {{< newsletter uid="ff-page" tag="technocrat-press" variant="tp" kicker="🏛️ Technocrat Press Dispatch" title="Get Notified When Financial Forensics Releases" desc="Receive one concise alert when the Dual Due Diligence checklist, sample public-filing dissections, and the 2027 Amazon KDP edition publish." emailLabel="Work or personal email" placeholder="advisor@fund.com" button="Notify Me on Launch" note="Zero spam · Unsubscribe anytime." >}}
 </div>
 
+{{< tp-contact lang="en" uid="ff-contact" subject="Financial Forensics — Dual Due Diligence, Advisory or Publishing Inquiry" >}}
+
 <section class="about-section">
 <h2><span aria-hidden="true">❓</span> Frequently Asked Questions</h2>
 <div class="about-grid">
