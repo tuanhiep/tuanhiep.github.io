@@ -1,16 +1,16 @@
 /*!
- * Seasonal Atmosphere Kernel v2.0.0 — L7 Pluggable Theme Registry
+ * Seasonal Atmosphere Kernel v2.2.0 — L7 Pluggable Theme Registry
  * Zero-dependency · GPU-only · Non-blocking · Zero-delete plug-in / plug-out
  *
  * Architecture:
- *   1. Immutable Micro-Kernel (registry, schedule resolver, profile scaler, DOM lifecycle)
- *   2. Built-in Theme Plugins (christmas, tet, mid_autumn) registered via identical public API
+ *   1. Immutable Micro-Kernel (registry, schedule resolver, profile scaler, DOM + Canvas lifecycle)
+ *   2. Built-in Theme Plugins (new_year, christmas, tet, mid_autumn) registered via identical public API
  *   3. Hot-Plug External Themes: call window.SeasonalAtmosphere.register(plugin) anytime
  *
  * Site Profiles (set via <script data-season-profile="showcase|reader|cockpit">):
- *   - showcase (default): full atmosphere (1.0x particles, sky flyover, corner emblem)
+ *   - showcase (default): full atmosphere (1.0x particles, sky flyover, fireworks, corner emblem)
  *   - reader:             gentle atmosphere for audio/book study (0.65x particles, calmer opacity)
- *   - cockpit:            minimal atmosphere for focus/OKR/Visual (0.45x particles, slower flyover)
+ *   - cockpit:            minimal atmosphere for focus/OKR/Visual (0.45x particles, slower cadence)
  *
  * Runtime API:
  *   SeasonalAtmosphere.register(plugin)        // Hot-plug a new festival theme
@@ -19,9 +19,9 @@
  *   SeasonalAtmosphere.setMode("full"|"calm"|"off")
  *   SeasonalAtmosphere.resolve(dateISO?)       // Deterministic schedule + priority resolver
  *   SeasonalAtmosphere.list() / status()       // Inspect registered plugins & active state
- *   SeasonalAtmosphere.destroy()               // Clean teardown (DOM, CSS, listeners)
+ *   SeasonalAtmosphere.destroy()               // Clean teardown (DOM, Canvas RAF, CSS, listeners)
  *
- * URL Override: ?season=christmas | ?season=tet | ?season=mid_autumn | ?season=off
+ * URL Override: ?season=new_year | ?season=christmas | ?season=tet | ?season=mid_autumn | ?season=off
  */
 (function (root) {
     "use strict";
@@ -35,19 +35,23 @@
 
     // Profile policies keep focus workspaces calm while showcase pages feel festive.
     var PROFILES = {
-        showcase: { particleScale: 1.0,  opacityScale: 1.0,  flyover: true,  flyoverDurationMul: 1.0 },
-        reader:   { particleScale: 0.65, opacityScale: 0.78, flyover: true,  flyoverDurationMul: 1.25 },
-        cockpit:  { particleScale: 0.45, opacityScale: 0.65, flyover: true,  flyoverDurationMul: 1.45 }
+        showcase: { particleScale: 1.0,  opacityScale: 1.0,  flyover: true,  flyoverDurationMul: 1.0,  fireworkIntervalMul: 1.0,  fireworkSparkMul: 1.0 },
+        reader:   { particleScale: 0.65, opacityScale: 0.78, flyover: true,  flyoverDurationMul: 1.25, fireworkIntervalMul: 1.55, fireworkSparkMul: 0.75 },
+        cockpit:  { particleScale: 0.45, opacityScale: 0.65, flyover: true,  flyoverDurationMul: 1.45, fireworkIntervalMul: 2.0,  fireworkSparkMul: 0.62 }
     };
 
     var KERNEL_CSS = [
         ".tp-season-root{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:35;contain:layout style;}",
         ".tp-season-root[data-mode='off']{display:none;}",
+        ".tp-season-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:block;}",
         ".tp-season-flake{position:absolute;top:-24px;will-change:transform,opacity;user-select:none;pointer-events:none;}",
         ".tp-season-snow-dot{border-radius:999px;background:radial-gradient(circle at 35% 35%,#ffffff 0%,#dbeafe 72%,rgba(147,197,253,0.45) 100%);box-shadow:0 0 5px rgba(96,165,250,0.42),0 0 2px rgba(15,23,42,0.16);}",
         ".dark .tp-season-snow-dot,[data-theme='dark'] .tp-season-snow-dot{background:radial-gradient(circle at 35% 35%,#ffffff 0%,#e0f2fe 70%,rgba(186,230,253,0.35) 100%);box-shadow:0 0 6px rgba(224,242,254,0.55);}",
         ".tp-season-snow-star{color:#60a5fa;text-shadow:0 0 5px rgba(147,197,253,0.7),0 0 1px rgba(15,23,42,0.18);line-height:1;}",
         ".dark .tp-season-snow-star,[data-theme='dark'] .tp-season-snow-star{color:#e0f2fe;text-shadow:0 0 6px rgba(186,230,253,0.72);}",
+        ".tp-season-gold-dot{border-radius:999px;background:radial-gradient(circle at 35% 35%,#fef3c7 0%,#f59e0b 70%,rgba(217,119,6,0.35) 100%);box-shadow:0 0 5px rgba(245,158,11,0.45);}",
+        ".tp-season-gold-star{color:#d97706;text-shadow:0 0 5px rgba(251,191,36,0.62);line-height:1;}",
+        ".dark .tp-season-gold-star,[data-theme='dark'] .tp-season-gold-star{color:#fde047;text-shadow:0 0 7px rgba(253,224,71,0.72);}",
         "@keyframes tp-fall{0%{transform:translate3d(0,-3vh,0) rotate(0deg);}50%{transform:translate3d(var(--tp-sway,22px),52vh,0) rotate(180deg);}100%{transform:translate3d(calc(var(--tp-sway,22px) * -0.45),108vh,0) rotate(360deg);}}",
         "@keyframes tp-rise{0%{transform:translate3d(0,106vh,0) rotate(-3deg);opacity:0;}12%{opacity:0.86;}88%{opacity:0.82;}100%{transform:translate3d(var(--tp-sway,28px),-10vh,0) rotate(4deg);opacity:0;}}",
         "@keyframes tp-sleigh-glide{0%{transform:translate3d(-440px,10px,0) scale(0.92);opacity:0;}5%{opacity:0.98;}45%{transform:translate3d(42vw,2px,0) scale(1);opacity:1;}90%{opacity:0.96;}100%{transform:translate3d(calc(100vw + 440px),12px,0) scale(0.92);opacity:0;}}",
@@ -55,8 +59,9 @@
         "@keyframes tp-sway-corner{0%,100%{transform:rotate(-2.2deg);}50%{transform:rotate(2.2deg);}}",
         ".tp-season-sleigh{position:absolute;top:2px;left:0;width:390px;height:128px;will-change:transform,opacity;filter:drop-shadow(0 4px 10px rgba(15,23,42,0.22));opacity:0;}",
         ".tp-season-sleigh-img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none;}",
-        ".tp-season-root[data-mode='calm'] .tp-season-flake,.tp-season-root[data-mode='calm'] .tp-season-sleigh{display:none;}",
+        ".tp-season-root[data-mode='calm'] .tp-season-flake,.tp-season-root[data-mode='calm'] .tp-season-sleigh,.tp-season-root[data-mode='calm'] .tp-season-canvas{display:none;}",
         ".tp-season-corner{position:absolute;left:16px;bottom:10px;width:82px;height:108px;opacity:0.92;filter:drop-shadow(0 3px 8px rgba(15,23,42,0.18));transform-origin:bottom center;}",
+        ".tp-season-corner.is-newyear{width:84px;height:84px;left:14px;bottom:12px;opacity:0.94;}",
         ".tp-season-corner.is-tet{width:96px;height:96px;top:6px;bottom:auto;left:12px;transform-origin:top center;animation:tp-sway-corner 6s ease-in-out infinite;}",
         ".tp-season-corner.is-autumn{width:76px;height:92px;top:8px;bottom:auto;left:14px;transform-origin:top center;animation:tp-sway-corner 5.5s ease-in-out infinite;}",
         ".tp-season-light{transform-box:fill-box;transform-origin:center;animation:tp-twinkle 2.2s ease-in-out infinite;}",
@@ -65,8 +70,8 @@
         ".tp-season-toggle:hover{opacity:1;transform:translateY(-1px);border-color:rgba(100,116,139,0.7);}",
         ".dark .tp-season-toggle,[data-theme='dark'] .tp-season-toggle{background:rgba(15,23,42,0.88);border-color:rgba(148,163,184,0.36);color:#e2e8f0;}",
         ".dark .tp-season-toggle[data-mode='off'],[data-theme='dark'] .tp-season-toggle[data-mode='off']{color:#94a3b8;}",
-        "@media (max-width:760px){.tp-season-corner{width:54px;height:70px;left:8px;bottom:78px;opacity:0.82;}.tp-season-corner.is-tet,.tp-season-corner.is-autumn{top:4px;bottom:auto;width:60px;height:64px;left:6px;}.tp-season-toggle{right:10px;bottom:78px;height:31px;font-size:11.5px;padding:0 9px;gap:4px;}.tp-season-sleigh{width:236px;height:78px;}}",
-        "@media (prefers-reduced-motion:reduce){.tp-season-flake,.tp-season-sleigh{display:none!important;}.tp-season-light,.tp-season-corner{animation:none!important;}}",
+        "@media (max-width:760px){.tp-season-corner{width:54px;height:70px;left:8px;bottom:78px;opacity:0.82;}.tp-season-corner.is-newyear{width:58px;height:58px;left:8px;bottom:78px;}.tp-season-corner.is-tet,.tp-season-corner.is-autumn{top:4px;bottom:auto;width:60px;height:64px;left:6px;}.tp-season-toggle{right:10px;bottom:78px;height:31px;font-size:11.5px;padding:0 9px;gap:4px;}.tp-season-sleigh{width:236px;height:78px;}}",
+        "@media (prefers-reduced-motion:reduce){.tp-season-flake,.tp-season-sleigh,.tp-season-canvas{display:none!important;}.tp-season-light,.tp-season-corner{animation:none!important;}}",
         "@media print{.tp-season-root,.tp-season-toggle{display:none!important;}}"
     ].join("\n");
 
@@ -74,6 +79,7 @@
     // Kernel State
     // -------------------------------------------------------------------------
     var registry = new Map();
+    var activeCleanup = null;
     var state = {
         profile: "showcase",
         activeId: null,
@@ -104,6 +110,7 @@
     function normalizeAlias(id) {
         var n = String(id || "").toLowerCase().trim();
         if (n === "xmas") return "christmas";
+        if (n === "ny" || n === "nye" || n === "new-year" || n === "newyear" || n === "fireworks") return "new_year";
         if (n === "trungthu" || n === "mid-autumn") return "mid_autumn";
         if (n === "lunar" || n === "lunar-new-year") return "tet";
         return n;
@@ -197,7 +204,15 @@
         document.head.appendChild(st);
     }
 
+    function runCleanup() {
+        if (typeof activeCleanup === "function") {
+            try { activeCleanup(); } catch (e) {}
+            activeCleanup = null;
+        }
+    }
+
     function destroy() {
+        runCleanup();
         if (!hasDOM) {
             state.activeId = null;
             state.mounted = false;
@@ -214,6 +229,7 @@
     }
 
     function mount(id, mode) {
+        runCleanup();
         if (!hasDOM) {
             state.activeId = id && registry.has(id) ? id : null;
             state.mode = mode || "full";
@@ -282,6 +298,13 @@
                 corner.innerHTML = theme.corner.svg();
                 container.appendChild(corner);
             }
+            if (effMode === "full" && typeof theme.mountCanvas === "function") {
+                var rm = false;
+                try { rm = root.matchMedia && root.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
+                if (!rm) {
+                    activeCleanup = theme.mountCanvas(container, prof) || null;
+                }
+            }
         }
         document.body.appendChild(container);
 
@@ -332,13 +355,257 @@
     // Built-in Reusable Theme Plugins (never deleted — just scheduled / toggled)
     // -------------------------------------------------------------------------
     register({
+        id: "new_year",
+        label: "New Year Fireworks",
+        icon: "🎆",
+        priority: 35,
+        enabled: true,
+        schedules: {
+            annualMMDD: [["12-26", "01-05"]]
+        },
+        particles: {
+            count: 14,
+            render: function (i, prof) {
+                var el = document.createElement("span");
+                var isStar = i % 2 === 0;
+                var sz = isStar ? (9 + (i % 3) * 3) : (3.5 + (i % 3) * 1.4);
+                var leftPct = ((i * 41.7 + (i % 4) * 13) % 96) + 2;
+                var delay = -((i * 2.1) % 15);
+                var sway = ((i % 2 === 0 ? 1 : -1) * (12 + (i % 4) * 7)) + "px";
+                el.className = "tp-season-flake " + (isStar ? "tp-season-gold-star" : "tp-season-gold-dot");
+                el.style.width = isStar ? "auto" : sz + "px";
+                el.style.height = isStar ? "auto" : sz + "px";
+                el.style.fontSize = isStar ? sz + "px" : "";
+                el.style.opacity = ((0.30 + (i % 4) * 0.11) * prof.opacityScale).toFixed(2);
+                el.style.left = leftPct.toFixed(1) + "%";
+                el.style.setProperty("--tp-sway", sway);
+                el.style.animation = "tp-fall " + (11.5 + (i % 5) * 2.4).toFixed(1) + "s linear " + delay.toFixed(1) + "s infinite";
+                if (isStar) el.textContent = i % 4 === 0 ? "✦" : "·";
+                return el;
+            }
+        },
+        mountCanvas: function (container, prof) {
+            var canvas = document.createElement("canvas");
+            canvas.className = "tp-season-canvas";
+            canvas.setAttribute("aria-hidden", "true");
+            container.appendChild(canvas);
+            var ctx = canvas.getContext && canvas.getContext("2d");
+            if (!ctx) return null;
+
+            var dpr = Math.min(root.devicePixelRatio || 1, 2);
+            var w = 0, h = 0;
+            function resize() {
+                w = root.innerWidth || 1200;
+                h = root.innerHeight || 800;
+                canvas.width = Math.round(w * dpr);
+                canvas.height = Math.round(h * dpr);
+                canvas.style.width = w + "px";
+                canvas.style.height = h + "px";
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            resize();
+
+            function isDark() {
+                var html = document.documentElement;
+                return (html && html.getAttribute("data-theme") === "dark") ||
+                       (document.body && document.body.classList.contains("dark"));
+            }
+
+            var LIGHT_PALETTES = [
+                ["#d97706", "#b45309", "#f59e0b"],
+                ["#0f766e", "#0d9488", "#d97706"],
+                ["#be123c", "#e11d48", "#f59e0b"],
+                ["#1d4ed8", "#0284c7", "#d97706"],
+                ["#7c3aed", "#db2777", "#f59e0b"]
+            ];
+            var DARK_PALETTES = [
+                ["#fde047", "#f59e0b", "#fef9c3"],
+                ["#2dd4bf", "#fde047", "#f8fafc"],
+                ["#fb7185", "#fde047", "#fda4af"],
+                ["#60a5fa", "#fde047", "#e0f2fe"],
+                ["#c4b5fd", "#f472b6", "#fef08a"]
+            ];
+
+            var rockets = [];
+            var sparks = [];
+            var rafId = null;
+            var timerId = null;
+            var dead = false;
+
+            function spawnRocket(isSalvo) {
+                if (dead || document.hidden) return;
+                // Bias bursts toward left/right sky margins & upper 36% so central prose stays crisp.
+                var side = Math.random();
+                var xPct = side < 0.42 ? (0.08 + Math.random() * 0.24)
+                         : side < 0.84 ? (0.68 + Math.random() * 0.24)
+                         : (0.36 + Math.random() * 0.28);
+                var startX = w * xPct + (Math.random() - 0.5) * 40;
+                var targetY = h * (0.10 + Math.random() * (isSalvo ? 0.22 : 0.24));
+                var pals = isDark() ? DARK_PALETTES : LIGHT_PALETTES;
+                var colors = pals[Math.floor(Math.random() * pals.length)];
+                rockets.push({
+                    x: startX,
+                    y: h * (0.85 + Math.random() * 0.12),
+                    vx: (Math.random() - 0.5) * 1.1,
+                    vy: -(6.8 + Math.random() * 2.4),
+                    targetY: targetY,
+                    colors: colors,
+                    trail: []
+                });
+            }
+
+            function burst(x, y, colors) {
+                var baseCount = Math.round((28 + Math.random() * 14) * prof.fireworkSparkMul);
+                var count = Math.max(16, baseCount);
+                var styleWillow = Math.random() < 0.38;
+                for (var i = 0; i < count; i++) {
+                    var angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.14;
+                    var speed = (styleWillow ? 1.8 : 2.3) + Math.random() * (styleWillow ? 2.4 : 2.9);
+                    sparks.push({
+                        x: x,
+                        y: y,
+                        vx: Math.cos(angle) * speed,
+                        vy: Math.sin(angle) * speed - (styleWillow ? 0.4 : 0),
+                        life: 1.0,
+                        decay: (styleWillow ? 0.011 : 0.014) + Math.random() * 0.008,
+                        size: 1.7 + Math.random() * 1.5,
+                        color: colors[i % colors.length],
+                        gravity: styleWillow ? 0.075 : 0.055,
+                        trail: []
+                    });
+                }
+            }
+
+            function scheduleNext() {
+                if (dead) return;
+                var delay = (2200 + Math.random() * 1700) * prof.fireworkIntervalMul;
+                timerId = root.setTimeout(function () {
+                    spawnRocket(false);
+                    if (Math.random() < 0.32) {
+                        root.setTimeout(function () { spawnRocket(true); }, 360 + Math.random() * 260);
+                    }
+                    scheduleNext();
+                }, delay);
+            }
+
+            function tick() {
+                if (dead) return;
+                ctx.clearRect(0, 0, w, h);
+                var alphaScale = prof.opacityScale * (isDark() ? 0.92 : 0.78);
+
+                for (var r = rockets.length - 1; r >= 0; r--) {
+                    var rk = rockets[r];
+                    rk.trail.push({ x: rk.x, y: rk.y });
+                    if (rk.trail.length > 7) rk.trail.shift();
+                    rk.x += rk.vx;
+                    rk.y += rk.vy;
+                    rk.vy *= 0.985;
+
+                    for (var t = 0; t < rk.trail.length; t++) {
+                        var tr = rk.trail[t];
+                        ctx.globalAlpha = ((t + 1) / rk.trail.length) * 0.48 * alphaScale;
+                        ctx.fillStyle = rk.colors[0];
+                        ctx.beginPath();
+                        ctx.arc(tr.x, tr.y, 1.5, 0, Math.PI * 2);
+                        ctx.fill();
+                    }
+                    ctx.globalAlpha = 0.85 * alphaScale;
+                    ctx.fillStyle = rk.colors[0];
+                    ctx.beginPath();
+                    ctx.arc(rk.x, rk.y, 2.2, 0, Math.PI * 2);
+                    ctx.fill();
+
+                    if (rk.y <= rk.targetY || rk.vy > -1.2) {
+                        burst(rk.x, rk.y, rk.colors);
+                        rockets.splice(r, 1);
+                    }
+                }
+
+                for (var s = sparks.length - 1; s >= 0; s--) {
+                    var sp = sparks[s];
+                    sp.trail.push({ x: sp.x, y: sp.y });
+                    if (sp.trail.length > 5) sp.trail.shift();
+                    sp.x += sp.vx;
+                    sp.y += sp.vy;
+                    sp.vx *= 0.975;
+                    sp.vy = sp.vy * 0.975 + sp.gravity;
+                    sp.life -= sp.decay;
+
+                    if (sp.life <= 0) {
+                        sparks.splice(s, 1);
+                        continue;
+                    }
+                    if (sp.trail.length > 1) {
+                        ctx.globalAlpha = sp.life * 0.42 * alphaScale;
+                        ctx.strokeStyle = sp.color;
+                        ctx.lineWidth = Math.max(1, sp.size * 0.65);
+                        ctx.beginPath();
+                        ctx.moveTo(sp.trail[0].x, sp.trail[0].y);
+                        for (var k = 1; k < sp.trail.length; k++) {
+                            ctx.lineTo(sp.trail[k].x, sp.trail[k].y);
+                        }
+                        ctx.stroke();
+                    }
+                    ctx.globalAlpha = sp.life * alphaScale;
+                    ctx.fillStyle = sp.color;
+                    ctx.beginPath();
+                    ctx.arc(sp.x, sp.y, sp.size * (0.45 + 0.55 * sp.life), 0, Math.PI * 2);
+                    ctx.fill();
+                }
+
+                ctx.globalAlpha = 1;
+                rafId = root.requestAnimationFrame(tick);
+            }
+
+            root.addEventListener("resize", resize);
+            // Opening celebratory pair right on page load!
+            root.setTimeout(function () { spawnRocket(false); }, 350);
+            root.setTimeout(function () { spawnRocket(true); }, 980);
+            scheduleNext();
+            rafId = root.requestAnimationFrame(tick);
+
+            return function cleanup() {
+                dead = true;
+                if (rafId != null) root.cancelAnimationFrame(rafId);
+                if (timerId != null) root.clearTimeout(timerId);
+                root.removeEventListener("resize", resize);
+                if (canvas.parentNode) canvas.parentNode.removeChild(canvas);
+            };
+        },
+        corner: {
+            className: "is-newyear",
+            svg: function () {
+                var d = new Date();
+                var yr = d.getMonth() >= 10 ? d.getFullYear() + 1 : d.getFullYear();
+                return '<svg viewBox="0 0 88 88" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+                    '<defs><linearGradient id="tpnyRing" x1="0" y1="0" x2="1" y2="1">' +
+                    '<stop offset="0%" stop-color="#f59e0b"/><stop offset="55%" stop-color="#d97706"/><stop offset="100%" stop-color="#0f766e"/></linearGradient>' +
+                    '<linearGradient id="tpnyBg" x1="0" y1="0" x2="0" y2="1">' +
+                    '<stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#0d3b32"/></linearGradient></defs>' +
+                    '<circle cx="44" cy="44" r="39" fill="url(#tpnyBg)" stroke="url(#tpnyRing)" stroke-width="2.4"/>' +
+                    '<circle cx="44" cy="44" r="33" fill="none" stroke="#fde047" stroke-width="0.8" stroke-dasharray="2 3" opacity="0.72"/>' +
+                    '<g stroke="#fde047" stroke-width="1.3" stroke-linecap="round" opacity="0.85">' +
+                    '<line class="tp-season-light" x1="44" y1="15" x2="44" y2="21" style="animation-delay:0.1s"/>' +
+                    '<line class="tp-season-light" x1="44" y1="67" x2="44" y2="73" style="animation-delay:0.7s"/>' +
+                    '<line class="tp-season-light" x1="23" y1="23" x2="27" y2="27" style="animation-delay:0.4s"/>' +
+                    '<line class="tp-season-light" x1="65" y1="23" x2="61" y2="27" style="animation-delay:0.9s"/>' +
+                    '</g>' +
+                    '<text x="44" y="34" text-anchor="middle" fill="#fde047" font-size="7.5" font-weight="700" letter-spacing="1.6" font-family="-apple-system,sans-serif">HAPPY</text>' +
+                    '<text x="44" y="51" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700" letter-spacing="0.8" font-family="Georgia,serif">' + yr + '</text>' +
+                    '<text x="44" y="62" text-anchor="middle" fill="#5eead4" font-size="6.8" font-weight="700" letter-spacing="1.2" font-family="-apple-system,sans-serif">NEW YEAR</text>' +
+                    '</svg>';
+            }
+        }
+    });
+
+    register({
         id: "christmas",
         label: "Christmas",
         icon: "🎄",
         priority: 30,
         enabled: true,
         schedules: {
-            annualMMDD: [["12-18", "12-27"]]
+            annualMMDD: [["12-18", "12-25"]]
         },
         particles: {
             count: 22,
@@ -608,7 +875,7 @@
 
     // Public Kernel API
     var api = {
-        version: "2.0.0",
+        version: "2.2.0",
         register: register,
         enable: function (id) { return setEnabled(id, true); },
         disable: function (id) { return setEnabled(id, false); },
@@ -639,7 +906,7 @@
             return out;
         },
         status: function () {
-            return { version: "2.0.0", profile: state.profile, activeId: state.activeId, mode: state.mode, mounted: state.mounted, count: registry.size };
+            return { version: "2.2.0", profile: state.profile, activeId: state.activeId, mode: state.mode, mounted: state.mounted, count: registry.size };
         },
         destroy: destroy
     };
