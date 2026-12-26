@@ -455,34 +455,66 @@
             }
 
             function burst(x, y, colors) {
-                var baseCount = Math.round((28 + Math.random() * 14) * prof.fireworkSparkMul);
-                var count = Math.max(16, baseCount);
-                var styleWillow = Math.random() < 0.38;
+                var baseCount = Math.round((56 + Math.random() * 24) * prof.fireworkSparkMul);
+                var count = Math.max(30, baseCount);
+                var styleWillow = Math.random() < 0.35;
+                var hasInnerRing = Math.random() < 0.68;
+                // Luminous burst core flash
+                sparks.push({
+                    x: x, y: y, vx: 0, vy: 0,
+                    life: 1.0, decay: 0.085, size: 18,
+                    color: colors[0], gravity: 0, isFlash: true, trail: []
+                });
+                // Outer grand chrysanthemum / willow crown
                 for (var i = 0; i < count; i++) {
-                    var angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.14;
-                    var speed = (styleWillow ? 1.8 : 2.3) + Math.random() * (styleWillow ? 2.4 : 2.9);
+                    var angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.1;
+                    var speed = (styleWillow ? 3.2 : 4.2) + Math.random() * (styleWillow ? 3.8 : 4.6);
                     sparks.push({
                         x: x,
                         y: y,
                         vx: Math.cos(angle) * speed,
-                        vy: Math.sin(angle) * speed - (styleWillow ? 0.4 : 0),
+                        vy: Math.sin(angle) * speed - (styleWillow ? 0.5 : 0.15),
                         life: 1.0,
-                        decay: (styleWillow ? 0.011 : 0.014) + Math.random() * 0.008,
-                        size: 1.7 + Math.random() * 1.5,
+                        decay: (styleWillow ? 0.0085 : 0.0115) + Math.random() * 0.006,
+                        size: 2.6 + Math.random() * 2.2,
                         color: colors[i % colors.length],
-                        gravity: styleWillow ? 0.075 : 0.055,
+                        gravity: styleWillow ? 0.085 : 0.062,
                         trail: []
                     });
+                }
+                // Secondary inner sparkling ring for lush multi-layered look
+                if (hasInnerRing) {
+                    var innerCount = Math.round(count * 0.45);
+                    var innerCol = colors[colors.length - 1];
+                    for (var j = 0; j < innerCount; j++) {
+                        var ang2 = (Math.PI * 2 * j) / innerCount + 0.08;
+                        var spd2 = 1.9 + Math.random() * 1.9;
+                        sparks.push({
+                            x: x,
+                            y: y,
+                            vx: Math.cos(ang2) * spd2,
+                            vy: Math.sin(ang2) * spd2,
+                            life: 0.96,
+                            decay: 0.014 + Math.random() * 0.006,
+                            size: 2.1 + Math.random() * 1.5,
+                            color: innerCol,
+                            gravity: 0.048,
+                            trail: []
+                        });
+                    }
                 }
             }
 
             function scheduleNext() {
                 if (dead) return;
-                var delay = (2200 + Math.random() * 1700) * prof.fireworkIntervalMul;
+                var delay = (1850 + Math.random() * 1450) * prof.fireworkIntervalMul;
                 timerId = root.setTimeout(function () {
                     spawnRocket(false);
-                    if (Math.random() < 0.32) {
-                        root.setTimeout(function () { spawnRocket(true); }, 360 + Math.random() * 260);
+                    if (Math.random() < 0.52) {
+                        root.setTimeout(function () { spawnRocket(true); }, 280 + Math.random() * 240);
+                    }
+                    if (Math.random() < 0.22) {
+                        root.setTimeout(function () { spawnRocket(true); }, 640 + Math.random() * 260);
                     }
                     scheduleNext();
                 }, delay);
@@ -491,28 +523,28 @@
             function tick() {
                 if (dead) return;
                 ctx.clearRect(0, 0, w, h);
-                var alphaScale = prof.opacityScale * (isDark() ? 0.92 : 0.78);
+                var alphaScale = prof.opacityScale * (isDark() ? 1.0 : 0.92);
 
                 for (var r = rockets.length - 1; r >= 0; r--) {
                     var rk = rockets[r];
                     rk.trail.push({ x: rk.x, y: rk.y });
-                    if (rk.trail.length > 7) rk.trail.shift();
+                    if (rk.trail.length > 10) rk.trail.shift();
                     rk.x += rk.vx;
                     rk.y += rk.vy;
                     rk.vy *= 0.985;
 
                     for (var t = 0; t < rk.trail.length; t++) {
                         var tr = rk.trail[t];
-                        ctx.globalAlpha = ((t + 1) / rk.trail.length) * 0.48 * alphaScale;
+                        ctx.globalAlpha = ((t + 1) / rk.trail.length) * 0.62 * alphaScale;
                         ctx.fillStyle = rk.colors[0];
                         ctx.beginPath();
-                        ctx.arc(tr.x, tr.y, 1.5, 0, Math.PI * 2);
+                        ctx.arc(tr.x, tr.y, 2.2, 0, Math.PI * 2);
                         ctx.fill();
                     }
-                    ctx.globalAlpha = 0.85 * alphaScale;
+                    ctx.globalAlpha = 0.95 * alphaScale;
                     ctx.fillStyle = rk.colors[0];
                     ctx.beginPath();
-                    ctx.arc(rk.x, rk.y, 2.2, 0, Math.PI * 2);
+                    ctx.arc(rk.x, rk.y, 3.1, 0, Math.PI * 2);
                     ctx.fill();
 
                     if (rk.y <= rk.targetY || rk.vy > -1.2) {
@@ -523,12 +555,25 @@
 
                 for (var s = sparks.length - 1; s >= 0; s--) {
                     var sp = sparks[s];
+                    if (sp.isFlash) {
+                        sp.life -= sp.decay;
+                        if (sp.life <= 0) { sparks.splice(s, 1); continue; }
+                        var grad = ctx.createRadialGradient(sp.x, sp.y, 0, sp.x, sp.y, sp.size * (2.6 - sp.life));
+                        grad.addColorStop(0, sp.color);
+                        grad.addColorStop(1, "rgba(255,255,255,0)");
+                        ctx.globalAlpha = sp.life * 0.42 * alphaScale;
+                        ctx.fillStyle = grad;
+                        ctx.beginPath();
+                        ctx.arc(sp.x, sp.y, sp.size * (2.6 - sp.life), 0, Math.PI * 2);
+                        ctx.fill();
+                        continue;
+                    }
                     sp.trail.push({ x: sp.x, y: sp.y });
-                    if (sp.trail.length > 5) sp.trail.shift();
+                    if (sp.trail.length > 8) sp.trail.shift();
                     sp.x += sp.vx;
                     sp.y += sp.vy;
-                    sp.vx *= 0.975;
-                    sp.vy = sp.vy * 0.975 + sp.gravity;
+                    sp.vx *= 0.972;
+                    sp.vy = sp.vy * 0.972 + sp.gravity;
                     sp.life -= sp.decay;
 
                     if (sp.life <= 0) {
@@ -536,9 +581,10 @@
                         continue;
                     }
                     if (sp.trail.length > 1) {
-                        ctx.globalAlpha = sp.life * 0.42 * alphaScale;
+                        ctx.globalAlpha = sp.life * 0.56 * alphaScale;
                         ctx.strokeStyle = sp.color;
-                        ctx.lineWidth = Math.max(1, sp.size * 0.65);
+                        ctx.lineWidth = Math.max(1.3, sp.size * 0.72);
+                        ctx.lineCap = "round";
                         ctx.beginPath();
                         ctx.moveTo(sp.trail[0].x, sp.trail[0].y);
                         for (var k = 1; k < sp.trail.length; k++) {
@@ -546,10 +592,10 @@
                         }
                         ctx.stroke();
                     }
-                    ctx.globalAlpha = sp.life * alphaScale;
+                    ctx.globalAlpha = Math.min(1, sp.life * 1.08) * alphaScale;
                     ctx.fillStyle = sp.color;
                     ctx.beginPath();
-                    ctx.arc(sp.x, sp.y, sp.size * (0.45 + 0.55 * sp.life), 0, Math.PI * 2);
+                    ctx.arc(sp.x, sp.y, sp.size * (0.45 + 0.6 * sp.life), 0, Math.PI * 2);
                     ctx.fill();
                 }
 
@@ -558,9 +604,10 @@
             }
 
             root.addEventListener("resize", resize);
-            // Opening celebratory pair right on page load!
-            root.setTimeout(function () { spawnRocket(false); }, 350);
-            root.setTimeout(function () { spawnRocket(true); }, 980);
+            // Grand opening trio right on page load!
+            root.setTimeout(function () { spawnRocket(false); }, 250);
+            root.setTimeout(function () { spawnRocket(true); }, 680);
+            root.setTimeout(function () { spawnRocket(true); }, 1180);
             scheduleNext();
             rafId = root.requestAnimationFrame(tick);
 
