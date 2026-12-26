@@ -1,3 +1,46 @@
+{{- $promoData := site.Data.tp_books_promo -}}
+{{- $slug := .Params.bookPromo | default "" -}}
+{{- if not $slug -}}
+  {{- $track := partial "get_track.html" . | default "" | strings.TrimSpace -}}
+  {{- $dir := .File.Dir | default "" -}}
+  {{- if strings.Contains $dir "system-design" -}}{{- $slug = index $promoData.track_map "system-design" -}}
+  {{- else if strings.Contains $dir "principal-craft" -}}{{- $slug = index $promoData.track_map "principal-craft" -}}
+  {{- else if strings.Contains $dir "sovereignty-gov" -}}{{- $slug = index $promoData.track_map "sovereignty-gov" -}}
+  {{- else if $track -}}{{- $slug = index $promoData.track_map $track | default $promoData.default_slug -}}
+  {{- else -}}{{- $slug = $promoData.default_slug -}}
+  {{- end -}}
+{{- end -}}
+{{- $book := index $promoData.books $slug | default (index $promoData.books $promoData.default_slug) -}}
+
+{{- if $book -}}
+<aside class="tp-post-book-card" style="--tp-accent: {{ $book.accent | default "#0f766e" }};" aria-label="Companion Monograph">
+    <a class="tp-pbc-cover" href="{{ $book.url }}">
+        <img src="{{ $book.cover }}" alt="Cover of {{ $book.title }} by Tuan-Hiep TRAN" loading="lazy" />
+    </a>
+    <div class="tp-pbc-body">
+        <p class="tp-pbc-kicker">
+            <span aria-hidden="true">🏛️</span> Technocrat Press™ · Companion Monograph
+            <span class="tp-pbc-status">{{ if and (eq $book.status "live") $book.amazon_url }}Live on Amazon{{ else }}{{ $book.status_label }}{{ end }}</span>
+        </p>
+        <h3 class="tp-pbc-title"><a href="{{ $book.url }}">{{ $book.title }}</a></h3>
+        <p class="tp-pbc-sub"><em>{{ $book.subtitle }}</em></p>
+        <p class="tp-pbc-pitch">{{ $book.pitch }}</p>
+        <div class="tp-pbc-actions">
+            {{- if and (eq $book.status "live") $book.amazon_url -}}
+            <a class="tp-pbc-btn" href="{{ $book.amazon_url }}" rel="noopener noreferrer" target="_blank">Available on Amazon ↗</a>
+            <a class="tp-pbc-link" href="{{ $book.url }}">Inspect Plates &amp; TOC</a>
+            {{- else -}}
+            <a class="tp-pbc-btn" href="{{ $book.url }}">{{ $book.cta_label }}</a>
+            {{- end -}}
+            {{- with $book.vi_url -}}
+            <a class="tp-pbc-link" href="{{ . }}">🇻🇳 Bản Tiếng Việt</a>
+            {{- end -}}
+            <a class="tp-pbc-link" href="/books/">All 5 Monographs</a>
+        </div>
+    </div>
+</aside>
+{{- end -}}
+
 {{- partial "newsletter_card.html" (dict
     "uid" "post-cta-tp"
     "tag" "technocrat-press"
@@ -21,11 +64,11 @@
     </p>
     <p>
         Explore more:
-        <a href="/books/system-design-battlegrounds/">📕 System Design Battlegrounds (Book)</a>
+        <a href="/books/">📚 Technocrat Press Shelf (5 Books)</a>
         <span aria-hidden="true">·</span>
         <a href="/sovera/">🛠️ Sovera Engine</a>
         <span aria-hidden="true">·</span>
-        <a href="/books/">📚 Full Books Shelf</a>
+        <a href="/books/#books-en-contact">✉️ Advisory &amp; Publishing Inquiry</a>
     </p>
     <p>
         Connect:

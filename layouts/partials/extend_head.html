@@ -167,6 +167,151 @@
         box-shadow: 0 1px 0 var(--primary);
     }
 
+    /* Context-Aware Companion Monograph Card at Post Footer */
+    .tp-post-book-card {
+        margin: 2.25rem 0 1.25rem;
+        padding: 1.15rem 1.25rem;
+        border: 1px solid var(--border);
+        border-top: 3px solid var(--tp-accent, #0f766e);
+        border-radius: 14px;
+        background: var(--entry);
+        display: grid;
+        grid-template-columns: 88px minmax(0, 1fr);
+        gap: 1.15rem;
+        align-items: center;
+    }
+
+    .tp-pbc-cover {
+        display: block;
+        border-radius: 6px;
+        overflow: hidden;
+        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.14);
+        border: 1px solid var(--border);
+        transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .tp-pbc-cover:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 24px rgba(15, 23, 42, 0.2);
+    }
+
+    .tp-pbc-cover img {
+        display: block;
+        width: 100%;
+        height: auto;
+        margin: 0 !important;
+        border-radius: 0 !important;
+    }
+
+    .tp-pbc-kicker {
+        margin: 0 0 0.3rem !important;
+        font-family: var(--font-mono);
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--secondary);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.45rem;
+    }
+
+    .tp-pbc-status {
+        display: inline-block;
+        padding: 0.12rem 0.5rem;
+        border-radius: 999px;
+        background: color-mix(in srgb, var(--tp-accent, #0f766e) 11%, transparent);
+        color: var(--tp-accent, #0f766e);
+        font-size: 0.68rem;
+        font-weight: 700;
+        text-transform: none;
+        letter-spacing: 0.01em;
+    }
+
+    .tp-pbc-title {
+        margin: 0 0 0.2rem !important;
+        font-size: 1.16rem !important;
+        line-height: 1.25;
+    }
+
+    .tp-pbc-title a {
+        color: var(--primary);
+        text-decoration: none;
+        box-shadow: none;
+    }
+
+    .tp-pbc-title a:hover {
+        color: var(--tp-accent, #0f766e);
+    }
+
+    .tp-pbc-sub {
+        margin: 0 0 0.35rem !important;
+        font-size: 0.88rem;
+        color: var(--primary);
+        opacity: 0.88;
+        line-height: 1.4;
+    }
+
+    .tp-pbc-pitch {
+        margin: 0 0 0.75rem !important;
+        font-size: 0.84rem;
+        color: var(--secondary);
+        line-height: 1.45;
+    }
+
+    .tp-pbc-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.55rem 0.85rem;
+    }
+
+    .tp-pbc-btn {
+        display: inline-flex;
+        align-items: center;
+        min-height: 36px;
+        padding: 0.38rem 0.9rem;
+        border-radius: 8px;
+        background: var(--tp-accent, #0f766e);
+        color: #ffffff !important;
+        font-size: 0.84rem;
+        font-weight: 600;
+        text-decoration: none !important;
+        box-shadow: none !important;
+        transition: filter 0.14s ease, transform 0.12s ease;
+    }
+
+    .tp-pbc-btn:hover {
+        filter: brightness(1.12);
+        transform: translateY(-1px);
+    }
+
+    .tp-pbc-link {
+        font-size: 0.84rem;
+        font-weight: 600;
+        color: var(--secondary) !important;
+        text-decoration: none !important;
+        box-shadow: 0 1px 0 var(--border) !important;
+    }
+
+    .tp-pbc-link:hover {
+        color: var(--primary) !important;
+        box-shadow: 0 1px 0 var(--primary) !important;
+    }
+
+    @media (max-width: 560px) {
+        .tp-post-book-card {
+            grid-template-columns: 68px minmax(0, 1fr);
+            gap: 0.85rem;
+            padding: 1rem;
+        }
+
+        .tp-pbc-actions {
+            gap: 0.5rem;
+        }
+    }
+
     .about-page {
         max-width: 960px;
     }

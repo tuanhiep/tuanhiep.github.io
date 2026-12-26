@@ -1,0 +1,72 @@
+# Single Source of Truth for Context-Aware Book Cards at the bottom of blog posts.
+# Override on any individual post via frontmatter: `bookPromo: vietnam-decoded`
+# Once a book launches on Amazon KDP, set `status: "live"` and add `amazon_url: "https://www.amazon.com/dp/..."`.
+
+default_slug: "system-design-battlegrounds"
+
+track_map:
+  system-design: "system-design-battlegrounds"
+  principal-craft: "l7-systems-architecture"
+  sovereignty-gov: "sovereign-cloud-governance"
+
+books:
+  system-design-battlegrounds:
+    title: "System Design Battlegrounds"
+    subtitle: "The Staff+ Architect’s Playbook for High-Throughput Distributed Engines"
+    pitch: "204-page monograph · 12 adversarial battles · 16 audited production postmortems · 34 deterministic 300-DPI vector plates."
+    cover: "/images/books/system-design-battlegrounds.jpg"
+    url: "/books/system-design-battlegrounds/"
+    accent: "#5c1618"
+    status: "coming_soon"
+    status_label: "Coming Soon · Amazon KDP"
+    cta_label: "Preview 8 Plates & TOC →"
+    amazon_url: ""
+
+  l7-systems-architecture:
+    title: "L7 Systems Architecture"
+    subtitle: "Deterministic Invariants, Backpressure & High-Throughput Distributed Systems"
+    pitch: "8-chapter monograph distilling bounded concurrency, hybrid reactive bridges, retry storms, and multi-region resilience."
+    cover: "/images/books/l7-systems-architecture.jpg"
+    url: "/books/l7-systems-architecture/"
+    accent: "#0f2942"
+    status: "coming_soon"
+    status_label: "In Development"
+    cta_label: "Explore Monograph Outline →"
+    amazon_url: ""
+
+  sovereign-cloud-governance:
+    title: "Sovereign Cloud & AI Governance"
+    subtitle: "Digital Sovereignty, Cloud Exitability & Cross-Border Compliance for Enterprise Boards"
+    pitch: "10-chapter governance monograph spanning EU DORA Art. 28, GDPR/Schrems II, and Vietnam PDPL 91/2025."
+    cover: "/images/books/sovereign-cloud-governance.jpg"
+    url: "/books/sovereign-cloud-governance/"
+    accent: "#211842"
+    status: "coming_soon"
+    status_label: "Research Track · GEM DBA"
+    cta_label: "Explore Monograph Outline →"
+    amazon_url: ""
+
+  vietnam-decoded:
+    title: "Vietnam Decoded"
+    subtitle: "Institutions, Capital Cycles & Industrial Statecraft in a Fractured World"
+    pitch: "206p EN / 192p VI monograph · 12 chapters · 3 boardroom appendices · 26 vector plates built from audited open sources."
+    cover: "/images/books/vietnam-decoded.jpg"
+    url: "/books/vietnam-decoded/"
+    vi_url: "/vi/books/vietnam-decoded/"
+    accent: "#0d3b32"
+    status: "coming_soon"
+    status_label: "Coming Soon · EN & VI"
+    cta_label: "Preview 8 Plates & TOC →"
+    amazon_url: ""
+
+  financial-forensics:
+    title: "Financial Forensics"
+    subtitle: "Balance-Sheet Diagnostics, Cash-Flow Traps & Dual Due Diligence"
+    pitch: "13-chapter monograph bridging audited financial filings with real engineering architecture for executives and investors."
+    cover: "/images/books/financial-forensics.jpg"
+    url: "/books/financial-forensics/"
+    accent: "#231d1a"
+    status: "coming_soon"
+    status_label: "Forthcoming · 2027"
+    cta_label: "Explore Monograph Outline →"
+    amazon_url: ""

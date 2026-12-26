@@ -265,9 +265,9 @@ shelves:
       fr: "Vietnamese Waves™ — Français & Tiếng Việt"
       vi: "Vietnamese Waves™ — Pháp – Việt"
     pill:
-      en: "🇫🇷 3 Live · 2 Dec 27 · 5 2027"
-      fr: "🇫🇷 3 En ligne · 2 Dim. 27 déc. · 5 2027"
-      vi: "🇫🇷 3 Đang bán · 2 Mở bán 27/12 · 5 2027"
+      en: "🇫🇷 3 Live · 7 Coming Soon"
+      fr: "🇫🇷 3 En ligne · 7 À paraître"
+      vi: "🇫🇷 3 Đang bán · 7 Sắp ra"
     tagline:
       en: "Illustrated French–Vietnamese editions paired with <strong>4-voice synced audio (North &amp; South)</strong>, <strong>Interactive Atlases</strong>, and <strong>ad-free family games</strong> — zero subscriptions."
       fr: "Éditions illustrées 300 DPI avec <strong>audio synchronisé 4 voix (Nord &amp; Sud)</strong>, <strong>Atlas interactifs</strong> et <strong>jeux familiaux sans pub</strong> — achat unique, sans application ni abonnement."
@@ -324,11 +324,11 @@ shelves:
         alt: "Héros et Épopées Historiques du Vietnam"
         cover: "vietnamese-heroes-epics-fr.jpg"
         href: "/fr/books/vietnamese-heroes/"
-        badge_class: "is-xmas"
+        badge_class: "is-soon"
         badge:
-          en: "🗓️ Dec 27"
-          fr: "🗓️ Dim. 27 déc."
-          vi: "🗓️ CN 27/12"
+          en: "⏳ Coming Soon"
+          fr: "⏳ À paraître"
+          vi: "⏳ Sắp phát hành"
       - title:
           en: "Intégrale · 96 Récits"
           fr: "Intégrale · 96 Récits"
@@ -336,11 +336,11 @@ shelves:
         alt: "Trésor des Contes et Mythes du Vietnam Intégrale"
         cover: "vietnamese-folklore-omnibus-fr.jpg"
         href: "/fr/books/vietnamese-omnibus/"
-        badge_class: "is-xmas"
+        badge_class: "is-soon"
         badge:
-          en: "🗓️ Dec 27"
-          fr: "🗓️ Dim. 27 déc."
-          vi: "🗓️ CN 27/12"
+          en: "⏳ Coming Soon"
+          fr: "⏳ À paraître"
+          vi: "⏳ Sắp phát hành"
     upcoming_label:
       en: "Coming Soon · French–Vietnamese (2027)"
       fr: "Prochainement sur l'Étagère · 2027"

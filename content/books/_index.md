@@ -31,7 +31,7 @@ Two independent imprints built with the same obsession for craft and clarity —
 
 <div class="books-waitlist-pair">
 <div id="books-en-waitlist">
-{{< newsletter uid="books-en" tag="vietnamese-waves" variant="vw" kicker="🪷 Vietnamese Waves™ Reader Circle" title="Free Bilingual Audio & New Releases" desc="Alerts for FR Heroes & Omnibus (Sunday, Dec 27, 2026), Tết 2027 editions, and seasonal Kindle gifts." emailLabel="Your email address" placeholder="reader@example.com" button="Join Reader Circle" note="No spam · Unsubscribe anytime." >}}
+{{< newsletter uid="books-en" tag="vietnamese-waves" variant="vw" kicker="🪷 Vietnamese Waves™ Reader Circle" title="Free Bilingual Audio & New Releases" desc="Alerts for upcoming FR Heroes & Omnibus editions, Tết 2027 releases, and seasonal Kindle gifts." emailLabel="Your email address" placeholder="reader@example.com" button="Join Reader Circle" note="No spam · Unsubscribe anytime." >}}
 </div>
 <div id="books-en-waitlist-tp">
 {{< newsletter uid="books-en-tp" tag="technocrat-press" variant="tp" kicker="🏛️ Technocrat Press Dispatch" title="Engineering, Strategy & AI Monographs" desc="First look at System Design Battlegrounds, L7 Systems Architecture, Vietnam Decoded, Sovereign Cloud & AI, and Financial Forensics." emailLabel="Your work or personal email" placeholder="architect@company.com" button="Notify Me" note="Zero fluff · Only major monograph releases." >}}
@@ -58,7 +58,7 @@ Deux maisons d’édition indépendantes animées par la même exigence — des 
 
 <div class="books-waitlist-pair">
 <div id="books-fr-waitlist">
-{{< newsletter uid="books-fr" tag="vietnamese-waves" variant="vw" kicker="🪷 Cercle des Lecteurs Vietnamese Waves™" title="Contes Audio Gratuits & Nouvelles Parutions" desc="Alertes de mise en ligne de Héros & Intégrale FR (dim. 27 déc. 2026) et nouveautés Tết 2027." emailLabel="Votre adresse e-mail" placeholder="lecteur@exemple.com" button="Rejoindre le Cercle" note="Sans spam · Désinscription en 1 clic." >}}
+{{< newsletter uid="books-fr" tag="vietnamese-waves" variant="vw" kicker="🪷 Cercle des Lecteurs Vietnamese Waves™" title="Contes Audio Gratuits & Nouvelles Parutions" desc="Alertes de parution prochaine pour Héros & Intégrale FR et les nouveautés Tết 2027." emailLabel="Votre adresse e-mail" placeholder="lecteur@exemple.com" button="Rejoindre le Cercle" note="Sans spam · Désinscription en 1 clic." >}}
 </div>
 <div id="books-fr-waitlist-tp">
 {{< newsletter uid="books-fr-tp" tag="technocrat-press" variant="tp" kicker="🏛️ Dépêche Technocrat Press" title="Monographies Architecture, Stratégie & IA" desc="Soyez averti dès la parution de System Design Battlegrounds, L7 Systems Architecture, Vietnam Decoded, Sovereign Cloud & AI et Financial Forensics." emailLabel="Votre adresse e-mail" placeholder="architecte@entreprise.com" button="Être alerté" note="Sans bruit · Uniquement les sorties majeures." >}}
@@ -85,7 +85,7 @@ Hai thương hiệu xuất bản độc lập cùng chung chuẩn mực chỉn c
 
 <div class="books-waitlist-pair">
 <div id="books-vi-waitlist">
-{{< newsletter uid="books-vi" tag="vietnamese-waves" variant="vw" kicker="🪷 Gia Đình Độc Giả Vietnamese Waves™" title="Nhận Truyện Audio Miễn Phí & Lịch Ra Mắt" desc="Thông báo khi Héros & Intégrale Pháp–Việt mở bán CN 27/12/2026, lịch ra mắt sách Tết 2027 và đợt tặng sách $0.00." emailLabel="Email của bạn" placeholder="ten@example.com" button="Đăng Ký Miễn Phí" note="Không spam · Hủy bất kỳ lúc nào." >}}
+{{< newsletter uid="books-vi" tag="vietnamese-waves" variant="vw" kicker="🪷 Gia Đình Độc Giả Vietnamese Waves™" title="Nhận Truyện Audio Miễn Phí & Lịch Ra Mắt" desc="Thông báo khi Héros & Intégrale Pháp–Việt mở bán sắp tới, lịch ra mắt sách Tết 2027 và đợt tặng sách $0.00." emailLabel="Email của bạn" placeholder="ten@example.com" button="Đăng Ký Miễn Phí" note="Không spam · Hủy bất kỳ lúc nào." >}}
 </div>
 <div id="books-vi-waitlist-tp">
 {{< newsletter uid="books-vi-tp" tag="technocrat-press" variant="tp" kicker="🏛️ Bản Tin Technocrat Press" title="Sách Kỹ Nghệ Hệ Thống, Chiến Lược & AI" desc="Cập nhật đầu tiên khi System Design Battlegrounds, L7 Systems Architecture, Vietnam Decoded, Sovereign Cloud & AI và Financial Forensics ra mắt." emailLabel="Email của bạn" placeholder="ten@congty.com" button="Nhận Thông Báo" note="Không làm phiền · Chỉ gửi khi ra sách mới." >}}
