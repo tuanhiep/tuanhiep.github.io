@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="586" viewBox="0 0 1120 586">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2430"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A1C1F"/>
+    </marker>
+    <marker id="arr-jade" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D4F3C"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#12355B"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#92400E"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1120" height="586" fill="#FFFFFF"/>
+  <rect x="12" y="12" width="1096" height="562" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="32" y="45" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="18.5" font-weight="700" fill="#1B2430">Hình 1.1 — Kiến Trúc Dòng Giá Trị Nền Kinh Tế Ba Trụ Cột Hai Đường Ray Việt Nam</text>
+  <text x="32" y="69" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.5" fill="#475569">Đối chiếu cấu trúc giữa đường ray FDI xuất khẩu, hạ tầng SOE và khối doanh nghiệp tư nhân – SME nội địa</text>
+  <line x1="32" y1="84" x2="1088" y2="84" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="30" y="102" width="336" height="356" rx="8" fill="#EFF6FF" stroke="#12355B" stroke-width="1.7" stroke-dasharray="6,4"/>
+  <text x="44" y="124" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.2" font-weight="700" fill="#12355B">TRỤ CỘT 1: KHU VỰC FDI XUẤT KHẨU</text>
+  <rect x="48" y="136" width="300" height="114" rx="6" fill="#FFFFFF" stroke="#12355B" stroke-width="1.9"/>
+  <text x="198.0" y="159" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#12355B">Đường Ray Toàn Cầu (GVC Enclave)</text>
+  <text x="198.0" y="179.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Chiếm 73% tổng kim ngạch xuất khẩu</text>
+  <text x="198.0" y="196.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">FDI giải ngân 2024: 23,15–25,35 tỷ USD</text>
+  <text x="198.0" y="214.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Điện tử, dệt may, da giày, lắp ráp ATP</text>
+  <text x="198.0" y="231.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Kết nối thẳng cảng biển &amp; chuỗi Đông Á</text>
+  <rect x="48" y="266" width="300" height="174" rx="6" fill="#FDF2F2" stroke="#7A1C1F" stroke-width="1.9"/>
+  <text x="198.0" y="289" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#7A1C1F">Ảo Ảnh Xuất Khẩu Thô vs DVA</text>
+  <text x="198.0" y="309.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Độ mở thương mại: 150%–180% GDP</text>
+  <text x="198.0" y="326.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Kim ngạch 2024 đạt ~786 tỷ USD</text>
+  <text x="198.0" y="344.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">NHƯNG dịch vụ nội nhúng chỉ 12%</text>
+  <text x="198.0" y="361.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">(chỉ 7% trong chế biến chế tạo, WB)</text>
+  <text x="198.0" y="379.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Liên kết DN nội trượt: 35% -&gt; 18%</text>
+  <text x="198.0" y="396.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Phụ thuộc mạnh linh kiện nhập khẩu</text>
+  <rect x="392" y="102" width="336" height="356" rx="8" fill="#EEF2FF" stroke="#312E81" stroke-width="1.7" stroke-dasharray="6,4"/>
+  <text x="406" y="124" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.2" font-weight="700" fill="#312E81">TRỤ CỘT 2: DOANH NGHIỆP NHÀ NƯỚC</text>
+  <rect x="410" y="136" width="300" height="136" rx="6" fill="#FFFFFF" stroke="#312E81" stroke-width="1.9"/>
+  <text x="560.0" y="159" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#312E81">Hạ Tầng Lõi &amp; Platform SOE</text>
+  <text x="560.0" y="179.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Nắm trục điện lực (EVN), viễn thông,</text>
+  <text x="560.0" y="196.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">năng lượng (PVN), tài nguyên &amp; quốc phòng</text>
+  <text x="560.0" y="214.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Cung ứng đầu vào nền cho cả FDI &amp; Tư nhân</text>
+  <text x="560.0" y="231.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Tái cấu trúc hậu Vinashin: giải thể CMSC</text>
+  <text x="560.0" y="249.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">(03/2025), gom quyền sở hữu về Bộ Tài chính</text>
+  <rect x="410" y="288" width="300" height="152" rx="6" fill="#FFFFFF" stroke="#0D4F3C" stroke-width="1.9"/>
+  <text x="560.0" y="311" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#0D4F3C">Động Lực Chuyển Pha 2025–2026</text>
+  <text x="560.0" y="331.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Áp kỷ luật ngân sách cứng kiểu Temasek</text>
+  <text x="560.0" y="348.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Chuyển từ ôm đồm đa ngành sang nền tảng</text>
+  <text x="560.0" y="366.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Vai trò mở đường hạ tầng 500 kV, 5G,</text>
+  <text x="560.0" y="383.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Trung tâm Dữ liệu Quốc gia &amp; Bán dẫn</text>
+  <text x="560.0" y="401.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Nút thắt: tốc độ phê duyệt CapEx lớn</text>
+  <rect x="754" y="102" width="336" height="356" rx="8" fill="#ECFDF5" stroke="#0D4F3C" stroke-width="1.7" stroke-dasharray="6,4"/>
+  <text x="768" y="124" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.2" font-weight="700" fill="#0D4F3C">TRỤ CỘT 3: TƯ NHÂN NỘI ĐỊA &amp; SME</text>
+  <rect x="772" y="136" width="300" height="136" rx="6" fill="#FFFFFF" stroke="#0D4F3C" stroke-width="1.9"/>
+  <text x="922.0" y="159" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#0D4F3C">Tập Đoàn Đầu Tàu (Top Champions)</text>
+  <text x="922.0" y="179.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Tích tụ vốn qua BĐS, ngân hàng, bán lẻ,</text>
+  <text x="922.0" y="196.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">thép tích hợp dọc &amp; xuất khẩu phần mềm</text>
+  <text x="922.0" y="214.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Nghị quyết 68-NQ/TW (05/2025) xác lập</text>
+  <text x="922.0" y="231.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">là động lực tăng trưởng quan trọng hàng đầu</text>
+  <text x="922.0" y="249.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Bài toán: vượt đất đai sang công nghệ/TFP</text>
+  <rect x="772" y="288" width="300" height="152" rx="6" fill="#FFFBEB" stroke="#92400E" stroke-width="1.9"/>
+  <text x="922.0" y="311" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#92400E">Khối SME &amp; Hộ Kinh Doanh</text>
+  <text x="922.0" y="331.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Tạo đại đa số việc làm phi nông nghiệp</text>
+  <text x="922.0" y="348.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Đứng ngoài chuỗi cung ứng FDI (mới 18%)</text>
+  <text x="922.0" y="366.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Chịu chi phí vốn cao dù Tín dụng/GDP</text>
+  <text x="922.0" y="383.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">đạt 142%–148% (~745,3 tỷ USD năm 2025)</text>
+  <text x="922.0" y="401.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Đang chuẩn hóa mạnh dưới NĐ 70/2025</text>
+  <line x1="366" y1="206" x2="392" y2="206" stroke="#312E81" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="379.0" y="198.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" font-weight="600" fill="#312E81" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">Điện/Cảng</text>
+  <line x1="728" y1="206" x2="754" y2="206" stroke="#0D4F3C" stroke-width="2" marker-end="url(#arr-jade)"/>
+  <text x="741.0" y="198.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" font-weight="600" fill="#0D4F3C" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">Vốn/Đất</text>
+  <path d="M 922 458 L 922 486 L 198 486 L 198 462" fill="none" stroke="#7A1C1F" stroke-width="2.1" stroke-dasharray="6,4" marker-end="url(#arr-red)"/>
+  <rect x="372" y="473" width="376" height="24" rx="12" fill="#FFFFFF" stroke="#7A1C1F" stroke-width="1.3"/>
+  <text x="560" y="489" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" font-weight="700" fill="#7A1C1F">Cầu nối DVA &amp; nhà cung ứng cấp 1 cần vá (18% -&gt; 35%+)</text>
+  <rect x="30" y="512" width="1060" height="56" rx="6" fill="#F8FAFC" stroke="#334155" stroke-width="1.9"/>
+  <text x="560.0" y="535" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#1B2430">Bất Biến Nền Kinh Tế Hai Đường Ray (World Bank Viet Nam 2045)</text>
+  <text x="560.0" y="555.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Quy mô GDP 2025 đạt 514 tỷ USD (5.026 USD/người), nhưng vượt bẫy thu nhập trung bình đòi hỏi nối liền khu vực FDI (73% xuất khẩu) với hệ sinh thái tư nhân nội địa.</text>
+</svg>

@@ -17,6 +17,10 @@ hideMeta: true
 ShowToc: false
 bookSchema: true
 pageLang: "en"
+seoAlternates:
+  en: "/books/vietnam-decoded/"
+  vi: "/vi/books/vietnam-decoded/"
+  xdefault: "/books/vietnam-decoded/"
 bookSubtitle: "Institutions, Capital Cycles & Industrial Statecraft in a Fractured World"
 images:
   - "/images/books/vietnam-decoded.jpg"
@@ -42,6 +46,7 @@ faqItems:
 <p class="book-specs" style="margin-top: 0.75rem;">206 Pages (EN) · 192 Pages (VI) · 12 Chapters + 3 Appendices · 26 Vector Plates · 6 × 9" Paperback ($44.99) &amp; Kindle ($24.99) · <strong>Coming Soon · EN &amp; VI Editions</strong></p>
 <div class="about-actions" aria-label="Book Actions">
 <a href="#tp-notify" class="book-cta-primary">🔔 Get Release Alert</a>
+<a href="/vi/books/vietnam-decoded/">🇻🇳 Đọc bản Tiếng Việt (Giải Mã Việt Nam)</a>
 <a href="#macro-plates">📐 Inspect Interactive Plates (8 of 26)</a>
 <a href="/books/system-design-battlegrounds/">⚙️ System Design Battlegrounds</a>
 <a href="/books/">← Full Books Catalog</a>
