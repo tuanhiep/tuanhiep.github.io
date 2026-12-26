@@ -4373,10 +4373,19 @@ document.addEventListener("DOMContentLoaded", function () {
         '<div class="va-cert-fields">' +
         '<input id="va-cert-name" class="va-cert-input" type="text" maxlength="44" placeholder="Child or Family Name (e.g., Minh Anh)">' +
         '<select id="va-cert-book" class="va-cert-select" aria-label="Book collection">' +
-        '<option value="The Complete Vietnamese Folk Tales & Witty Parables">Vol. I · The Complete Vietnamese Folk Tales & Witty Parables</option>' +
-        '<option value="Vietnamese Myths & Sacred Legends">Vol. II · Vietnamese Myths & Sacred Legends</option>' +
-        '<option value="Vietnamese Heroes & Historical Epics">Vol. III · Vietnamese Heroes & Historical Epics</option>' +
-        '<option value="Learn Vietnamese Through Timeless Stories">Companion · Learn Vietnamese Through Timeless Stories</option>' +
+        '<optgroup label="English & Tiếng Việt">' +
+        '<option value="The Complete Vietnamese Folk Tales & Witty Parables">The Complete Vietnamese Folk Tales & Witty Parables</option>' +
+        '<option value="Vietnamese Myths & Sacred Legends">Vietnamese Myths & Sacred Legends</option>' +
+        '<option value="Vietnamese Heroes & Historical Epics">Vietnamese Heroes & Historical Epics</option>' +
+        '<option value="Learn Vietnamese Through Timeless Stories">Learn Vietnamese Through Timeless Stories</option>' +
+        '<option value="Tết Stories & Traditions">Tết Stories & Traditions</option>' +
+        '</optgroup>' +
+        '<optgroup label="Français & Tiếng Việt">' +
+        '<option value="Trésor des Contes Populaires du Vietnam">Trésor des Contes Populaires du Vietnam</option>' +
+        '<option value="Mythes & Légendes Sacrées du Vietnam">Mythes & Légendes Sacrées du Vietnam</option>' +
+        '<option value="Héros & Épopées Historiques du Vietnam">Héros & Épopées Historiques du Vietnam</option>' +
+        '<option value="Apprendre le Vietnamien par les Contes">Apprendre le Vietnamien par les Contes</option>' +
+        '</optgroup>' +
         '</select>' +
         '<input id="va-cert-date" class="va-cert-input" type="text" maxlength="32" value="' + curDate.replace(/"/g, "&quot;") + '" aria-label="Certificate date">' +
         '</div>' +

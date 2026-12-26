@@ -139,6 +139,8 @@ border-color: #b45309;
 box-shadow: 0 0 0 3px rgba(180, 83, 9, 0.14);
 }
 .demo-nl-wrap .va-nl-input {
+flex: 1 1 auto;
+min-width: 0;
 border: 0;
 background: transparent;
 box-shadow: none;
@@ -146,8 +148,8 @@ outline: none;
 min-height: 38px;
 }
 .demo-nl-wrap .va-nl-submit {
-flex: 0 0 162px;
-width: 162px;
+flex: 0 0 148px;
+width: 148px;
 min-height: 38px;
 border-radius: 7px;
 white-space: nowrap;
