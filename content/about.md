@@ -41,7 +41,7 @@ Over the past decade across France and the United States — at <strong>Walmart 
 <span class="book-badge">2019 – 2021 · Las Cruces, NM, USA</span>
 <h3>M.S. in Computer Science (Machine Learning)</h3>
 <p class="about-inst"><strong>New Mexico State University (NMSU)</strong> — <em>Carnegie R1 Research University · GPA 3.976 / 4.0</em>.</p>
-<p>Graduate Research &amp; Teaching Assistant. Developed Variational Autoencoder models for multi-view time-series anomaly detection, published at <strong>IEEE International Conference on Big Data (2023)</strong>.</p>
+<p>Graduate Research &amp; Teaching Assistant. Co-developed Variational Autoencoder models for multi-view time-series anomaly detection, co-authored and published at <strong>IEEE International Conference on Big Data (2023)</strong>.</p>
 </article>
 <article>
 <span class="book-badge">2010 – 2014 · Grenoble, France</span>
@@ -166,7 +166,7 @@ Depuis plus de dix ans, j’ai conçu des plateformes backend, de trading, de ri
 <span class="book-badge">2019 – 2021 · Las Cruces, NM, USA</span>
 <h3>M.S. in Computer Science (Machine Learning)</h3>
 <p class="about-inst"><strong>New Mexico State University (NMSU)</strong> — <em>Université de recherche Carnegie R1 · GPA 3,976 / 4,0</em>.</p>
-<p>Assistant de recherche et d’enseignement. Développement d’auto-encodeurs variationnels pour la détection d’anomalies sur séries temporelles multi-vues, publié à l’<strong>IEEE International Conference on Big Data (2023)</strong>.</p>
+<p>Assistant de recherche et d’enseignement. Co-développement d’auto-encodeurs variationnels pour la détection d’anomalies sur séries temporelles multi-vues, co-publié à l’<strong>IEEE International Conference on Big Data (2023)</strong>.</p>
 </article>
 <article>
 <span class="book-badge">2010 – 2014 · Grenoble, France</span>
@@ -291,7 +291,7 @@ Hơn một thập kỷ qua, tôi trực tiếp xây dựng hạ tầng backend l
 <span class="book-badge">2019 – 2021 · Las Cruces, NM, Hoa Kỳ</span>
 <h3>Thạc Sĩ Khoa Học Máy Tính (Machine Learning)</h3>
 <p class="about-inst"><strong>New Mexico State University (NMSU)</strong> — <em>Đại học Nghiên cứu Carnegie R1 · GPA 3.976 / 4.0</em>.</p>
-<p>Trợ lý Nghiên cứu &amp; Giảng dạy bậc Cao học. Phát triển mô hình Variational Autoencoder phát hiện bất thường chuỗi thời gian đa chiều, công bố tại <strong>IEEE International Conference on Big Data (2023)</strong>.</p>
+<p>Trợ lý Nghiên cứu &amp; Giảng dạy bậc Cao học. Đồng phát triển mô hình Variational Autoencoder phát hiện bất thường chuỗi thời gian đa chiều, đồng công bố tại <strong>IEEE International Conference on Big Data (2023)</strong>.</p>
 </article>
 <article>
 <span class="book-badge">2010 – 2014 · Grenoble, Pháp</span>
