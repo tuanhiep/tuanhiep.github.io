@@ -64,9 +64,9 @@ shelves:
         href_vi: "/vi/books/vietnam-decoded/"
         badge_class: "is-soon"
         badge:
-          en: "🌏 EN · VI · Soon"
-          fr: "🌏 EN · VI · Bientôt"
-          vi: "🌏 EN · VI · Sắp ra"
+          en: "⏳ Coming Soon"
+          fr: "⏳ À paraître"
+          vi: "⏳ Sắp phát hành"
       - title:
           en: "Sovereign Cloud & AI"
           fr: "Sovereign Cloud & AI"
