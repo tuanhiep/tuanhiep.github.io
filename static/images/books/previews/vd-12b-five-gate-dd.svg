@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="550" viewBox="0 0 1120 550">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2430"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A1C1F"/>
+    </marker>
+    <marker id="arr-jade" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D4F3C"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#12355B"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#92400E"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1120" height="550" fill="#FFFFFF"/>
+  <rect x="12" y="12" width="1096" height="526" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="32" y="45" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="18.5" font-weight="700" fill="#1B2430">Hình 12.2 — Cây Quyết Định Thẩm Định Kép Năm Cửa (5-Gate Foreign Entry &amp; Dual Due Diligence)</text>
+  <text x="32" y="69" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.5" fill="#475569">Quy trình kiểm toán 5 tầng chặn rủi ro mất vốn cho quỹ ngoại, tập đoàn đa quốc gia và nhà đầu tư kiều bào</text>
+  <line x1="32" y1="84" x2="1088" y2="84" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="30" y="126" width="200" height="260" rx="6" fill="#EFF6FF" stroke="#12355B" stroke-width="1.9"/>
+  <text x="130.0" y="149" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" font-weight="700" fill="#12355B">CỬA 1: PHÁP LÝ &amp; ĐẤT</text>
+  <text x="130.0" y="169.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Luật 31 &amp; 32/2024</text>
+  <text x="130.0" y="186.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430"></text>
+  <text x="130.0" y="204.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Sổ đỏ / quyền sử dụng đất sạch</text>
+  <text x="130.0" y="221.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Định giá thị trường &amp; giấy phép</text>
+  <text x="130.0" y="239.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Không tranh chấp quy hoạch</text>
+  <line x1="230" y1="256" x2="243" y2="256" stroke="#12355B" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="244" y="126" width="200" height="260" rx="6" fill="#FDF2F2" stroke="#7A1C1F" stroke-width="1.9"/>
+  <text x="344.0" y="149" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" font-weight="700" fill="#7A1C1F">CỬA 2: MRI TÀI CHÍNH</text>
+  <text x="344.0" y="169.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">CFO · FCF · Nợ</text>
+  <text x="344.0" y="186.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430"></text>
+  <text x="344.0" y="204.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Soi dòng tiền thực vs lãi sổ</text>
+  <text x="344.0" y="221.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Lọc giao dịch bên liên quan</text>
+  <text x="344.0" y="239.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Kiểm tra duration mismatch</text>
+  <line x1="444" y1="256" x2="457" y2="256" stroke="#7A1C1F" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="458" y="126" width="200" height="260" rx="6" fill="#FFFBEB" stroke="#92400E" stroke-width="1.9"/>
+  <text x="558.0" y="149" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" font-weight="700" fill="#92400E">CỬA 3: VẬT LÝ &amp; ROO</text>
+  <text x="558.0" y="169.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Điện · Cảng · Thuế</text>
+  <text x="558.0" y="186.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430"></text>
+  <text x="558.0" y="204.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Nguồn điện DPPA &amp; dự phòng</text>
+  <text x="558.0" y="221.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Tỷ lệ DVA/RVC vượt chuẩn ROO</text>
+  <text x="558.0" y="239.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Phơi nhiễm thuế EU CBAM</text>
+  <line x1="658" y1="256" x2="671" y2="256" stroke="#92400E" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="672" y="126" width="200" height="260" rx="6" fill="#EEF2FF" stroke="#312E81" stroke-width="1.9"/>
+  <text x="772.0" y="149" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" font-weight="700" fill="#312E81">CỬA 4: DỮ LIỆU &amp; CYBER</text>
+  <text x="772.0" y="169.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Luật 60/91 · TT 50</text>
+  <text x="772.0" y="186.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430"></text>
+  <text x="772.0" y="204.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Tuân thủ PDPL 91 (phạt 5%)</text>
+  <text x="772.0" y="221.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Lưu trữ lõi &amp; chuyển biên giới</text>
+  <text x="772.0" y="239.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Sao lưu 3-2-1-1-0 air-gapped</text>
+  <line x1="872" y1="256" x2="885" y2="256" stroke="#312E81" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="886" y="126" width="200" height="260" rx="6" fill="#ECFDF5" stroke="#0D4F3C" stroke-width="1.9"/>
+  <text x="986.0" y="149" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" font-weight="700" fill="#0D4F3C">CỬA 5: QUẢN TRỊ &amp; THOÁT</text>
+  <text x="986.0" y="169.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">JV · IFRS · SIAC</text>
+  <text x="986.0" y="186.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430"></text>
+  <text x="986.0" y="204.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Quyền phủ quyết reserved matters</text>
+  <text x="986.0" y="221.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Kiểm toán IFRS độc lập</text>
+  <text x="986.0" y="239.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.4" fill="#1B2430">Trọng tài quốc tế &amp; lối thoái vốn</text>
+  <rect x="30" y="408" width="1060" height="106" rx="6" fill="#F8FAFC" stroke="#334155" stroke-width="1.9"/>
+  <text x="560.0" y="431" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.0" font-weight="700" fill="#1B2430">Quy Tắc Dừng Cứng (Fail-Closed Investment Committee Gate)</text>
+  <text x="560.0" y="451.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Vượt đủ 5/5 cửa -&gt; Rót vốn theo giải ngân từng mốc (tranche-based) gắn KPI dòng tiền và pháp lý.</text>
+  <text x="560.0" y="468.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Trượt Cửa 1 (pháp lý đất), Cửa 2 (giao dịch bên liên quan che giấu) hoặc Cửa 4 (rủi ro tuân thủ dữ liệu nghiêm trọng) -&gt; DỪNG GIAO DỊCH.</text>
+  <text x="560.0" y="486.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Áp dụng đồng nhất cho PE/VC, MNC lập nhà máy và Kiều bào đồng đầu tư (lưu ý: sách là phương pháp luận thẩm định, không phải tư vấn đầu tư).</text>
+</svg>

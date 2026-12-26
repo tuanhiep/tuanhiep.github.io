@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="540" viewBox="0 0 1120 540">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2430"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A1C1F"/>
+    </marker>
+    <marker id="arr-jade" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D4F3C"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#12355B"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#92400E"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1120" height="540" fill="#FFFFFF"/>
+  <rect x="12" y="12" width="1096" height="516" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="32" y="45" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="18.5" font-weight="700" fill="#1B2430">Hình 4.1 — Ống Nước Truyền Dẫn Thanh Khoản Bốn Chặng Từ Cục Dự Trữ Liên Bang Mỹ Đến Việt Nam</text>
+  <text x="32" y="69" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.5" fill="#475569">Đường đi của thanh khoản USD từ nợ công Mỹ qua hành lang tỷ giá và công cụ điều hành của Ngân hàng Nhà nước</text>
+  <line x1="32" y1="84" x2="1088" y2="84" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="30" y="118" width="246" height="274" rx="6" fill="#EEF2FF" stroke="#312E81" stroke-width="1.9"/>
+  <text x="153.0" y="141" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#312E81">CHẶNG 1: NGUỒN USD TOÀN CẦU</text>
+  <text x="153.0" y="161.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Fed · US Treasury · Compute-Dollar</text>
+  <text x="153.0" y="178.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430"></text>
+  <text x="153.0" y="196.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Nợ công Mỹ &gt;36 nghìn tỷ USD</text>
+  <text x="153.0" y="213.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Lãi suất Fed &amp; Stealth QE / RRP</text>
+  <text x="153.0" y="231.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Eurodollar &gt;16 nghìn tỷ USD (BIS)</text>
+  <text x="153.0" y="248.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Năng lượng LNG + Silicon AI</text>
+  <line x1="276" y1="255" x2="296" y2="255" stroke="#312E81" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="298" y="118" width="246" height="274" rx="6" fill="#EFF6FF" stroke="#12355B" stroke-width="1.9"/>
+  <text x="421.0" y="141" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#12355B">CHẶNG 2: VAN TỶ GIÁ &amp; DỰ TRỮ</text>
+  <text x="421.0" y="161.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Hành Lang USD/VND (±5%)</text>
+  <text x="421.0" y="178.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430"></text>
+  <text x="421.0" y="196.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Chênh lệch lãi suất VND–USD</text>
+  <text x="421.0" y="213.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Chuẩn IMF ARA (0,10X + 0,10M2</text>
+  <text x="421.0" y="231.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">+ 0,30STD + 0,15OPL)</text>
+  <text x="421.0" y="248.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Cân đối xuất siêu 24 tỷ USD</text>
+  <line x1="544" y1="255" x2="564" y2="255" stroke="#12355B" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="566" y="118" width="246" height="274" rx="6" fill="#FFFBEB" stroke="#92400E" stroke-width="1.9"/>
+  <text x="689.0" y="141" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#92400E">CHẶNG 3: NHNN VIỆT NAM (SBV)</text>
+  <text x="689.0" y="161.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Bộ Ba Bất Khả Thi (Mundell)</text>
+  <text x="689.0" y="178.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430"></text>
+  <text x="689.0" y="196.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Phát hành T-bill hút thanh khoản</text>
+  <text x="689.0" y="213.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Điều tiết OMO &amp; lãi suất WACR</text>
+  <text x="689.0" y="231.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Cấp hạn mức tín dụng (Room)</text>
+  <text x="689.0" y="248.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Giữ CPI ổn định (3,31% năm 2025)</text>
+  <line x1="812" y1="255" x2="832" y2="255" stroke="#92400E" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="834" y="118" width="246" height="274" rx="6" fill="#FDF2F2" stroke="#7A1C1F" stroke-width="1.9"/>
+  <text x="957.0" y="141" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#7A1C1F">CHẶNG 4: KINH TẾ THỰC (12–24T)</text>
+  <text x="957.0" y="161.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Ngân Hàng TM &amp; Doanh Nghiệp</text>
+  <text x="957.0" y="178.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430"></text>
+  <text x="957.0" y="196.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Credit/GDP 142%–148% (~745,3 tỷ $)</text>
+  <text x="957.0" y="213.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Mỗi +100 bps = +7,45 tỷ $ lãi vay</text>
+  <text x="957.0" y="231.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Lãi vay thả nổi (+3,5%–4,5%)</text>
+  <text x="957.0" y="248.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Tác động trực tiếp BĐS &amp; trái phiếu</text>
+  <rect x="30" y="420" width="1060" height="56" rx="6" fill="#F8FAFC" stroke="#334155" stroke-width="1.9"/>
+  <text x="560.0" y="443" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#1B2430">Độ Trễ Truyền Dẫn 12–24 Tháng (Propagation Latency)</text>
+  <text x="560.0" y="463.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Trong thế giới Compute-Dollar, Việt Nam không thể vừa thả nổi hoàn toàn dòng vốn, vừa neo cứng tỷ giá và vừa giữ lãi suất độc lập với Fed — SBV chọn tỷ giá có quản lý + room tín dụng.</text>
+</svg>
