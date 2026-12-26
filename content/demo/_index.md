@@ -11,12 +11,11 @@ robotsNoIndex: false
 <style>
 .demo-toolbar {
 display: flex;
-flex-wrap: wrap;
-align-items: center;
-justify-content: space-between;
-gap: 0.75rem 1rem;
+flex-direction: column;
+align-items: stretch;
+gap: 0.7rem;
 margin: 0 0 1.25rem;
-padding: 0.85rem 1rem;
+padding: 0.9rem 1rem;
 border: 1px solid var(--border);
 border-radius: 14px;
 background: var(--entry);
@@ -55,8 +54,9 @@ color: #0f172a;
 }
 .demo-search-wrap {
 position: relative;
-flex: 1 1 240px;
-max-width: 340px;
+width: 100%;
+max-width: 100%;
+flex: 0 0 auto;
 }
 .demo-search {
 width: 100%;
