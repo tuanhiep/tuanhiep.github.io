@@ -23,6 +23,7 @@ Two independent imprints built with the same obsession for craft and clarity —
 <div class="about-actions" aria-label="Shelf Quick Links">
 <a href="https://www.amazon.com/author/tuanhieptran" class="book-cta-primary" rel="noopener noreferrer" target="_blank">📖 Amazon Author Central</a>
 <a href="/demo/">🎧 Free Interactive Previews</a>
+<a href="#books-en-contact">✉️ Direct Inquiry</a>
 </div>
 </section>
 
@@ -49,6 +50,7 @@ Deux maisons d’édition indépendantes animées par la même exigence — des 
 <div class="about-actions" aria-label="Liens rapides">
 <a href="https://www.amazon.com/author/tuanhieptran" class="book-cta-primary" rel="noopener noreferrer" target="_blank">📖 Page Auteur Amazon</a>
 <a href="/demo/">🎧 Extraits Interactifs Gratuits</a>
+<a href="#books-fr-contact">✉️ Contact Direct</a>
 </div>
 </section>
 
@@ -75,6 +77,7 @@ Hai thương hiệu xuất bản độc lập cùng chung chuẩn mực chỉn c
 <div class="about-actions" aria-label="Liên kết nhanh">
 <a href="https://www.amazon.com/author/tuanhieptran" class="book-cta-primary" rel="noopener noreferrer" target="_blank">📖 Trang Tác Giả Amazon</a>
 <a href="/demo/">🎧 Xem &amp; Nghe Thử Miễn Phí</a>
+<a href="#books-vi-contact">✉️ Liên Hệ Trực Tiếp</a>
 </div>
 </section>
 

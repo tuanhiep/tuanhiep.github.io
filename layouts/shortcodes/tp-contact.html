@@ -35,19 +35,19 @@
   {{- $note = "Adresse assemblée côté client au clic pour bloquer les robots collecteurs." -}}
 {{- end -}}
 
-<section class="about-section tp-contact-box" id="{{ $uid }}" data-tp-contact data-tp-subj="{{ $subject }}" data-tp-copied="{{ $copied }}" style="margin-top:1.75rem;padding:1.25rem 1.4rem;border:1px solid var(--border,#d8dee9);border-radius:12px;background:var(--entry,#faf8f4);border-left:4px solid #0d4f3c;">
-  <p class="about-kicker" style="margin:0 0 0.35rem 0;font-size:0.78rem;letter-spacing:0.06em;text-transform:uppercase;color:#0d4f3c;font-weight:700;">{{ $kicker }}</p>
+<section class="about-section tp-contact-box" id="{{ $uid }}" data-tp-contact data-tp-subj="{{ $subject }}" data-tp-copied="{{ $copied }}" style="margin-top:1.75rem;padding:1.25rem 1.4rem;border:1px solid var(--border,#d8dee9);border-radius:14px;background:var(--entry,#faf8f4);border-top:3px solid #0d9488;border-left:1px solid var(--border,#d8dee9);">
+  <p class="about-kicker" style="margin:0 0 0.35rem 0;font-size:0.78rem;letter-spacing:0.06em;text-transform:uppercase;color:#0f766e;font-weight:700;">{{ $kicker }}</p>
   <h2 style="margin:0 0 0.45rem 0;font-size:1.22rem;">{{ $title }}</h2>
   <p style="margin:0 0 0.55rem 0;color:var(--secondary,#475569);font-size:0.94rem;">{{ $desc }}</p>
   <p style="margin:0 0 0.85rem 0;font-size:0.84rem;color:var(--secondary,#64748b);"><strong>{{ $topics }}</strong></p>
-  <div style="display:flex;flex-wrap:wrap;gap:0.55rem;align-items:center;">
-    <button type="button" class="book-cta-primary" data-tp-reveal style="cursor:pointer;border:0;font:inherit;padding:0.52rem 0.95rem;border-radius:8px;font-weight:600;">{{ $reveal }}</button>
+  <div style="display:flex;flex-wrap:wrap;gap:0.6rem;align-items:center;">
+    <button type="button" data-tp-reveal style="cursor:pointer;border:0;font:inherit;min-height:44px;padding:0.55rem 1.15rem;border-radius:10px;font-weight:700;color:#ffffff;background:linear-gradient(135deg,#0d9488 0%,#0f766e 100%);box-shadow:0 4px 12px rgba(13,148,136,0.24);">{{ $reveal }}</button>
     <span data-tp-out hidden style="display:none;align-items:center;flex-wrap:wrap;gap:0.45rem;">
-      <code data-tp-addr style="padding:0.42rem 0.72rem;border-radius:6px;background:var(--code-bg,#fff);border:1px solid var(--border,#cbd5e1);font-size:0.9rem;"></code>
-      <button type="button" data-tp-copy style="cursor:pointer;padding:0.42rem 0.72rem;border-radius:6px;border:1px solid var(--border,#cbd5e1);background:var(--entry,#fff);color:var(--primary,#111827);font:inherit;font-size:0.84rem;font-weight:600;">{{ $copy }}</button>
-      <a data-tp-mailto href="#{{ $uid }}" style="padding:0.42rem 0.72rem;border-radius:6px;border:1px solid #0d4f3c;color:#0d4f3c;font-size:0.84rem;font-weight:600;text-decoration:none;">{{ $openMail }}</a>
+      <code data-tp-addr style="padding:0.46rem 0.78rem;border-radius:8px;background:var(--code-bg,#fff);border:1px solid var(--border,#cbd5e1);font-size:0.9rem;"></code>
+      <button type="button" data-tp-copy style="cursor:pointer;min-height:40px;padding:0.42rem 0.82rem;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--entry,#fff);color:var(--primary,#111827);font:inherit;font-size:0.84rem;font-weight:600;">{{ $copy }}</button>
+      <a data-tp-mailto href="#{{ $uid }}" style="min-height:40px;display:inline-flex;align-items:center;padding:0.42rem 0.82rem;border-radius:8px;border:1px solid #0d9488;color:#0f766e;font-size:0.84rem;font-weight:600;text-decoration:none;">{{ $openMail }}</a>
     </span>
-    <a href="https://www.linkedin.com/in/tuan-hiep-tran/" rel="noopener noreferrer" target="_blank" style="padding:0.48rem 0.88rem;border-radius:8px;border:1px solid var(--border,#cbd5e1);font-size:0.88rem;font-weight:600;text-decoration:none;">{{ $liLabel }}</a>
+    <a href="https://www.linkedin.com/in/tuan-hiep-tran/" rel="noopener noreferrer" target="_blank" style="min-height:44px;display:inline-flex;align-items:center;padding:0.52rem 1.05rem;border-radius:10px;border:1px solid var(--border,#cbd5e1);background:var(--theme,#fff);font-size:0.9rem;font-weight:600;text-decoration:none;">{{ $liLabel }}</a>
   </div>
   <p style="margin:0.65rem 0 0 0;font-size:0.78rem;color:var(--secondary,#64748b);">{{ $note }}</p>
 </section>

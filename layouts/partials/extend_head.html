@@ -717,6 +717,26 @@
     .books-waitlist-pair .va-newsletter {
         margin: 0 !important;
         height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 1rem;
+    }
+
+    .books-waitlist-pair .va-nl-form {
+        width: 100%;
+    }
+
+    .books-waitlist-pair .va-nl-row {
+        flex-direction: column;
+        gap: 0.55rem;
+    }
+
+    .books-waitlist-pair .va-nl-input,
+    .books-waitlist-pair .va-nl-submit {
+        width: 100%;
+        flex: 0 0 auto;
+        text-align: center;
     }
 
     @media (max-width: 860px) {
@@ -2001,11 +2021,11 @@
     }
 
     .va-newsletter-tp {
-        border-top: 3px solid var(--primary);
+        border-top: 3px solid #0d9488;
     }
 
     .va-newsletter-vw {
-        border-top: 3px solid #c6972c;
+        border-top: 3px solid #d97706;
     }
 
     .va-nl-kicker {
@@ -2079,31 +2099,39 @@
     .va-nl-submit {
         flex: 0 0 auto;
         min-height: 44px;
-        padding: 0.55rem 1.1rem;
+        padding: 0.6rem 1.2rem;
         border-radius: 10px;
-        border: 1px solid var(--primary);
-        background: var(--primary);
-        color: var(--theme);
+        border: 0;
+        background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
+        color: #ffffff;
         font-family: inherit;
-        font-size: 0.9rem;
-        font-weight: 600;
+        font-size: 0.92rem;
+        font-weight: 700;
+        letter-spacing: 0.01em;
         cursor: pointer;
-        transition: opacity 0.15s ease, transform 0.1s ease;
+        box-shadow: 0 4px 12px rgba(13, 148, 136, 0.24);
+        transition: transform 0.14s ease, box-shadow 0.15s ease, filter 0.15s ease;
     }
 
     .va-newsletter-vw .va-nl-submit {
-        background: #9f7314;
-        border-color: #9f7314;
+        background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+        box-shadow: 0 4px 12px rgba(217, 119, 6, 0.24);
         color: #ffffff;
     }
 
     .va-nl-submit:hover {
-        opacity: 0.9;
+        filter: brightness(1.06);
+        transform: translateY(-1px);
+        box-shadow: 0 6px 16px rgba(15, 23, 42, 0.16);
     }
 
     .va-nl-submit:focus-visible {
-        outline: 2px solid var(--primary);
+        outline: 2px solid #0d9488;
         outline-offset: 2px;
+    }
+
+    .va-newsletter-vw .va-nl-submit:focus-visible {
+        outline-color: #d97706;
     }
 
     .va-nl-note {
