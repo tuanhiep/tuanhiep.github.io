@@ -1,0 +1,142 @@
+{
+  "en": [
+    {
+      "title": "Vol. 1 · Folk Tales",
+      "alt": "The Complete Vietnamese Folk Tales and Witty Parables",
+      "cover": "https://tuanhiep.github.io/images/books/vietnamese-folk-tales-treasury.jpg",
+      "href": "https://tuanhiep.github.io/books/vietnamese-folk-tales/",
+      "badge": "⭐ #1 Best Seller",
+      "badgeClass": "is-live"
+    },
+    {
+      "title": "Vol. 2 · Sacred Myths",
+      "alt": "Vietnamese Myths and Sacred Legends",
+      "cover": "https://tuanhiep.github.io/images/books/vietnamese-myths-and-legends.jpg",
+      "href": "https://tuanhiep.github.io/books/vietnamese-myths/",
+      "badge": "⭐ #1 Best Seller",
+      "badgeClass": "is-live"
+    },
+    {
+      "title": "Learn VI · Reader",
+      "alt": "Learn Vietnamese Through Timeless Stories",
+      "cover": "https://tuanhiep.github.io/images/books/learn-vietnamese-stories.jpg",
+      "href": "https://tuanhiep.github.io/books/learn-vietnamese/",
+      "badge": "🟢 Live Now",
+      "badgeClass": "is-live"
+    },
+    {
+      "title": "Vol. 3 · Heroes & Epics",
+      "alt": "Vietnamese Heroes and Historical Epics",
+      "cover": "https://tuanhiep.github.io/images/books/vietnamese-heroes-epics.jpg",
+      "href": "https://tuanhiep.github.io/books/vietnamese-heroes/",
+      "badge": "🟢 Live Now",
+      "badgeClass": "is-live"
+    },
+    {
+      "title": "Omnibus · 96 Tales",
+      "alt": "Vietnamese Folklore and Mythology Treasury Omnibus",
+      "cover": "https://tuanhiep.github.io/images/books/vietnamese-folklore-omnibus.jpg",
+      "href": "https://tuanhiep.github.io/books/vietnamese-omnibus/",
+      "badge": "🟢 Live Now",
+      "badgeClass": "is-live"
+    },
+    {
+      "title": "Tết Stories & Traditions",
+      "alt": "Tết Stories and Traditions — Preview Live",
+      "cover": "https://tuanhiep.github.io/images/books/tet-stories-traditions.jpg",
+      "href": "https://tuanhiep.github.io/books/tet-stories/",
+      "badge": "🏮 Live Demo · 18 Tales",
+      "badgeClass": "is-tet"
+    },
+    {
+      "title": "Bedtime Stories",
+      "alt": "Vietnamese Bedtime Stories for Bilingual Families — Ready to Publish",
+      "cover": "https://tuanhiep.github.io/images/books/vietnamese-bedtime-stories.jpg",
+      "href": "https://tuanhiep.github.io/books/bedtime-stories/",
+      "badge": "🌙 Live Demo · 21 Tales",
+      "badgeClass": "is-tet"
+    },
+    {
+      "title": "Multicultural Families",
+      "alt": "Vietnamese for Multicultural Families — Live Audio Preview",
+      "cover": "https://tuanhiep.github.io/images/books/vietnamese-multicultural-families.jpg",
+      "href": "https://tuanhiep.github.io/books/multicultural-families/",
+      "badge": "🏡 Live Demo · 20 Scenes",
+      "badgeClass": "is-tet"
+    },
+    {
+      "title": "Kitchen Stories",
+      "alt": "Vietnamese Kitchen Stories — Live Demo & Visual Guides",
+      "cover": "https://tuanhiep.github.io/images/books/vietnamese-kitchen-stories.jpg",
+      "href": "https://tuanhiep.github.io/books/vietnamese-kitchen-stories/",
+      "badge": "🍜 Live Demo · 25 Dishes",
+      "badgeClass": "is-tet"
+    }
+  ],
+  "fr": [
+    {
+      "title": "Vol. 1 · Contes FR+VI",
+      "alt": "Trésor des Contes Populaires du Vietnam",
+      "cover": "https://tuanhiep.github.io/images/books/vietnamese-folk-tales-treasury-fr.jpg",
+      "href": "https://tuanhiep.github.io/fr/books/vietnamese-folk-tales/",
+      "badge": "🟢 En ligne",
+      "badgeClass": "is-live"
+    },
+    {
+      "title": "Vol. 2 · Mythes FR+VI",
+      "alt": "Mythes et Légendes Sacrées du Vietnam",
+      "cover": "https://tuanhiep.github.io/images/books/vietnamese-myths-and-legends-fr.jpg",
+      "href": "https://tuanhiep.github.io/fr/books/vietnamese-myths/",
+      "badge": "🟢 En ligne",
+      "badgeClass": "is-live"
+    },
+    {
+      "title": "Tome 3 · Méthode FR+VI",
+      "alt": "Apprendre le Vietnamien par les Contes",
+      "cover": "https://tuanhiep.github.io/images/books/learn-vietnamese-stories-fr.jpg",
+      "href": "https://tuanhiep.github.io/fr/books/learn-vietnamese/",
+      "badge": "🟢 En ligne",
+      "badgeClass": "is-live"
+    },
+    {
+      "title": "Vol. 3 · Héros FR+VI",
+      "alt": "Héros et Épopées Historiques du Vietnam — Démo Live",
+      "cover": "https://tuanhiep.github.io/images/books/vietnamese-heroes-epics-fr.jpg",
+      "href": "https://tuanhiep.github.io/fr/books/vietnamese-heroes/",
+      "badge": "🛡️ Démo Live · 30 Épopées",
+      "badgeClass": "is-tet"
+    },
+    {
+      "title": "Intégrale · 96 Récits",
+      "alt": "Trésor des Contes et Mythes du Vietnam Intégrale — Démo Live",
+      "cover": "https://tuanhiep.github.io/images/books/vietnamese-folklore-omnibus-fr.jpg",
+      "href": "https://tuanhiep.github.io/fr/books/vietnamese-omnibus/",
+      "badge": "💎 Démo Live · 96 Récits",
+      "badgeClass": "is-tet"
+    },
+    {
+      "title": "Contes & Traditions du Tết",
+      "alt": "Contes et Traditions du Tết — Démo Live",
+      "cover": "https://tuanhiep.github.io/images/books/tet-stories-traditions-fr.jpg",
+      "href": "https://tuanhiep.github.io/fr/books/tet-stories/",
+      "badge": "🏮 Démo Live · 18 Récits",
+      "badgeClass": "is-tet"
+    },
+    {
+      "title": "Contes du Soir",
+      "alt": "Contes du Soir du Vietnam — Démo Live",
+      "cover": "https://tuanhiep.github.io/images/books/vietnamese-bedtime-stories-fr.jpg",
+      "href": "https://tuanhiep.github.io/fr/books/bedtime-stories/",
+      "badge": "🌙 Démo Live · 21 Récits",
+      "badgeClass": "is-tet"
+    },
+    {
+      "title": "Familles Multiculturelles",
+      "alt": "Vietnamien pour Familles Multiculturelles — Démo Live",
+      "cover": "https://tuanhiep.github.io/images/books/vietnamese-multicultural-families-fr.jpg",
+      "href": "https://tuanhiep.github.io/fr/books/multicultural-families/",
+      "badge": "🏡 Démo Live · 20 Scènes",
+      "badgeClass": "is-tet"
+    }
+  ]
+}

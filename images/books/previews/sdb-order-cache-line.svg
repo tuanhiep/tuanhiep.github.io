@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2430"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A1C1F"/>
+    </marker>
+    <marker id="arr-jade" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F5132"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1120" height="520" fill="#FFFFFF"/>
+  <rect x="12" y="12" width="1096" height="496" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="32" y="46" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1B2430">Figure 1.2 — 64-Byte Cache-Line Layout of Pre-Allocated Order Struct</text>
+  <text x="32" y="70" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#475569">Compiled &amp; verified via clang++ -std=c++20 (alignas(64) · static_assert == 64 · zero hidden compiler padding)</text>
+  <line x1="32" y1="84" x2="1088" y2="84" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="36" y="114" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1B2430">Single L1 Cache Line (64 Bytes · alignas(64) · static_assert(sizeof(Order) == 64))</text>
+  <rect x="36.0" y="130" width="131.0" height="130" fill="#EFF6FF" stroke="#12355B" stroke-width="2"/>
+  <text x="101.5" y="162" text-anchor="middle" font-family="Courier New, monospace" font-size="13" font-weight="700" fill="#12355B">order_id</text>
+  <text x="101.5" y="188" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B2430">uint64_t · 8 B</text>
+  <text x="101.5" y="238" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#475569">bytes 0..7</text>
+  <rect x="167.0" y="130" width="131.0" height="130" fill="#EFF6FF" stroke="#12355B" stroke-width="2"/>
+  <text x="232.5" y="162" text-anchor="middle" font-family="Courier New, monospace" font-size="13" font-weight="700" fill="#12355B">timestamp_ns</text>
+  <text x="232.5" y="188" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B2430">uint64_t · 8 B</text>
+  <text x="232.5" y="238" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#475569">bytes 8..15</text>
+  <rect x="298.0" y="130" width="131.0" height="130" fill="#ECFDF5" stroke="#0F5132" stroke-width="2"/>
+  <text x="363.5" y="162" text-anchor="middle" font-family="Courier New, monospace" font-size="13" font-weight="700" fill="#0F5132">price_ticks</text>
+  <text x="363.5" y="188" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B2430">int64_t · 8 B</text>
+  <text x="363.5" y="238" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#475569">bytes 16..23</text>
+  <rect x="429.0" y="130" width="131.0" height="130" fill="#ECFDF5" stroke="#0F5132" stroke-width="2"/>
+  <text x="494.5" y="162" text-anchor="middle" font-family="Courier New, monospace" font-size="13" font-weight="700" fill="#0F5132">quantity</text>
+  <text x="494.5" y="188" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B2430">uint64_t · 8 B</text>
+  <text x="494.5" y="238" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#475569">bytes 24..31</text>
+  <rect x="560.0" y="130" width="131.0" height="130" fill="#EEF2FF" stroke="#312E81" stroke-width="2"/>
+  <text x="625.5" y="162" text-anchor="middle" font-family="Courier New, monospace" font-size="13" font-weight="700" fill="#312E81">prev*</text>
+  <text x="625.5" y="188" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B2430">Order* · 8 B</text>
+  <text x="625.5" y="238" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#475569">bytes 32..39</text>
+  <rect x="691.0" y="130" width="131.0" height="130" fill="#EEF2FF" stroke="#312E81" stroke-width="2"/>
+  <text x="756.5" y="162" text-anchor="middle" font-family="Courier New, monospace" font-size="13" font-weight="700" fill="#312E81">next*</text>
+  <text x="756.5" y="188" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B2430">Order* · 8 B</text>
+  <text x="756.5" y="238" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#475569">bytes 40..47</text>
+  <rect x="822.0" y="130" width="131.0" height="130" fill="#FDF2F2" stroke="#7A1C1F" stroke-width="2"/>
+  <text x="887.5" y="162" text-anchor="middle" font-family="Courier New, monospace" font-size="13" font-weight="700" fill="#7A1C1F">parent_level*</text>
+  <text x="887.5" y="188" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B2430">LimitLevel* · 8 B</text>
+  <text x="887.5" y="238" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#475569">bytes 48..55</text>
+  <rect x="953.0" y="130" width="131.0" height="130" fill="#FFFBEB" stroke="#92400E" stroke-width="2"/>
+  <text x="1018.5" y="162" text-anchor="middle" font-family="Courier New, monospace" font-size="13" font-weight="700" fill="#92400E">side+flags+pad</text>
+  <text x="1018.5" y="188" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" fill="#1B2430">1+1+6 B</text>
+  <text x="1018.5" y="238" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#475569">bytes 56..63</text>
+  <rect x="36" y="305" width="325" height="165" rx="6" fill="#ECFDF5" stroke="#0F5132" stroke-width="2"/>
+  <text x="198.5" y="329" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F5132">Fixed-Point Signed Ticks (Bytes 16..23)</text>
+  <text x="198.5" y="349" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">int64_t avoids IEEE-754 float drift</text>
+  <text x="198.5" y="367" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">and uint32_t overflow on sub-penny</text>
+  <text x="198.5" y="385" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">or high-notional instruments.</text>
+  <text x="198.5" y="403" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">Supports negative commodity spreads.</text>
+  <text x="198.5" y="421" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">Zero hash-key mismatch on cancel.</text>
+  <rect x="398" y="305" width="325" height="165" rx="6" fill="#FDF2F2" stroke="#7A1C1F" stroke-width="2"/>
+  <text x="560.5" y="329" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#7A1C1F">O(1) Empty-Level Removal (Bytes 48..55)</text>
+  <text x="560.5" y="349" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">parent_level* points straight from Order</text>
+  <text x="560.5" y="367" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">to its LimitLevel tree/array entry.</text>
+  <text x="560.5" y="385" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">When volume hits 0 during 90% cancel</text>
+  <text x="560.5" y="403" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">churn, unlinks the price level in O(1)</text>
+  <text x="560.5" y="421" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">without re-searching the price ladder.</text>
+  <rect x="760" y="305" width="324" height="165" rx="6" fill="#EFF6FF" stroke="#12355B" stroke-width="2"/>
+  <text x="922.0" y="329" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#12355B">Zero False Sharing &amp; Slab Residency</text>
+  <text x="922.0" y="349" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">1,000,000 resting orders = 64.0 MB</text>
+  <text x="922.0" y="367" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">(61.04 MiB) contiguous slab arena.</text>
+  <text x="922.0" y="385" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">Zero malloc() locks or page faults.</text>
+  <text x="922.0" y="403" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">6-byte tail padding seals byte 63 so</text>
+  <text x="922.0" y="421" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#1B2430">no struct ever straddles 2 cache lines.</text>
+  <line x1="363.5" y1="260" x2="198" y2="303" stroke="#0F5132" stroke-width="2" marker-end="url(#arr-jade)"/>
+  <line x1="887.5" y1="260" x2="560" y2="303" stroke="#7A1C1F" stroke-width="2" marker-end="url(#arr-red)"/>
+  <line x1="1018.5" y1="260" x2="922" y2="303" stroke="#12355B" stroke-width="2" marker-end="url(#arr)"/>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2430"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A1C1F"/>
+    </marker>
+    <marker id="arr-jade" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F5132"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#12355B"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#92400E"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1120" height="560" fill="#FFFFFF"/>
+  <rect x="12" y="12" width="1096" height="536" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="32" y="46" font-family="Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#1B2430">Figure 10.2 — Netflix Gradient2 Adaptive Concurrency, CoDel LIFO, and Retry-Storm Defense</text>
+  <text x="32" y="70" font-family="Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">Preventing queueing knee collapse and metastable retry amplification across distributed service meshes</text>
+  <line x1="32" y1="84" x2="1088" y2="84" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="30" y="102" width="536" height="376" rx="8" fill="#EFF6FF" stroke="#12355B" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="44" y="124" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#12355B">ADAPTIVE CONCURRENCY: Netflix Gradient2 + CoDel LIFO</text>
+  <rect x="52" y="138" width="492" height="198" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <line x1="94" y1="308" x2="520" y2="308" stroke="#1B2430" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="94" y1="308" x2="94" y2="152" stroke="#1B2430" stroke-width="1.8" marker-end="url(#arr)"/>
+  <text x="307" y="329" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#1B2430">In-Flight Concurrency (L)</text>
+  <text x="68" y="234" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#1B2430" transform="rotate(-90 68 234)">Latency (RTT)</text>
+  <path d="M 100 280 L 295 278 Q 345 276 375 236 T 480 160" fill="none" stroke="#7A1C1F" stroke-width="3"/>
+  <line x1="100" y1="280" x2="505" y2="280" stroke="#0F5132" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="328" y1="158" x2="328" y2="308" stroke="#12355B" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <circle cx="328" cy="270" r="5.5" fill="#12355B"/>
+  <text x="200" y="268" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F5132">RTT_long (no-load baseline)</text>
+  <text x="466" y="242" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#7A1C1F">Queue buildup</text>
+  <text x="466" y="257" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.6" fill="#7A1C1F">(RTT_short spikes)</text>
+  <text x="328" y="152" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#12355B">Optimal Limit Knee</text>
+  <rect x="52" y="348" width="492" height="114" rx="6" fill="#FFFFFF" stroke="#12355B" stroke-width="2"/>
+  <text x="298.0" y="371" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#12355B">Gradient2 Formula &amp; CoDel Queue Hygiene</text>
+  <text x="298.0" y="391.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">gradient = clamp(RTT_long / RTT_short, 0.5, 1.0)  [EWMA smoothing]</text>
+  <text x="298.0" y="408.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">new_limit = current_limit * gradient + queue_allowance</text>
+  <text x="298.0" y="426.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">CoDel + LIFO: drop queued requests whose sojourn &gt; target (5–20 ms)</text>
+  <text x="298.0" y="443.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">so fresh callers succeed instead of serving already-timed-out ghosts.</text>
+  <rect x="590" y="102" width="500" height="376" rx="8" fill="#FDF2F2" stroke="#7A1C1F" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="604" y="124" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#7A1C1F">METASTABLE RETRY LOOP vs. HARD RETRY BUDGETS</text>
+  <rect x="610" y="140" width="460" height="148" rx="6" fill="#FFFFFF" stroke="#7A1C1F" stroke-width="2"/>
+  <text x="840.0" y="163" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#7A1C1F">Positive-Feedback Retry Collapse (AWS DynamoDB 2015)</text>
+  <text x="840.0" y="183.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.3" fill="#1B2430">1. Transient slowdown pushes p99 past client timeout (100 ms)</text>
+  <text x="840.0" y="200.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.3" fill="#1B2430">2. Unbounded SDKs retry 3x immediately -&gt; effective load = 4x!</text>
+  <text x="840.0" y="218.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.3" fill="#1B2430">3. Even AFTER root cause clears, 4x retry storm keeps</text>
+  <text x="840.0" y="235.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.3" fill="#1B2430">   servers pinned in brownout (metastable state) until manual</text>
+  <text x="840.0" y="253.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.3" fill="#1B2430">   load-shedding cuts ingress below recovery threshold.</text>
+  <rect x="610" y="310" width="460" height="152" rx="6" fill="#ECFDF5" stroke="#0F5132" stroke-width="2"/>
+  <text x="840.0" y="333" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F5132">Three L7 Circuit-Breaking Defenses</text>
+  <text x="840.0" y="353.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.3" fill="#1B2430">1. Client Retry Budget: cap retries at &lt;= 10% of active traffic</text>
+  <text x="840.0" y="370.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.3" fill="#1B2430">   (never blind 3x per request during brownout)</text>
+  <text x="840.0" y="388.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.3" fill="#1B2430">2. Propagated Deadlines: pass remaining_budget_ms across hops;</text>
+  <text x="840.0" y="405.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.3" fill="#1B2430">   abort instantly when remaining_budget_ms &lt;= 0</text>
+  <text x="840.0" y="423.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.3" fill="#1B2430">3. Hard Zero-Quota Floor: reject control-plane pushes setting 0</text>
+  <line x1="840" y1="288" x2="840" y2="308" stroke="#0F5132" stroke-width="2" marker-end="url(#arr-jade)"/>
+  <text x="888.0" y="302.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0F5132" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">Break cycle</text>
+  <rect x="30" y="492" width="1060" height="48" rx="6" fill="#F8FAFC" stroke="#334155" stroke-width="2"/>
+  <text x="560.0" y="515" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#1B2430">Multi-Region Quota Math: 10M keys x 64 B = 640 MB state; 100-token local batch leases cut 500k global req/s -&gt; 5,000 cross-region sync RPCs/sec (100x reduction).</text>
+</svg>

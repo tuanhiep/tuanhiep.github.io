@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="540" viewBox="0 0 1120 540">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2430"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A1C1F"/>
+    </marker>
+    <marker id="arr-jade" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D4F3C"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#12355B"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#92400E"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1120" height="540" fill="#FFFFFF"/>
+  <rect x="12" y="12" width="1096" height="516" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="32" y="45" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="18.5" font-weight="700" fill="#1B2430">Figure 6.1 — Vietnam's Three-Pillar Digital Formalization Stack (Project 06 · Decree 70 · Decision 2345)</text>
+  <text x="32" y="69" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.5" fill="#475569">How citizen identity, real-time tax telemetry, and biometric payment rails merge into a unified data operating system</text>
+  <line x1="32" y1="84" x2="1088" y2="84" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="30" y="102" width="336" height="356" rx="8" fill="#EFF6FF" stroke="#12355B" stroke-width="1.7" stroke-dasharray="6,4"/>
+  <text x="44" y="124" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.2" font-weight="700" fill="#12355B">PILLAR 1: NATIONAL ID &amp; CORE DATA</text>
+  <rect x="48" y="140" width="300" height="136" rx="6" fill="#FFFFFF" stroke="#12355B" stroke-width="1.9"/>
+  <text x="198.0" y="163" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#12355B">Project 06 &amp; VNeID (Primary Key)</text>
+  <text x="198.0" y="183.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Dec. 06/QD-TTg &amp; ID Law 26/2023</text>
+  <text x="198.0" y="200.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Single citizen primary key (Chip ID)</text>
+  <text x="198.0" y="218.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Breaks ministerial data silos nationwide</text>
+  <text x="198.0" y="235.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Links tax, land, social insurance &amp; health</text>
+  <rect x="48" y="294" width="300" height="146" rx="6" fill="#FFFFFF" stroke="#312E81" stroke-width="1.9"/>
+  <text x="198.0" y="317" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#312E81">National Data Center &amp; Data Laws</text>
+  <text x="198.0" y="337.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Data Law 60/2024 (effective Jul 2025)</text>
+  <text x="198.0" y="354.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">PDPL 91/2025 (effective Jan 2026)</text>
+  <text x="198.0" y="372.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Classifies core &amp; important data tiers</text>
+  <text x="198.0" y="389.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Penalties up to 5% of revenue for breaches</text>
+  <rect x="392" y="102" width="336" height="356" rx="8" fill="#FFFBEB" stroke="#92400E" stroke-width="1.7" stroke-dasharray="6,4"/>
+  <text x="406" y="124" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.2" font-weight="700" fill="#92400E">PILLAR 2: REAL-TIME E-INVOICING</text>
+  <rect x="410" y="140" width="300" height="136" rx="6" fill="#FFFFFF" stroke="#92400E" stroke-width="1.9"/>
+  <text x="560.0" y="163" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#92400E">Decree 123/2020 &amp; 70/2025 (Jun 2025)</text>
+  <text x="560.0" y="183.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Direct POS cash-register link to Tax Authority</text>
+  <text x="560.0" y="200.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Every retail/F&amp;B ticket logged in real time</text>
+  <text x="560.0" y="218.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Phases out manual lump-sum tax gaps</text>
+  <text x="560.0" y="235.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Covers e-commerce &amp; digital platforms alike</text>
+  <rect x="410" y="294" width="300" height="146" rx="6" fill="#FDF2F2" stroke="#7A1C1F" stroke-width="1.9"/>
+  <text x="560.0" y="317" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#7A1C1F">End of Cash-Arbitrage Margins</text>
+  <text x="560.0" y="337.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Models reliant on uninvoiced cash compress</text>
+  <text x="560.0" y="354.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Forces real unit-cost &amp; gross-margin rigor</text>
+  <text x="560.0" y="372.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Expands sustainable fiscal revenue base</text>
+  <text x="560.0" y="389.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Tailwind for B2B tax/accounting SaaS</text>
+  <rect x="754" y="102" width="336" height="356" rx="8" fill="#ECFDF5" stroke="#0D4F3C" stroke-width="1.7" stroke-dasharray="6,4"/>
+  <text x="768" y="124" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.2" font-weight="700" fill="#0D4F3C">PILLAR 3: BIOMETRIC PAYMENT RAILS</text>
+  <rect x="772" y="140" width="300" height="136" rx="6" fill="#FFFFFF" stroke="#0D4F3C" stroke-width="1.9"/>
+  <text x="922.0" y="163" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#0D4F3C">VietQR / NAPAS 247 + Decision 2345</text>
+  <text x="922.0" y="183.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Instant QR payments down to wet markets</text>
+  <text x="922.0" y="200.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Dec. 2345 (Jul 2024) &amp; Cir. 50 (Jan 2025)</text>
+  <text x="922.0" y="218.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Binds &gt;VND 10M/tx, &gt;VND 20M/day, and</text>
+  <text x="922.0" y="235.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">&gt;VND 100M/day cumulative pay to Chip ID</text>
+  <rect x="772" y="294" width="300" height="146" rx="6" fill="#FFFFFF" stroke="#12355B" stroke-width="1.9"/>
+  <text x="922.0" y="317" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#12355B">Unlocking Cash-Flow Credit (Dec. 94)</text>
+  <text x="922.0" y="337.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Eliminates mule accounts hiding revenue</text>
+  <text x="922.0" y="354.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Verified cash flows replace land collateral</text>
+  <text x="922.0" y="372.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Fintech Sandbox Decree 94/2025 (Jul 2025)</text>
+  <text x="922.0" y="389.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">enables credit scoring &amp; Open Banking</text>
+  <line x1="366" y1="210" x2="392" y2="210" stroke="#12355B" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="728" y1="210" x2="754" y2="210" stroke="#92400E" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <rect x="30" y="474" width="1060" height="56" rx="6" fill="#F8FAFC" stroke="#334155" stroke-width="1.9"/>
+  <text x="560.0" y="497" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#1B2430">Global Benchmark: Vietnam Stack (VNeID + VietQR + E-Invoice) ~ India Stack (Aadhaar + UPI + GSTN) &amp; Estonia X-Road</text>
+  <text x="560.0" y="517.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">This is not a cyclical downturn but a sovereign-scale database schema migration — laying the transparent foundation for Economy 2.0.</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="550" viewBox="0 0 1120 550">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2430"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A1C1F"/>
+    </marker>
+    <marker id="arr-jade" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D4F3C"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#12355B"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#92400E"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1120" height="550" fill="#FFFFFF"/>
+  <rect x="12" y="12" width="1096" height="526" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="32" y="45" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="18.5" font-weight="700" fill="#1B2430">Hình 5.1 — Chu Kỳ Hai Mươi Năm Tín Dụng, Lãi Suất và Bất Động Sản Việt Nam (2006–2026)</text>
+  <text x="32" y="69" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.5" fill="#475569">Sự đồng pha có độ trễ 12–36 tháng giữa thanh khoản Fed/ECB và chu kỳ tín dụng – địa ốc nội địa</text>
+  <line x1="32" y1="84" x2="1088" y2="84" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="30" y="102" width="1060" height="260" rx="8" fill="#EFF6FF" stroke="#12355B" stroke-width="1.7" stroke-dasharray="6,4"/>
+  <text x="44" y="124" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="12.2" font-weight="700" fill="#12355B">CHU KỲ HAI MƯƠI NĂM TÍN DỤNG – BĐS VIỆT NAM (2006–2026) · CUNG TIỀN M2 TĂNG ~19 LẦN</text>
+  <rect x="52" y="138" width="1016" height="206" rx="4" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <line x1="76" y1="312" x2="1044" y2="312" stroke="#1B2430" stroke-width="1.8" marker-end="url(#arr)"/>
+  <path d="M 88 278 C 145 170, 200 170, 250 282 C 300 305, 360 296, 430 278 C 510 245, 595 190, 665 186 C 725 182, 765 154, 808 158 C 855 162, 875 280, 915 278 C 960 274, 995 224, 1034 210" fill="none" stroke="#7A1C1F" stroke-width="3.2"/>
+  <line x1="255" y1="146" x2="255" y2="312" stroke="#CBD5E1" stroke-dasharray="4,3"/>
+  <line x1="450" y1="146" x2="450" y2="312" stroke="#CBD5E1" stroke-dasharray="4,3"/>
+  <line x1="700" y1="146" x2="700" y2="312" stroke="#CBD5E1" stroke-dasharray="4,3"/>
+  <line x1="920" y1="146" x2="920" y2="312" stroke="#CBD5E1" stroke-dasharray="4,3"/>
+  <text x="165" y="164" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#7A1C1F">Pha 1 (2006–10)</text>
+  <text x="165" y="179" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#1B2430">WTO + Kích cầu 37,7%</text>
+  <text x="352" y="250" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#12355B">Pha 2 (2011–13)</text>
+  <text x="352" y="265" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#1B2430">NQ 11 · Đóng băng · VAMC</text>
+  <text x="575" y="174" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#0D4F3C">Pha 3 (2014–19)</text>
+  <text x="575" y="189" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#1B2430">ECB -0,4% · Độ trễ 12–36T</text>
+  <text x="802" y="150" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#7A1C1F">Pha 4 (2020–24)</text>
+  <text x="772" y="216" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.2" font-weight="600" fill="#7A1C1F">Fed 5,5% · NĐ 65/08 · SCB</text>
+  <text x="982" y="178" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11" font-weight="700" fill="#0D4F3C">Pha 5 (2024–26)</text>
+  <text x="982" y="193" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="10.2" fill="#1B2430">Luật 31 &amp; 32 · Phân hóa</text>
+  <text x="88" y="330" text-anchor="middle" font-family="Menlo, Courier New, monospace" font-size="10.5" fill="#475569">2006</text>
+  <text x="255" y="330" text-anchor="middle" font-family="Menlo, Courier New, monospace" font-size="10.5" fill="#475569">2010</text>
+  <text x="450" y="330" text-anchor="middle" font-family="Menlo, Courier New, monospace" font-size="10.5" fill="#475569">2014</text>
+  <text x="700" y="330" text-anchor="middle" font-family="Menlo, Courier New, monospace" font-size="10.5" fill="#475569">2020</text>
+  <text x="920" y="330" text-anchor="middle" font-family="Menlo, Courier New, monospace" font-size="10.5" fill="#475569">2024</text>
+  <text x="1034" y="330" text-anchor="middle" font-family="Menlo, Courier New, monospace" font-size="10.5" fill="#475569">2026</text>
+  <rect x="30" y="380" width="514" height="92" rx="6" fill="#FFFBEB" stroke="#92400E" stroke-width="1.9"/>
+  <text x="287.0" y="403" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#92400E">Động Lực Đồng Pha Toàn Cầu (Fed / ECB)</text>
+  <text x="287.0" y="423.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">2009 &amp; 2020–2021: Lãi suất toàn cầu gần 0% -&gt; bơm mạnh thanh khoản vào tài sản.</text>
+  <text x="287.0" y="440.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">2011 &amp; 2022–2023: Lạm phát/Fed tăng lãi -&gt; đảo chiều đột ngột thanh khoản trái phiếu &amp; BĐS.</text>
+  <rect x="576" y="380" width="514" height="92" rx="6" fill="#ECFDF5" stroke="#0D4F3C" stroke-width="1.9"/>
+  <text x="833.0" y="403" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="13.0" font-weight="700" fill="#0D4F3C">Phân Hóa Chu Kỳ Mới 2024–2026</text>
+  <text x="833.0" y="423.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">Nhà ở thực pháp lý sạch lõi Hà Nội / TP.HCM phục hồi mạnh nhờ khan cung thực.</text>
+  <text x="833.0" y="440.5" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.4" fill="#1B2430">BĐS nghỉ dưỡng và đất tỉnh đầu cơ tiếp tục sàng lọc dưới khung Luật 31 &amp; 32/2024.</text>
+  <rect x="30" y="484" width="1060" height="56" rx="6" fill="#F8FAFC" stroke="#334155" stroke-width="1.9"/>
+  <text x="560.0" y="507" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.8" font-weight="700" fill="#1B2430">Bất Biến Chu Kỳ Tài Sản: Thanh Khoản Tắt Trước Khi Giá Đất Giảm</text>
+  <text x="560.0" y="527.0" text-anchor="middle" font-family="Helvetica Neue, Arial, DejaVu Sans, sans-serif" font-size="11.0" fill="#1B2430">Trong mọi đợt đảo chiều, các chủ thể có độ lệch kỳ hạn ngắn–dài lớn mất khả năng thanh toán ngay cả khi giá trị sổ sách tài sản vẫn vượt dư nợ.</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B2430"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7A1C1F"/>
+    </marker>
+    <marker id="arr-jade" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F5132"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#12355B"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#92400E"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1120" height="560" fill="#FFFFFF"/>
+  <rect x="12" y="12" width="1096" height="536" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="32" y="46" font-family="Helvetica, Arial, sans-serif" font-size="19.5" font-weight="700" fill="#1B2430">Figure 11.2 — Billion-Scale Vector Memory Wall and DiskANN Two-Stage Hybrid Reranking</text>
+  <text x="32" y="70" font-family="Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">Compressing 5.588 TiB raw FP32 vectors into 59.6 GiB PQ64 RAM without sacrificing exact recall or ACL safety</text>
+  <line x1="32" y1="84" x2="1088" y2="84" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="30" y="102" width="1060" height="230" rx="8" fill="#FDF2F2" stroke="#7A1C1F" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="44" y="124" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#7A1C1F">BILLION-SCALE MEMORY WALL (1,000,000,000 Vectors x 1,536 Dimensions)</text>
+  <text x="50" y="160" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B2430">Raw FP32 + HNSW Graph</text>
+  <rect x="274" y="142" width="555" height="28" rx="4" fill="#FEE2E2" stroke="#7A1C1F" stroke-width="1.8"/>
+  <text x="839" y="160" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#7A1C1F">Prohibitive (~$120k+/mo RAM)</text>
+  <text x="282" y="183" font-family="Courier New, monospace" font-size="10.5" fill="#475569">5.588 TiB raw (5,722 GiB) + ~6.14 TiB graph ≈ 11.7 TiB RAM</text>
+  <text x="50" y="208" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B2430">SQ8 Scalar Quantization (4x)</text>
+  <rect x="274" y="190" width="260" height="28" rx="4" fill="#FEF3C7" stroke="#92400E" stroke-width="1.8"/>
+  <text x="544" y="208" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#92400E">4x cut, still multi-TiB</text>
+  <text x="282" y="231" font-family="Courier New, monospace" font-size="10.5" fill="#475569">1.397 TiB quantized + graph (97–99% recall)</text>
+  <text x="50" y="256" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B2430">PQ64 Product Quantization (96x)</text>
+  <rect x="274" y="238" width="112" height="28" rx="4" fill="#DBEAFE" stroke="#12355B" stroke-width="1.8"/>
+  <text x="396" y="256" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#12355B">Fast coarse ANN (~80–88% recall)</text>
+  <text x="282" y="279" font-family="Courier New, monospace" font-size="10.5" fill="#475569">59.6 GiB RAM (64 B/vec) — fits in 1–2 nodes!</text>
+  <text x="50" y="304" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1B2430">DiskANN Vamana + NVMe Rerank</text>
+  <rect x="274" y="286" width="90" height="28" rx="4" fill="#D1FAE5" stroke="#0F5132" stroke-width="1.8"/>
+  <text x="374" y="304" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0F5132">L7 Sweet Spot: 95%+ recall, -85% RAM</text>
+  <text x="282" y="327" font-family="Courier New, monospace" font-size="10.5" fill="#475569">64 B PQ in RAM + FP32/FP16 on NVMe SSD (1–2 disk reads)</text>
+  <rect x="30" y="348" width="1060" height="192" rx="8" fill="#ECFDF5" stroke="#0F5132" stroke-width="1.8" stroke-dasharray="6,4"/>
+  <text x="44" y="370" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F5132">TWO-STAGE HYBRID RETRIEVAL: DiskANN PQ64 + BM25 + Reciprocal Rank Fusion (RRF)</text>
+  <rect x="50" y="386" width="170" height="134" rx="6" fill="#FFFFFF" stroke="#12355B" stroke-width="2"/>
+  <text x="135.0" y="409" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#12355B">Incoming Query</text>
+  <text x="135.0" y="429.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">Normalize unit-L2</text>
+  <text x="135.0" y="446.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">embedding + raw</text>
+  <text x="135.0" y="464.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">lexical tokens +</text>
+  <text x="135.0" y="481.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">tenant_id ACL</text>
+  <text x="135.0" y="499.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">(Filtered-HNSW)</text>
+  <rect x="262" y="386" width="224" height="60" rx="6" fill="#FFFFFF" stroke="#312E81" stroke-width="2"/>
+  <text x="374.0" y="409" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#312E81">Stage 1A: Dense ANN (RAM)</text>
+  <text x="374.0" y="429.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1B2430">PQ64 / Vamana -&gt; top-200 IDs</text>
+  <rect x="262" y="460" width="224" height="60" rx="6" fill="#FFFFFF" stroke="#92400E" stroke-width="2"/>
+  <text x="374.0" y="483" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#92400E">Stage 1B: Lexical BM25</text>
+  <text x="374.0" y="503.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1B2430">Exact SKUs/IDs -&gt; top-200 IDs</text>
+  <rect x="534" y="386" width="238" height="134" rx="6" fill="#FFFFFF" stroke="#0F5132" stroke-width="2"/>
+  <text x="653.0" y="409" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0F5132">Stage 2: NVMe Full Rerank</text>
+  <text x="653.0" y="429.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">Fetch exact FP16/FP32 vectors</text>
+  <text x="653.0" y="446.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">from co-located NVMe SSD</text>
+  <text x="653.0" y="464.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">for top-200 candidates only</text>
+  <text x="653.0" y="481.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">Recovers 95%+ exact cosine</text>
+  <text x="653.0" y="499.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">in &lt; 5 ms (bounded IOPS)</text>
+  <rect x="816" y="386" width="254" height="134" rx="6" fill="#FFFFFF" stroke="#12355B" stroke-width="2"/>
+  <text x="943.0" y="409" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#12355B">RRF Fusion &amp; Live Hygiene</text>
+  <text x="943.0" y="429.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">RRF(d) = Sum 1 / (k + rank_i(d))</text>
+  <text x="943.0" y="446.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">with k = 60, per-list dedup</text>
+  <text x="943.0" y="464.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">Blue/Green rebuild clears</text>
+  <text x="943.0" y="481.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">deletion tombstones before</text>
+  <text x="943.0" y="499.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" fill="#1B2430">HNSW recall degrades</text>
+  <line x1="220" y1="424" x2="260" y2="416" stroke="#312E81" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="220" y1="476" x2="260" y2="488" stroke="#92400E" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <line x1="486" y1="416" x2="532" y2="434" stroke="#312E81" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="509.0" y="412.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#312E81" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">Top-200</text>
+  <line x1="486" y1="490" x2="532" y2="472" stroke="#92400E" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <text x="509.0" y="500.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#92400E" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">Lexical</text>
+  <line x1="772" y1="452" x2="814" y2="452" stroke="#0F5132" stroke-width="2" marker-end="url(#arr-jade)"/>
+  <text x="793.0" y="444.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#0F5132" paint-order="stroke" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round">Fuse</text>
+</svg>
